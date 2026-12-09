@@ -1,790 +1,239 @@
 # HIST2076 — 德國與冷戰 / Germany and the Cold War
 
-/** HKU | 6 credits | Instructor: Becker */
+**HKU History｜Survey｜6 credits｜Semester 1｜Instructor listed by HKU: Thomas Soden｜Assessment: 100% coursework** [1]
 
----
+HKU 的課程說明以比較方法考察 1945 年後兩個德國的政治、經濟、社會與文化發展，並把德國放回美蘇競爭、歐洲整合與冷戰終結的國際脈絡。以下指南沿用這一範圍；它是自學課程地圖，不是逐週官方 syllabus。[1]
 
-## 問題 1：5 個核心心智模型
+**學習成果 / Learning outcomes.** 完成後，學習者應能：建立 1945–1990 年德國分裂與統一的可靠時間線；比較 FRG 與 GDR 制度而不將兩者簡化為等同模型；以官方文件、個人回憶及檔案材料分析權力和日常生活；評估有競爭的史學解釋；寫出有證據支持的短篇比較史論證。
 
-### 1. 柏林圍牆——冷戰的最尖銳象徵（The Berlin Wall: The Sharpest Symbol of the Cold War）
-**定義**: 1961年8月13日，東德政府在東柏林建起了柏林圍牆——這不僅是物理隔離，更是意識形態鬥爭的最尖銳表達。柏林牆把「自由世界」和「專制世界」的邊界，在一個城市的心臟位置物質化了。28年裏，它成為了全球冷戰的最強象徵。
+## 5MM｜五個核心心智模型 / Five mental models
 
-**學者**:
-- **Hope Harrison** — *Driving the Soviets Out of the Push: The Popular Movement to Reunify Germany* (2003)
-- **Frederick Taylor** — *The Berlin Wall: A World Divided, 1961-1989* (2006)
-- **Frederick Taylor** — research on Berlin Wall history
-- **Mary Fulbrook** — *A History of Germany, 1918-2014* (2015)
-- **Anna Funder** — *Stasiland* (2003)
+### 1. 分裂是四強秩序與德國政治選擇共同塑造的結果 / Division was made by occupation structures and German political choices
 
-**驗證**: 1961年8月12日晚至13日凌晨：東德士兵開始建牆；到8月15日牆體基本完成；建牆後，共有約140人在試圖翻牆時死亡，其中28人被確認射殺。
+1945 年盟國占領與四強管理框架沒有立即決定永久分裂。1948 年西部貨幣改革、蘇聯封鎖柏林，以及西方空運把危機推向制度分途；1949 年 5 月 23 日《基本法》生效，聯邦德國成立；10 月 7 日德意志民主共和國成立。兩個國家各有制度能動性，卻深受美蘇陣營及安全安排約束。不要把 1945 年寫成分裂已成定局。[2] [3] [4]
 
-**歷史事件**:
-- **1945年5月8日**: 德國無條件投降——第三帝國滅亡
-- **1948年6月24日**: 蘇聯封鎖西柏林——柏林空運行動開始
-- **1949年5月12日**: 封鎖解除——空運行動飛行約278,000架次
-- **1961年8月13日**: 柏林牆開始興建
-- **1989年11月9日**: 柏林牆倒塌——冷戰歐洲終結象徵
+**辨析題 / Diagnostic:** 哪些事件是結構限制，哪些涉及德國政黨或領導人的選擇？以兩份 1948–49 年文件各舉一例。
 
-### 2. 東西德經濟奇蹟——兩種模式的40年對抗（East vs West German Economic Miracles）
-**定義**: 1949-1989年，東德（DDR）和西德（FRG）進行了一場長達40年的經濟競爭。西德有馬歇爾計劃援助和社會市場經濟模式，创造了「經濟奇蹟」；東德有計劃經濟和經互會（COMECON）貿易體系，達到了「充分就業」但生活水平停滯。
+### 2. 邊界既是主權工程，也是人口控制 / The border was both a sovereignty claim and a means of controlling migration
 
-**學者**:
-- **Adam Seessel** — research on German economic history
-- **Mark Landsman** — research on East German economy
-- **Mary Fulbrook** — *The People's State: East German Society from Hitler to Honecker* (2005)
-- **John Connor** — research on West German economic miracle
+GDR 於 1961 年 8 月 13 日開始封鎖西柏林邊界，先架設鐵絲網，隨後修築圍牆及多層邊防設施。柏林圍牆不只是超級大國對峙的標誌，也阻止居民離開 GDR。柏林圍牆基金會記錄，1961–89 年圍牆相關死亡共 140 人，其中 91 人遭東德邊防軍槍殺；統計口徑限於柏林牆，不能與整條德內邊界的死者數混用。[5]
 
-**驗證**: 1950年西德GDP僅為英法的一半；到1970年，西德GDP已超過英法之和。東德1989年人均GDP約西德的1/3，但失業率接近零（官方數據）。
+**辨析題 / Diagnostic:** 比較 SED 對「反法西斯防護屏障」的說法與離境者的行動及官方邊境命令。宣傳語言與政策效果是否一致？[6]
 
-**歷史事件**:
-- **1948年6月18日**: 西德貨幣改革——德國馬克取代帝國馬克
-- **1949年**: 東德和西德分別建國
-- **1950年代**: 西德經濟起飛——「經濟奇蹟」
-- **1970年代**: 東德經濟增長停滯——生活水平差距擴大
-- **1989年**: 柏林牆倒塌——兩種模式的最終裁判
+### 3. 制度競爭不等於對稱比較 / System competition does not make the two systems symmetrical
 
-### 3. Stasi監控系統——極權主義的日常化（The Stasi: The Everyday Face of Totalitarianism）
-**定義**: 東德國家安全部（Stasi）建立了20世紀最複雜的監控系統之一。91,000名全職員工、189,000名線人、111公里長的檔案——這種「全民監控」的規模揭示了極權主義的日常化如何影響普通人的私人生活。
+FRG 是多黨議會民主國家，嵌入西方安全與歐洲共同體；GDR 由 SED 領導，嵌入蘇聯主導的東方集團。比較時要分開政治權利、經濟制度、社會政策與國際空間，避免以單一 GDP 數字代替整體生活經驗。Marshall Plan、貨幣與產業政策、外部安全，以及 GDR 的計劃與外貿安排都是解釋經濟差異的變項；「免費國防」或「充分就業」都不是完整因果解釋。Jarausch 與 Welsh 提醒，兩邊既有分歧，也有互相牽連，研究應同時觀察差異與交會。[3] [7]
 
-**學者**:
-- **Anna Funder** — *Stasiland* (2003)
-- **Gary Bruce** — *The Firm: The Inside Story of the Stasi* (2010)
-- **Mary Fulbrook** — research on Stasi surveillance
-- **Hubertus Knabe** — *Die是被監視的女人* research
+**辨析題 / Diagnostic:** 指定比較的年份、指標及資料來源，再回答「經濟競賽是否公平」；不得把官方就業率直接當作無失業或充分自願就業的證明。
 
-**驗證**: Stasi監控渗透到東德社會的每個角落——每175個東德公民中就有1人是Stasi全職員工，加上189,000名線人，整個社會陷入互相監視的狀態。
+### 4. 統治靠強制，也靠日常協商與社會政策 / Rule combined coercion with everyday negotiation and social policy
 
-**歷史事件**:
-- **1950年2月8日**: Stasi正式成立
-- **1970年代**: Stasi規模急劇擴大——員工數量從數千增至近10萬
-- **1989年12月**: Stasi檔案被開放——公眾震驚
-- **1990年代**: 統一後的德國建立Stasi檔案聯邦機構（BStU）
+GDR 的國家安全部（MfS，俗稱 Stasi）透過正式人員和非正式合作者（IM）蒐集資訊、滲透社會並施加壓力。聯邦檔案館估計 1989 年約有 189,000 名 IM，約每 90 名 GDR 居民一名；IM 的動機不一，不能把每位合作者都描寫成同一種「告密者」。同時，住房、家庭、消費、工作與性別政策塑造人們的生活選擇。Fulbrook（1995；2005）、Gieseke（2014）及 Betts（2010）分別提供制度、社會與私人生活的研究入口。[8] [9]
 
-### 4. 1989年革命——群眾運動的奇蹟（The 1989 Revolutions: The Miracle of Popular Movements）
-**定義**: 1989年11月9日柏林牆倒塌，是冷戰結束的象徵。但這場革命不是單一事件，而是東歐各國群眾運動的共同結果——波蘭、匈牙利、東德、捷克的革命相互影響，形成了「革命的連鎖反應」。
+**辨析題 / Diagnostic:** 選一份 Stasi 文件和一份個人回憶，區分監控機關的分類語言與當事人的經驗；評估檔案留下了誰的聲音、誰的沉默。
 
-**學者**:
-- **Mona L. Crofts** — research on Leipzig demonstrations
-- **Padraig O'Donogue** — research on 1989 revolutions
-- **Timothy Garton Ash** — *The Magic Lantern* (1990)
-- **Tony Judt** — *Postwar: A History of Europe Since 1945* (2005)
+### 5. 1989–90 是革命、外交與制度轉移交織的過程 / 1989–90 combined protest, geopolitical change, and institutional transfer
 
-**驗證**: 萊比錫每週一示威從1989年9月4日的約1,000人增長到11月9日的約30萬人。這個「每週一」的非暴力群眾動員，是東德異見運動的核心模式。
+1989 年的政權危機不能只由「人民起義」或「蘇聯撤手」單因解釋。出走潮、地方抗議、教會與公民組織、SED 領導危機，以及戈巴契夫政府不再以武力維持東歐政權，彼此相互作用。1989 年 11 月 9 日邊境開放源於記者會中錯誤且即時生效的宣布，隨後群眾前往檢查站；它並非事先安排的和平統一儀式。1990 年統一以 GDR 加入 FRG 的制度安排完成，並經四強「二加四」談判處理外部權利與最終邊界。[10] [11] [12]
 
-**歷史事件**:
-- **1989年2月**: 匈牙利開放與奧地利邊界
-- **1989年8月**: 東德居民經匈牙利大量出走
-- **1989年9月4日**: 萊比錫第一場星期一示威
-- **1989年11月9日**: 柏林牆倒塌
-- **1990年10月3日**: 德國正式統一
+**辨析題 / Diagnostic:** 分析「牆倒」與「統一」之間的 11 個月：哪些是街頭政治，哪些是談判與法律程序？
 
-### 5. 統一後的德國——「兩個德國」的持續（Unified Germany: The Persistence of "Two Germanys"）
-**定義**: 1990年統一後，東西德之間的身份鴻溝從未真正消失。東德人（"Ossis"）長期被西德人（"Wessis"）視為「二等公民」，這種經濟和心理上的失落感，為極右政黨（AfD）在東德的崛起提供了土壤。
+## 3DG｜三個根本史學分歧 / Three historiographical debates
 
-**學者**:
-- **Mary Fulbrook** — *A History of Germany, 1918-2014* (2015)
-- **Paul Hockenos** — *Anthroposphere* (2010)
-- **Anna Funder** — *Stasiland* (2003)
+### 1. GDR：極權控制，還是協商中的社會？ / Was the GDR a totalitarian dictatorship or a negotiated society?
 
-**驗證**: 統一後數年內，約30%的東德工作崗位消失；到2019年，東德平均工資仍為西德的約85%，而生產力僅為西德的約75%。這種「生產力-工資差距」是東德人失落感的核心來源。
+**控制與獨裁解釋：** 強調 SED 壟斷、政治監禁、邊境暴力與 MfS 監控；Jens Gieseke（2014）研究 Stasi 機關及其運作。
 
-**歷史事件**:
-- **1990年10月3日**: 兩德統一
-- **1991-1994年**: 大規模私有化——東德國企被西德企業收購
-- **2013年**: 德國另類選擇黨（AfD）成立
-- **2015年**: 歐洲移民危機——東西德對移民態度差異明顯
-- **2022年**: 俄烏戰爭——能源危機重創德國經濟
+**社會史修正：** Mary Fulbrook（1995；2005）追問制度如何進入日常生活，也研究居民如何適應、協商或抵抗。這不是否認鎮壓，而是反對把全體居民描寫成完全被動，或把所有非正式行為都稱作抵抗。
 
----
+**判斷方式：** 將政策文件、監控紀錄與私人材料對讀；交代材料的製作者、目的及存留偏差。[8] [9]
 
+### 2. 1989：人民革命，還是國際結構變動？ / Was 1989 a popular revolution or a consequence of geopolitical change?
 
+**由下而上的解釋：** 公民運動、教會網絡、示威及出走使政權失去服從基礎；Joppke（1995）以社會運動研究東德異議者。
 
-### Key equations (S.I. units where applicable)
+**國際結構解釋：** 蘇聯不再出兵干預，改變了鎮壓成本；Garton Ash（1990）以見證者與分析者身分記述東歐轉型。兩者不互斥：問題在於特定時刻各因果機制的相對權重。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**判斷方式：** 用 1989 年東德示威、匈牙利邊界變化及蘇聯政策文件建立有先後次序的因果鏈。[10] [11]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 3. 統一：民族自決，還是西德制度吸納？ / Reunification as self-determination or institutional absorption?
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**自決觀點：** 東德公民運動要求自由選舉與德國統一；1990 年 3 月 18 日 GDR 首次自由人民議院選舉為統一途徑提供民意授權。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**制度轉移觀點：** 1990 年 8 月 31 日《統一條約》安排 GDR 各邦加入 FRG，法律、貨幣與行政制度快速轉接。Maier（1997）分析 GDR 解體與轉型危機；批判者聚焦經濟與制度不對稱，以及東德經驗在新國家中的代表性。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**判斷方式：** 同時讀選舉結果、統一條約、私有化政策及個人訪談；不能以「人民投票」一語代替對可選方案與談判條件的分析。[12] [13]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+## 10Q｜十個深度問題 / Ten deep questions
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+1. 1945 年盟國如何安排德國與柏林的占領？為何占領合作在 1948 年貨幣危機後走向分裂？
+2. 1948–49 年柏林封鎖的直接誘因、戰略目的和結果各為何？空運如何兼具後勤與政治訊息？
+3. FRG 與 GDR 為何在 1949 年成立？比較其憲制、政黨、外部依附及合法性主張。
+4. 1953 年 6 月 17 日東德起義及蘇軍介入，如何影響 SED 的統治策略？
+5. 1961 年建牆前的人口外流為何重要？以建牆前後的政策文件檢驗「反法西斯防護」論述。
+6. 1970–72 年 Ostpolitik 與《基本條約》如何在不消除分裂的情況下改善交往？
+7. 兩德的經濟、家庭與消費制度如何塑造不同生活經驗？選取一個可比的政策領域，指出統計資料的限制。
+8. Stasi 的檔案可以回答哪些問題？如何處理 IM 身分、告密文件與被監控者回憶間的矛盾？
+9. 為何 GDR 政權於 1989 年崩解？請至少比較街頭動員、出走、領導失能與蘇聯政策四種解釋。
+10. 1990 年統一由哪些國內與國際步驟構成？統一條約及「二加四」條約各處理什麼問題？
 
-## 問題 2：3 個根本分歧
+## 5DD｜五個深度研習 / Five deep dives
 
-### 分歧 1：東德的歷史定性——極權 vs 特殊形式的國家社會主義？
-**A方（極權主義論）**: 東德是「典型的極權主義國家」——國家對社會實行全面控制，意識形態動員群眾，秘密警察監控一切。
+### DD1｜1948–49：柏林危機與空運 / The Berlin crisis and airlift
 
-**B方（特殊性論）**: 東德的實際運作比極權主義理論描述的更為複雜——普通東德人在日常生活中有多種方式與國家進行協商和抵抗（"getting by"）。
+**中文：** 西方區貨幣改革在 1948 年 6 月 18 日宣布，6 月 20 日實施；蘇方其後阻斷西方各區通往西柏林的陸、鐵、水路。美英空運利用既有空中走廊供應約 200 萬居民。封鎖於 1949 年 5 月 12 日解除，但空運延續至 9 月底及 10 月初。空運的成敗既涉及每日運量，也涉及西方是否願意以武力突破封鎖。柏林盟軍博物館指出，至少 78 人死於空運事故；這項數字不是封鎖期間所有死亡的總數。[2]
 
-### 分歧 2：統一的代價——和解 vs 未完成的過去？
-**A方（和解論）**: 德國對納粹大屠殺的記憶處理（華沙隔猶太人紀念碑、柏林猶太博物館、每年的大屠殺紀念日）成為全球「轉型正義」的典範。
+**English:** The Western currency reform was announced on 18 June 1948 and implemented on 20 June. The Soviet authorities then blocked land, rail, and water routes from the western zones to West Berlin. The US and British airlift supplied a city of about two million through the agreed air corridors. The blockade ended on 12 May 1949, while airlift operations continued into autumn. Assess its logistics alongside the political decision not to force a military passage. The Allied Museum records at least 78 airlift-related deaths in accidents; that figure is not a total for all blockade-related deaths.[2]
 
-**B方（未完成論）**: 德國對納粹過去的處理掩蓋了東德共產主義罪行的處理——兩種極權主義的歷史並未被平等對待。
+### DD2｜1961：建牆與人口外流 / The Wall and emigration
 
-### 分歧 3：2022年俄烏戰爭——冷戰遺產的總清算？
-**A方（歷史必然論）**: 德國對俄羅斯能源的依賴（2021年，德國55%的天然氣來自俄羅斯）是冷戰時期地緣政治格局的延續——德國永遠在東西方之間掙扎。
+**中文：** 建牆前，柏林仍是東德居民前往西方的重要通道。柏林圍牆基金會稱，截至 1961 年 8 月，至少有 400 萬人離開東德；此為基金會採用的累計估計。8 月 13 日開始封鎖，說明國家以限制出境維持人口與政權。課堂分析應將 SED 的公開說法與內部決策、邊防部署和個人逃亡故事分開讀。[5] [6]
 
-**B方（政策失誤論）**: 德國的「東進政策」（Ostpolitik）和北溪2號管道項目是政策失誤——它們錯誤地假設了俄羅斯會成為可靠的能源夥伴。
+**English:** Before the Wall, Berlin remained a major route from the GDR to the West. The Berlin Wall Foundation estimates that at least four million people had left the GDR by August 1961. Sealing the border began on 13 August. Compare the SED’s public justification with internal decision-making, border practice, and individual escape narratives rather than treating them as interchangeable evidence.[5] [6]
 
----
+### DD3｜兩種德國：比較而非道德等置 / Comparing two Germanies without false equivalence
 
-## 問題 3：10 個深度問題
+**中文：** FRG 的競爭性選舉、政黨輪替與公民自由，與 GDR 的 SED 一黨支配和政治警察並非可互換制度。歷史比較仍須追問兩邊的戰後重建、消費承諾、家庭政策、青年文化和對過去的處理。Jarausch 與 Welsh（GHDI 導論）主張同時觀察差異和交會；Fulbrook（2005）則以 GDR 社會經驗挑戰只由國家機構寫成的歷史。[3] [9]
 
-1. **1948-49年柏林封鎖**：蘇聯封鎖西柏林（1948年6月24日），美英空運（Berlin Airlift）持續了11個月，共飛行約278,000架次，輸送約230萬噸物資。這次危機如何奠定了東西方冷戰對抗的格局？
+**English:** Competitive elections, party alternation, and civil liberties in the FRG were not interchangeable with SED one-party rule and political policing in the GDR. Comparison nevertheless asks about reconstruction, consumer promises, family policy, youth culture, and the politics of the past in both states. Jarausch and Welsh’s GHDI introduction stresses divergence and interconnection; Fulbrook’s 2005 social history brings everyday GDR experience into the analysis.[3] [9]
 
-2. **1961年柏林牆的建立**：東德為什麼要建牆？烏布里希和赫魯曉夫在這個決定上的博弈過程是什麼？建牆前約有多少東德人逃往西德？
+### DD4｜1989：邊境開放如何發生？ / How did the border open in 1989?
 
-3. **東德的日常生活**：在國家社會主義體制下，普通東德人的日常生活如何？Stasi的監控系統如何影響了普通人的私人生活？這種「雙重生活」（公開服從、私下抵抗）是否是東德人的普遍生存策略？
+**中文：** 1989 年 11 月 9 日，SED 發言人君特・沙博夫斯基在記者會宣布新的旅行規則「立即生效」，但政府原擬分階段執行。大量民眾前往檢查站後，邊防人員在缺乏清楚命令下開放通行。這個瞬間依賴此前數月的出走、抗議與政權失信；微觀事件不能取代結構解釋。[10] [11]
 
-4. **西德的「經濟奇蹟」**：1948年貨幣改革和1950年代經濟起飛，如何奠定了西德在冷戰中作為「自由世界櫥窗」的地位？這種「經濟奇蹟」的社會代價是什麼？
+**English:** On 9 November 1989, SED spokesperson Günter Schabowski announced at a press conference that new travel rules were effective “immediately,” although the government had intended staged implementation. Crowds gathered at checkpoints, and border guards opened passages without clear orders. The immediate sequence depended on months of emigration, protest, and a crisis of authority; the press conference alone does not explain the revolution.[10] [11]
 
-5. **萊比錫星期一示威的組織形式**：1989年9月4日開始的每週一示威，最初只有約1,000人參加。這種非暴力的群眾動員如何在短時間內動員了數十萬人？這種「革命前的革命」模式與其他東歐國家的革命有何不同？
+### DD5｜1990：統一的法律與政治選擇 / The legal and political choices of 1990
 
-6. **1990年兩德統一**：統一後，東德居民大規模失業（約30%的工作崗位在統一後數年內消失）。這種經濟失落感如何影響了東西德居民之間的身份鴻溝？
+**中文：** 1990 年 3 月 18 日自由選舉後，兩德於 8 月 31 日簽署《統一條約》，規定 GDR 各邦於 10 月 3 日加入 FRG。9 月 12 日簽署的《關於德國的最終解決條約》（二加四條約）由兩德及美、英、法、蘇四國處理德國的外部層面。把「統一」同時讀作選民選擇、外交協商與法律制度移轉，才看得到其速度和不對稱性。[12] [13]
 
-7. **德國記憶政治**：為什麼德國對納粹大屠殺的記憶處理成為全球「轉型正義」的典範？這種記憶政治與德國統一後的東歐政策有什麼聯繫？
+**English:** After the free election of 18 March 1990, the two German states signed the Unification Treaty on 31 August; it provided for the GDR Länder to accede to the FRG on 3 October. The Treaty on the Final Settlement with Respect to Germany, signed on 12 September by the two German states and the four powers, addressed the external settlement. Reading reunification as electoral choice, diplomacy, and legal transfer reveals both its rapid pace and its asymmetries.[12] [13]
 
-8. **Stasi檔案的開放**：1990年後開放的Stasi檔案揭示了什麼令公眾震驚的真相？這些檔案對研究極權主義監控體制有什麼獨特的史料價值？
+## 10SL｜十個史料實驗室 / Ten source laboratories
 
-9. **當代德國的冷戰遺產**：2015年歐洲移民危機期間，東德居民對「開放邊境」政策的反對（Pegida運動、AfD興起）與西德居民的支持——這種東西分歧如何反映了冷戰時期身份政治的長期影響？
+每項練習都要求標示作者或機構、日期、受眾、目的、可見與不可見之處。直接引文需回到原文核對，不以教科書轉述冒充原始史料。
 
-10. **2022年俄烏戰爭**：德國對俄羅斯能源的依賴（2021年德國55%的天然氣來自俄羅斯）在俄烏戰爭後被迫緊急調整。這種能源困境如何反映了冷戰時期地緣政治格局的長期影響？
+1. **1945 年《波茨坦議定書》 / Potsdam Protocol (1945).** 閱讀盟國對德國占領與管理的條款。問題：四國合作制度留下哪些未解決的權力衝突？將條文中「共同」與各自占領區分開標註。[14]
+2. **1948 年貨幣改革與柏林空運 / Currency reform and airlift (1948–49).** 對讀盟軍博物館的時間線及美英公開聲明。問題：如何辨別封鎖的直接起因和各方較長期目的？把日期與行動者填入一頁時間線。[2]
+3. **1949 年《德意志聯邦共和國基本法》 / Basic Law (1949).** 閱讀序言及第 20 條。問題：新國家如何描述民主、社會國家與統一目標？用 120 字說明法律文本能證明什麼、不能證明什麼。[4]
+4. **1953 年 6 月 17 日起義 / Uprising of 17 June 1953.** 對讀東德公告、工人訴求及美國之音或西德報刊報導。問題：抗議從工資爭議如何擴及政治要求？哪一種來源最可能放大或淡化事件？[15]
+5. **1961 年建牆文件 / Documents on the Wall (1961).** 從 GHDI「Two Germanies」選一份 SED 說明，再與柏林圍牆基金會的命令史料對讀。問題：政策名義、實際功能和執行方式如何分離？[5] [6]
+6. **1972 年《基本條約》 / Basic Treaty (1972).** 閱讀條約第一條及聯合國相關文件。問題：兩德如何建立正常關係，同時各自保留對德國問題的立場？以條文支持你的解釋。[16]
+7. **1980 年代 Stasi 案卷 / Stasi files (1980s).** 使用聯邦檔案館介紹及一份已公開的 MfS 文件。問題：IM 記錄如何反映機關分類，而未必完整呈現被監視者所知所想？寫一段 150 字史料批判。[8]
+8. **1989 年抗議與旅行規則 / Protest and travel rules (1989).** 比較官方公告、示威者口述史及 11 月 9 日記者會紀錄。問題：哪些人能立即行動，哪些人仍受程序限制？建立「決定—公告—民眾反應」三欄事件序列。[10] [11]
+9. **1990 年 3 月選舉 / Volkskammer election (18 March 1990).** 查閱 GDR 選舉結果及政黨政綱。問題：選民對不同統一路徑作了什麼選擇？不能把總結果當成每位選民動機的直接證據。[17]
+10. **1990 年兩項條約 / The 1990 treaties.** 並讀《統一條約》及《二加四條約》。問題：哪些內容涉及內部制度轉換，哪些涉及國際主權、安全和邊界？以文件條款製作兩欄法律比較。[12] [13]
 
----
+## 5MR｜五幅課程專屬圖 / Five course-specific diagrams
 
-# 核心心智模型深化（中英對照）
-
-## 1. 柏林牆的建立
-
-### 1.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Berlin Wall | 柏林圍牆 | 冷戰的物質化 |
-| Checkpoint Charlie | 查理檢查站 | 東西柏林之間的通道 |
-| Inner German border | 內部德國邊界 | 兩德之間的實際邊界 |
-| Escape attempts | 逃亡嘗試 | 試圖翻牆的東德人 |
-
-### 1.2 學者陣容
-- **Frederick Taylor**（歷史學家）: 柏林牆歷史研究
-- **Hope Harrison**（喬治華盛頓大學）: 德國統一運動研究
-- **Anna Funder**（作家）: Stasi監控研究
-
-### 1.3 袁騰飛式犀利觀察
-> 柏林牆最諷刺的地方——它係東德人自己建嚟阻止自己人走嘅。
-
-烏布里希話：「我們要建一道牆，防止敵人滲透。」但係真相係：呢道牆係防止東德人走佬。
-
-1961年建牆前，每月約有10,000名東德人逃往西德——有技能的人、有教育的人、有雄心的人。東德正在流失自己最寶貴的資源：人。
-
-所以你看，社會主義制度最大的矛盾就係：**它告訴你這是最好的制度，但係它的人民卻拼命想走。**
-
-### 1.4 Deep Q
-**深度問題**: 如果柏林牆沒有在1989年倒塌，東德政權還能維持多久？經濟危機和人口流失最終是否會導致內部崩潰？
-
-### 1.5 圖解
+### MR1｜1945–1990 年時間線 / Chronology
 ```mermaid
-graph LR
-    A[柏林牆時間線] --> B[1945年:<br/>德國分裂]
-    A --> C[1948-49年:<br/>柏林封鎖與空運]
-    A --> D[1961年8月13日:<br/>柏林牆開始興建]
-    A --> E[1961-1989年:<br/>28年隔離]
-    A --> F[1989年11月9日:<br/>柏林牆倒塌]
-    
-    D --> D1[防止東德人外流]
-    D1 --> D2[約140人在翻牆時死亡]
-    
-    F --> F1[冷戰歐洲終結]
-    F1 --> F2[1990年10月3日<br/>德國統一]
-    
-    style D2 fill:#c00,color:#fff
+timeline
+    title 德國分裂與統一 / Division and reunification
+    1945 : 德國投降與四強占領 / Surrender and four-power occupation
+    1948 : 貨幣改革與柏林封鎖 / Currency reform and Berlin Blockade
+    1949 : FRG 與 GDR 成立 / FRG and GDR founded
+    1953 : 東德起義遭鎮壓 / East German uprising suppressed
+    1961 : 8月13日開始封鎖柏林邊界 / Berlin border sealed from 13 August
+    1972 : 兩德《基本條約》 / Basic Treaty
+    1989 : 11月9日柏林邊境開放 / Berlin border opens on 9 November
+    1990 : 10月3日統一生效 / Reunification takes effect on 3 October
 ```
 
----
-
-## 2. 東西德經濟比較
-
-### 2.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Economic miracle | 經濟奇蹟 | 西德的戰後復蘇 |
-| Social market economy | 社會市場經濟 | 西德經濟模式 |
-| Planned economy | 計劃經濟 | 東德經濟模式 |
-| COMECON | 經濟互助委員會 | 東歐社會主義貿易組織 |
-
-### 2.2 學者陣容
-- **Adam Seessel**（歷史學家）: 兩德經濟比較研究
-- **Mark Landsman**（歷史學家）: 東德經濟研究
-
-### 2.3 袁騰飛式犀利觀察
-> 西德經濟奇蹟最奇妙的地方——它唔係純粹的市場經濟成功，而係建立在馬歇爾計劃和美國軍事保護傘之上的成功。
-
-西德可以將所有國防預算用於經濟發展，因為美國軍隊在保護它。呢種「免費的安全保障」，是西德經濟起飛的隱形條件。
-
-東德呢？蘇聯的軍事保護傘比美國的保護傘貴得多——蘇聯要求東德提供軍事資源，東德要為華約組織貢獻軍費。呢個就係東德經濟落後於西德的隱形原因之一。
-
-所以你看，「自由世界」和「共產主義世界」的經濟競賽，從一開始就唔係公平的比賽。
-
-### 2.4 Deep Q
-**深度問題**: 如果蘇聯提供與美國同等水平的軍事保護，東德經濟是否會有不同的結局？這種「不公平的競賽」是否預示了冷戰結局的必然性？
-
-### 2.5 圖解
+### MR2｜封鎖、空運與建國 / Blockade, airlift, and state formation
 ```mermaid
-graph LR
-    A[東西德經濟比較] --> B[西德 (FRG)<br/>1949-1989]
-    A --> C[東德 (DDR)<br/>1949-1989]
-    
-    B --> B1[馬歇爾計劃<br/>美元援助]
-    B --> B2[社會市場經濟<br/>競爭+福利]
-    B2 --> B3[經濟奇蹟<br/>1960年代起飛]
-    
-    C --> C1[經互會<br/>COMECON]
-    C --> C2[計劃經濟<br/>國家調配]
-    C2 --> C3[充分就業<br/>但生活水平停滯]
-    
-    B1 -.->|免費國防| B3
-    C1 -.->|蘇聯軍費| C3
-    
-    style B3 fill:#9f6
-    style C3 fill:#f90
+flowchart LR
+    A[西方區貨幣改革<br/>Western-zone currency reform] --> B[蘇聯阻斷陸鐵水路<br/>Soviet blockade of land routes]
+    B --> C[西方空運供應西柏林<br/>Western airlift supplies West Berlin]
+    C --> D[封鎖於1949年5月解除<br/>Blockade lifted May 1949]
+    D --> E[占領區制度分途加深<br/>Institutional division deepens]
+    E --> F[FRG成立 1949-05-23<br/>FRG founded]
+    E --> G[GDR成立 1949-10-07<br/>GDR founded]
 ```
 
----
-
-## 3. Stasi監控系統
-
-### 3.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Stasi | 國家安全部 | 東德秘密警察 |
-| Inoffizielle Mitarbeiter | 非正式雇員 | 線人 |
-| Main Department | 總部部門 | 核心監控機構 |
-| Files | 檔案 | Stasi留下的記錄 |
-
-### 3.2 學者陣容
-- **Anna Funder**（澳洲作家）: 《Stasiland》作者
-- **Gary Bruce**（歷史學家）: Stasi研究
-- **Hubertus Knabe**（歷史學家）: 東德反對派研究
-
-### 3.3 袁騰飛式犀利觀察
-> Stasi最恐怖的地方——唔係它使用暴力，而係它摧毁了人與人之間的信任。
-
-當你知道你的鄰居可能是線人，當你知道你的同事可能在監視你，你就會開始懷疑每一個人。這種「普遍懷疑」的狀態，比任何酷刑都更能摧毁一個社會。
-
-Anna Funder喺《Stasiland》裏面寫道：統一後，好多東德人打開自己的Stasi檔案，發現監視自己最久的人，唔係陌生人，而係自己最信任的朋友、同事，甚至伴侣。
-
-呢種發現，摧毁的不僅是對特定人的信任，而是對人類互信能力的根本質疑。
-
-### 3.4 Deep Q
-**深度問題**: Stasi檔案的開放對東德社會的影響是「治療」還是「創傷」？揭開過去的真相是否一定能促進社會和解？
-
-### 3.5 圖解
+### MR3｜邊界政策因果鏈 / Border policy causal chain
 ```mermaid
-graph LR
-    A[Stasi監控系統] --> B[全職員工<br/>91,000人]
-    A --> C[線人<br/>189,000人]
-    A --> D[檔案長度<br/>111公里]
-    A --> E[總人口<br/>16,000,000]
-    
-    B --> B1[每175個公民<br/>1名全職員工]
-    C --> C1[線人滲透到<br/>社會每個角落]
-    D --> D1[記錄了每個公民<br/>的政治可靠性]
-    
-    B1 & C1 & D1 --> E1["雙重生活"<br/>公開服從、私下抵抗]
-    E1 --> E2[摧毁社會信任<br/>普遍懷疑的狀態]
-    
-    style E2 fill:#c00,color:#fff
+flowchart TD
+    A[持續人口外流<br/>Continuing emigration] --> B[SED擔憂人口與合法性流失<br/>SED fears demographic and legitimacy loss]
+    B --> C[1961-08-13封鎖西柏林邊界<br/>West Berlin border sealed]
+    C --> D[多層邊防設施與武裝管制<br/>Layered border and armed controls]
+    D --> E[出境受限，家庭往來中斷<br/>Exit restricted, family ties disrupted]
+    E --> F[1989抗議與邊境危機<br/>1989 protest and border crisis]
+    F --> G[11月9日檢查站開放<br/>Checkpoints open 9 November]
 ```
 
----
-
-## 4. 1989年革命
-
-### 4.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Monday demonstrations | 星期一示威 | 萊比錫群眾運動 |
-| Velvet Revolution | 天鵝绒革命 | 捷克斯洛伐克 |
-| Round Table | 圓桌會議 | 波蘭政權交接 |
-| Fall of the Wall | 牆倒 | 1989年11月9日 |
-
-### 4.2 學者陣容
-- **Mona L. Crofts**（歷史學家）: 萊比錫示威研究
-- **Timothy Garton Ash**（牛津大學）: 1989年革命見證者
-
-### 4.3 袁騰飛式犀利觀察
-> 1989年革命最令人驚嘆的地方——它竟然係和平的。幾百萬人上街，但係軍隊沒有開槍。
-
-萊比錫的「每週一」示威，組織者從來沒有向群眾發出过激號召——他們只是在教堂裏祈禱，然後走出教堂遊行。呢種「非暴力」的群眾運動，是東德革命的獨特之處。
-
-但你要知道：這種「非暴力」唔係因為東德人太善良，而係因為蘇聯不再願意坦克鎮壓了。戈巴契夫明確表示：莫斯科唔會再出兵干預東歐事務。
-
-所以你看，1989年革命的「和平」，唔係革命的奇蹟，而係國際政治的奇蹟。
-
-### 4.4 Deep Q
-**深度問題**: 如果戈巴契夫像他的前任一樣願意出兵干預，萊比錫示威會是什麼結局？「革命的和平性」在多大程度上取決於外部條件？
-
-### 4.5 圖解
+### MR4｜統治與日常生活分析框架 / Rule and everyday life
 ```mermaid
-graph LR
-    A[1989年東歐革命連鎖反應] --> B[波蘭<br/>圓桌會議<br/>2-6月]
-    B --> C[匈牙利<br/>開放邊境<br/>8月19日]
-    C --> D[東德人出走<br/>經匈牙利赴西德<br/>8-10月]
-    D --> E[萊比錫星期一示威<br/>9月4日起<br/>1,000→300,000人]
-    E --> F[11月9日<br/>柏林牆倒塌]
-    F --> G[12月<br/>羅馬尼亞暴力革命<br/>獨裁者被處決]
-    
-    style F fill:#9f6
-    style G fill:#c00,color:#fff
+flowchart LR
+    P[SED政治壟斷<br/>SED monopoly] --> S[安全機關與監控<br/>Security and surveillance]
+    P --> W[工作、住房、福利政策<br/>Work, housing, welfare]
+    S --> N[恐懼、資訊與自我審查<br/>Fear, information, self-censorship]
+    W --> N
+    N --> A[適應、協商、退出或抗議<br/>Adaptation, negotiation, exit, protest]
+    A --> P
+    R[家庭材料、個人日記、檔案<br/>Family sources, diaries, files] --> E[史學者重建生活經驗<br/>Historians reconstruct experience]
+    E --> A
 ```
 
----
-
-## 5. 統一後的德國
-
-### 5.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Ossi | 東德人 | 統一後的標籤 |
-| Wessi | 西德人 | 統一後的標籤 |
-| Treuhand | 托管局 | 東德國企私有化機構 |
-| AfD | 德國另類選擇黨 | 極右政黨 |
-
-### 5.2 學者陣容
-- **Paul Hockenos**（政治學家）: 德國統一研究
-- **Mary Fulbrook**（倫敦大學）: 德國現代史
-
-### 5.3 袁騰飛式犀利觀察
-> 德國統一後最悲哀的地方——東德人成為了「自己祖國」的二等公民。
-
-統一後，西德人接管了東德的政府和企業。東德的部長、行長、校長，幾乎全部換成了西德人。東德人喺自己的土地上，變成了「外來者」。
-
-更糟糕的是：當東德人抱怨時，西德人指責他們「不懂民主」。當東德人支持AfD時，西德人指責他們「極右」。東德人的失落感，從來不被認真傾聽。
-
-這種「統一後的失落」，是理解今天德國政治分裂的關鍵——東德和西德之間的鸿沟，唔係地理的鸿沟，而係歷史的鸿沟。
-
-### 5.4 Deep Q
-**深度問題**: 德國統一模式的教訓——政治統一是否必然導致社會融合？統一的「勝利者」和「失敗者」如何影響了國家的長期政治走向？
-
-### 5.5 圖解
+### MR5｜1990 年統一：國內與國際層次 / Reunification: domestic and international tracks
 ```mermaid
-graph LR
-    A[統一後德國的身份鴻溝] --> B[東德人"Ossi"<br/>被視為落後]
-    A --> C[西德人"Wessi"<br/>被視為傲慢]
-    A --> D[第三代<br/>新德國人?]
-    
-    B --> B1[1990年代:<br/>30%失業、工廠倒閉]
-    B1 --> B2[經濟失落感<br/>被西德人接管]
-    B2 --> B3[2010年代:<br/>AfD在東德崛起]
-    B3 --> B4[對建制派的不信任<br/>對移民的恐懼]
-    
-    style B4 fill:#c00,color:#fff
+flowchart TD
+    A[1989公民抗議與政權危機<br/>Civil protest and regime crisis] --> B[1990-03-18 GDR自由選舉<br/>Free GDR election]
+    B --> C[1990-08-31 統一條約<br/>Unification Treaty]
+    C --> D[1990-10-03 GDR加入FRG<br/>GDR Länder join FRG]
+    E[兩德與美英法蘇談判<br/>Negotiations by two German states and four powers] --> F[1990-09-12 二加四條約<br/>Two Plus Four Treaty]
+    F --> G[德國外部地位與最終安排<br/>External settlement for Germany]
+    D --> H[統一後制度與社會轉型<br/>Post-unification institutional and social change]
+    G --> H
 ```
 
----
-
-## 深度自測問題詳解
-
-**Q1**: 柏林封鎖與空運——蘇聯封鎖西柏林的目標係迫使其投降或同意統一。但係空運行動（"Operation Vittles"）完全挫敗了蘇聯的計劃：約278,000架次飛行、運輸約230萬噸物資。美軍飛行員Gregg Hall在一次飛行中犧牲，成為冷戰的早期「烈士」。
-
-**Q2**: 建牆決定——烏布里希在1953年東德起義後就建議建牆，但史太林拒绝。直到1961年，赫魯曉夫批准了建牆計劃——但前提是「這是東德自己的決定」。這種「甩鍋」的策略揭示了蘇聯領導層對建牆國際影響的擔憂。
-
-**Q3**: 東德日常生活——東德的「Doppelte Moral」（雙重道德）指群眾在公開場合支持社會主義，在私下裏批評和嘲笑。呢種「表演性服從」係普通東德人與極權制度共存的主要策略。
-
-**Q4**: 西德經濟奇蹟——1948年貨幣改革废除了納粹時代的強制性經濟管制，釋放了市場活力。同時，馬歇爾計劃在1948-1952年間向西德提供了約14億美元的援助（相當於今天的約150億美元）。
-
-**Q5**: 萊比錫示威——1989年9月4日，萊比錫展開了第一場星期一示威。組織者通過教堂網絡協調行動——牧師們在禮拜中呼籲祈禱，然後信徒們走出教堂遊行。呢種「宗教動員」係東德異見運動的獨特模式。
-
-**Q6**: 兩德統一代價——統一條約規定：東德馬克以1:1匯率兌換西德馬克（對於工資和養老金）。呢個「慷慨」的匯率導致了東德出口競爭力急劇下降，加速了東德製造業的崩潰。
-
-**Q7**: 德國記憶政治——1970年代維利·勃蘭特（Willy Brandt）的「東進政策」（Ostpolitik）承認了戰後邊界的不可改變性，同時開始了對納粹歷史的「自省」運動。但係共產主義受害者的問題，直到1990年代統一後才開始被討論。
-
-**Q8**: Stasi檔案——1990年1月15日，東德公民開始衝進Stasi總部，搶救檔案，防止政府销毁證據。最終約有155公里的檔案被保存下來——這些檔案現在是研究極權主義監控體制的獨特史料。
-
-**Q9**: 東西分歧——2015年移民危機期間，東德居民對「開放邊境」政策的反對程度遠超西德。呢種分歧的根源在於：東德人在共產主義時期失去了對政治決策的信任，統一後又經歷了經濟失落感，對「外來事物」的接受度更低。
-
-**Q10**: 能源依賴——德國的「北溪2號」天然氣管道項目在2022年2月（俄烏戰爭爆發前）被德國政府叫停。但在戰爭爆發前，德國約55%的天然氣來自俄羅斯。呢種能源依賴是德國「東進政策」的經濟基礎，但也是冷戰遺產的延續。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：柏林牆的建立與倒塌
-```mermaid
-graph LR
-    A[柏林牆的建立與倒塌] --> B[1945:<br/>德國被盟軍分割]
-    A --> C[1948-49:<br/>柏林封鎖與空運]
-    A --> D[1961年8月13日:<br/>柏林牆開始興建]
-    D --> D1[防止東德居民外流]
-    D1 --> D2[約140人死亡]
-    
-    E[1989年11月9日<br/>柏林牆倒塌] --> F[冷戰歐洲終結]
-    F --> G[1990年10月3日<br/>德國統一]
-    
-    style D2 fill:#c00,color:#fff
-    style G fill:#9f6
-```
-
-### 圖解 2：東西德經濟模式的比較
-```mermaid
-graph LR
-    A[東西德經濟模式比較] --> B[西德 1949-1989]
-    A --> C[東德 1949-1989]
-    
-    B --> B1[社會市場經濟<br/>Social market economy]
-    B1 --> B2[馬歇爾計劃<br/>免費國防]
-    B2 --> B3[經濟奇蹟<br/>1960年代起飛]
-    
-    C --> C1[計劃經濟<br/>Planned economy]
-    C1 --> C2[經互會貿易<br/>蘇聯軍費]
-    C2 --> C3[充分就業<br/>生活水平停滯]
-    
-    style B3 fill:#9f6
-    style C3 fill:#f90
-```
-
-### 圖解 3：Stasi監控系統的規模
-```mermaid
-graph LR
-    A[Stasi監控系統規模] --> B[91,000名<br/>全職員工]
-    A --> C[189,000名<br/>線人]
-    A --> D[111公里<br/>檔案長度]
-    A --> E[16,000,000<br/>總人口]
-    
-    B --> B1[每175人<br/>1名員工]
-    C --> C1[滲透到<br/>社會每個角落]
-    D --> D1[記錄了<br/>每個公民]
-    
-    B1 & C1 & D1 --> E1[摧毁社會信任<br/>普遍監視的狀態]
-    
-    style E1 fill:#c00,color:#fff
-```
-
-### 圖解 4：1989年革命的連鎖反應
-```mermaid
-graph LR
-    A[1989年東歐革命] --> B[波蘭<br/>圓桌會議<br/>Feb-June]
-    B --> C[匈牙利<br/>開放邊境<br/>Aug 19]
-    C --> D[東德人出走<br/>Aug-Oct]
-    D --> E[萊比錫示威<br/>Sept 4→Nov 9]
-    E --> F[柏林牆倒塌<br/>Nov 9]
-    F --> G[捷克天鵝绒<br/>Nov 17+]
-    F --> H[羅馬尼亞<br/>Dec 25暴力革命]
-    
-    style F fill:#9f6
-    style H fill:#c00,color:#fff
-```
-
-### 圖解 5：統一後德國的持續鴻溝
-```mermaid
-graph LR
-    A[統一後德國的持續鴻溝] --> B[經濟差距<br/>東德GDP=西德1/3]
-    A --> C[政治分歧<br/>AfD在東德崛起]
-    A --> D[身份鴻溝<br/>Ossi vs Wessi]
-    
-    B --> B1[1990s失業率30%<br/>工廠倒閉]
-    C --> C1[對建制派不信任<br/>對移民恐懼]
-    D --> D1[統一33年後<br/>仍存在分歧]
-    
-    style A fill:#f96
-```
-
----
-
-# 總結
-
-1. **柏林牆是冷戰意識形態的最尖銳表達**：它把「自由世界」和「專制世界」的邊界，在一個城市的心臟位置物質化了——28年裏，它成為了全球冷戰的最強象徵。柏林牆倒塌不是歷史的終結，而是冷戰記憶開始成為歷史的起點。
-
-2. **1989年革命是群眾運動的奇蹟，也是國際政治的奇蹟**：沒有戈巴契夫的「不干預」政策，萊比錫示威可能會有完全不同的結局。這提醒我們：歷史從來不是純粹的「人民創造歷史」——外部條件和結構力量同樣重要。
-
-3. **統一後的德國仍然是「兩個德國」**：東西德之間的身份鴻溝，在1990年統一30多年後的今天，仍然深刻地影響著德國的政治走向。AfD在東德的崛起，是這種「統一後失落感」的最直接表達。
-
-4. **Stasi檔案的開放是歷史學的獨特機遇**：111公里的檔案記錄，讓歷史學家第一次能夠詳細研究一個極權主義監控體制的運作機制——這種「日常極權主義」的研究視角，遠比傳統的「暴力鎮壓」敘事更為深刻。
-
-5. **冷戰的歐洲遺產在2022年俄烏戰爭後重新尖銳化**：德國對俄羅斯能源的依賴（2021年德國55%的天然氣來自俄羅斯）在俄烏戰爭後被迫緊急調整。冷戰時期的能源地緣政治邏輯，從未真正消失——它只是以新的形式重新浮現。
-
-**自學建議**: 配合 Frederick Taylor 的 *The Berlin Wall* + Mary Fulbrook 的 *A History of Germany* + Anna Funder 的 *Stasiland*，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 自學交付物 / Study outputs
+
+完成以下三份短作業，將筆記依 repository 慣例存入 `06_Reading_Notes/`；研究成果可整理到 `07_Outputs_MPhil_Portfolio/`。不得把官方宣傳、檔案紀錄或回憶錄單獨視為完整敘事。
+
+1. **雙德比較短論 / Comparative essay（1,200–1,500 字）**：選 1950 年代至 1980 年代一項政策，比較 FRG/GDR 目標、執行及居民經驗。引用至少兩件原始史料和兩項史學研究；每項事實附日期或來源頁碼。
+2. **史料評析 / Source critique（800 字）**：選一份官方文件和一份私人材料，說明生產脈絡、預期讀者、證據價值及沉默。至少辨認一個相互矛盾的細節，解釋差異可能從何而來。
+3. **1989 因果論證 / Causal argument（1,000 字）**：對「群眾動員、經濟失衡、領導危機、蘇聯政策」排序，使用三份 1989 年一手材料建立因果推論，另提出一項反證。
+
+## 10Q 參考答案提綱 / Answer key
+
+1. 占領治理和四強合作為共同管理設計；貨幣改革及相互不承認使合作破裂。答題須區分戰後結構與 1948 年決策。[2] [14]
+2. 封鎖回應西方貨幣安排，也施壓西方撤離柏林；空運以供應量、空中走廊和政治決心應對。封鎖 1949 年 5 月 12 日解除，空運其後延續。[2]
+3. 1949 年兩國成立各自政府與憲制，分別依靠西方民主制度和蘇聯支持下的 SED 政權；仍須說明各自如何爭取合法性及外部承認。[3] [4]
+4. 建築工人抗議工作定額並擴大為政治抗議，蘇軍出動鎮壓。SED 在此後以更嚴格控制及社會政策並用，不能只說「民眾反共」概括不同訴求。[15]
+5. GDR 失去大量人口，尤其是能經柏林離境者。建牆在公開語言中稱防衛，在實際效果上封堵出境；將演說和政策命令分開分析。[5] [6]
+6. Ostpolitik 透過承認現實、條約與實務協議擴大交往；《基本條約》於 1972 年簽署，未使兩國合併或消除憲法爭議。[16]
+7. 好答案會界定年份、地區、政策與指標，並並列官方統計和生活材料；不把兩套制度簡化成「富裕對貧窮」或「自由對奴役」的單一量尺。[3] [7] [9]
+8. Stasi 案卷揭示機關如何蒐集和分類資料，並記錄線人網絡；它們不是中立觀察。須比較被監控者回憶、檔案生成目的與保存缺口。[8]
+9. 1989 年崩解來自多重互動：出走削弱人口與可信度，示威形成集體壓力，SED 領導危機造成決策失靈，蘇聯不干預改變暴力鎮壓的條件。[10] [11]
+10. 國內方面包括選舉、統一條約和 10 月 3 日生效；國際方面由二加四談判解決外部地位、安全及邊界。兩份條約不可混為一份。[12] [13]
+
+## 建議閱讀 / Reading path
+
+- **Konrad H. Jarausch and Helga A. Welsh, eds., *Two Germanies, 1961–1989*（GHDI，數位原始史料集）**：以東西德並置材料建立比較習慣。[3]
+- **Mary Fulbrook, *Anatomy of a Dictatorship: Inside the GDR, 1949–1989*（1995）；*The People’s State*（2005）**：從制度與社會生活理解 GDR。
+- **Jeffrey Kopstein, *The Politics of Economic Decline in East Germany, 1945–1989*（1997）**：經濟衰退的政治解釋。
+- **Charles S. Maier, *Dissolution: The Crisis of Communism and the End of East Germany*（1997）**：GDR 解體與 1989–90 轉型。
+- **Jens Gieseke, *The History of the Stasi*（2014）**：安全機關及其歷史。
+- **Timothy Garton Ash, *The Magic Lantern: The Revolution of ’89 Witnessed in Warsaw, Budapest, Berlin, and Prague*（1990）**：同時代見證者對東歐劇變的記述；與檔案研究對讀。
+- **Frederick Taylor, *The Berlin Wall: A World Divided, 1961–1989*（2006）**：圍牆及其政治脈絡。
+
+## References
+
+[1]: https://www.history.hku.hk/courses/hist2076 "HKU HIST2076 Germany and the Cold War"
+[2]: https://www.alliiertenmuseum.de/en/thema/the-berlin-airlift-1948-49/ "Allied Museum Berlin Airlift 1948–49"
+[3]: https://germanhistorydocs.org/en/two-germanies-1961-1989/introduction "Jarausch and Welsh, Two Germanies 1961–1989 introduction"
+[4]: https://www.gesetze-im-internet.de/englisch_gg/ "Basic Law for the Federal Republic of Germany"
+[5]: https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall "Berlin Wall Foundation, The Berlin Wall"
+[6]: https://germanhistorydocs.org/en/two-germanies-1961-1989/the-shadow-of-the-wall "GHDI, The Shadow of the Wall"
+[7]: https://germanhistorydocs.org/en/two-germanies-1961-1989/introduction "Jarausch and Welsh, comparative approach to two Germanies"
+[8]: https://www.bundesarchiv.de/en/stasi-records-archive/education/what-was-the-state-security/the-unofficial-collaborators-of-the-mfs/ "German Federal Archives, The Unofficial Collaborators"
+[9]: https://yalebooks.yale.edu/book/9780300108842/the-peoples-state/ "Mary Fulbrook, The People's State"
+[10]: https://germanhistorydocs.org/en/a-new-germany-1990-2023/the-fall-of-the-berlin-wall-november-9-1989 "GHDI, The Fall of the Berlin Wall"
+[11]: https://germanhistorydocs.org/en/two-germanies-1961-1989/introduction "Jarausch and Welsh, Two Germanies introduction"
+[12]: https://germanhistorydocs.org/en/two-germanies-1961-1989/treaty-on-the-final-settlement-with-respect-to-germany-september-12-1990 "Treaty on the Final Settlement with Respect to Germany"
+[13]: https://germanhistorydocs.org/en/two-germanies-1961-1989/treaty-between-the-federal-republic-of-germany-and-the-german-democratic-republic-on-the-establishment-of-german-unity-august-31-1990 "Treaty between the FRG and GDR on the Establishment of German Unity"
+[14]: https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/ghdi:document-3080 "Potsdam Protocol, 2 August 1945"
+[15]: https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/the-east-german-uprising-of-june-17-1953 "GHDI, East German Uprising of June 17, 1953"
+[16]: https://germanhistorydocs.org/en/two-germanies-1961-1989/treaty-on-the-basis-of-relations-between-the-federal-republic-of-germany-and-the-german-democratic-republic-basic-treaty-december-21-1972 "Basic Treaty, 21 December 1972"
+[17]: https://germanhistorydocs.org/en/a-new-germany-1990-2023/results-of-the-volkskammer-election-march-18-1990 "GHDI, Results of the Volkskammer Election, 18 March 1990"

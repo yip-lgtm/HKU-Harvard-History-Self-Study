@@ -1,749 +1,319 @@
 # HIST1025 — Introduction to the United States, 1607 to today
 
-/** HKU | 6 credits | Instructor: James Fichter */
-
----
-
-## 問題 1：5 個核心心智模型
-
-### 1. 美國例外論——神話與現實（American Exceptionalism: Myth vs Reality）
-**定義**: 「美國例外論」主張美國在歷史、政治和文化上與歐洲不同——美國是自由的堡壘，是歷史的例外，是「山巔之城」（City upon a Hill）。這種話語從清教徒移民者（如John Winthrop，1630年）一直延續到今天的美國外交政策。
-
-**學者**:
-- **Seymour Martin Lipset** — *The First New Nation* (1963); *American Exceptionalism* (1996)
-- **Eric Foner** — *The Story of American Freedom* (1998)
-- **Sven Beckert** — *Empire of Cotton* (2014)
-- **Carol Anderson** — *The Second* (2016)
-- **Hartell** — *The Counter-Counterinsurgency Manual* (2019)
+**HKU Department of History | Introductory | 6 credits | Semester 2 | Instructor: James Fichter**  
+**Assessment listed by HKU: 70% coursework; 30% final examination.** This is an independent study guide, not an official syllabus. Check the [HKU course page](https://www.history.hku.hk/courses/hist1025) for current delivery details. HKU describes the course as a survey of U.S. history, society, and culture, from Indigenous America and European settler colonialism through independence and the modern industrial nation-state. Its listed themes include slavery, Civil War, segregation, civil rights, women’s suffrage and twentieth-century feminisms, expansion, imperialism, foreign policy, religion, and social, cultural, political, and economic change. [1]
 
-**驗證**: 1776年《獨立宣言》宣稱「人人生而自由」，但華盛頓、傑弗遜等開國元勳幾乎全是奴隸主。美國的建國本身就與奴隸制和帝國主義密不可分。
+本文件是 HIST1025 的雙語自學指南，並非 HKU 官方課綱。HKU 課程頁列明課程為六學分、第二學期入門課，教師為 James Fichter，評核為 coursework 70%、期末考 30%。課程從原住民社會與歐洲殖民延伸至美國獨立和現代工業民族國家的形成，並涵蓋奴隸制、內戰、隔離、民權、女性投票權、帝國與外交政策等主題。[1]
 
-**歷史事件**:
-- **1620年12月11日**: 「五月花號」登陸——清教徒「山巔之城」比喻的由來
-- **1776年7月4日**: 《獨立宣言》發表——宣稱「人人生而自由」
-- **1787年**: 美國憲法通過——認可奴隸制（3/5條款）
-- **1861-1865年**: 南北戰爭——奴隸制與「自由」的最終較量
-- **1945年至今**: 美國成為全球超級大國——「例外論」的帝國主義版本
+## 使用方法 | How to use this guide
 
-### 2. 奴隸制與美國建國的矛盾（Slavery and the Contradiction of American Freedom）
-**定義**: 美國建國的核心理念是「自由」，但這種「自由」從一開始就建立在奴隸制的基礎上——奴隸勞動種植的棉花支撐了英國紡織業，間接資助了美國革命的經濟基礎。這種矛盾是美國歷史的核心張力。
+先讀五個心智模型，再選一組第一手史料，使用「來源—受眾—目的—沉默—語境」五問分析。每個英文關鍵詞都配有中文說明。10 個史料練習附示範答案；答案示範證據推理，不要求照抄。最後以五張歷史圖檢查年代、因果和史學分歧。
 
-**學者**:
-- **Edmund Morgan** — *American Slavery, American Freedom* (1975)
-- **W.E.B. Du Bois** — *Black Reconstruction* (1935)
-- **Eric Foner** — *Reconstruction* (1988)
-- **David Blight** — *Race and Reunion* (2002)
-- **Ed Baptist** — *The Half Has Never Been Told* (2014)
+Begin with the five mental models, then choose a primary-source lab. Read each document through five questions: source, audience, purpose, silences, and context. The ten source labs include model answers that demonstrate reasoning rather than prescribe a single interpretation. Use the five diagrams to review chronology, causation, and historiographical disagreement.
 
-**驗證**: 華盛頓擁有123名奴隸，傑弗遜擁有600+名奴隸。美國建國時，奴隸佔總人口約20%（近80萬人）。1860年，奴隸制南方擁有約400萬奴隸。
+## 5MM｜五個核心心智模型
 
-**歷史事件**:
-- **1619年**: 第一批非洲奴隸抵達維吉尼亞——美國奴隸制的起源
-- **1787年**: 美國憲法認可奴隸制（逃亡奴隸條款、3/5條款）
-- **1793年**: 《逃奴法案》——強制執行奴隸制
-- **1850年**: 《逃亡奴隸法案》——加強對逃亡奴隸的追捕
-- **1861-1865年**: 南北戰爭——600,000人死亡
-- **1863年1月1日**: 《解放奴隸宣言》生效
+### MM1. 定居殖民主義與原住民主權 | Settler colonialism and Indigenous sovereignty
 
-### 3. 西進運動與美洲原住民的種族滅絕（Westward Expansion and Native American Genocide）
-**定義**: 1803年路易斯安那購地（15,000萬美元買下整個中西部的法國領地）開啟了美國的大規模領土擴張。「昭昭天命」（Manifest Destiny）意識形態合理化了對美洲原住民的系統性驅趕和種族滅絕。
+**模型 / Model.** 美國領土擴張不只是地圖變大；它是原住民土地、主權、條約權利與定居者政治經濟互相衝突的過程。原住民不是背景人物，而是締約、抵抗、協商和維持社群的政治行動者。把疾病、戰爭、土地剝奪與強制遷徙拆開分析，避免以單一死亡數字代替不同地區、時期的歷史。
 
-**學者**:
-- **Patricia Nelson Limerick** — *The Legacy of Conquest* (1987)
-- **Frederick Jackson Turner** — *The Significance of the Frontier in American History* (1893)
-- **Reginald Horsman** — *Race and Manifest Destiny* (1981)
-- **Roxanne Dunbar-Ortiz** — *An Indigenous Peoples' History of the United States* (2014)
+U.S. expansion was not merely territorial growth. It brought settler claims into conflict with Indigenous land, sovereignty, treaty rights, and political economies. Native nations were actors who negotiated, resisted, and sustained communities, not scenery in a national story. Analyze epidemic disease, warfare, dispossession, and forced migration separately; a single continental population figure cannot explain varied local histories.
 
-**驗證**: 1492年抵達美洲時，原住民人口估計為5,000-10,000萬；到1900年，原住民人口僅剩約30萬。疾病（天花、麻疹）、戰爭、強制遷徙和文化滅絕是人口崩潰的主要原因。
+**錨點史料與學者 / Sources and scholarship.** 《印第安人遷徙法》於 1830 年 5 月 28 日簽署；美國國會圖書館記錄 Cherokee 強制遷徙發生於 1838–39 年，約 4,000 人死於「眼淚之路」。這是 LOC 對該事件的估算，不應轉寫成涵蓋所有原住民政策的總死亡數。[2] Roxanne Dunbar-Ortiz, *An Indigenous Peoples’ History of the United States* (2014)，提供以原住民族為中心的全國敘事；Patricia Nelson Limerick, *The Legacy of Conquest* (1987)，重新檢視西部史中的征服與持續衝突。
 
-**歷史事件**:
-- **1803年**: 路易斯安那購地——美國領土擴大一倍
-- **1830年**: 《印第安人遷徙法案》——強制遷徙東南部原住民
-- **1838年**: 「眼淚之路」——切羅基族被迫遷徙，4,000人死亡
-- **1845-1853年**: 墨西哥戰爭——美國奪取德克薩斯、加利福尼亞等
-- **1862年**: 《家園法案》——分配原住民土地給白人定居者
-- **1890年**: 傷膝河大屠殺——300名拉科塔族男子被美軍殺害
+**犀利但可檢驗的觀察 / A sharp, testable observation.** 「擴張」是國家視角的動詞；從被迫遷離者的視角，它可能是家園、條約與自治遭到改寫。要判斷具體政策是否構成種族滅絕，必須逐項套用法律定義與歷史證據，而不是把道德判斷當成結論。
 
-### 4. 民權運動與美國民主的持續危機（Civil Rights Movement and the Ongoing Crisis of American Democracy）
-**定義**: 1954-1968年的民權運動是美國民主的最重要檢驗——它廢除了種族隔離制度（1954年布朗訴教育局案、1964年《民權法案》、1965年《投票權法案》），但這種民主進步並非不可逆轉。2013年最高法院廢除《投票權法案》關鍵條款後，黑人投票率差距重新擴大。
+### MM2. 自由的普遍語言與受限的公民資格 | Universal liberty and bounded citizenship
 
-**學者**:
-- **Heather Cox Richardson** — *To Make Men Dry* (2014); Substack: "Letters from an American"
-- **Carol Anderson** — *The Second* (2016); *White Rage* (2016)
-- **Ibram X. Kendi** — *Stamped from the Beginning* (2016)
-- **Clayborne Carson** — *In Struggle* (1981)
+**模型 / Model.** 美國革命的自然權利語言與財產、奴隸制、性別和種族化公民資格並存。不要只問「宣言是否虛偽」；追問誰能主張權利、誰能透過法院和選舉執行權利，以及被排除者如何引用這套語言來要求改革。
 
-**驗證**: 1965年《投票權法案》通過後，黑人選民登記率從1964年的23%上升到1966年的60%。但2013年 Shelby County v. Holder 裁決廢除了該法案的關鍵條款後，多個州實施了新的投票限制法。
+The Revolution’s language of natural rights coexisted with property, slavery, and racial and gender boundaries around citizenship. Ask not only whether founding rhetoric was hypocritical, but who could claim rights, enforce them through courts and elections, and mobilize the language of liberty to demand change.
 
-**歷史事件**:
-- **1954年5月17日**: 布朗訴教育局案——最高法院裁定種族隔離違憲
-- **1955年12月5日**: 羅莎·帕克斯被捕——蒙哥馬利公交抵制運動開始
-- **1960年2月1日**: 格林斯博羅靜坐——學生運動興起
-- **1963年8月28日**: 「我有一個夢想」演說——25萬人參加華盛頓遊行
-- **1964年7月2日**: 《民權法案》——廢除公共場所種族隔離
-- **1965年8月6日**: 《投票權法案》——保護有色人種投票權
-- **2013年6月25日**: Shelby County裁決——廢除投票權法案關鍵條款
+**錨點 / Anchors.** 《獨立宣言》於 1776 年通過；憲法第一條第二款以「其他人口的五分之三」作眾議院分配及直接稅計算基礎，並非宣告被奴役者只具五分之三的人性。這一條款增加蓄奴州在聯邦代表權中的政治力量。[3] Edmund S. Morgan, *American Slavery, American Freedom* (1975)，以殖民維吉尼亞分析自由與奴隸制的歷史聯繫；Bernard Bailyn, *The Ideological Origins of the American Revolution* (1967)，重建革命政治思想與權力觀。[4]
 
-### 5. 美帝國主義與當代世界秩序（American Imperialism and the Contemporary World Order）
-**定義**: 1898年美西戰爭（美國戰勝西班牙，佔領菲律宾和波多黎各）標誌著美國成為帝國主義國家。20世紀，美國構建了一個以美元、美軍和美國文化為核心的「非正式帝國」（informal empire）。
+### MM3. 奴隸制、資本與國家能力 | Slavery, capital, and state power
 
-**學者**:
-- **Emily Rosenberg** — *A Date Which Will Live* (2003); *Financial Missionaries to the World* (1999)
-- **Michael Hunt** — *Ideology and U.S. Foreign Policy* (1987)
-- **Chalmers Johnson** — *The Sorrows of Empire* (2004)
-- **Noam Chomsky** — *Hegemony or Survival* (2003)
+**模型 / Model.** 奴隸制既是強制勞動制度，也是法律、金融、家庭與國家權力構成的制度。內戰摧毀奴隸制的法律基礎；重建時期又把解放轉化為公民權和政治參與的爭奪。避免把經濟解釋簡化成「棉花單獨造成革命或戰爭」。
 
-**驗證**: 美國在全球約80個國家有軍事基地（2023年數據），駐軍人數約170,000人。美元作為全球儲備貨幣，允許美國以低成本借款，資助其軍事擴張。
+Slavery was a system of coerced labor embedded in law, finance, family life, and state power. The Civil War destroyed its legal foundation; Reconstruction made citizenship and political participation central conflicts. Do not reduce the Revolution or war to a single commodity such as cotton.
 
-**歷史事件**:
-- **1898年4-8月**: 美西戰爭——美國擊敗西班牙
-- **1899-1902年**: 菲律宾游擊戰——美國鎮壓獨立運動，估計20萬平民死亡
-- **1944年**: 布雷頓森林體系——美元成為全球儲備貨幣
-- **1947年3月12日**: 杜魯門主義——冷戰開始
-- **2001年9月11日**: 九一一事件——反恐戰爭開始
-- **2003年3月20日**: 伊拉克戰爭——基于錯誤情報的侵略戰爭
+**錨點 / Anchors.** 林肯《解放奴隸宣言》於 1863 年 1 月 1 日生效，適用於當時仍反叛聯邦的指定地區，並非全美一次性廢奴；第十三修正案於 1865 年廢除奴隸制（刑罰例外條款除外）。[5] Eric Foner, *Reconstruction: America’s Unfinished Revolution, 1863–1877* (1988)，追蹤內戰後不同群體對重建的爭奪；W. E. B. Du Bois, *Black Reconstruction in America* (1935)，將黑人勞動、政治行動與重建置於核心。
 
----
+### MM4. 民主權利是制度成果，也是持續鬥爭 | Democracy as achievement and contest
 
+**模型 / Model.** 憲法權利要靠組織、法律、行政執行與社會動員落實。公民權擴張常遇到地方抵抗、法院裁決與國會妥協；法律變化既非自動進步，也不等於毫無改變。
 
+Constitutional rights depend on organizing, law, administration, and social mobilization. Expansions of citizenship have met local resistance, court decisions, and congressional compromise. Legal change is neither automatic progress nor meaningless symbolism.
 
-### Key equations (S.I. units where applicable)
+**錨點 / Anchors.** 第十四修正案（1868）確立出生公民權與平等保護；第十五修正案（1870）禁止以種族等理由剝奪男性公民投票權。1965 年《投票權法》禁止多種歧視性投票做法，部分地區須事先審查新規；最高法院在 *Shelby County v. Holder* (2013) 判決中推翻該法第 4(b) 條的覆蓋公式，而非整部廢除該法。[6] 參讀 Martha S. Jones, *Vanguard* (2020)，研究黑人女性與投票權運動；Eric Foner (1988) 對重建的研究可補足制度前史。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### MM5. 從大陸擴張到全球權力 | From continental expansion to global power
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**模型 / Model.** 對外政策要同時看安全論述、商業利益、種族觀念、國內政治與受影響社會的能動性。1898 年美西戰爭後，美國取得海外領地並與菲律賓獨立運動交戰；冷戰與反恐戰爭各有不同的制度、盟友和語境。用「帝國」作分析概念時，說明其判準，勿把所有外交行動視為同一種。
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+Foreign policy involves security arguments, commercial interests, racial thought, domestic politics, and the agency of affected societies. After the Spanish-American War of 1898, the United States acquired overseas territories and fought Filipino independence forces. The Cold War and War on Terror had distinct institutions, allies, and contexts. When using “empire,” define the criteria instead of treating every intervention as identical.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**學者與史料 / Scholarship and sources.** Emily S. Rosenberg, *Financial Missionaries to the World* (1999)，研究美國海外金融與非正式帝國；Kristin L. Hoganson, *Fighting for American Manhood* (1998)，分析美西戰爭時性別觀念、外交和政治文化。外交政策研究可從美國國務院歷史辦公室的文件系列與總統演說出發，並和當地社會的檔案互讀。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+## 3DG｜三個根本史學分歧
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### DG1. 美國革命：共和主義思想，還是帝國危機與利益衝突？
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**A｜思想史。** Bernard Bailyn (1967) 從革命時代小冊子、報刊與書信重建英美政治思想，凸顯殖民者對權力與自由的理解。  
+**B｜帝國與社會史。** Gary B. Nash, *The Urban Crucible* (1979)，強調城市、階級和政治動員；Jack P. Greene, *The Constitutional Origins of the American Revolution* (2011)，把革命放入帝國憲政關係。不同分析層次不必互相排斥。  
+**史料測試 / Test:** 比較殖民者請願或小冊子與帝國法令，問革命者如何把具體利益表述為普遍權利；再檢查女性、原住民及被奴役者在同一政治秩序中的位置。
 
-## 問題 2：3 個根本分歧
+### DG2. 奴隸制與建國：制度核心，還是革命承諾與後續改革的張力？
 
-### 分歧 1：美國例外論——事實 vs 意識形態話語？
-**A方（例外論者）**: Lipset、Fukuyama等學者認為：美國獨特的建國神話、憲法傳統和公民宗教，確實使美國與歐洲不同——這種差異是美國的力量來源。
+**A｜核心矛盾論。** Morgan (1975) 追蹤維吉尼亞自由與奴隸制制度的共生關係；Ira Berlin, *Many Thousands Gone* (1998)，比較北美奴隸制度在不同時期的變化。  
+**B｜轉型與政治可能性。** David Brion Davis, *The Problem of Slavery in the Age of Revolution, 1770–1823* (1975)，把廢奴思想與大西洋革命並讀；革命語言也成為自由黑人及廢奴者提出反奴隸制主張的資源。  
+**史料測試 / Test:** 把制憲會議條文、奴隸請願與廢奴文本並置；分清制度的利益、合法性辯護和反抗方式。避免把「必然」當作史料能直接證明的因果。
 
-**B方（批評論者）**: Beckert、Anderson等學者認為：美國例外論是掩蓋帝國主義和種族主義的意識形態工具——它讓美國人相信自己的暴力是正義的，是歷史的例外。
+### DG3. 重建的結束：地方白人暴力、聯邦撤退，還是政治經濟重組？
 
-**核心問題**: 美國例外論是否仍在今天的美國外交政策和國內政治中发挥作用？
+**A｜國家政策與政治妥協。** Foner (1988) 強調解放後公民權鬥爭、聯邦政策和南方反革命力量的互動。  
+**B｜勞動與階級。** Du Bois (1935) 把黑人勞動、政治組織與白人勞工的政治位置納入解釋；後續研究檢視勞動控制及資本形成。  
+**史料測試 / Test:** 讀憲法修正案、國會法案、黑人政治家演說及地方暴力報告。1877 年政治協商常被視為重建終點，但它不應掩蓋各州撤權和種族隔離制度在其前後逐步形成的差異。
 
-### 分歧 2：奴隸制——建國的原罪 vs 歷史的偶然？
-**A方（原罪論）**: Morgan、Du Bois等學者認為：奴隸制是美國建國的核心矛盾——沒有奴隸制，就沒有美國的經濟繁榮和「自由」話語。
+## 10Q｜十個深度問題
 
-**B方（偶然論）**: 部分學者認為：奴隸制是一個歷史的偶然，是可以通過其他制度解決的經濟問題——南北戰爭不是不可避免的。
+1. **1607 與歷史起點：** 以 Jamestown 為起點，會讓哪些原住民歷史和西班牙、法國殖民經驗變得不顯眼？課程標題的起點是教學選擇，還是歷史斷言？
+2. **革命與權利：** 《獨立宣言》的自然權利語言如何被不同群體挪用？誰能把主張帶進法律和政治制度？
+3. **制憲妥協：** 五分之三條款如何把奴隸制轉化成聯邦代表權問題？分析時如何避免誤稱它是「把奴隸當作五分之三個人」？
+4. **原住民主權：** 《印第安人遷徙法》如何與條約、州權和聯邦權力衝突？Cherokee 的回應如何改變我們對「遷徙」的理解？
+5. **內戰：** 南方各州脫離聯邦的文件如何描述奴隸制？「州權」在這些文件中保護了什麼制度？
+6. **重建：** 第十四、十五修正案如何擴張公民權與投票權？南方各州又以哪些政治和暴力手段限制這些權利？
+7. **帝國與外交：** 1898 年後美國對菲律賓的統治如何被描述為解放、文明使命或帝國？誰在說話，誰的檔案缺席？
+8. **性別與公民權：** Seneca Falls 的《情感宣言》如何挪用《獨立宣言》的語言？它又有哪些種族、階級或國籍界限？
+9. **民權與聯邦政府：** 1965 年《投票權法》如何回應地方層級的選民排除？*Shelby County* 判決改變了什麼法律機制？
+10. **記憶與當代：** 博物館、紀念碑、教科書和紀念日如何塑造「美國歷史」？用一項原始史料與一項近代史學著作，評估一場公共記憶爭議。
 
-**核心問題**: 奴隸制在今天的種族不平等中扮演什麼角色？
+## 5DD｜五個雙語深度研讀
 
-### 分歧 3：美帝國主義——自由的堡壘 vs 帝國的延續？
-**A方（自由堡壘論）**: 部分學者認為：美國的全球軍事存在維護了自由貿易和民主價值，是世界穩定的必要條件。
+### DD1. 革命語言與權力 | Revolutionary language and power
 
-**B方（帝國延續論）**: Chomsky、Johnson等學者認為：美國的帝國主義與歷史上所有帝國主義一樣——掠奪資源、推翻民主政府、支持獨裁者。
+**English.** The Declaration of Independence states political principles and lists grievances against the Crown. It is not a complete account of colonial society. Read it alongside the Constitution and petitions by people excluded from full political participation. Bailyn’s *Ideological Origins* (1967) shows how political writers framed power and liberty; Morgan’s *American Slavery, American Freedom* (1975) directs attention to the contradiction between rights language and slavery in colonial Virginia. The question is how ideals functioned in specific institutions, not whether a founding text alone represents every person.
 
-**核心問題**: 美國能夠同時是「自由的堡壘」和「帝國主義者」嗎？
+**中文。** 《獨立宣言》提出政治原則並列舉對王權的控訴，卻不是殖民社會的全景。把它與憲法及被排除於完整政治參與之外者的請願並讀。Bailyn《革命的思想起源》(1967) 說明政治作者如何界定權力與自由；Morgan《美國奴隸制與自由》(1975) 則追問殖民維吉尼亞的權利語言如何與奴隸制並存。重點是理念如何進入具體制度，而非單靠一份建國文件代表所有人。
 
----
+### DD2. 奴隸制與憲政妥協 | Slavery and constitutional compromise
 
-## 問題 3：10 個深度問題
+**English.** The Constitution did not use the word “slavery” in the clauses commonly associated with the Three-Fifths Compromise and fugitive return. Article I, Section 2 counted “three fifths of all other Persons” for apportionment and direct taxation. Article IV, Section 2 addressed persons “held to Service or Labour.” Close reading matters: the fraction was a rule for representation and taxation, not a statement about human worth. Pair the text with Morgan (1975) and a state ratification debate to see how institutional bargaining distributed power.
 
-1. **美國建國與奴隸制的矛盾**：1776年的奴隸主革命者如何能夠宣稱「人人生而自由」？這種矛盾是美國建國話語的致命弱點，還是讓美國得以「選擇性記憶」的歷史資產？
+**中文。** 憲法沒有在五分之三妥協及逃亡者條款中直接使用「奴隸制」一詞。第一條第二款把「其他人口的五分之三」納入眾議院席次與直接稅分配；第四條第二款提及被要求服役或勞動者。細讀條文可避免把比例誤解為人性價值判斷。再與 Morgan (1975) 及州批准憲法的辯論對照，觀察制度妥協如何分配政治權力。[3]
 
-2. **南北戰爭（1861-1865）的真正原因**：這場戰爭是「關於奴隸制」還是「關於州權利」？林肯的《解放奴隸宣言》（1863）是在軍事上必要的措施，還是道德上的根本轉向？600,000人的死亡值得嗎？
+### DD3. 解放、戰爭與重建 | Emancipation, war, and Reconstruction
 
-3. **重建時期（1865-1877）的失敗**：為什麼重建時期的南方黑人權利保護最終失敗了？吉姆·克羅（Jim Crow）種族隔離制度（1890年代-1960年代）如何在法律和社會上重新建立了種族壓迫？
+**English.** Lincoln’s 1863 proclamation explicitly framed emancipation as a wartime measure and applied to designated areas in rebellion; it did not immediately free every enslaved person in the United States. The Thirteenth Amendment, ratified in 1865, abolished slavery except as punishment for crime after conviction. Foner (1988) and Du Bois (1935) offer different but complementary ways to understand the political possibilities and defeats of Reconstruction. Follow the sequence from military policy to constitutional change to enforcement on the ground.
 
-4. **美國帝國主義的起源**：1898年美西戰爭中，美國擊敗西班牙後佔領菲律宾——菲律宾游擊戰中，美軍屠杀了約20萬平民（估計）。這種暴力如何與美國的「自由」話語相矛盾？
+**中文。** 林肯 1863 年宣言明言解放是戰時措施，適用於指定的叛亂地區，並未即時解放全美所有被奴役者。1865 年批准的第十三修正案廢除奴隸制，但保留依法定罪後作為刑罰的例外。Foner (1988) 與 Du Bois (1935) 提供互補的重建史分析。追蹤軍事政策如何轉為憲法修正，再查實際執行與反制。
 
-5. **1929年大蕭條**：胡佛總統的蕭條應對失敗（自由放任主義）與羅斯福新政（政府干預）——這兩種應對模式的經濟學和意識形態差異是什麼？新政是否真的幫助了普通美國人，還是主要幫助了大企業？
+### DD4. 土地、條約與被迫遷徙 | Land, treaties, and forced removal
 
-6. **麥卡錫主義（1950-1954）**：冷戰初期的政治迫害如何暴露了美國民主制度的脆弱性？這種「紅色恐慌」與當代中美關係中的「中國威脅論」和「麥卡錫主義2.0」有什麼結構性相似？
+**English.** The 1830 Removal Act authorized the president to exchange lands west of the Mississippi for Indigenous lands within state borders. The statute’s exchange language can obscure coercion and unequal power. The Library of Congress dates the forced Cherokee removal to 1838–39 and estimates about 4,000 deaths on the Trail of Tears. Pair the law with Cherokee petitions, treaty documents, and testimony; ask how consent was defined and who enforced it. Dunbar-Ortiz (2014) helps situate removal in a longer history of U.S. settler colonialism.[2]
 
-7. **民權運動的成就與局限**：1964年《民權法案》和1965年《投票權法案》如何在法律上廢除了種族隔離和投票歧視？但為什麼2013年最高法院仍然能够廢除《投票權法案》的關鍵條款？
+**中文。** 1830 年《遷徙法》授權總統以密西西比河以西土地交換州界內原住民土地。法律的「交換」用語可能遮蔽強迫與權力不對等。美國國會圖書館將 Cherokee 強制遷徙定於 1838–39 年，並估計「眼淚之路」約有 4,000 人死亡。應把法條與 Cherokee 請願、條約及證詞互讀，追問誰界定同意、由誰執行。Dunbar-Ortiz (2014) 將遷徙置於更長的定居殖民史中分析。[2]
 
-8. **越南戰爭（1964-1975）的歷史教訓**：美國在越南的失敗如何暴露了超級大國軍事干預的局限性？美軍在越南使用了橙劑（Agent Orange）等化學武器，估計造成了約250萬越南平民死亡。這次失敗對美國軍事干預主義的未來有什麼長期影響？
+### DD5. 民權法與權利執行 | Civil-rights law and enforcement
 
-9. **2008年金融危機**：為什麼華爾街的貪婪和金融監管的缺失最終導致了全球金融危機？這次危機如何暴露了新自由主義意識形態（deregulation）的系統性風險？危機後的「佔領華爾街」運動為什麼最終失敗了？
+**English.** The Voting Rights Act was signed on August 6, 1965. It targeted practices such as literacy tests and established federal oversight, including preclearance for jurisdictions covered by the statute’s formula. In *Shelby County v. Holder* (2013), the Supreme Court invalidated the coverage formula in Section 4(b), disabling the existing Section 5 preclearance trigger unless Congress supplied a new formula. It did not repeal the entire Voting Rights Act. Compare the law’s text, National Archives explanation, and the Court opinion to distinguish statutory purpose, mechanism, and later judicial change.[6]
 
-10. **當代美國民主的危機**：2021年1月6日國會山叛亂如何暴露了美國民主制度的脆弱性？這種脆弱性與美國建國時的奴隸制矛盾有什麼歷史聯繫？
+**中文。** 《投票權法》於 1965 年 8 月 6 日簽署，針對識字測驗等做法，並建立聯邦監督機制；依法律覆蓋公式列入的司法管轄區須接受事前審查。最高法院在 *Shelby County v. Holder* (2013) 推翻第四條(b)的覆蓋公式，使第五條原有事前審查觸發機制失去依據，除非國會另訂公式。判決沒有廢除整部《投票權法》。對讀法條、國家檔案館說明和法院判決，分清立法目的、制度機制與司法變化。[6]
 
----
+## 10SL｜十個第一手史料分析練習與示範解答
 
-# 核心心智模型深化（中英對照）
+每題先標記史料作者／機構、日期、受眾、目的和可見的沉默。引用短句時保留原文並自行翻譯；避免把分析者的結論誤寫成史料原話。
 
-## 1. 美國例外論
+For each source, identify author or institution, date, audience, purpose, and silences. Quote briefly in the original language and provide your own translation. Do not present an interpretation as if it were the source’s wording.
 
-### 1.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| American exceptionalism | 美國例外論 | 美國特殊的建國神話 |
-| City upon a Hill | 山巔之城 | 清教徒的宗教願景 |
-| Manifest Destiny | 昭昭天命 | 白人擴張的意識形態 |
-| Free world | 自由世界 | 冷戰時期的美帝國話語 |
+### SL1. 《獨立宣言》| Declaration of Independence (1776)
 
-### 1.2 學者陣容
-- **Seymour Martin Lipset**（哈佛+斯坦福）: 美國例外論的經典理論家
-- **Eric Foner**（哥倫比亞大學）: 從重建史角度批判例外論
-- **Carol Anderson**（艾默斯特學院）: 從種族視角分析美國外交政策
+**史料 / Source:** [美國國家檔案館逐字稿](https://www.archives.gov/founding-docs/declaration-transcript)。  
+**短引文 / Short quotation:** “all men are created equal” （「人人生而平等」）。  
+**練習 / Task:** 分析「all men are created equal」在文本中的功能，並指出這句話本身未能回答哪些公民權問題。  
+**示範解答 / Model answer:** 它是自然權利論證的一部分，用來說明政治權力須以同意為基礎。文本未定義普選，也未消除奴隸制；需把它和其他法令、請願及投票規則對讀。它後來可被改革者援引，不等於 1776 年已實現平等。[3]
 
-### 1.3 袁騰飛式犀利觀察
-> 美國例外論最諷刺的地方：**它讓美國人相信自己的暴力是正義的，是歷史的例外，是為了拯救世界。**
+### SL2. 美國憲法第一條第二款 | U.S. Constitution, Article I, Section 2 (1787)
 
-但現實是：美國從一開始就是建立在奴隸制和種族滅絕的基礎上。1619年第一批非洲奴隸抵達維吉尼亞，比1776年《獨立宣言》早了157年。
+**史料 / Source:** [國家檔案館憲法逐字稿](https://www.archives.gov/founding-docs/constitution-transcript)。  
+**短引文 / Short quotation:** “three fifths of all other Persons” （「其他人口的五分之三」）。  
+**練習 / Task:** 解釋「three fifths of all other Persons」計算的是什麼；指出條文如何影響蓄奴州權力。  
+**示範解答 / Model answer:** 條文把被奴役人口的五分之三計入眾議院席次與直接稅分配，使蓄奴州獲得以其無投票權人口增強代表權的效果。它不是人格估值，也不是每位奴隸獲得五分之三選票。讀者須同時觀察被計算者被排除於公民投票之外。[3]
 
-所以你看，美國的「自由」傳統是建立在奴隸制的「不自由」基礎上的——沒有奴隸制，就沒有美國的棉花出口和經濟繁榮。
+### SL3. 《印第安人遷徙法》| Indian Removal Act (1830)
 
-### 1.4 批判性思考問題
-**問題**: 如果美國例外論是一種意識形態話語，我們如何區分「真正的美國價值」和「被建構的美國價值」？
+**史料 / Source:** [National Constitution Center 法條節錄及 LOC 全文連結](https://constitutioncenter.org/the-constitution/historic-document-library/detail/indian-removal-act-1830)。  
+**短引文 / Short quotation:** “for an exchange of lands with the Indians” （「與原住民交換土地」）。  
+**練習 / Task:** 法律把遷徙描述為何種行政權力？法律文字有哪些未說明的強制問題？  
+**示範解答 / Model answer:** 法律授權總統安排密西西比河以西土地交換州界內原住民土地。只讀法條看不出個別條約如何被締結、社群是否同意及軍事力量如何介入。LOC 指出 Cherokee 在 1838–39 年被強制遷徙，約 4,000 人死於「眼淚之路」；這是此特定遷徙的估算。[2]
 
-### 1.5 Deep Q
-**深度問題**: 美國例外論話語在911後的反恐戰爭（阿富汗、伊拉克）中扮演了什麼角色？這種話語如何為美國的單邊主義行動提供道德合法性？
+### SL4. Andrew Jackson 1830 年國會咨文 | Jackson’s 1830 Message to Congress
 
----
+**史料 / Source:** [National Archives, President Andrew Jackson’s Message to Congress “On Indian Removal”](https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal)，1830 年 12 月 6 日。  
+**短引文 / Short quotation:** “the benevolent policy of the Government” （「政府的仁善政策」）。  
+**練習 / Task:** 找出總統如何為遷徙政策辯護，並與遷徙法條及原住民請願比較。  
+**示範解答 / Model answer:** Jackson 以「仁善政策」包裝遷徙，又稱它會使西南邊疆更強，並讓密西西比、阿拉巴馬增加人口、財富和權力。這顯示政策理由包含領土安全與定居發展。咨文代表總統向國會辯護，不是受影響社群同意的證明。[2]
 
-## 2. 奴隸制與建國矛盾
+### SL5. 《解放奴隸宣言》| Emancipation Proclamation (1863)
 
-### 2.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Three-fifths Compromise | 3/5條款 | 奴隸算作3/5人口 |
-| Fugitive Slave Clause | 逃亡奴隸條款 | 強制歸還逃亡奴隸 |
-| Emancipation | 解放奴隸 | 奴隸制的終結 |
-| Reconstruction | 重建時期 | 戰後南方重構 |
+**史料 / Source:** [國家檔案館逐字稿](https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html)。  
+**短引文 / Short quotation:** “as a fit and necessary war measure” （「作為適當且必要的戰時措施」）。  
+**練習 / Task:** 找出文件對適用地區的限定，並解釋它自稱的法律與軍事根據。  
+**示範解答 / Model answer:** 宣言稱總統依戰時三軍統帥權行事，適用於指定仍叛亂的州與地區。文中稱此為「fit and necessary war measure」。因此它既有解放效力，也嵌在聯邦軍事戰略內；不能說它在 1863 年即解放所有被奴役者。第十三修正案才在全國憲法層面廢奴，且有刑罰例外。[5]
 
-### 2.2 學者陣容
-- **Edmund Morgan**（耶魯大學）: 美國奴隸制研究奠基人
-- **W.E.B. Du Bois**（哈佛大學）: 黑人民權運動的思想先驅
-- **Eric Foner**（哥倫比亞大學）: 重建史研究的權威
+### SL6. 第十四修正案 | Fourteenth Amendment (1868)
 
-### 2.3 袁騰飛式犀利觀察
-> 美國建國者最虛偽的地方：**他們一邊宣稱「人人生而自由」，一邊奴役著數百萬人。**
+**史料 / Source:** [國家檔案館第十四修正案](https://www.archives.gov/milestone-documents/14th-amendment)。  
+**短引文 / Short quotation:** “equal protection of the laws” （「法律的平等保護」）。  
+**練習 / Task:** 區分公民權、正當程序與平等保護，並提出一個需由司法判例解答的問題。  
+**示範解答 / Model answer:** 第一款界定出生或歸化且受美國管轄者為公民，並要求各州不得剝奪正當程序或拒絕平等法律保護。條文提供憲法原則，但「平等保護」如何適用於具體法律，須追蹤後續法院解釋與執行。不能把修正案的批准直接等同種族平等已完成。
 
-華盛頓在1786年寫信說：「沒有什麼比奴隸制更違反人類自由的原則了。」但他一直到死都沒有釋放他的奴隸——他的奴隸在他死後才根據他的遺囑獲得解放。
+### SL7. Seneca Falls《情感宣言》| Declaration of Sentiments (1848)
 
-這種「言行不一」是美國建國話語的核心張力——它解釋了為什麼美國的「自由」敘事總是充滿了制度性的虚伪。
+**史料 / Source:** [美國國會圖書館展覽頁](https://www.loc.gov/exhibitions/women-fight-for-the-vote/seneca-falls-and-building-a-movement-1776-1890/declaration-of-sentiments/)。  
+**短引文 / Short quotation:** “all men and women are created equal” （「所有男人和女人生而平等」）。  
+**練習 / Task:** 比較其開頭與《獨立宣言》，說明類比的政治作用與限制。  
+**示範解答 / Model answer:** Stanton 等人借用建國文書的修辭形式，把女性法律與政治地位呈現為違反自明權利的問題。這種互文讓既有革命語言成為女性權利請求工具。分析仍須問誰參與會議、誰的經驗被代表，以及「女性」是否被視作單一群體。先核對 LOC 所展示的原件與說明，再精確引句。
 
-### 2.4 批判性思考問題
-**問題**: 如果沒有奴隸制，美國會不會「成功」？奴隸制是否是美國資本主義積累的「原始資金」？
+### SL8. 第十五修正案 | Fifteenth Amendment (1870)
 
-### 2.5 Deep Q
-**深度問題**: 今天的美國種族不平等（貧富差距、教育差距、刑事司法差距）在多大程度上是奴隸制的歷史遺產？「種族中立」的制度安排如何延續了奴隸制的結構性影響？
+**史料 / Source:** [國家檔案館第十五修正案](https://www.archives.gov/milestone-documents/15th-amendment)。  
+**短引文 / Short quotation:** “on account of race, color, or previous condition of servitude” （「不得因種族、膚色或曾受奴役身分」）。  
+**練習 / Task:** 條文禁止哪些剝奪投票權的理由？它沒有直接處理哪些選舉障礙？  
+**示範解答 / Model answer:** 修正案禁止聯邦或州以種族、膚色或曾受奴役身分剝奪男性公民投票權。文字沒有直接清除識字測驗、暴力恐嚇或其他地方限制；因此需要法律執行和後續立法。修正案沒有授予女性投票權，十九修正案於 1920 年禁止以性別為由剝奪投票權。
 
----
+### SL9. 1965 年《投票權法》| Voting Rights Act (1965)
 
-## 3. 西進運動與原住民種族滅絕
+**史料 / Source:** [國家檔案館文件與背景](https://www.archives.gov/milestone-documents/voting-rights-act)。  
+**短引文 / Short quotation:** 法律名稱開頭為 “An act to enforce the fifteenth amendment”。  
+**練習 / Task:** 說明識字測驗禁令、第 2 條與第 5 條事前審查分別處理什麼。  
+**示範解答 / Model answer:** 國家檔案館說明法律禁止多種歧視投票做法，並記錄覆蓋司法管轄區的事前審查。第 2 條提出全國性種族投票權保障；第 5 條要求特定覆蓋地區的新投票規則先經審查。對照法條可避免把所有規定混成一個「投票權保護」概念。[6]
 
-### 3.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Manifest Destiny | 昭昭天命 | 白人向西擴張的意識形態 |
-| Trail of Tears | 眼淚之路 | 切羅基族被迫遷徙 |
-| Indian Removal Act | 印第安人遷徙法案 | 1830年強制遷徙法律 |
-| Genocide | 種族滅絕 | 對原住民的系統性殺戮 |
+### SL10. *Shelby County v. Holder* (2013)
 
-### 3.2 學者陣容
-- **Patricia Limerick**（科羅拉多大學）: 西部史研究的批評者
-- **Roxanne Dunbar-Ortiz**（加州大學）: 原住民視角的美國歷史
-- **Reginald Horsman**（威斯康辛大學）: 種族主義與擴張政策
+**史料 / Source:** [美國最高法院判決全文](https://supreme.justia.com/cases/federal/us/570/529/)。  
+**短引文 / Short quotation:** 多數意見稱 “Section 4’s formula is unconstitutional in light of current conditions” （「鑑於當前情況，第 4 條公式違憲」）。  
+**練習 / Task:** 用多數意見和異議意見說明法院如何評估聯邦監督與州權；指出判決直接改變的條款。  
+**示範解答 / Model answer:** 判決推翻《投票權法》第 4(b) 條的覆蓋公式，令第 5 條原有事前審查無法按舊公式適用。多數意見與異議意見對國會權力、當代歧視證據及聯邦制提出不同評價。精讀判詞可避免把它簡寫成「最高法院廢除整部投票權法」。
 
-### 3.3 袁騰飛式犀利觀察
-> 美國的「西進運動」——歷史書叫它「昭昭天命」，我叫他「種族滅絕」。
+## 5MR｜五張歷史圖 | Five history diagrams
 
-1492年哥倫布抵達美洲時，估計有500-1,000萬原住民生活在今天的美國領土上。1900年，這個數字只剩下約30萬。
+### 圖 1：課程長時段與關鍵斷點 | Course chronology and turning points
 
-死亡的原因是什麼？天花、麻疹等歐洲疾病（90%的死亡）；戰爭和屠殺；強制遷徙；文化滅絕（禁止說原住民語言、強迫上寄宿學校）。
-
-歷史書不告訴你這些——歷史書告訴你「西進運動」是美國的偉大成就，是「自由」的勝利。
-
-### 3.4 批判性思考問題
-**問題**: 「種族滅絕」是否是描述美國對原住民政策的準確詞彙？聯合國《滅絕種族罪公約》的定義是否適用？
-
-### 3.5 Deep Q
-**深度問題**: 今天的「公共記憶」如何處理原住民種族滅絕的歷史？紀念碑（如Mount Rushmore）和博物館（如國立原住民博物館）如何呈現這段歷史？
-
----
-
-## 4. 民權運動
-
-### 4.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Civil Rights Movement | 民權運動 | 1954-1968年反種族歧視運動 |
-| Jim Crow | 吉姆·克羅 | 種族隔離制度的代名詞 |
-| Brown v. Board | 布朗訴教育局案 | 1954年廢除學校種族隔離 |
-| Voting Rights Act | 投票權法案 | 1965年保護投票權 |
-
-### 4.2 學者陣容
-- **Heather Cox Richardson**（波士頓學院）: 美國政治史
-- **Carol Anderson**（艾默斯特學院）: 種族與美國民主
-- **Ibram X. Kendi**（喬治城大學）: 反種族主義研究
-
-### 4.3 袁騰飛式犀利觀察
-> 民權運動的「成功」——歷史書告訴你1964年和1965年的民權法案是「勝利的象徵」。
-
-但真相是：這些法案從來沒有被完全執行過。2013年，最高法院以5-4裁定廢除了《投票權法案》的關鍵條款——這個條款要求某些有種族歧視歷史的州在更改投票法之前獲得聯邦批准。
-
-廢除後的影響是什麼？多個州立即通過了新的投票限制法——這些法律表面上對所有人平等，但實際上不成比例地影響了黑人和拉丁裔選民。
-
-所以你看，美國民權運動的「勝利」從來不是完整的勝利——它是需要不斷鬥爭才能維護的勝利。
-
-### 4.4 批判性思考問題
-**問題**: 「法律上的種族平等」和「事實上的種族平等」之間的差距有多大？這種差距在2020年代的美國政治中扮演什麼角色？
-
-### 4.5 Deep Q
-**深度問題**: 2020年喬治·弗洛伊德（George Floyd）事件引發的全美抗議運動，在多大程度上是1960年代民權運動的延續？在多大程度上是新的「後種族時代」話語破產後的反彈？
-
----
-
-## 5. 美帝國主義
-
-### 5.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Informal empire | 非正式帝國 | 美元+美軍+文化影響 |
-| Military-industrial complex | 軍事工業複合體 | 艾森豪威爾的警告 |
-| Regime change | 政權更迭 | 美國推翻外國政府 |
-| Bretton Woods | 布雷頓森林體系 | 1944年美元霸權建立 |
-
-### 5.2 學者陣容
-- **Emily Rosenberg**（明尼蘇達大學）: 美國帝國主義文化研究
-- **Chalmers Johnson**（加州大學）: 美國軍事帝國批評
-- **Noam Chomsky**（麻省理工學院）: 美國帝國主義的語言學家批評
-
-### 5.3 袁騰飛式犀利觀察
-> 美帝國主義最厲害的地方——它不需要正式殖民，只需要**美元、美軍和荷里活**。
-
-美元讓美國人可以低成本借錢；美軍讓美國可以在全球任何地方發動戰爭；荷里活讓美國文化成為全球的主流文化。
-
-這三樣東西加起來，就是一個比英帝國、法帝國更高效的帝國——**它不需要佔領你的土地，只需要控制你的經濟、政治和文化**。
-
-所以你看，當美國說要「推廣民主」和「維護自由」時，翻譯一下：它的意思是「維護美元霸權、軍事基地和荷里活市場」。
-
-### 5.4 批判性思考問題
-**問題**: 美國能夠在不改變其帝國主義結構的情況下解決氣候變化問題嗎？
-
-### 5.5 Deep Q
-**深度問題**: 美元作為全球儲備貨幣的地位，在美國經濟實力相對下降的今天是否仍然可持續？中國的人民幣國際化和數字貨幣的興起，是否預示著美元霸權的終結？
-
----
-
-## 深度自測問題詳解
-
-**Q1**: 建國話語的矛盾——1776年奴隸主簽署《獨立宣言》，這不是「歷史的偶然」，而是「歷史的必然」。沒有奴隸勞動，就沒有弗吉尼亞的煙草種植園和南方的棉花種植園；沒有這些農產品出口英國的利潤，就沒有殖民地的經濟繁榮和革命的本錢。所以，「自由」和「奴隸制」是同一枚硬幣的兩面。
-
-**Q2**: 南北戰爭的原因——這場戰爭既「關於奴隸制」也「關於州權利」——但更重要的是，它關於**誰控制聯邦政府**。南方擔心：隨著西部新州的加入，奴隸制反對者會在參议院獲得多數，最終在全國範圍內廢除奴隸制。南方不是為了「保衛奴隸制」而戰，而是為了「保衛自己控制自己命運的權利」而戰——這種權利包括擁有奴隸的權利。
-
-**Q3**: 重建時期的失敗——1877年妥協（共和黨總統候選人 Rutherford B. Hayes 當選，代價是聯邦軍隊從南方撤出）標誌著重建時期的結束。隨後，南方各州通過《吉姆·克羅法》（Jim Crow Laws）在法律上重新建立了種族隔離。
-
-**Q4**: 美西戰爭的暴力——1899-1902年菲律宾游擊戰中，美軍使用了「集中營」策略（類似後來納粹德國在二戰中使用的方法）。美軍士兵被告知：所有拿起武器的菲律宾人都是游擊隊，所有不拿起武器的菲律宾人都是間諜。
-
-**Q5**: 大蕭條與新政——胡佛失敗不是因為他相信「自由市場」——而是因為他拒絕聯邦政府直接干預救濟。新政（1933-1939）的影響是混合的：它穩定了金融系統，但拒絕了黑人平等權利（作為獲得南方民主黨人支持的代價）。
-
-**Q6**: 麥卡錫主義——1950-1954年的「紅色恐慌」中，約10,000人被列上黑名單，數百人被監禁。麥卡錫主義的核心邏輯是：你必須证明自己不是共產主義者，否則你就是。這種邏輯與今天的「你是中國共產黨員嗎」有驚人的相似。
-
-**Q7**: 民權運動的局限——1964年和1965年的民權法案只是「法律上的勝利」，沒有改變實際的種族歧視結構。1968年《公平住房法》（Fair Housing Act）是遲到太久的補救，但它仍然沒有解决紅線政策（Redlining）和種族隔離社區的歷史遺產。
-
-**Q8**: 越南戰爭的教訓——美軍在越南使用了約2,000萬加侖的橙劑（Agent Orange），污染了約20%的越南南方領土。估計約250萬越南平民死亡，約300,000美軍傷亡（58,000人死亡）。這場戰爭讓美國付出了5,000億美元（當年價值）的代價——這些資源本可以用於解決美國國內的不平等問題。
-
-**Q9**: 2008年金融危機——危機的根本原因是金融監管的缺失（deregulation）：1999年《格拉姆-利奇-布萊利法案》（Gramm-Leach-Bliley Act）廢除了1933年《格拉斯-斯蒂格爾法案》的核心條款，允許商業銀行和投資銀行合併。2000年，國會通過了《商品期貨現代化法案》（CFMA），禁止對大多數衍生品進行監管。2008年，雷曼兄弟倒閉，引發了全球金融危機。
-
-**Q10**: 國會山叛亂——2021年1月6日，約10,000名特朗普支持者衝擊美國國會大廈，造成5人死亡（包括1名警察）。這次叛亂是美國建國以來對民主制度最嚴重的攻擊——它的根源是對2020年總統選舉結果的錯誤信念（Donald Trump 宣稱选举被竊取，沒有任何可信證據支持）。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：奴隸制與自由的矛盾
 ```mermaid
-graph LR
-    A[1776年獨立宣言<br/>Declaration of Independence] --> B["All men are created equal"<br/>「人人生而平等」]
-    B --> C[But founders were slaveowners<br/>但建國者是奴隸主]
-    C --> D[Washington owned 123 slaves<br/>華盛頓擁有123名奴隸]
-    C --> E[Jefferson owned 600+ slaves<br/>傑弗遜擁有600+名奴隸]
-    
-    A --> F[Contradiction exposed<br/>矛盾暴露]
-    F --> G[600,000 dead in Civil War<br/>南北戰爭60萬人死亡]
-    
-    G --> H[1863 Emancipation Proclamation<br/>1863年解放奴隸宣言]
-    H --> I[But racism persists<br/>但種族主義持續]
-    I --> J[2013 Voting Rights gutted<br/>2013年投票權法案被廢除]
-    J --> K[2021 Capitol riot<br/>2021年國會山叛亂]
-    
-    style A fill:#f96
-    style K fill:#c00,color:#fff
+timeline
+title HIST1025: selected chronology | 課程選讀年代
+1607 : Jamestown English settlement | 英格蘭人在 Jamestown 定居
+1776 : Declaration of Independence | 《獨立宣言》
+1787 : Constitution drafted | 制憲會議制定憲法
+1830 : Indian Removal Act | 《印第安人遷徙法》
+1861-1865 : Civil War | 美國內戰
+1863 : Emancipation Proclamation | 《解放奴隸宣言》
+1865-1877 : Reconstruction era | 重建時期
+1898 : Spanish-American War | 美西戰爭
+1920 : Nineteenth Amendment ratified | 第十九修正案批准
+1964 : Civil Rights Act | 《民權法》
+1965 : Voting Rights Act | 《投票權法》
+2001 : September 11 attacks | 九一一襲擊
+2021 : January 6 attack on the Capitol | 1 月 6 日國會大廈襲擊
 ```
 
-### 圖解 2：美國領土擴張與原住民滅絕
+### 圖 2：權利語言、制度與執行 | Rights language, institutions, enforcement
+
 ```mermaid
-graph LR
-    A[US territorial expansion<br/>美國領土擴張] --> B[1776: 13 colonies<br/>13個殖民地]
-    A --> C[1803: Louisiana Purchase<br/>路易斯安那購地<br/>~$15M]
-    A --> D[1845-53: Mexican Cession<br/>墨西哥割讓]
-    A --> E[1867: Alaska Purchase<br/>阿拉斯加購地]
-    A --> F[1898: Hawaii, Philippines<br/>夏威夷、菲律宾]
-    
-    B --> G[Native population: ~8M<br/>原住民人口：約800萬]
-    E --> H[Native population: ~300k<br/>原住民人口：約30萬]
-    
-    G -.->|Disease, war, removal| H
-    
-    style A fill:#f96
-    style H fill:#c00,color:#fff
+flowchart LR
+  A[Rights claims<br/>權利主張] --> B[Constitution / statute<br/>憲法與法律]
+  B --> C[Federal and state institutions<br/>聯邦與州機關]
+  C --> D[Enforcement and access<br/>執行與實際可及性]
+  D --> E[Resistance or exclusion<br/>抵抗或排斥]
+  E --> A
+  F[Organizing and petitions<br/>組織與請願] --> A
+  F --> C
 ```
 
-### 圖解 3：美國非正式帝國的構成
+### 圖 3：奴隸制終結的法律與政治序列 | Slavery’s end: legal and political sequence
+
 ```mermaid
-graph LR
-    A[US Informal Empire<br/>美國非正式帝國] --> B[1898: Spanish-American War<br/>美西戰爭<br/>Philippines, Puerto Rico, Guam]
-    A --> C[1944: Bretton Woods<br/>布雷頓森林<br/>Dollar as reserve currency<br/>美元作為儲備貨幣]
-    A --> D[1945-91: Cold War<br/>冷戰<br/>Military bases worldwide<br/>全球軍事基地]
-    A --> E[2001-2021: War on Terror<br/>反恐戰爭<br/>Afghanistan, Iraq]
-    A --> F[Today: Tech dominance<br/>今天：科技霸權<br/>Silicon Valley, AI]
-    
-    C --> C1[Dollar hegemony allows<br/>low-cost borrowing<br/>美元霸權允許低成本借款]
-    D --> D1[~800 military bases<br/>in ~80 countries<br/>約800個軍事基地]
-    E --> E1[~$5T spent<br/>in Afghanistan & Iraq<br/>阿富汗和伊拉克<br/>花費約5萬億美元]
-    
-    style A fill:#f96
+flowchart TD
+  A[Slavery and secession<br/>奴隸制與脫離聯邦] --> B[Civil War 1861-1865<br/>內戰]
+  B --> C[Emancipation Proclamation 1863<br/>戰時解放宣言]
+  B --> D[13th Amendment 1865<br/>第十三修正案：廢奴]
+  D --> E[14th Amendment 1868<br/>公民權與平等保護]
+  E --> F[15th Amendment 1870<br/>種族投票權保障]
+  F --> G[Contested enforcement<br/>執行持續受爭奪]
 ```
 
-### 圖解 4：美國種族關係的歷史時間線
+### 圖 4：領土擴張的多方視角 | Multiple perspectives on expansion
+
 ```mermaid
-gantt
-    title 美國種族關係的歷史
-    dateFormat YYYY
-    axisFormat %Y
-    
-    section 奴隸制
-    奴隸制 1619-1865         :active1, 1619, 246年
-    南北戰爭 1861-65          :active2, 1861, 4年
-    重建時期 1865-77     :active3, 1865, 12年
-    吉姆·克羅 1877-1964         :active4, 1877, 87年
-    民權運動 1954-68         :active5, 1954, 14年
-    後種族時代神話 2008-2020        :active6, 2008, 12年
-    種族正義運動 2020+       :active7, 2020, 2030年
+flowchart LR
+  A[U.S. territorial growth<br/>美國領土擴張] --> B[Settler land claims<br/>定居者土地主張]
+  A --> C[Indigenous sovereignty<br/>原住民主權]
+  B --> D[Treaties and federal policy<br/>條約與聯邦政策]
+  C --> D
+  D --> E[Consent, coercion, resistance<br/>同意、強制、抵抗]
+  E --> F[Local and national consequences<br/>地方與全國後果]
+  F --> C
 ```
 
-### 圖解 5：美國民主的結構性弱點
+### 圖 5：革命史學的證據尺度 | Evidence scales in revolutionary historiography
+
 ```mermaid
-graph TD
-    A[Structural weaknesses of US democracy<br/>美國民主的結構性弱點] --> B[Electoral college<br/>選舉人團制度]
-    A --> C[Senate malapportionment<br/>參議員分配不均]
-    A --> D[Gerrymandering<br/>選區劃分操控]
-    A --> E[Money in politics<br/>政治中的金錢]
-    A --> F[Voter suppression<br/>投票壓制]
-    
-    B --> B1[Wyoming: 580k = 1 elector<br/>懷俄明：58萬人=1選舉人票]
-    B1 --> B2[California: 40M = 1 elector<br/>加州：4000萬人=1選舉人票]
-    
-    C --> C1[California: 40M = 2 senators<br/>加州：4000萬人=2參議員]
-    C1 --> C2[Wyoming: 580k = 2 senators<br/>懷俄明：58萬人=2參議員]
-    C2 --> C3[70x malapportionment<br/>70倍分配不均]
-    
-    E --> E1[Citizens United 2010<br/>超級政治行動委員會<br/>企業等同於人]
-    
-    F --> F1[ID laws, polling closures<br/>身份證法、票站關閉]
-    F1 --> F2[Disproportionately affect minorities<br/>不成比例地影響少數族裔]
-    
-    style A fill:#f96
-    style C3 fill:#f66
-    style F2 fill:#c00,color:#fff
+flowchart TB
+  A[American Revolution<br/>美國革命] --> B[Political ideas<br/>政治思想]
+  A --> C[Imperial constitutional conflict<br/>帝國憲政衝突]
+  A --> D[Social and economic mobilization<br/>社會與經濟動員]
+  A --> E[Slavery and bounded citizenship<br/>奴隸制與受限公民資格]
+  B --> F[Pamphlets, letters, sermons<br/>小冊子、書信、講道]
+  C --> G[Acts, petitions, correspondence<br/>法令、請願、通信]
+  D --> H[Local records and newspapers<br/>地方紀錄與報刊]
+  E --> I[Petitions, laws, testimony<br/>請願、法律、證詞]
+  F --> J[Compare claims with institutions<br/>比較主張與制度]
+  G --> J
+  H --> J
+  I --> J
 ```
 
----
-
-# 總結
-
-1. **美國例外論是神話**：美國的建國從一開始就與奴隸制和帝國主義緊密交織——1776年的「自由」只適用於有產白人男性。這種例外論話語的持續流行，掩蓋了美國歷史中的種族主義和帝國主義現實。
-
-2. **奴隸制是美國建國的原罪**：這種矛盾不是歷史的偶然，而是美國建國話語的核心張力——它解釋了為什麼美國的「自由」敘事總是充滿了制度性的虚伪。
-
-3. **西進運動是原住民的種族滅絕**：這種滅絕不是歷史的偶然，而是「昭昭天命」意識形態和聯邦政府政策的系統性結果。歷史書中對這段歷史的「沉默」，本身就是一種政治選擇。
-
-4. **美國民主的危機是結構性的**：選舉人團、參議員分配不均、金錢政治和投票壓制——這些制度性弱點不是外生的「干擾」，而是美國建國時奴隸制與民主矛盾的根本延續。
-
-5. **美國帝國主義與美國例外論是同一硬幣的兩面**：當美國宣稱自己是「自由的堡壘」時，它同時在海外維持著一個全球軍事帝國——這種雙重標準，是理解美國歷史的關鍵。
-
-**自學建議**: 配合 Eric Foner 的 *The Story of American Freedom* + Sven Beckert 的 *Empire of Cotton* + Carol Anderson 的 *The Second*，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 學習路徑與成果 | Study sequence and outputs
+
+**第一階段：建立時間線。** 用圖 1 建立 1607 至當代的基本座標；每個日期附一個文件或事件，不用空泛口號代替史料。  
+**第二階段：讀文件。** 完成 SL1、SL2、SL3、SL5、SL7 和 SL9；每份史料寫 150–250 字雙語分析，包含一條直接引文及來源定位。  
+**第三階段：比較史學。** 從三個 DG 中選一題，寫 800–1,000 字短論文。清楚提出可爭論的論點，並各用一項第一手史料和兩位具名學者的研究。  
+**第四階段：口頭教學。** 用 5 分鐘向非專業讀者解釋一個心智模型，再回答同學提出的反例。
+
+**Phase 1: Build a chronology.** Use Diagram 1 to orient the period from 1607 to the present. Link each date to a document or event rather than a slogan.  
+**Phase 2: Read documents.** Complete SL1, SL2, SL3, SL5, SL7, and SL9. Write a 150–250 word bilingual analysis for each, with one short quotation and precise source location.  
+**Phase 3: Compare interpretations.** Choose one DG prompt and write an 800–1,000 word essay. Make an arguable claim supported by one primary source and scholarship by two named historians.  
+**Phase 4: Teach aloud.** Explain one mental model to a non-specialist in five minutes, then respond to a counterexample.
+
+## 閱讀清單 | Reading list
+
+### 第一手史料 | Primary sources
+
+- [U.S. National Archives, America’s Founding Documents](https://www.archives.gov/founding-docs): 《獨立宣言》、憲法與權利法案原文及逐字稿。
+- [Library of Congress, Indian Removal Act: Primary Documents](https://guides.loc.gov/indian-removal-act): 1830 年法令及遷徙相關數位材料。
+- [U.S. National Archives, Emancipation Proclamation transcript](https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html): 1863 年宣言逐字稿。
+- [U.S. National Archives, Reconstruction amendments and Voting Rights Act](https://www.archives.gov/milestone-documents/list): 第十三至第十五修正案及民權文件。
+- [Library of Congress, Declaration of Sentiments](https://www.loc.gov/exhibitions/women-fight-for-the-vote/seneca-falls-and-building-a-movement-1776-1890/declaration-of-sentiments/): Seneca Falls 女性權利文書。
+
+### 史學者作品 | Historians’ works
+
+- Bernard Bailyn, *The Ideological Origins of the American Revolution* (1967; expanded edition 1992). 思想史與革命政治語言；Harvard University Press 書目頁提供版本資訊。[4]
+- Edmund S. Morgan, *American Slavery, American Freedom: The Ordeal of Colonial Virginia* (1975). 殖民維吉尼亞自由與奴隸制的制度連結；W. W. Norton 出版社簡介。[7]
+- W. E. B. Du Bois, *Black Reconstruction in America* (1935). 黑人勞動、解放與重建的經典研究。
+- Eric Foner, *Reconstruction: America’s Unfinished Revolution, 1863–1877* (1988). 內戰後政治與公民權變化；美國國會圖書館書目說明確認原版於 1988 年出版。[8]
+- Patricia Nelson Limerick, *The Legacy of Conquest: The Unbroken Past of the American West* (1987). 西部史與征服敘事。
+- Roxanne Dunbar-Ortiz, *An Indigenous Peoples’ History of the United States* (2014). 以原住民族經驗重讀美國定居殖民史。
+- Kristin L. Hoganson, *Fighting for American Manhood: How Gender Politics Provoked the Spanish-American and Philippine-American Wars* (1998). 性別政治與海外戰爭。
+- Martha S. Jones, *Vanguard: How Black Women Broke Barriers, Won the Vote, and Insisted on Equality for All* (2020). 黑人女性與投票權運動。
+
+## References
+
+[1]: https://www.history.hku.hk/courses/hist1025 "HKU HIST1025 course page"
+[2]: https://guides.loc.gov/indian-removal-act "Library of Congress Indian Removal Act primary documents"
+[3]: https://www.archives.gov/founding-docs "U.S. National Archives America's Founding Documents"
+[4]: https://www.hup.harvard.edu/books/9780674975651 "Harvard University Press The Ideological Origins of the American Revolution"
+[5]: https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html "National Archives Emancipation Proclamation transcript"
+[6]: https://www.archives.gov/milestone-documents/voting-rights-act "National Archives Voting Rights Act 1965"
+[7]: https://wwnorton.com/books/American-Slavery-American-Freedom/ "W. W. Norton American Slavery American Freedom"
+[8]: https://catdir.loc.gov/catdir/description/hc041/2001051351.html "Library of Congress publisher description for Foner Reconstruction"
