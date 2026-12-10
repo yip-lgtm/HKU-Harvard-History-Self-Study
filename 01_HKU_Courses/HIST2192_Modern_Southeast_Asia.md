@@ -1,654 +1,267 @@
 # HIST2192 東南亞史 / Introduction to Modern Southeast Asian History
 
-/** HKU | 6 credits | Instructor: Nicolo Ludovice */
+**HKU History | 6 credits | Course guide for self-study / 自學課程指南**
 
----
+> 本檔是課程導讀與自學地圖，不是 HKU 官方逐週教案。香港大學 2025–26 官方課程綱要將 HIST2192 列為 6 學分，範圍自近世早期至二十世紀末，兼及大陸與海洋東南亞及跨國連結。[1] 本指南按此範圍安排主題；實際授課週次、教師及評核方式以當年課程文件為準。
+>
+> HKU's 2025–26 official syllabus lists HIST2192 as a 6-credit course spanning the early modern period to the end of the twentieth century, with mainland and maritime Southeast Asia and transnational connections in view.[1] This guide maps a self-study route, not a term-specific official syllabus. Consult the current course documents for teaching weeks, instructor and assessment.
 
-## 問題 1：5 個核心心智模型
+## 學習路線 / How to use this guide
 
-### 1. 東南亞地理多樣性與歷史路徑分歧
-**定義**: 東南亞地理極度多樣——從越南的高山到大陸，到印度尼西亞的 17,000 個島嶼——這種地理多樣性塑造了各國不同的歷史發展路徑。學者 **David Wyatt** 在 *A History of Thailand* (2003) 中指出：地理決定論在東南亞歷史中比在其他地區更重要，因為地理決定了贸易路線、農業模式和外部影響的强度。
+建議以五個問題串起區域史：海路與季風如何連接港口？殖民國家如何重新安排土地、勞動和人口？民族主義者如何借用本地與跨國語言主張主權？冷戰如何把去殖民化變成區域戰爭？獨立國家如何處理多民族社會、國家建構與區域合作？每一單元先讀心智模型，再以一手材料檢驗敘事，最後完成 10SL 的史料練習。
 
-**學者**: **David Wyatt** — *A History of Thailand* (2003); **Craig Lockard** — *Southeast Asia in World History* (2009); **Ben Anderson** — *Imagined Communities* (1983)
+Use five linked questions: how did monsoon routes connect ports; how did colonial states reorganize land, labour and populations; how did nationalists claim sovereignty in local and international idioms; how did the Cold War turn decolonization into regional war; and how did independent states negotiate nation-building and regional cooperation? Read the models, test them against primary documents, then complete the source exercises.
 
-**驗證**: 東南亞可分為兩大區域：「大陸東南亞」（越南、泰國、緬甸、柬埔寨、老撾）——稻作農業、陆地帝國；「海洋東南亞」（印度尼西亞、馬來西亞、菲律宾）——海洋貿易、港口城市。這種地理分工塑造了兩種截然不同的歷史發展模式。
+## 5MM：五個核心心智模型 / Five mental models
 
-**歷史事件**:
-- **500年**: 扶南王國——最早的印度化王國
-- **802年**: 吳哥帝國建立——高棉文明高峰
-- **1292年**: 馬可孛羅遊記記錄東南亞
-- **1511年8月10日**: 葡萄牙人攻陷馬六甲——歐洲殖民開始
-- **1945年8月17日**: 印度尼西亞獨立宣言
+### MM1. 海域網絡與多中心區域 / Maritime networks and a multipolar region
 
-### 2. 殖民遺產的差異——法屬、英屬、荷屬、西班牙屬
-**定義**: 東南亞被多個歐洲殖民强國瓜分——法屬印度支那（越南、老撾、柬埔寨）、英屬緬甸和馬來亞、荷屬東印度（印度尼西亞）、西班牙/美國屬菲律宾——殖民方式差異導致後殖民命運顯著不同。
+**模型 / Model.** 東南亞的歷史單位不是固定邊界中的單一國家，而是由季風航期、港口、河谷、海峽與移民構成的互動網絡。港市的政治權力可能依賴商人、船運和外來社群；內陸王權則常依靠農業腹地與水利。Anthony Reid 在《商業時代的東南亞》第一卷（1988）把 1450–1680 年的物質與社會變化放在區域商業擴展中分析。[2] [6]
 
-**學者**: **Anthony Reid** — *Imperial Alchemy: Nationalism and Identity in Southeast Asia* (1993); **Victor Lieberman** — *Strange Parallels: Southeast Asia in Context* (2003); **Ruth McVey** — 研究緬甸歷史
+Southeast Asia is better approached as interacting maritime and inland networks than as a timeless set of nation-states. Port power could depend on merchants, shipping and migrant communities, while inland courts often drew on agrarian hinterlands and water control. Anthony Reid’s first volume of *Southeast Asia in the Age of Commerce* (1988) interprets material and social change from 1450 to 1680 through regional commercial expansion.[2]
 
-**驗證**: 殖民方式差異的後果：法屬印度支那在獨立後經歷了 30 年戰爭（越戰）和共產主義政權；英屬緬甸在獨立（1948）後仍有少數民族叛亂持續至 2012 年；荷屬東印度獨立為印度尼西亞——經歷了蘇哈托 32 年威權統治。
+**如何使用 / Use.** 對照馬六甲海峽港口與湄公河、伊洛瓦底江、紅河流域，問誰掌握流通節點、誰徵收稅賦、誰能退出或改道。不要把「大陸＝集權、海洋＝分散」當作定律；王朝、港市和地方社群的組合隨時期而變。
 
-**歷史事件**:
-- **1511年**: 葡萄牙佔據馬六甲——歐洲殖民開始
-- **1565年**: 西班牙佔據菲律宾——天主教化開始
-- **1858年**: 法國入侵越南——印度支那殖民化開始
-- **1893年**: 法屬印度支那形成
-- **1941年12月**: 日軍佔領整個東南亞
+Compare the Straits of Malacca with the Mekong, Irrawaddy and Red River basins. Ask who controlled routes, collected revenue, or could redirect exchange. “Mainland equals centralized” and “maritime equals fragmented” are hypotheses to test, not rules.
 
-### 3. 東南亞華人經濟角色——「商業橋樑」還是「永遠的外國人」？
-**定義**: 東南亞華人（Chinese Diaspora）在各國經濟中扮演重要角色——在印度尼西亞（約 3% 人口，控制約 70% 私營經濟）、馬來西亞（約 30% 人口，控制約 60% 私營經濟）、泰國（約 14% 人口，控制約 80% 私營經濟）——但這種經濟成功也使華人社區成為歧視和暴力的目標。
+### MM2. 殖民統治是制度重組，不是單一模式 / Colonial rule as institutional transformation
 
-**學者**: **Wang Gungwu** — *The Chinese Overseas* (2000); **Jennifer Cushman** — 研究東南亞華人經濟; **Mary Somers Heidhues** — 研究東南亞華人
+**模型 / Model.** 歐洲帝國、日本佔領與地方政權在不同時間以不同方式改變土地制度、勞動徵用、邊界、分類與商品流通。殖民統治造成的制度並非自動導向某一種後殖民政體；地方政治組織、戰爭和國際環境共同改變結果。HIST2192 的區域視角應比較荷屬東印度、英屬緬甸與馬來亞、法屬印度支那、美屬菲律賓，也要問未被正式殖民的暹羅如何在帝國秩序中維持主權。[1]
 
-**驗證**: 1998 年印尼排華暴動——華人工廠和商店被燒毁，估計死亡人數從數百到數千（數字爭議巨大）；馬來西亞的「新經濟政策」（1970-1990 年代）——試圖减少華人經濟優勢，但被批评為對華人歧視。
+Empires, Japanese occupation and local rulers changed land tenure, labour regimes, borders, social classifications and commodity flows in different ways and at different times. Colonial institutions did not mechanically determine postcolonial regimes; local political organization, war and international conditions also mattered. Compare the Dutch East Indies, British Burma and Malaya, French Indochina and the US Philippines, while asking how Siam preserved sovereignty within an imperial order.[1]
 
-**歷史事件**:
-- **1820年代**: 華人移民開始大規模赴東南亞
-- **1900年**: 东南亚華人總數約 500 萬人
-- **1947年**: 印尼華人人口約 100 萬人
-- **1998年5月**: 印尼排華暴動——蘇哈托統治結束的導火索
-- **2014年**: 東南亞華人總數約 4,000 萬人
+**如何使用 / Use.** 對每個案例追蹤「制度—中介者—受影響社群—戰時改變—獨立後延續或改造」；分清殖民官員的規定與實際地方執行。
 
-### 4. 越戰與冷戰東南亞——20 世紀最漫長的戰爭
-**定義**: 越戰（Vietnam War, 1955-1975）是冷戰時期在東南亞爆發的最大規模戰爭——美國投入了約 54 萬軍人，投下了約 300 萬噸炸彈（比二戰總量還多），最終却以美國撤軍和南越政權崩潰告终。
+For each case, trace institutions, intermediaries, affected communities, wartime changes, and post-independence continuities or revisions. Distinguish official policy from local practice.
 
-**學者**: **Pierre Journoud** — 研究越戰史; **Marilyn Young** — *The Vietnam Wars* (1991); **Christopher Robbins** — 研究柬埔寨紅色高棉
+### MM3. 民族主義把地方歷史轉成主權主張 / Nationalism translates local histories into claims to sovereignty
 
-**驗證**: 越戰傷亡：美軍死亡 58,000 人；越南平民死亡約 200 萬人；老撾轟炸——美軍在老撾投下了約 200 萬噸炸彈——成為人類歷史上人均轟炸最密集的國家。
+**模型 / Model.** 民族不是一個不變、先於政治的共同體。學校、報刊、語言政策、行政邊界和政治運動協助人們想像共同的過去與未來。Benedict Anderson 在《想像的共同體》（1983）提出民族共同體透過印刷資本主義等媒介形成的分析；閱讀時應把模型落到不同語言、殖民政體與政治組織的具體歷史，而非把東南亞民族主義看成單一複製品。
 
-**歷史事件**:
-- **1954年5月7日**: 奠邊府戰役——法軍投降，印度支那戰爭結束
-- **1955年7月**: 美國特種戰爭理論——越戰開始
-- **1964年8月2日**: 東京灣事件——美國直接軍事介入
-- **1968年1月30日**: 春節攻勢——越戰的轉折點
-- **1975年4月30日**: 西貢陷落——越戰結束
+Nations are not timeless communities that exist before politics. Schools, newspapers, language policy, administrative borders and movements help people imagine shared pasts and futures. Benedict Anderson’s *Imagined Communities* (1983) analyzes the formation of national communities through media such as print capitalism. Apply the argument to specific languages, colonial regimes and political organizations rather than treating Southeast Asian nationalism as a uniform copy.
 
-### 5. 東南亞伊斯蘭多樣性——不是單一「伊斯蘭世界」
-**定義**: 東南亞伊斯蘭（Islam in Southeast Asia）與中東和南亞的伊斯蘭有顯著差異——它更具包容性（Sufi 傳統强大）、與當地傳統融合更深刻、而且內部多樣性極高（印尼有 300 多個民族，馬來西亞、泰國南部、菲律宾南部均有伊斯蘭少數群體）。
+**如何使用 / Use.** 分析政治文本時辨認「人民」指誰、何種領土被稱為國家、引用何種歷史或國際原則，以及文本面向國內群眾還是外國政府。
 
-**學者**: **Mona Abaza** — 研究印尼伊斯蘭; **John Funston** — 研究東南亞政治; **Michael Leifer** — 研究東南亞國際關係
+When reading political texts, identify who counts as “the people,” what territory is claimed, which historical or international principles are invoked, and whether the intended audience is domestic or foreign.
 
-**驗證**: 印尼是世界上穆斯林人口最多的國家（約 2.7 億人），但印尼伊斯蘭與中東原教旨主義差異顯著——溫和的 Nahdlatul Ulama（最大的穆斯林組織，約 9,000 萬成員）和更現代的 Muhammadiyah（約 3,000 萬成員）主導。
+### MM4. 冷戰與去殖民化彼此交織 / The Cold War intertwined with decolonization
 
-**歷史事件**:
-- **1292年**: 馬六甲蘇丹國建立——伊斯蘭傳入東南亞
-- **1602年**: 荷蘭東印度公司成立——與伊斯蘭蘇丹國的衝突開始
-- **1945年11月2日**: 印尼最大穆斯林組織 Nahdlatul Ulama 成立
-- **2002年10月12日**: 巴厘島爆炸案——伊斯蘭激進化首次大規模襲擊
-- **2019年**: 東南亞伊斯蘭激進化——IS 在印尼和菲律宾的招募
+**模型 / Model.** 1945 年後的戰爭不能只用超級大國競爭解釋，也不能只化約成內戰。越南、寮國、柬埔寨及印尼的政治衝突同時涉及殖民復辟、革命、地方國家建構、跨境援助與大國干預。史家需比較行動者自己的目標與外部力量如何改變其選擇。Hồ Chí Minh 的 1945 年宣言以反殖民控訴和國際權利語言宣示獨立，提供了分析這種交錯的原始材料。[3]
 
----
+Post-1945 conflicts cannot be explained solely as superpower rivalry or reduced to civil wars. In Vietnam, Laos, Cambodia and Indonesia, political struggles involved colonial return, revolution, local state-building, cross-border aid and great-power intervention. Compare actors’ own aims with the ways external powers altered their choices. Hồ Chí Minh’s 1945 declaration combines anti-colonial indictment with international rights language and offers a primary source for this intersection.[3]
 
+**如何使用 / Use.** 把地方時間線與國際時間線並列，避免用「代理人」標籤抹去地方政治議程；對傷亡等統計須標明地域、時段、定義及估算來源。
 
+Place local and international timelines beside each other. Do not let “proxy” erase local agendas. Any casualty figure must specify geography, period, definition and source.
 
-### Key equations (S.I. units where applicable)
+### MM5. 國家建構、差異治理與區域合作 / State-making, plural societies and regional cooperation
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**模型 / Model.** 獨立不會自動消除殖民分類、地方差異或政權不平等。新國家透過法律、公民身分、教育、語言、軍隊及資源分配建立政治共同體；這些措施既整合也可能排斥。1967 年《曼谷宣言》把平等、合作、和平與區域發展列為 ASEAN 的宗旨，顯示新國家也以區域機制回應互相依存與安全問題。[4]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+Independence did not automatically remove colonial categories, regional differences or political inequality. New states built political communities through law, citizenship, education, language, armed forces and resource distribution; these could integrate while also excluding. The 1967 Bangkok Declaration named equality, cooperation, peace and regional development among ASEAN’s purposes, showing how new states also addressed interdependence and security through regional institutions.[4]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**如何使用 / Use.** 分辨國家宣稱的統一與地方社群實際經驗；閱讀區域宣言時比較願景、制度工具與其後的政治實踐。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+Distinguish state claims of unity from communities’ experiences. For regional declarations, compare stated ideals, institutional mechanisms and later political practice.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+## 3DG：三個史學分歧 / Three historiographical debates
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### DG1. 商業網絡帶來整合，還是以不平等為代價？
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**A — 區域整合觀。** Reid（1988）著重商業擴展、港口與跨海聯繫如何構成共享的區域變化。這有助於突破民族國界框架。[2]
 
-## 問題 2：3 個根本分歧
+**B — 權力與不均觀。** 商業連結並非平等互惠；帝國公司、地方統治者與勞動者在暴力、課稅和市場准入上的權力不同。只談「交流」會遮蔽強制與地方差異。
 
-### 分歧 1：殖民遺產——負面為主還是複雜遺產？
-- **A 方（負面為主）**: 殖民經濟剝削、種族分化（华人/歐洲人/當地人的階層結構）、邊境劃定導致少數民族問題（如緬甸羅興亞人問題根源於英國殖民時期的人口登記政策）
-- **B 方（複雜遺產）**: 殖民留下了鐵路、港口、學校、醫院、法律制度——這些基礎設施在後殖民時期仍是經濟發展的基礎；殖民的「現代化」效應不可否認
+**比較問題。** 以一個港口或商品鏈為單位，找出交易者、控制者、勞動者和被排除者。哪些證據能支持整合論？哪些顯示權力不平等？
 
-### 分歧 2：華人角色——經濟貢獻還是排華歧視的根源？
-- **A 方（經濟貢獻派）**: 華人在東南亞經濟發展中發揮了關鍵作用——他們作為「中間人」（Middleman Minority）在殖民經濟和本地經濟之間建立了橋樑，促進了商業活動和資本形成
-- **B 方（歧視根源派）**: 華人的經濟成功使他們成為方便的「替罪羊」——每次經濟危機時，華人社區都成為暴力攻擊目標（1998 年印尼排華暴動就是最殘酷的例證）
+**A — Integration.** Reid (1988) emphasizes how expanding commerce, ports and maritime connections produced shared regional changes, challenging nation-bounded narratives.[2]
 
-### 分歧 3：越戰——美國干預是正義還是錯誤？
-- **A 方（冷戰必要論）**: 越戰是美國遏制共產主義擴散的必要措施——如果美國不干預，整個東南亞可能會被共產主義控制
-- **B 方（歷史錯誤論）**: 美國干預是歷史錯誤——它支持了一個腐敗的南越政權（吳庭艷政權以腐敗和宗教迫害聞名），而忽視了越南人民的自決權利
+**B — Unequal power.** Commercial connection was not necessarily reciprocal. Companies, rulers and workers held unequal power over coercion, taxation and market access. A story of “exchange” alone can obscure violence and local difference.
 
----
+**Test.** Choose a port or commodity chain. Identify traders, authorities, workers and excluded groups. Which evidence supports integration, and which reveals unequal power?
 
-## 問題 3：10 個深度問題
+### DG2. 民族主義是殖民制度產物，還是反殖民政治的創造？
 
-1. **地理如何塑造東南亞歷史**：為什麼「海洋東南亞」（印尼、馬來西亞）和「大陸東南亞」（越南、泰國、緬甸）發展出了截然不同的政治制度和經濟模式？這種地理分工在當代 ASEAN 區域一體化中扮演什麼角色？
+**A — 制度與媒介路徑。** Anderson（1983）提醒我們注意行政分類、印刷語言與教育如何使陌生人想像共同體。此觀點解釋民族認同形成的條件。
 
-2. **馬六甲的歷史意義**：1511 年葡萄牙人佔據馬六甲——這座城市如何從東南亞最重要的港口城市轉變為歐洲殖民據點？為什麼這次佔據被视为東南亞殖民史的轉折點？
+**B — 動員與偶發路徑。** 宣言、罷工、戰爭、組織競爭與領導選擇會主動重塑「人民」的邊界。民族主義者並非只接受殖民制度預設的身份。
 
-3. **殖民類型如何塑造後殖民命運**：為什麼法屬印度支那（越南）最終走向共產主義，而荷屬東印度（印尼）最終建立了世界上最大的伊斯蘭民主國家？殖民方式、當地社會結構、冷戰背景各自扮演了什麼角色？
+**比較問題。** 把 1945 年越南獨立宣言的語言與其政治情境並讀。它引用普遍權利，也控訴法國統治，兩者如何同時服務於越南主權訴求？[3]
 
-4. **華人在東南亞的「中間人」地位**：華人為什麼在東南亞經濟中扮演「中間人」角色？這種地位如何使華人社區成為經濟危機時期暴力的目標？1998 年印尼排華暴動的歷史根源是什麼？
+**A — Institutions and media.** Anderson (1983) directs attention to administrative categories, print languages and schooling as conditions that allow strangers to imagine a community.
 
-5. **越戰的人道代價**：越戰（1955-1975）估計造成 300 萬越南人死亡（平民和士兵）、58,000 美國士兵死亡、200 萬老撾和柬埔寨人受到美軍轟炸影響——為什麼這場戰爭最終以美國失敗告終？
+**B — Mobilization and contingency.** Declarations, strikes, war, organizational competition and leadership choices actively redraw who belongs to “the people.” Nationalists did not simply inherit identities predetermined by colonial rule.
 
-6. **紅色高棉的歷史悲劇**：1975-1979 年柬埔寨紅色高棉政權造成了約 150-200 萬人死亡（約佔總人口 1/4）——這個數字揭示了共產主義革命的什麼危險？為什麼這個政權在民主柬埔寨的選舉勝利後仍然能够奪取政權？
+**Test.** Read the 1945 Vietnamese declaration alongside its political context. How do universal rights language and the indictment of French rule work together in its claim to Vietnamese sovereignty?[3]
 
-7. **ASEAN 的成就與局限**：ASEAN（1967 年成立）作為東南亞區域組織的成就是什麼？為什麼它无法有效處理成員國之間的尖銳分歧（南海爭端、羅興亞危機、緬甸政變）？
+### DG3. 區域合作的規範理想，還是主權國家的實用安排？
 
-8. **緬甸羅興亞危機的歷史根源**：為什麼緬甸羅興亞人被剝奪公民權？他們的困境與英國殖民時期的人口登記政策有什麼關係？這種「後殖民內部殖民主義」（Internal Colonialism）如何影響了東南亞的種族關係？
+**A — 規範合作觀。** 《曼谷宣言》明言區域和平、合作、發展、平等與夥伴關係。這種共同承諾可作為評估 ASEAN 的起點。[4]
 
-9. **泰國為何從未被殖民**：泰國是東南亞唯一從未被歐洲殖民的國家——為什麼？這種「緩衝國」（Buffer State）策略在冷戰時期是否仍然有效？
+**B — 主權與安全觀。** 同一文件也強調國家安全、免受外部干預與國家認同。合作可能是保護新國家自主權的工具，未必代表超國家整合。
 
-10. **東南亞民主的多元形態**：為什麼東南亞出現了這麼多不同類型的政治制度——印尼的伊斯蘭民主、緬甸的軍政府、越南和寮國的共產黨一黨制、新加坡的「非民主威權資本主義」？這種多元性揭示了什麼關於「民主化」理論的問題？
+**比較問題。** 將宣言條文分成共同發展、和平安全與國家自主三組，再追問機構設計如何反映各國利益。
 
----
+**A — Normative cooperation.** The Bangkok Declaration explicitly names regional peace, cooperation, development, equality and partnership. These commitments offer a basis for assessing ASEAN.[4]
 
-# 核心心智模型深化（中英對照）
+**B — Sovereignty and security.** The same document stresses security, freedom from external interference and national identity. Cooperation could protect new states’ autonomy without implying supranational integration.
 
-## 1. 東南亞地理多樣性 / Southeast Asian Geographic Diversity
+**Test.** Sort the declaration’s clauses into development, peace and security, and national autonomy. Ask how the institutional arrangements reflect member states’ interests.
 
-### 1.1 定義與背景 / Definition and Context
-東南亞地理多樣性是塑造該地區歷史的最基本因素。從越南的長山山脈到印度尼西亞的 17,508 個島嶼——這種地理多樣性決定了農業模式（稻作 vs 海洋貿易）、外部影響强度（海岸 vs 內陸）以及政治組織形式（中央帝國 vs 分散港口城市）。
+## 10Q：深度問題 / Ten questions
 
-### 1.2 關鍵方程式或史料 / Key Evidence
-- **大陸東南亞**：稻作帝國——吳哥（802-1431）、緬甸蒲甘（1044-1287）、泰國素可泰（1238-1438）
-- **海洋東南亞**：港口城市——馬六甲（1400-1511）、室利佛逝（7-13 世紀）
-- **地理分界**：克拉地峽（約北緯 10°）——分隔了大陸和海洋東南亞
+1. **區域如何成為歷史分析單位？ / What makes a region a useful unit of historical analysis?** 比較海路與內陸河谷的連結，說明其邊界會如何隨問題改變。
+2. **早期現代商業如何重塑港市？ / How did early modern commerce reshape port cities?** 用 Reid（1988）的論點提出一個可由史料檢驗的命題。[2]
+3. **殖民國家如何分類人口？ / How did colonial states classify populations?** 選一項人口、勞動或土地政策，追蹤其行政目的與地方後果。
+4. **暹羅的主權如何在帝國競爭中形成？ / How was Siamese sovereignty negotiated amid imperial rivalry?** 避免只用「未被殖民」作答案，指出外交與國內改革的證據。
+5. **日本佔領如何改變既有殖民秩序？ / How did Japanese occupation alter colonial orders?** 區分佔領政權、地方合作、抵抗與戰後政治的不同層次。
+6. **民族主義者如何把地方經驗寫成國家史？ / How did nationalists turn local experience into national history?** 分析一份宣言中的人民、領土與歷史主張。
+7. **去殖民化為何在不同地區走向不同衝突？ / Why did decolonization produce different conflicts?** 比較地方組織、殖民回歸與國際干預，勿以單一冷戰模型概括。
+8. **越南獨立宣言如何使用跨國政治語言？ / How did Vietnam’s declaration use transnational political language?** 細讀其美國與法國革命權利引文及反殖民論證。[3]
+9. **獨立後的國家建構如何界定公民？ / How did postcolonial state-making define citizenship?** 用法律或行政文件比較正式規則與群體經驗。
+10. **1967 年 ASEAN 的原始宗旨透露何種區域秩序想像？ / What regional order did ASEAN’s 1967 founding text imagine?** 以原文分析和平、發展、主權與合作的並存。[4]
 
-### 1.3 應用場景 / Applications
-地理多樣性對當代東南亞政治的影響：ASEAN 之所以難以深度整合，因為成員國之間的經濟發展水平差異巨大（新加坡人均 GDP 65,000 美元 vs 緬甸 1,300 美元）。
+## 5DD：深度研讀 / Five deep dives
 
-### 1.4 袁騰飛式犀利觀察 / Critical Observation
-> 「東南亞地理多樣性最有趣之處——它既是分裂因素，又是統一因素。分裂因素：各國地理條件差異巨大，難以形成共同發展模式；統一因素：所有東南亞社會都面對類似的外部挑戰（季風氣候、熱帶疾病、外來帝國主義），這使東南亞作為一個文化區域的概念有某種現實基礎。」
+### DD1. 商業時代與區域尺度 / The age of commerce and regional scale
 
-### 1.5 深度思考題 / Deep Question
-**考試題**：分析地理因素如何塑造了「海洋東南亞」和「大陸東南亞」的差異歷史發展路徑。這種差異對當代 ASEAN 區域一體化有什麼影響？
+Reid 將 1450–1680 年置於長距離商業、港口活動與社會生活轉變的脈絡中（1988）。這個尺度讓讀者看見跨越今日國界的聯繫，也要求追問誰能從商業擴張獲利。讀一座港口時，同時觀察船期、貨物、政治庇護與勞動制度。
 
----
+Reid places 1450–1680 within transformations in long-distance trade, ports and social life (1988). This regional scale reveals connections that cross present-day borders, while prompting the question of who benefited. Study a port through shipping, commodities, political patronage and labour together.
 
-## 2. 殖民遺產差異 / Colonial Legacies
+**史料練習 / Source exercise.** 在 Berkeley 圖書館的 William Farquhar Correspondence 中選一封馬來統治者或顯要以爪夷文寫給 Farquhar 的信。記錄作者、收件人、請求或承諾，再問殖民檔案保存了誰的聲音、誰的缺席。[5]
 
-### 2.1 定義與背景 / Definition and Context
-殖民遺產差異（Colonial Legacy Variations）指東南亞不同殖民宗主國（葡萄牙、西班牙、荷蘭、英國、法國、美國）留下的不同制度遺產，對後殖民國家的政治、經濟和社會發展產生了深遠影響。
+### DD2. 殖民分類與地方治理 / Colonial categories and local rule
 
-### 2.2 關鍵方程式或史料 / Key Evidence
-- **法屬印度支那**：集中型行政制度 → 共產主義勝利 → 農業集體化 → 市場改革
-- **荷屬東印度**：強制種植制度 → 依附型經濟 → 蘇哈托威權主義 → 民主化
-- **英屬緬甸**：間接統治 + 少數民族問題 → 軍政府長期執政
-- **美屬菲律宾**：天主教化 + 土地集中 → 家族政治（Marcos 家族）
+殖民制度不是抽象法令的集合，而是透過人口登記、土地調查、稅收、勞動與地方中介落實。分類可令行政更容易，也可能把流動身份固化成法律差異。比較時要找政策文本與地方反應；僅憑獨立後的結果倒推殖民意圖，會把歷史變成目的論。
 
-### 2.3 應用場景 / Applications
-殖民遺產差異導致了東南亞各國後殖民發展路徑的顯著不同——法屬殖民地在冷戰中走向共產主義，英屬殖民地在冷戰中走向民主或威權。
+Colonial rule operated through censuses, land surveys, taxation, labour and local intermediaries, not just abstract laws. Categories could facilitate administration while hardening fluid identities into legal distinctions. Compare policy texts with local responses; inferring colonial intentions solely from post-independence outcomes turns history into teleology.
 
-### 2.4 袁騰飛式犀利觀察 / Critical Observation
-> 「殖民遺產最有趣之處——它從來不是單純的『好』或『壞』。荷蘭人離開印尼時留下了英語教育、鐵路網和法治框架；但他們同時留下了依附型經濟結構和華人-當地人的種族分化。殖民者走了，但殖民者建的遊戲規則留下來了——只不過换了本地人玩這個遊戲。」
+**史料練習 / Source exercise.** 由 Berkeley 的東南亞史料指南進入國會圖書館 Farquhar 信件或 Southeast Asia Digital Library。逐項記下文件製作者、制度位置與文本目的，並將其與後來國家疆界或族群標籤分開。[5]
 
-### 2.5 深度思考題 / Deep Question
-**考試題**：比較法屬印度支那和荷屬東印度的殖民方式差異，以及這種差異如何影響了兩地的後殖民命運。
+### DD3. 宣言作為政治行動 / A declaration as political action
 
----
+Hồ Chí Minh 於 1945 年 9 月 2 日在河內宣讀越南民主共和國獨立宣言。文本引用 1776 年美國獨立宣言及法國革命權利語彙，繼而控訴法國殖民統治，最後宣稱越南獨立。這種修辭不是單純引用：它把反殖民主張翻譯成國際可辨識的權利語言，同時召喚國內人民。[3]
 
-## 3. 東南亞華人經濟角色 / Chinese Diaspora in Southeast Asia
+Hồ Chí Minh read the Declaration of Independence of the Democratic Republic of Vietnam in Hanoi on 2 September 1945. It cites the 1776 US Declaration and French revolutionary rights language, indicts French colonial rule, then declares Vietnamese independence. These references do political work: they render an anti-colonial claim legible in international rights language while addressing a domestic public.[3]
 
-### 3.1 定義與背景 / Definition and Context
-東南亞華人經濟角色（Chinese Diaspora Economic Role）指華人社區在東南亞各國經濟中作為「中間人少數族裔」（Middleman Minority）的特殊角色。他們的經濟成功使他們成為方便的「替罪羊」，在每次經濟危機和政治動盪中成為暴力攻擊的目標。
+**史料練習 / Source exercise.** 對照原文引句與宣言本身的主張；標記「我們」的指涉、對盟國的呼籲、對法國的指控。判斷文本同時面向哪些受眾，不把宣言的主張直接等同於實際控制範圍。
 
-### 3.2 關鍵方程式或史料 / Key Evidence
-- **泰國**：華人約 14% 人口，控制約 80% 私營經濟——高度同化
-- **印度尼西亞**：華人約 3% 人口，控制約 70% 私營經濟——同化程度最低
-- **馬來西亞**：華人約 30% 人口，控制約 60% 私營經濟——種族配額政策限制
-- **1998年印尼排華暴動**：約 1,000-2,000 人死亡，工廠損失估計數十億美元
+### DD4. 冷戰不是地方史的替代說明 / The Cold War is not a substitute for local history
 
-### 3.3 應用場景 / Applications
-華人經濟角色揭示了「中間人少數族裔」的普遍困境——經濟成功與政治脆弱性的矛盾，在每個東南亞國家都有不同表現。
+將東南亞戰爭稱為冷戰衝突有其解釋力，因為跨國軍援、外交承認和軍事介入確實改變資源與選擇。但若把地方組織只寫成美蘇或中蘇競爭的工具，就會失去反殖民政治、土地改革、政權競爭與社會動員的差異。比較研究應先重建地方行動者的目標，再評估外部力量如何介入。
 
-### 3.4 袁騰飛式犀利觀察 / Critical Observation
-> 「東南亞華人最荒謬之處——佢哋被視為『外國人』但又控制當地經濟。印尼華人被視為『外國人』但佢哋當中很多已經在印尼生活了十代以上；新加坡華人則被視為『本地人』但又被視為『華人文化傳承者』。呢種身份政治的模糊性，從來不是偶然的——它服務於特定的政治需要。」
+Calling Southeast Asian wars Cold War conflicts is useful because external aid, diplomatic recognition and intervention changed resources and choices. But treating local organizations merely as instruments of US–Soviet or Sino-Soviet rivalry erases differences in anti-colonial politics, land reform, regime competition and social mobilization. Reconstruct local actors’ aims first, then assess external intervention.
 
-### 3.5 深度思考題 / Deep Question
-**考試題**：分析 1998 年印尼排華暴動的歷史根源。華人的經濟成功與政治弱勢之間的矛盾如何使華人社區成為暴力的目標？
+**史料練習 / Source exercise.** 把一份本地政治宣言與一份外國政府文件並讀。各列出兩項目標、兩項威脅認知，再指出哪一方有權執行其主張。
 
----
+### DD5. ASEAN 的創建語言與主權 / ASEAN’s founding language and sovereignty
 
-## 4. 越戰 / Vietnam War
+五國代表於 1967 年 8 月 8 日在曼谷簽署 ASEAN 宣言。文件既提出經濟、社會與文化合作，也把區域和平、安全及免受外部干預連在一起。它是政治承諾而非成效報告；讀者應區分宣示的宗旨、設立的機制與後來的實踐。[4]
 
-### 4.1 定義與背景 / Definition and Context
-越戰（1955-1975）是冷戰時期在東南亞爆發的最大規模武裝衝突——美國在 20 年間投入了約 1,730 億美元（約合 2023 年的 1 兆美元），最終却以美軍撤退和北越統一全國告终。這場戰爭揭示了小國在超級大國冷戰中的悲劇命運。
+Representatives of five countries signed the ASEAN Declaration in Bangkok on 8 August 1967. It calls for economic, social and cultural cooperation while linking regional peace and security to freedom from external interference. The text is a political commitment, not an evaluation of results. Separate its stated aims, institutional mechanisms and later practice.[4]
 
-### 4.2 關鍵方程式或史料 / Key Evidence
-- **美軍傷亡**：死亡 58,000 人，受傷 153,000 人
-- **越南傷亡**：平民和士兵死亡約 200-300 萬人
-- **老撾轟炸**：投下約 200 萬噸炸彈——人均轟炸最密集
-- **柬埔寨轟炸**：約 50 萬噸——為紅色高棉的崛起創造了條件
-- **美國軍費**：越戰期間每年約 1,000 億美元（1968 年峯值）
+**史料練習 / Source exercise.** 引用宣言中一條宗旨及一項機制，解釋其預設的國家角色。再用 1967 年後一份具體案例材料測試宣言語言與實踐的距離。
 
-### 4.3 應用場景 / Applications
-越戰的教訓對理解當代美中關係和台灣問題仍有深刻意義——美國是否會犯同樣的錯誤？
+## 10SL：史料分析練習與示範解答 / Ten source-based exercises with model answers
 
-### 4.4 袁騰飛式犀利觀察 / Critical Observation
-> 「越戰最荒謬之處——美國支持了一個腐敗的南越政權（吳庭艷政權），最終這個政權倒台了——不是因為北越軍隊太强，而是因為南越人民不願為這個腐敗政權犧牲。歷史上，靠外國勢力支撑的政權，最終往往比它們的外國支柱消失得更快——呢個規律，從南越到阿富汗到台灣，都屡試不爽。」
+以下每題要求從原始文件或館藏摘錄一項具體細節。示範解答是可辯護的讀法，不是唯一答案。
 
-### 4.5 深度思考題 / Deep Question
-**考試題**：分析越戰的歷史教訓——為什麼世界上最强大的軍事力量最終在這場戰爭中失敗？這個失敗對美國後續的外交政策有什麼影響？
+Each exercise asks for a concrete detail from a primary document or archival collection. The model answer is defensible, not exclusive.
 
----
+1. **Farquhar 馬來書信 / Farquhar Malay letter.** 讀 Berkeley 館藏中的一封爪夷文書信，指出作者如何稱呼收件人，並解釋這種稱謂暗示何種政治關係。[5] **示範解答：** 稱謂可提示書信作者承認或協商的身分階序，但單一稱謂不能證明收件人實際控制作者社群；還須核對日期、作者與請求內容。
+2. **明實錄的東南亞記載 / Southeast Asia in the Ming Veritable Records.** 從 Berkeley 指南連到 NUS 的《明實錄》東南亞索引，找一則使節或港口記載，區分中國朝廷的分類與地方政權的自我理解。[5] **示範解答：** 朝貢語彙首先呈現明廷的外交秩序；若沒有地方文本，不能把這種表述直接當作對方接受其政治從屬的證明。
+3. **越南 1945 宣言的開篇 / Opening of the 1945 Vietnamese declaration.** 找出被引用的美國宣言語句，說明引用如何轉化為反殖民主張。[3] **示範解答：** 文本把普遍權利原則用作控訴法國統治的標準，並將越南人民放入國際政治語言；引用本身不能證明美國承認越南政府。
+4. **宣言對法國統治的控訴 / The declaration’s indictment of French rule.** 挑一段政治或經濟控訴，辨識它試圖說服的受眾。[3] **示範解答：** 政治壓迫與經濟剝削的並列，把主權要求與人民生活連結；作為宣言，它是政治論證，不是中立統計調查。
+5. **1940 與 1945 的時間敘述 / The chronology of 1940 and 1945.** 找宣言如何描述日本進入印度支那與戰後獨立，指出它如何安排法國、日本與越南行動者的責任。[3] **示範解答：** 作者以日本佔領削弱法國「保護者」的正當性，再把獨立歸於越南人民行動；此處應作為作者的政治敘事分析，而非不經比對的完整戰史。
+6. **宣言的「人民」 / “The people” in the declaration.** 找出一處「人民」或集體行動表述，分析它如何建構政治共同體。[3] **示範解答：** 集體主詞將多地行動描述為共同的民族政治行動；要判斷其代表範圍，須與當時區域及政治組織材料對讀。
+7. **曼谷宣言的和平與安全 / Peace and security in the Bangkok Declaration.** 找出涉及外部干預或外國基地的句子，解釋它呈現的安全焦慮。[4] **示範解答：** 文件承認外部力量與國家安全的關係，並以各國同意限制基地用途；這顯示主權是區域合作議程的一部分。
+8. **曼谷宣言的機制設計 / Institutional design in the Bangkok Declaration.** 找出外長會議、常務委員會或秘書處安排，說明它們如何把合作落實為程序。[4] **示範解答：** 定期會議和常設機制提供持續協商管道；僅從條文不能推定成員國已形成超國家權力。
+9. **Farquhar 館藏的檔案偏差 / Archival bias in the Farquhar collection.** 說明為何一組寫給英國殖民官員的信件既有用又有限。[5] **示範解答：** 信件保留馬來統治者與顯要的直接書寫，但保存情境由殖民官員與檔案機構中介；它呈現特定精英關係，不能替代普通居民經驗。
+10. **比較宣言與書信 / Compare a declaration with a letter.** 用越南宣言與一封 Farquhar 書信比較受眾、目的、政治尺度。[3] [5] **示範解答：** 宣言面向國內群眾及國際社會，以人民主權為主張；書信面向具體官員，處理具體關係或請求。兩者都經過策略性寫作，但政治尺度與權力位置不同。
 
-## 5. 東南亞伊斯蘭多樣性 / Islamic Diversity in Southeast Asia
+## 5MR：五幅區域史圖 / Five history-specific diagrams
 
-### 5.1 定義與背景 / Definition and Context
-東南亞伊斯蘭多樣性（Islamic Diversity in Southeast Asia）指該地區伊斯蘭與中東和南亞伊斯蘭的顯著差異。東南亞伊斯蘭更具包容性，Sufi 傳統强大，與當地傳統融合深刻——印尼最大穆斯林組織 Nahdlatul Ulama （約 9,000 萬成員）的口號是「與所有人對話」（Dialogue with All）。
+### MR1. 區域連結：海路、港市與腹地 / Routes, ports and hinterlands
 
-### 5.2 關鍵方程式或史料 / Key Evidence
-- **印尼穆斯林人口**：約 2.7 億人——世界最大穆斯林國家
-- **Nahdlatul Ulama**：約 9,000 萬成員——世界最大穆斯林組織
-- ** Muhammadiyah**：約 3,000 萬成員——現代主義伊斯蘭組織
-- **菲律宾南部（棉蘭老）**：約 500 萬穆斯林——與印尼和馬來西亞差異顯著
-
-### 5.3 應用場景 / Applications
-東南亞伊斯蘭多樣性揭示了「伊斯蘭世界」並非鐵板一塊——它是多元的、文化特定的、地區性的。
-
-### 5.4 袁騰飛式犀利觀察 / Critical Observation
-> 「東南亞伊斯蘭最有趣之處——它與中東原教旨主義的差異，揭示了宗教的『地方性』。同一本《古蘭經》，在沙地阿拉伯讀是一種理解，在印尼讀是另一種理解。宗教從來不是真空存在的——它總是被當地文化、歷史、經濟條件所塑造。」
-
-### 5.5 深度思考題 / Deep Question
-**考試題**：分析「伊斯蘭激進化」在東南亞的表現形式與中東的差異。什麼因素塑造了東南亞伊斯蘭的獨特形態？
-
----
-
-## 深度自測問題詳解
-
-**Q1（地理塑造歷史）**：地理差異塑造了兩種不同的歷史路徑：「海洋東南亞」因贸易需要形成了港口城市和海洋網絡，發展出較為分散的政治結構；「大陸東南亞」因稻作農業需要形成了中央集權帝國。ASEAN 一體化因此受到地理差異的結構性制約。
-
-**Q2（馬六甲歷史）**：1511 年葡萄牙人佔據馬六甲象徵著東南亞歷史的根本轉折——從本地王朝爭霸轉變為歐洲殖民帝國競爭。馬六甲的戰略位置（控制印度洋-太平洋貿易通道）使其成為殖民强國必爭之地。
-
-**Q3（殖民方式差異）**：法屬印度支那的集中型行政制度強化了國家控制，為共產主義勝利提供了制度基礎；荷屬東印度的強制種植制度創造了依附型經濟，導致蘇哈托的威權資本主義。冷戰背景則加劇了兩種殖民遺產的不同命運。
-
-**Q4（華人經濟角色）**：華人的「中間人」地位形成於殖民時期——荷蘭和英國殖民者利用華人作為税收徵收者和商人，将華人與當地社會隔離。這種制度設計的遺產延續至今：華人經濟上成功但政治上邊緣，成為方便的「替罪羊」。
-
-**Q5（越戰失敗）**：美國失敗的根源不是軍事上的——美軍在战術層面幾乎沒有输過任何重大戰役；而是政治上的——南越政權沒有得到人民的忠誠，而北越/越共游擊隊則得到了人民的支持。歷史上，靠外國支撑的政權最終都會失敗。
-
-**Q6（紅色高棉）**：紅色高棉的悲劇揭示了共產主義革命的危險——它們往往在農民支持的基礎上奪取政權，但最終以大規模屠殺自己的人民告终。民主柬埔寨的選舉勝利（1973 年，獲得了約 55% 的選票）被證明是歷史的諷刺——因為民主制度並不能防止獨裁政權的崛起。
-
-**Q7（ASEAN 局限）**：ASEAN 的結構性局限包括：共識決策機制（任何成員國都可以否决一體化措施）、成員國之間的經濟發展水平差異巨大（新加坡 vs 緬甸）、歷史爭端（如柬埔寨-泰國邊境衝突、馬來西亞-新加坡分家）尚未解决。
-
-**Q8（羅興亞危機）**：緬甸羅興亞人問題的歷史根源包括：英國殖民時期大量孟加拉穆斯林移居若開邦（阿拉干），緬甸獨立後的《緬甸國籍法》（1982 年）將羅興亞人列為「孟加拉人」而非公民，剝奪了他們的基本權利。
-
-**Q9（泰國緩衝國）**：泰國之所以從未被殖民，因為它在英法兩大殖民帝國之間扮演了「緩衝國」角色——1896 年英法協議確認泰國為中立緩衝區。這種策略在冷戰時期同樣有效——泰國成為美國在東南亞的重要盟友，但同時保持了主權獨立。
-
-**Q10（民主多元）**：東南亞民主的多元形態揭示了「民主化」理論的問題：民主化並非線性過程，而是受到當地歷史、文化、經濟和國際因素的深刻影響。ASEAN 版本的民主可能與西方民主模式有根本差異——但這並不意味著它們不是民主。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：東南亞殖民勢力分佈
 ```mermaid
-graph TD
-    A["東南亞殖民分佈"] --> B["葡萄牙<br/>馬六甲 1511"]
-    A --> C["西班牙<br/>菲律宾 1565"]
-    A --> D["荷蘭<br/>印尼 1602"]
-    A --> E["英國<br/>緬甸/馬來西亞 1824"]
-    A --> F["法國<br/>印度支那 1858"]
-    A --> G["美國<br/>菲律宾 1898"]
-    
-    style B fill:#FF0000
-    style C fill:#FFD700
-    style D fill:#FFA500
-    style E fill:#0000FF
-    style F fill:#00FF00
-    style G fill:#87CEEB
+flowchart LR
+  Monsoon[季風航期 / Monsoon seasons] --> Strait[海峽航道 / Straits]
+  Strait --> Port[港口與轉口貿易 / Ports and entrepôts]
+  Port --> Court[宮廷與地方權力 / Courts and local power]
+  River[河谷農業腹地 / Riverine hinterlands] --> Court
+  Port --> Migration[移民與宗教網絡 / Migration and religious networks]
+  Migration --> Court
+  Court --> Port
 ```
 
-### 圖解 2：越戰傷亡規模
+### MR2. 殖民秩序與地方中介 / Colonial rule and local intermediaries
+
 ```mermaid
-pie title 越戰傷亡分佈
-    "越南平民死亡" : 200
-    "越南士兵死亡" : 100
-    "美軍死亡" : 58
-    "老撾柬埔寨死亡" : 100
+flowchart TD
+  Empire[帝國政策 / Imperial policy] --> Law[法律與行政分類 / Law and categories]
+  Empire --> Trade[商品與勞動徵用 / Commodities and labour]
+  Law --> Broker[地方中介與統治者 / Local intermediaries]
+  Trade --> Broker
+  Broker --> Community[地方社群的協商、適應與抵抗 / Negotiation, adaptation, resistance]
+  Community -->|回饋與衝突 / feedback and conflict| Empire
 ```
 
-### 圖解 3：東南亞華人經濟控制
+### MR3. 去殖民化的多重時間線 / Interlocking timelines of decolonization
+
 ```mermaid
-graph TD
-    A["華人經濟控制比率"] --> B["泰國: 80%<br/>華人14%人口"]
-    A --> C["印尼: 70%<br/>華人3%人口"]
-    A --> D["馬來西亞: 60%<br/>華人30%人口"]
-    A --> E["菲律宾: 50%<br/>華人1.5%人口"]
-    
-    style A fill:#FFD700
-    style B fill:#90EE90
-    style C fill:#FF6B6B
-    style D fill:#4169E1
+timeline
+  title 東南亞去殖民化中的政治轉折 / Political shifts in decolonization
+  1940 : 日本進入法屬印度支那 / Japan enters French Indochina
+  1945 : 越南宣告獨立 / Vietnam declares independence
+  1945 : 印尼宣告獨立 / Indonesia proclaims independence
+  1946 : 法越戰爭爆發 / First Indochina War begins
+  1954 : 日內瓦會議處理印度支那戰事 / Geneva Conference addresses Indochina
+  1967 : ASEAN 曼谷宣言 / ASEAN Bangkok Declaration
 ```
 
-### 圖解 4：ASEAN 經濟差距
+### MR4. 民族主義文本的論證結構 / Argument structure in nationalist texts
+
 ```mermaid
-graph TD
-    A["ASEAN人均GDP差距"] --> B["新加坡: $65,000<br/>2023年"]
-    A --> C["文萊: $37,000<br/>石油富國"]
-    A --> D["馬來西亞: $12,000<br/>製造業"]
-    A --> E["泰國: $7,000<br/>農業多元化"]
-    A --> F["印尼: $4,800<br/>2.7億人口"]
-    A --> G["緬甸: $1,300<br/>最貧窮"]
-    
-    style B fill:#90EE90
-    style G fill:#FF6B6B
+flowchart LR
+  Grievance[殖民控訴 / Colonial grievance] --> Claim[人民有權自治 / People claim self-rule]
+  Rights[普遍權利語言 / Universal rights language] --> Claim
+  History[共同歷史敘述 / Shared historical narrative] --> Claim
+  Claim --> Audience1[國內政治共同體 / Domestic political community]
+  Claim --> Audience2[國際承認者 / International audience]
+  Audience1 --> Action[動員與建國 / Mobilization and state-making]
+  Audience2 --> Recognition[外交承認訴求 / Claim to recognition]
 ```
 
-### 圖解 5：東南亞伊斯蘭多樣性
+### MR5. ASEAN 創建文本：願景與主權 / ASEAN founding text: cooperation and sovereignty
+
 ```mermaid
-graph TD
-    A["東南亞伊斯蘭"] --> B["印尼<br/>2.7億穆斯林<br/>溫和包容"]
-    A --> C["馬來西亞<br/>2000萬穆斯林<br/>官方伊斯蘭"]
-    A --> D["菲律宾<br/>500萬穆斯林<br/>棉蘭老"]
-    A --> E["泰國南部<br/>300萬穆斯林<br/>分離運動"]
-    
-    style A fill:#FFD700
-    style B fill:#90EE90
-    style D fill:#FF6B6B
+flowchart TD
+  Declaration[曼谷宣言 1967-08-08 / Bangkok Declaration] --> Development[經濟、社會、文化發展 / Development]
+  Declaration --> Peace[區域和平與穩定 / Peace and stability]
+  Declaration --> Sovereignty[國家自主與免受外部干預 / Autonomy and non-interference]
+  Declaration --> Machinery[外長會議、常務委員會、秘書處 / Ministerial meetings, standing committee, secretariats]
+  Development --> Cooperation[區域合作 / Regional cooperation]
+  Peace --> Cooperation
+  Sovereignty --> Cooperation
+  Machinery --> Cooperation
 ```
 
----
-
-## 總結
-
-**HIST2192 Modern Southeast Asian History** 的核心價值：
-
-1. **地理與歷史**——東南亞地理多樣性是塑造該地區歷史的最基本因素——理解地理是理解東南亞歷史的第一步。
-
-2. **殖民遺產的複雜性**——東南亞的殖民經驗不是單一模式的；不同殖民宗主國留下了不同的制度遺產，導致後殖民命運顯著不同。
-
-3. **多元與脆弱**——東南亞是世界上最多元化的地區之一——種族、宗教、語言、文化的多樣性既是財富也是脆弱性的根源。
-
-4. **冷戰東南亞的悲劇**——越戰、柬埔寨紅色高棉、緬甸軍政府——冷戰在東南亞留下了深刻創傷，這些創傷至今仍在。
-
-5. **當代相關性**——南海爭端、羅興亞危機、緬甸政變——這些都是東南亞歷史的延續，而非全新的問題。
-
-**research-based金句**：
-> 「東南亞最有趣之處——它係世界上最多樣化但又最被忽略的地區之一。东南亚有世界最大穆斯林國家（印尼）、最大民主穆斯林政黨（馬來西亞伊斯蘭黨）、唯一未被殖民的國家（泰國）、最大規模共產主義革命的受害者（柬埔寨）、還有最殘酷的種族滅絕（羅興亞）。呢種多樣性，係歷史愛好者的天堂，也是歷史受害者的地獄。」
-
----
-
-## 延伸閱讀
-
-1. Anderson, Benedict. *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. Rev. ed. London: Verso, 2006.
-2. Reid, Anthony. *Imperial Alchemy: Nationalism and Identity in Southeast Asia*. Cambridge: Cambridge University Press, 1993.
-3. Wyatt, David K. *A History of Thailand*. 2nd ed. Cambridge: Cambridge University Press, 2009.
-4. Lockard, Craig A. *Southeast Asia in World History*. Oxford: Oxford University Press, 2009.
-5. Leifer, Michael. *Dictionary of the Politics and Conflict in Southeast Asia*. London: Routledge, 1996.
-6. Young, Marilyn B. *The Vietnam Wars, 1945-1990*. New York: HarperCollins, 1991.
-7. Wang Gungwu. *The Chinese Overseas: A Bibliography of Materials in English*. 3rd ed. London: Routledge, 2000.
-8. Abaza, Mona. *Islamic Trends in Indonesia: Notes on the Influences of Globalization*. London: Routledge, 2001.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 延伸閱讀與一手史料 / Further reading and primary sources
+
+- Reid, Anthony. *Southeast Asia in the Age of Commerce, 1450–1680. Volume One: The Lands below the Winds*. Yale University Press, 1988. 出版社書目頁列出作者與著作資料。[2]
+- Anderson, Benedict. *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. Verso, 1983. 用於民族共同體與媒介的分析框架。
+- Scott, James C. *The Art of Not Being Governed: An Anarchist History of Upland Southeast Asia*. Yale University Press, 2009. 用於高地社群、國家權力與逃避治理的辯論。
+- Hồ Chí Minh, “Proclamation of Independence of the Democratic Republic of Vietnam,” 2 September 1945. Columbia University’s Asia for Educators 提供文件節錄、全文及史料問題。[3]
+- “The ASEAN Declaration (Bangkok Declaration),” 8 August 1967. ASEAN 官方協定資料庫提供宣言原文。[4]
+- UC Berkeley Library, “Historical Primary Sources: Asia: Primary Sources—Southeast Asia.” 館藏入口包括 Southeast Asia Digital Library、《明實錄》東南亞索引與 William Farquhar 馬來書信。[5]
+- HKU, *Syllabuses for the Degree of Bachelor of Arts, 2025–26*, HIST2192 條目。[1]
+
+## References
+
+[1]: https://arts.hku.hk/wp-content/uploads/2026/02/BA_syl_2025-26.pdf "HKU BA Syllabuses 2025–26"
+[2]: https://yalebooks.yale.edu/book/9780300047509/southeast-asia-in-the-age-of-commerce-1450-1680/ "Anthony Reid Southeast Asia in the Age of Commerce"
+[3]: https://afe.easia.columbia.edu/ps/vietnam/independence.pdf "Vietnamese Declaration of Independence 1945"
+[4]: https://agreement.asean.org/media/download/20140117154159.pdf "ASEAN Declaration Bangkok 1967"
+[5]: https://guides.lib.berkeley.edu/history/asia/ps_southeastasia "UC Berkeley Southeast Asia Primary Sources Guide"
+[6]: https://www.cambridge.org/core/journals/journal-of-economic-history/article/southeast-asia-in-the-age-of-commerce-14501680-vol-1-the-lands-below-the-winds-by-anthony-reid-new-haven-yale-university-press-1988-pp-xvi-275-2500/00B79568AAC45266C03CB020CF8B6E06 "Cambridge review of Reid book published in 1988"
