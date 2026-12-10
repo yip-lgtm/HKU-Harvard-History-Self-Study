@@ -1,670 +1,243 @@
 # Hist137 南亞與東南亞的現代愛情史 / A History of Love: Modern South and Southeast Asia
 
-**Instructor**: Sudarshana Chanda
-**Department**: History, Harvard
-**Official source**: https://fairbank.fas.harvard.edu/news/china-related-courses-at-harvard-fall-2025-semester/
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程 / Course:** HIST 137，Harvard Department of History；Fall 2025（該年度課程資料）  
+**教師 / Instructor:** Sudarshana Chanda  
+**課程頁 / Official listing:** [Harvard History Department](https://history.fas.harvard.edu/class/hist-137-history-modern-love-modern-south-and-southeast-asia) · [Fall 2025 course description, Harvard Mittal Institute](https://mittalsouthasiainstitute.harvard.edu/2025/04/courses-on-south-asia-at-harvard-fall-2025/)
 
----
+> **課程定位 / Course scope.** Harvard describes a thematic seminar on how people, mainly in South and Southeast Asia and their diasporas, pursued love across ethnic, racial, religious, caste, and gender/sex boundaries in the nineteenth and twentieth centuries. Its named source forms include love letters, matrimonial advertisements, podcasts, short stories, and films. This file is a self-study guide, not an official syllabus or a claim to reproduce the instructor’s weekly reading list.
+>
+> 哈佛課程說明將本課定位為主題式研討課：聚焦十九至二十世紀南亞、東南亞及其離散社群中，跨越族群、種族、宗教、種姓與性／別界線的愛情實踐。課程明列情書、徵婚廣告、podcast、短篇小說與電影等史料形式。本文件是自學指南，不是官方課綱，也不冒稱還原教師的每週閱讀清單。
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
-## What are the 5 core mental models every expert shares?
+## Learning outcomes / 學習成果
 
-1. **邊界穿越的愛情政治 / Politics of Boundary-Crossing Love**
-   19-20世紀，南亞和東南亞的跨宗教、跨種姓、跨種族愛情如何被殖民國家、民族主義運動和社區權力共同管制？印度電影如《胭脂扣》（1988年張國榮、梅艷芳）展示了女性如何在這些邊界中協商能動性。Ruth Vanita追蹤了印度同性愛的歷史如何在殖民法的壓抑下隱秘存在——印度同性性行為刑事化（Section 377，1860-2018年）扼殺了整整158年的多元性/別表達。
+完成自學後，學習者應能：辨認私人情感如何受法律、親屬制度、階序與帝國分類塑造；比較不同媒介留下的證據及其沉默；以具體文本檢驗「浪漫愛」「自主選擇」等歷史概念；說明跨境流動如何改變親密關係；並以有界限的比較論證，避免把南亞與東南亞當成單一文化。
 
-   代表學者: Ruth Vanita, *Same-Sex Love in India* (2002); Ashis Nandy, *The Romance of the State* (2003); Gayatri Gopinath, *Impossible Desires* (2005)
+By the end, learners should be able to explain how law, kinship, hierarchy, and imperial classification shaped private life; compare the evidence and silences of different media; test historical concepts such as romantic love and individual choice against specific texts; trace how mobility changed intimacy; and make bounded comparisons without treating South and Southeast Asia as a single culture.
 
-2. **婚姻廣告作為歷史檔案 / Matrimonial Advertisements as Historical Archive**
-   印度《印度時報》自1880年代的徵婚廣告，揭示了殖民時期婚姻市場如何受到教育、職業和宗教身份的重新定義。Lakshmi Bandyopadhyay追蹤了這些廣告如何同時是商業實踐和情感表達——從「誠求品行端正之婆羅門青年」到「本科畢業、身高五呎六以上」的現代化敘事，徵婚廣告的語言本身就是印度現代性的微觀史。
+## How to study / 自學方式
 
-   代表學者: Lakshmi Bandyopadhyay, *Street-corner Secrets* (2020); Charu Gupta, *Sexuality and the Colonial Mind* (2001); Rupa Viswanath, *The Pariah Problem* (2014)
+選一組材料並逐件記錄日期、作者／製作者、受眾、語言、保存情況及制度脈絡。先描述材料實際說了甚麼，再提出它能支持的最窄主張，最後列出不能由它證明的事。引用短句時保留原文與頁碼／段落；翻譯要標明自譯。情感強度不是史實的替代品。
 
-3. **電影作為愛情的歷史證人 / Film as Historical Witness to Love**
-   1930-60年代印度電影（寶萊塢和區域電影）如何塑造了「跨文化浪漫」的視覺語言？二戰期間孟買電影如何處理印度士兵與緬甸、馬來亞女性關係的禁忌話題。Rachel Dwyer追蹤了寶萊塢如何從1950年代的「夢幻工廠」轉向1970年代的「政治電影」，電影中的愛情敘事始終是社會變遷的溫度計。
+Choose a small source set. For each item, record date, maker, audience, language, preservation history, and institutional context. Describe what the source actually says before making the narrowest defensible claim, then state what it cannot establish. Preserve the original wording and page or paragraph reference when quoting; identify your own translations. Emotional intensity is not a substitute for historical proof.
 
-   代表學者: Rachel Dwyer, *Bollywood's India* (2019); Preben Kaselsen on South Asian cinema archives; Ashish Rajadhyaksha, *Encyclopedia of Indian Cinema* (1994)
+## 5MM — Five mental models / 五個核心心智模型
 
-4. **diaspora中的愛情抵抗 / Love as Resistance in Diaspora**
-   20世紀初印度僑民社區——從斐濟到特立尼達——如何透過跨文化愛情挑戰殖民種族秩序？特立尼達印度裔人口（1850年代-1920年代契約工人）如何創造了「印度特立尼達」的混合文化。Vijay Prashad的《暗黑國度》(2007)追蹤了這種diaspora愛情如何在蔗糖種植園的嚴酷環境中同時是抵抗文化和情感寄託。
+### 1. Intimacy is governed, not merely felt / 親密關係受治理，也被人感受
 
-   代表學者: Vijay Prashad, *The Darker Nations* (2007); Lisa Trivedi, *Clothing and Fashion* (2015); Madhav Gadgil, *Mapping Lives* (2004)
+**English.** Colonial governance entered the intimate sphere through racial classification, household regulation, sexuality, and child-rearing. Ann Laura Stoler’s *Carnal Knowledge and Imperial Power* (first edition 2002; revised edition 2010) shows how intimate arrangements in colonial Indonesia helped make categories of ruler and ruled. Use this as a method, not a universal template: identify the particular colonial institution and local actors before comparing elsewhere. [UC Press book record](https://www.ucpress.edu/books/carnal-knowledge-and-imperial-power/paper).
 
-5. **戰時性別與親密關係 / Gender, Wartime, and Intimacy**
-   二戰期間南亞和東南亞前線，性別暴力與自願親密關係如何交織？印度軍團在緬甸、日本佔領區女性的經歷，與日軍「慰安婦」制度形成尖銳對照。Ritu Menon的《分治的女人們》(2007)追蹤了1947年印巴分治中估計7.5-200萬女性的被綁架和強姦事件——戰時親密關係的國家政治維度在此達到極致。
+**中文。** 殖民治理透過種族分類、家庭管理、性與育兒進入親密生活。Ann Laura Stoler 的 *Carnal Knowledge and Imperial Power*（初版 2002；修訂版 2010）分析殖民印尼的親密安排如何參與區分統治者與被統治者。這是分析方法，不是可套用全亞洲的公式；比較之前，先確認具體殖民機構與地方行動者。[加州大學出版社書目](https://www.ucpress.edu/books/carnal-knowledge-and-imperial-power/paper)
 
-   代表學者: Ritu Menon, *Women of the Partition* (2007); Radhika Chopra, *Militant and Migrant* (2011); Radha MS, Colonial Intimacy (2007)
+### 2. Marriage is kinship, property, and public order / 婚姻連結親屬、財產與公共秩序
 
----
+**English.** Matrimonial advertisements make partner selection legible as public language: education, caste, religion, income, and family status can appear as desired qualifications. Yet an advertisement is a performance aimed at readers, not a census of actual marriages or a transparent confession of desire. Compare its wording with legal rules and women’s writing. Antoinette Burton’s *Dwelling in the Archive* (2003) reads women’s writing in late colonial India as a challenge to conventional archival boundaries. [Oxford University Press](https://global.oup.com/academic/product/dwelling-in-the-archive-9780195144253).
 
+**中文。** 徵婚廣告把擇偶寫成公開語言：教育、種姓、宗教、收入與家世可能化為條件。但廣告是面向讀者的表演，不是實際婚姻的普查，也不是透明的情感自白。應把廣告與法律條文、女性書寫互讀。Antoinette Burton 的 *Dwelling in the Archive*（2003）以晚期殖民印度女性的書寫，質疑傳統檔案邊界。[牛津大學出版社](https://global.oup.com/academic/product/dwelling-in-the-archive-9780195144253)
 
+### 3. The archive is produced by power and survival / 檔案由權力與存留條件共同形成
 
-### Key equations (S.I. units where applicable)
+**English.** Letters survive unevenly. State files preserve what officials considered administratively useful; families may keep, edit, or destroy private writing. Ann Laura Stoler’s essay “Colonial Archives and the Arts of Governance” (2002) argues that archives are not neutral storehouses but sites where colonial knowledge was made. Read a love letter as a situated act of writing: who could send it, who might intercept it, and what risks shaped its language?
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**中文。** 情書並非平均地存留下來。官署檔案保存行政上有用的材料；家庭可能保存、刪改或銷毀私人文字。Ann Laura Stoler〈Colonial Archives and the Arts of Governance〉（2002）指出，檔案不是中性的倉庫，而是殖民知識生成的場所。閱讀情書時要問：誰能寄出、誰可能截讀、甚麼風險塑造了文字？
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 4. Representation is evidence of forms, not a mirror of life / 再現能證明表述方式，不是生活的鏡子
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**English.** A film, short story, or podcast can reveal available idioms of romance, honor, and social conflict. It cannot by itself establish how common a practice was. Compare narrative form, production conditions, audience, and reception with legal or personal documents. This is especially important when iconic cinema appears to stand for a whole region.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**中文。** 電影、短篇小說與 podcast 能呈現當時可用的浪漫、名譽與衝突語彙，卻不能單獨證明某種實踐有多普遍。要將敘事形式、製作條件、受眾與接受史，和法律或私人文件對讀。當一部經典電影被拿來代表整個區域時，這點尤其重要。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### 5. Mobility remakes intimacy without erasing inequality / 流動重組親密關係，卻不會自動消除不平等
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**English.** Migration and diaspora can create new meeting places and forms of belonging, while leaving caste, class, race, gender, and family authority intact or reshaping them. “Transnational” is not synonymous with “free.” Track the route, labor regime, immigration rules, and community institutions before describing a relationship as resistance or assimilation.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**中文。** 遷移與離散能創造新的相遇空間和歸屬形式，也可能延續或改造種姓、階級、種族、性別與家庭權威。「跨國」不等於「自由」。把一段關係稱作抵抗或同化之前，先追蹤移動路線、勞動制度、移民規則與社群機構。
 
-## 問題 2：3 個 SPECIFIC 根本分歧
-## What are the 3 fundamental disagreements in this field?
+## 3DG — Three historical disagreements / 三個史學分歧
 
-### 分歧 1：愛情檔案 — 可見 vs 不可見 / Love Archives — Visible vs Invisible
-**核心問題**: 愛情——作為情感和親密關係——如何在歷史檔案中留下痕迹？
+### 1. Can intimate life be recovered from archives? / 能否從檔案重建親密生活？
 
-- **一方觀點 / Side A**: 可見 — 婚姻記錄、法院案例、電影和文學都承載著愛情的蹤跡；徵婚廣告提供了最直接的情感市場證據
-- **另一方觀點 / Side B**: 不可見 — 殖民檢查制度壓制了邊緣化群體（同性戀者、跨宗教情侶）的愛情敘述；女性日記和書信大量被家族毀滅；口述歷史的回溯性記憶偏差
+**Position A.** Letters, petitions, court records, advertisements, and memoirs preserve evidence of intimate practices when read against their genres and constraints. Burton (2003) demonstrates how women’s writing can expand what counts as an archive.
 
-### 分歧 2：法律管制 — 保護還是壓迫？/ Legal Regulation — Protection or Oppression?
-**核心問題**: 殖民時期和後殖民時期的法律如何管制跨邊界愛情？
+**立場甲。** 情書、請願、法院卷宗、廣告與回憶錄，只要結合文類及限制閱讀，就能留下親密實踐的證據。Burton（2003）示範女性書寫如何擴大「檔案」的範圍。
 
-- **一方觀點 / Side A**: 保護 — 英印刑法典（1860）第377條同性性行為刑事化是「道德進口」而非殖民暴行；印度2018年廢除377條說明這是殖民遺產而非印度傳統
-- **另一方觀點 / Side B**: 壓迫 — Section 377殖民法（1860-2018年）壓制了南亞LGBTQ+群體整整158年；1950年代「印度家庭法」對跨宗教婚姻的管制延續了殖民時期的家長制權力
+**Position B.** The surviving record is structured by surveillance and unequal preservation. Stoler (2002) emphasizes how colonial archives produce categories and silences; historians should not mistake administrative visibility for lived experience.
 
-### 分歧 3：電影再現 — 授權還是扭曲？/ Film Representation — Empowerment or Distortion?
-**核心問題**: 電影對愛情的再現是女性能動性的表達還是商業化的消費？
+**立場乙。** 存世材料受監控與不平等保存條件支配。Stoler（2002）凸顯殖民檔案如何製造分類與沉默；歷史學者不應把行政可見度誤當生活全貌。
 
-- **一方觀點 / Side A**: 能動性 — 1930年代印度電影中女性角色（如Devika Rani）如何操控電影敘事和偶像建構；寶萊塢明星（Madhubala, Meena Kumari）成為跨宗教和跨階級的文化偶像
-- **另一方觀點 / Side B**: 扭曲 — 寶萊塢如何將階級和種姓偏見編織進浪漫愛情敘事；「純愛」意識形態如何壓制了戰時性暴力的歷史記憶
+**Test.** For one letter and one official file, identify audience, purpose, missing voices, and the inference each can support. Neither position licenses inventing what is absent.
 
----
+**檢驗。** 對一封書信與一份官署文件分別辨認受眾、目的、缺席者及可支持的推論。任何一方都不能授權研究者替缺席者編故事。
 
-## 問題 3：10 個 PROBING 深度問題
-## 10 deep questions that distinguish real understanding from memorization
+### 2. Did colonial law impose a new sexual order or codify older hierarchies? / 殖民法創造新性秩序，還是把舊有階序法典化？
 
-1. 為什麼 **邊界穿越的愛情政治** 是理解 南亞與東南亞的現代愛情史 的核心前提？這個假設如果不成立，歷史敘事會如何崩解？
-2. 在 **19-20世紀** 中，**婚姻廣告作為歷史檔案** 與 **diaspora中的愛情抵抗** 的張力如何產生了最具爭議的歷史轉折？
-3. 如果把 **戰時性別與親密關係** 抽離，南亞與東南亞的現代愛情史 的核心邏輯會怎樣變化？
-4. 哪位歷史人物、事件或文本最能代表 **電影作為愛情的歷史證人** 的極致展現？這個代表性是正當的嗎？
-5. 學者之間關於 **邊界穿越的愛情政治** 的爭論，在多大程度上反映了史料解釋的差異，而非意識形態對抗？
-6. 在 **19-20世紀** 中，**婚姻廣告作為歷史檔案** 與 **電影作為愛情的歷史證人** 的歷史後果，哪個對當代的影響更深？
-7. 對 南亞與東南亞的現代愛情史 而言，「後殖民理論」是分析的核心框架，還是後人強加的？
-8. 如果你是當時的殖民官員，面對 **邊界穿越的愛情政治** 與 **法律管制** 的衝突，你的優先選擇是什麼？
-9. 當代哪些政治現象是 **邊界穿越的愛情政治** 的延續或反動？這種歷史聯繫是否被過度簡化？
-10. 在數字時代，**電影作為愛情的歷史證人** 的運作方式與歷史上相比，發生了哪些質的變化？
+**Position A.** Codification and policing could make particular sexual acts newly legible as crimes. India’s Penal Code, enacted in 1860, included Section 377; the Supreme Court in *Navtej Singh Johar v. Union of India* (6 September 2018) held it unconstitutional insofar as it criminalized consensual same-sex conduct between adults. [Judgment text](https://www.scobserver.in/wp-content/uploads/2021/10/377IPC_-_Judgement.pdf).
 
----
+**立場甲。** 法典化與執法能把特定性行為轉化為新的犯罪分類。印度 1860 年《刑法典》納入第 377 條；最高法院於 2018 年 9 月 6 日在 *Navtej Singh Johar v. Union of India* 判定，該條將成年人合意同性性行為入罪的部分違憲。[判決全文](https://www.scobserver.in/wp-content/uploads/2021/10/377IPC_-_Judgement.pdf)
 
-# 核心心智模型深化（中英對照）
+**Position B.** Law operated through local institutions and social hierarchies; “colonial invention” alone cannot explain how communities interpreted, resisted, or redeployed it. The legal text and judgment establish statutory history and constitutional reasoning, not the full history of everyday enforcement.
 
-## 1. 邊界穿越的愛情政治 — Politics of Boundary-Crossing Love
+**立場乙。** 法律透過地方機構與社會階序運作；單說「殖民發明」不足以解釋社群如何理解、抵抗或重新運用法律。法條與判決能證明法制沿革及憲法論證，不能代表日常執法史全貌。
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 核心數據 |
-|---|---|---|---|
-| Boundary-crossing love | 邊界穿越愛情 | 跨宗教/種姓/種族 | Section 377: 1860-2018 |
-| Caste endogamy | 種姓內婚 | 印度教婚姻規範 | 跨種姓婚姻<5% |
-| Colonial sexuality | 殖民性/別 | 英印法律管控 | Section 377受害者 |
-| Queer archives |酷兒檔案 | LGBTQ+歷史 | 大量被毀 |
+**Test.** Separate the statute’s wording, documented enforcement, and later constitutional interpretation. Do not describe 2018 as recognition of same-sex marriage: the judgment concerned decriminalization of consensual adult conduct.
 
-### 1.2 核心史料 / Primary Sources
-- **法律檔案**: Section 377刑事訴訟記錄；印度最高法院2018年廢除377條裁決
-- **口述歷史**: Gopi Menon (2014) 的同性戀老人口述歷史收集
-- **電影文本**: Devika Rani電影（1920-40年代）；Madhubala電影（1950年代）
+**檢驗。** 分開法條文字、可證實的執法與後來的憲法解釋。不可把 2018 年判決說成承認同性婚姻；判決處理的是成年人合意性行為除罪化。
 
-### 1.3 袁騰飛式犀利觀察
-歷史上的「禁忌之愛」——跨宗教、跨種姓、同性——不是歷史的噪音，而是歷史的真相被權力壓制的證據。當英帝國用Section 377將南亞酷兒定罪長達158年，它壓制的不是疾病，而是一種存在方式。
+### 3. Does popular culture grant agency or discipline desire? / 大眾文化賦予能動性，還是規訓慾望？
 
-### 1.4 Deep Q
-1. Section 377（1860-2018）在158年間的執法記錄如何？哪些時期最嚴厲，哪些時期最寬鬆？
-2. 印度2018年廢除377條後，社會接受度的實際變化與法律話語之間存在什麼差距？
-3. 從#MeToo在印度的運動看，性/別權利運動的策略與西方模式有哪些重要差異？
+**Position A.** Film and popular writing give audiences shared languages for imagining love across social boundaries; performance and spectatorship may permit meanings beyond official respectability.
 
-### 1.5 Mermaid
+**立場甲。** 電影與通俗寫作提供想像跨界愛情的共同語言；表演和觀看可能容納官方體面觀之外的意義。
+
+**Position B.** Commercial narratives can restore hierarchy through endings, casting, censorship, and conventions that make some couples imaginable and others disposable. A story’s emotional force is not evidence of social liberation.
+
+**立場乙。** 商業敘事可能透過結局、選角、審查及慣例重建階序，讓某些伴侶可被想像、另一些則被排除。故事的情感力量不是社會解放的證據。
+
+**Test.** Analyze one scene’s framing, dialogue, and resolution; then compare the represented conflict with a contemporaneous legal or personal source. Distinguish textual possibility from audience effect.
+
+**檢驗。** 分析一場戲的鏡頭、對白與結局，再與同時代法律或私人材料比較。把文本提供的可能性和觀眾實際反應分開。
+
+## 10Q — Ten probing questions / 十個深度問題
+
+1. What makes a letter evidence of affection rather than a conventional performance? What other reading remains possible? / 甚麼條件使一封信可作情感證據，而非套語表演？還有哪些合理讀法？
+2. When does a matrimonial advertisement document a market, and when does it document an ideal? / 徵婚廣告何時記錄婚姻市場，何時只記錄理想？
+3. How did caste and religion shape the meaning of “choice” in a specific marriage dispute? / 在一宗具體婚姻爭議中，種姓與宗教如何改變「選擇」的意義？
+4. What does the 1860 Penal Code establish about Section 377, and what evidence would be needed to describe its enforcement? / 1860 年《刑法典》能證明第 377 條甚麼？描述其執法還需要甚麼證據？
+5. How does the 2018 *Navtej Singh Johar* judgment distinguish constitutional morality from majoritarian morality? / 2018 年 *Navtej Singh Johar* 判決如何區分憲法道德與多數道德？
+6. What can Stoler’s colonial Indonesia illuminate about South Asia, and what must remain historically specific? / Stoler 對殖民印尼的研究能照亮南亞甚麼？哪些差異必須保留？
+7. How does a film’s ending discipline or reopen the desire its plot has encouraged? / 電影結局如何規訓或重新開啟劇情引發的慾望？
+8. What changes when a relationship is narrated by a family archive, a court, and the couple themselves? / 家庭檔案、法院與伴侶本人各自敘述關係時，哪些事情改變？
+9. How can diaspora produce belonging and exclusion at the same time? Name the institutions that mediate both. / 離散如何同時製造歸屬與排斥？指出介入兩者的機構。
+10. Which claim about modern love in this course is most vulnerable to a counterexample, and what source could test it? / 本課關於現代愛情的哪項主張最容易遭遇反例？甚麼史料能檢驗它？
+
+## 5DD — Five deep dives / 五個主題深潛
+
+### DD1. The colonial intimate / 殖民親密領域
+
+**English.** Stoler’s study of colonial Indonesia connects intimate arrangements to racial governance. Rather than treating private life as outside politics, ask how authorities classified households, children, sexuality, and belonging. Her argument travels only when a comparable mechanism can be demonstrated. The primary-source exercise is to pair a colonial regulation or administrative file with a personal account and note where their categories conflict.
+
+**中文。** Stoler 研究殖民印尼，將親密安排與種族治理相連。不要把私人生活視為政治之外；應查明官員如何分類家庭、兒童、性與歸屬。只有在找到可比機制時，她的論點才適合延伸。史料練習是把一項殖民規章或行政卷宗，與個人敘述並讀，標示兩者分類衝突之處。
+
+### DD2. Marriage ads as public scripts / 徵婚廣告作為公共劇本
+
+**English.** Read an advertisement’s vocabulary as a negotiation between family strategy and personal aspiration. Record publication, intended audience, and the traits made legible; do not infer the actual spouse or outcome from the ad alone. Compare several ads from the same paper and period before making a claim about change. The Harvard course explicitly names matrimonial advertisements as a primary-source form.
+
+**中文。** 把廣告用語讀作家庭策略與個人願望的協商。記錄刊物、預期受眾及被寫成條件的特質；不能只靠廣告推斷實際配偶或婚姻結果。要主張變化，先比較同一報刊、同一時段的多則廣告。哈佛課程明列徵婚廣告為史料形式。
+
+### DD3. Letters, privacy, and the archive / 書信、私密與檔案
+
+**English.** A letter’s intimacy depends on its circulation: it may be addressed to one person but read by relatives, censors, or later archivists. Burton (2003) shows why women’s writing can trouble the separation between private home and public history. Read handwriting, address, language choice, and material condition alongside content. Explain how survival has selected the voices available to you.
+
+**中文。** 書信的私密性取決於流通：它可能寫給一人，卻被親屬、審查者或後世檔案整理者閱讀。Burton（2003）說明女性書寫如何動搖家庭私領域與公共歷史的界線。除內容外，也讀筆跡、稱謂、語言選擇與物質狀況，並交代保存過程如何篩選可聽見的聲音。
+
+### DD4. Sexuality, statute, and constitutional memory / 性、法條與憲法記憶
+
+**English.** The Indian Penal Code dates to 1860. In 2018 the Supreme Court narrowed Section 377 by invalidating its application to consensual adult same-sex conduct; it did not legalize same-sex marriage. Read the judgment’s own language on dignity, privacy, equality, and constitutional morality. Treat the court opinion as a primary source for judicial reasoning, not as a direct measure of every person’s experience.
+
+**中文。** 印度《刑法典》制定於 1860 年。最高法院於 2018 年否定第 377 條對成年人合意同性性行為的適用；該判決並未使同性婚姻合法化。閱讀判決對尊嚴、私隱、平等及憲法道德的原文。判決是司法推理的一手史料，不是所有人生活經驗的直接量尺。
+
+### DD5. Film and the limits of representation / 電影與再現的限度
+
+**English.** The course’s inclusion of films invites close reading, not treating screen stories as transparent social reports. Identify the production date, genre, intended audience, censorship context where documented, and the scene’s narrative function. Then ask which boundary-crossing relationship the film makes possible, which it punishes, and what evidence exists about reception. The last question requires reviews, interviews, or audience records, not intuition.
+
+**中文。** 課程納入電影，意味著細讀而非把銀幕故事當成社會實況報告。辨認製作年份、類型、預期觀眾、有記錄可查的審查背景，以及場景在敘事中的作用。再問電影讓哪種跨界關係成立、懲罰哪種關係，以及觀眾接受史有哪些證據。最後一問需要影評、訪談或觀眾紀錄，不能靠直覺回答。
+
+## 10SL — Ten source labs with model analyses / 十個史料實驗與示範分析
+
+Each lab is a usable assignment. Model analyses indicate a defensible method rather than a predetermined answer. Use a scan, catalog record, film, or transcript; cite exact page, item, or timecode in your submission.
+
+每個實驗都是可執行作業。示範分析提供可辯護的方法，不預設唯一答案。使用原件影像、目錄記錄、電影或逐字稿，交付時標明頁碼、項目編號或時間碼。
+
+1. **Section 377 statutory reading / 第 377 條法條細讀.** Primary source: [Indian Penal Code, 1860](https://www.indiacode.nic.in/) (search the official India Code portal for the historical text; compare the wording cited in the 2018 judgment). Mark the legal category, prohibited act, and penalty wording in the edition consulted. **Model analysis:** the statute supports a claim about formal criminalization, not an assertion that every queer relationship was prosecuted. / 一手史料：印度官方 [India Code](https://www.indiacode.nic.in/) 法規入口（搜尋 1860 年法典，並與 2018 判決所引條文對照）。標出所用版本中的法律分類、禁止行為與刑罰文字。**示範：** 法條可支持正式入罪的主張，不能證明每段酷兒關係都遭起訴。
+2. **Judgment as primary source / 判決作為一手史料.** Read *Navtej Singh Johar* (6 September 2018), opening and operative conclusion in the [judgment PDF](https://www.scobserver.in/wp-content/uploads/2021/10/377IPC_-_Judgement.pdf). Extract the holding and one constitutional rationale. **Model analysis:** the Court invalidated Section 377 insofar as it criminalized consensual adult same-sex conduct; cite this narrow holding rather than saying the Court created marriage rights. / 閱讀 2018 年 9 月 6 日 *Navtej Singh Johar* 判決 PDF 的開頭與裁定部分，摘錄判決結果及一項憲法理由。**示範：** 法院否定第 377 條對成年人合意同性性行為的入罪；應準確引用此狹義裁決，不能說法院創設婚姻權。
+3. **A love-letter close reading / 情書細讀.** Select one letter from a cataloged personal-paper collection or course-provided item. Transcribe one short passage and annotate pronouns, address, language shifts, and implied risks. **Model analysis:** first-person affection establishes how the writer chose to present the relationship to this recipient; it does not establish the recipient’s response or the relationship’s social prevalence. / 從有目錄的個人文件館藏或課程材料選一封信，抄錄短段並標註人稱、稱謂、語言切換及暗示風險。**示範：** 第一人稱情感可證明作者如何向收信人表述關係，不能證明收信人回應或此關係的普遍程度。
+4. **Matrimonial-ad comparison / 徵婚廣告比較.** Find two dated ads in one newspaper archive, separated by a chosen interval. Code stated education, religion, caste/community, income, and gendered expectations only when explicit. **Model analysis:** a changed vocabulary indicates changed public criteria in that publication; without readership or marriage-outcome evidence, it does not demonstrate a society-wide transformation. / 在一種報紙檔案中找兩則不同年份的廣告，設定比較間隔。只在文字明示時，編碼教育、宗教、種姓／社群、收入與性別期待。**示範：** 詞彙變化顯示該刊物的公開條件有所改變；沒有讀者或婚配結果材料，不能推論全社會轉型。
+5. **Colonial file and intimate classification / 殖民卷宗與親密分類.** Use a document located through [South Asia Open Archives](https://www.saoa.crl.edu/) or an institutional archive. Record creator, date, administrative purpose, and categories used for household or sexuality. **Model analysis:** the document reveals what the institution sought to know and govern; it does not transparently reveal how residents understood themselves. / 從 [South Asia Open Archives](https://www.saoa.crl.edu/) 或機構檔案選一件文件。記錄製作者、日期、行政目的及對家庭或性的分類。**示範：** 文件呈現機構想知道和治理甚麼，不會透明呈現居民如何理解自己。
+6. **Women’s writing and the archive / 女性書寫與檔案.** Read a memoir or autobiographical text discussed in Burton (2003), alongside its publication context. Identify one passage about home, education, or family. **Model analysis:** an autobiographical passage can complicate official categories, but memory and retrospective editing shape the account; distinguish event, recollection, and later publication. / 閱讀 Burton（2003）討論的一篇回憶錄或自傳文本，並查其出版背景。選一段關於家、教育或家庭的文字。**示範：** 自傳能複雜化官方分類，但記憶與事後編輯會塑造敘述；須區分事件、回憶與後來出版。
+7. **Film scene as historical object / 電影場景作為歷史物件.** Choose a film in the course’s thematic scope. Note title, release year, director if catalogued, scene timecode, and narrative outcome. **Model analysis:** the scene evidences a representational convention at a particular moment; it cannot alone measure how audiences behaved. / 選一部符合課程範圍的電影，記下片名、年份、可查的導演、場景時間碼及敘事結果。**示範：** 場景能證明特定時刻的一種再現慣例，不能單獨量度觀眾行為。
+8. **Podcast oral-history audit / Podcast 口述材料檢視.** Use a podcast named or assigned by the course, if available. Note interviewer, speaker, recording date, editing, and publication context. **Model analysis:** testimony is evidence of remembered experience shaped in an interview; corroborate dates and public events independently without treating corroboration as a test of personal feeling. / 若取得課程指定或提及的 podcast，記錄訪問者、講者、錄音日期、剪輯與發布背景。**示範：** 證言是訪談情境下形成的記憶經驗；公共事件日期可另行核實，但不能用核實取代對個人情感的理解。
+9. **Southeast Asian comparison / 東南亞比較.** Select a regional primary-source item via Berkeley’s [Southeast Asia primary-source guide](https://guides.lib.berkeley.edu/history/asia/ps_southeastasia) or [Southeast Asia Digital Library](https://sea.lib.niu.edu/). Explain its place, language, genre, and archival route before comparing with South Asian material. **Model analysis:** comparison is valid only after naming shared features and historically specific differences; region labels alone are not an explanation. / 從 Berkeley [東南亞一手史料指引](https://guides.lib.berkeley.edu/history/asia/ps_southeastasia) 或 [Southeast Asia Digital Library](https://sea.lib.niu.edu/) 選一件區域材料。比較南亞之前，先交代地點、語言、文類與入藏途徑。**示範：** 只有明列共同點與歷史差異後，比較才成立；區域名稱本身不是解釋。
+10. **Evidence-based mini-argument / 以證據寫短論證.** Answer Q8 or Q10 using three unlike sources: one personal text, one institutional record, and one cultural representation. Include a claim, source-by-source warrant, counter-reading, and a limitation. **Model analysis:** if all three sources show a tension between affection and family authority, that supports a bounded case-specific argument, not a timeless regional rule. / 選答第 8 或第 10 題，使用三種不同材料：一份私人文字、一份機構記錄、一種文化再現。交付主張、逐件材料的推論理由、反讀及限制。**示範：** 若三種材料都呈現情感與家庭權威的張力，可支持個案範圍內的論點，不能推出跨時代的區域定律。
+
+## 5MR — Five Mermaid diagrams / 五幅歷史專屬圖
+
+### MR1. Evidence-to-claim workflow / 由史料到主張
+
 ```mermaid
-graph TD
-    A[邊界穿越的愛情] --> B[殖民法律管制]
-    A --> C[民族主義管制]
-    A --> D[社區權力]
-    B --> E[Section 377]
-    C --> F[家庭榮譽]
-    D --> G[種姓內婚]
-    E --> H[酷兒群體沉默]
-    F --> H
-    G --> H
+flowchart LR
+    S[Source / 史料] --> P[Provenance / 來源脈絡]
+    P --> G[Genre and audience / 文類與受眾]
+    G --> E[Evidence / 可見證據]
+    E --> C[Bounded claim / 有界限主張]
+    E --> L[Silence and limit / 沉默與限制]
+    L --> C
 ```
 
----
+### MR2. Governing intimacy / 親密關係的治理機制
 
-## 2. 婚姻廣告作為歷史檔案 — Matrimonial Advertisements as Historical Archive
-
-### 2.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 數據 |
-|---|---|---|---|
-| Matrimonial ad | 徵婚廣告 | 商業+情感 | 1880年代-至今 |
-| Caste preference | 種姓偏好 | 廣告語言 | 80%提及種姓 |
-| Education requirement | 教育要求 | 現代化標誌 | 1950年後普及 |
-| Bride price | 嫁妝制度 | 商品化女性 | 嫁妝死亡每年9000+ |
-
-### 2.2 核心史料 / Primary Sources
-- **《印度時報》徵婚欄**: 1880年代至2000年代的廣告文本收集
-- **法院案例**: 嫁妝相關刑事和民事案件記錄（印度《禁止嫁妝法》1961年）
-- **社會學調查**: Bandyopadhyay對加爾各答徵婚市場的田野調查（2010年代）
-
-### 2.3 袁騰飛式犀利觀察
-徵婚廣告是印度資本主義和現代性的微觀縮影：你在廣告中看到的，不僅是一個人的願望，而是一個階級、一個種姓、一個宗教和一個時代的願望。這些願望經常彼此衝突——「誠求高學歷之青年」與「種姓優先」之間的張力，正是印度現代性最尖銳的內在矛盾。
-
-### 2.4 Deep Q
-1. 如果比較1880年代和2020年代的徵婚廣告，語言和價值觀發生了哪些根本性變化？
-2. 徵婚廣告中對女性的教育要求從「識字」到「本科」再到「碩士」的升級，如何反映了印度女性教育的實際歷史？
-3. 「嫁妝」制度從傳統慣例到1961年《禁止嫁妝法》之間的轉變，揭示了什麼樣的國家-家庭權力關係？
-
-### 2.5 Mermaid
 ```mermaid
-graph TD
-    A[徵婚廣告] --> B[商業實踐]
-    A --> C[情感表達]
-    A --> D[階級標記]
-    B --> E[市場定價]
-    C --> F[理想伴侶]
-    D --> G[種姓+教育]
-    E --> H[現代化]
-    F --> H
-    G --> H
+flowchart TD
+    I[Intimate relation / 親密關係] --> K[Kinship / 親屬]
+    I --> L[Law / 法律]
+    I --> R[Race and caste / 種族與種姓]
+    I --> G[Gender and sexuality / 性別與性]
+    K --> N[Negotiation / 協商]
+    L --> N
+    R --> N
+    G --> N
+    N --> O[Uneven outcomes / 不均等結果]
 ```
 
----
+### MR3. A source-critical timeline / 史料批判時間軸
 
-## 3. 電影作為愛情的歷史證人 — Film as Historical Witness to Love
-
-### 3.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 經典案例 |
-|---|---|---|---|
-| Dream factory | 夢幻工廠 | 1950年代寶萊塢 | 浪漫喜劇黃金期 |
-| Melodrama | 情節劇 | 印度電影主類型 | 階級+愛情 |
-| War cinema | 戰爭電影 | WWII時期 | 士兵敘事 |
-| Parallel cinema | 平行電影 | 1970年代藝術片 | Satyajit Ray |
-
-### 3.2 核心史料 / Primary Sources
-- **電影文本**: Devika Rani (1925 *Kalidas*); Madhubala (1957 *Mughal-e-Azam*); Meena Kumari (1964 *Pakeezah*)
-- **電影審查記錄**: 印度電影審查委員會（CFCB）1930-2000年裁定記錄
-- **票房和觀眾數據**: Box Office India雜誌（1930年代至今）
-
-### 3.3 袁騰飛式犀利觀察
-寶萊塢愛情電影從不只關乎愛情：它是階級流動的想像空間，是宗教和諧的表演舞台，是性別秩序的協商場所。1957年的*Mughal-e-Azam*（莫臥兒皇朝）在1960年代賣出了1500萬張票——這不是純粹的愛情故事，這是印度次大陸共同想像的投射。
-
-### 3.4 Deep Q
-1. *Mughal-e-Azam* (1957) 中與阿姬蔓公主（Madhubala）的形象，如何處理了印度-穆斯林關係的歷史創傷？
-2. 印度電影審查制度（1950-2000年代）如何影響了愛情電影的敘事邊界？哪些「禁忌」被允許，哪些被禁止？
-3. 從平行電影（Satyajit Ray）到主流寶萊塢，「真實愛情」的再現方式發生了什麼變化？
-
-### 3.5 Mermaid
 ```mermaid
-graph TD
-    A[寶萊塢愛情電影] --> B[階級流動]
-    A --> C[宗教和諧表演]
-    A --> D[性別秩序]
-    B --> E[觀眾投射]
-    C --> E
+timeline
+    title Law, record, and constitutional reinterpretation / 法律、記錄與憲法重釋
+    1860 : Indian Penal Code enacted / 印度《刑法典》制定
+    2002 : Stoler, Carnal Knowledge and Imperial Power / Stoler 著作初版
+    2003 : Burton, Dwelling in the Archive / Burton 著作出版
+    2018-09-06 : Navtej Singh Johar judgment / Navtej Singh Johar 判決
+    2025 : Harvard HIST 137 listed for Fall / Harvard HIST 137 列入秋季課程
+```
+
+### MR4. How historiographical positions differ / 史學立場如何分歧
+
+```mermaid
+flowchart LR
+    A[Recoverable traces / 可重建痕跡] --> Q{What does archive show? / 檔案顯示甚麼？}
+    B[Produced silences / 權力製造的沉默] --> Q
+    Q --> C[Genre-aware reading / 結合文類的閱讀]
+    Q --> D[Institutional critique / 機構批判]
+    C --> E[Qualified interpretation / 有條件的解釋]
     D --> E
-    E --> F[印度次大陸共同想像]
 ```
 
----
+### MR5. Cross-boundary love and mobility / 跨界愛情與流動
 
-## 4. diaspora中的愛情抵抗 — Love as Resistance in Diaspora
-
-### 4.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 關鍵數據 |
-|---|---|---|---|
-| Indenture | 契約制度 | 1834-1917印度僑民 | 印度契約工人150萬 |
-| Trinidad diaspora | 特立尼達印度裔 | 1850年代起 | 人口占比40% |
-| Cane sugar plantation | 蔗糖種植園 | diaspora生活場所 | 嚴酷勞動 |
-| Indo-Caribbean identity | 印度-加勒比認同 | 混合文化形成 | 雙重邊緣 |
-
-### 4.2 核心史料 / Primary Sources
-- **契約記錄**: 英屬印度契約工人（indentured laborers）登船和到達記錄
-- **口述歷史**: 特立尼達印度裔老人口述歷史（Vijay Prashad項目）
-- **混合文化文本**: 特立尼達印度裔文學（如V.S. Naipaul的作品）
-
-### 4.3 袁騰飛式犀利觀察
-特立尼達印度裔蔗糖工人的歷史，是一部被雙重邊緣化的歷史：被英帝國剝削，被加勒比社會邊緣化。但正是在這種雙重邊緣中，他們創造了一種全新的混合文化——既有印度教的色彩節，又有加勒比節奏。這種文化雜交本身就是一種愛情抵抗——對帝國種植園生活的抵抗。
-
-### 4.4 Deep Q
-1. 契約制度（1834-1917）與奴隸制的根本差異是什麼？這種差異如何影響了diaspora社群的組織方式？
-2. 特立尼達印度裔社區在1970年代「黑人權力運動」中如何定位自己的政治身份？這種定位與印度次大陸的政治有何差異？
-3. diaspora社區如何通過「愛情婚姻」vs「包辦婚姻」的選擇，協商殖民歷史和傳統壓力？
-
-### 4.5 Mermaid
 ```mermaid
-graph TD
-    A[Diaspora愛情] --> B[帝國種植園]
-    A --> C[家庭壓力]
-    A --> D[社區規範]
-    B --> E[抵抗文化]
-    C --> F[協商空間]
-    D --> F
-    E --> G[混合文化形成]
-    F --> G
+flowchart TD
+    M[Mobility / 流動] --> X[New encounters / 新相遇]
+    M --> W[Work and migration rules / 勞動與移民規則]
+    X --> A[Attachment / 情感連結]
+    W --> H[Hierarchy / 階序]
+    A --> B[Belonging / 歸屬]
+    H --> E[Exclusion / 排斥]
+    B --> T[Contested identity / 協商中的認同]
+    E --> T
 ```
 
----
+## Core readings and verified references / 核心閱讀與核實參考
 
-## 5. 戰時性別與親密關係 — Gender, Wartime, and Intimacy
+- Harvard Department of History, “Hist 137 A History of Modern Love: Modern South and Southeast Asia,” Fall 2025 listing. [Official course entry](https://history.fas.harvard.edu/class/hist-137-history-modern-love-modern-south-and-southeast-asia).
+- Harvard Mittal Institute, “Courses on South Asia at Harvard: Fall 2025,” published 9 April 2025; includes full HIST 137 description, source types, and course locator link. [Course announcement](https://mittalsouthasiainstitute.harvard.edu/2025/04/courses-on-south-asia-at-harvard-fall-2025/).
+- Government of India, *Indian Penal Code*, Act 45 of 1860. Consult the [India Code official portal](https://www.indiacode.nic.in/) for statutory text and edition details.
+- Supreme Court of India, *Navtej Singh Johar & Ors. v. Union of India*, judgment dated 6 September 2018. [Judgment text PDF](https://www.scobserver.in/wp-content/uploads/2021/10/377IPC_-_Judgement.pdf).
+- Ann Laura Stoler, *Carnal Knowledge and Imperial Power: Race and the Intimate in Colonial Rule* (first edition 2002; revised edition with new preface, 2010). [University of California Press](https://www.ucpress.edu/books/carnal-knowledge-and-imperial-power/paper).
+- Ann Laura Stoler, “Colonial Archives and the Arts of Governance,” *Archival Science* 2 (2002). [Article PDF](https://jan.ucc.nau.edu/~sj6/stollerarchivegovernence.pdf).
+- Antoinette Burton, *Dwelling in the Archive: Women Writing House, Home, and History in Late Colonial India* (Oxford University Press, 2003). [OUP record](https://global.oup.com/academic/product/dwelling-in-the-archive-9780195144253).
+- Primary-source discovery: [South Asia Open Archives](https://www.saoa.crl.edu/); UC Berkeley Library, [Historical Primary Sources: Southeast Asia](https://guides.lib.berkeley.edu/history/asia/ps_southeastasia); [Southeast Asia Digital Library](https://sea.lib.niu.edu/).
 
-### 5.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 數據 |
-|---|---|---|---|
-| Wartime sexual violence | 戰時性暴力 | 日軍慰安婦 | 20萬受害者 |
-| Partition violence | 分治暴力 | 1947年印度分割 | 7.5萬-20萬女性被綁 |
-| Comfort women | 慰安婦制度 | 日軍系統性性剝削 | 1937-1945 |
-| Military prostitution | 軍事賣淫 | 英印軍隊 | 官方容忍 |
+## Completion standard / 完成標準
 
-### 5.2 核心史料 / Primary Sources
-- **口述歷史**: Ritu Menon對1947年分治中被綁架女性的採訪記錄
-- **官方記錄**: 英印政府軍事檔案；印度軍事法庭記錄
-- **慰安婦證詞**: 1990年代韓國、中國、印尼慰安婦幸存者證詞（通過「女性國際戰爭罪行法庭」記錄）
+一份合格自學作品應有一個可反駁的主張、至少兩種文類不同的一手材料、精確引文或時間碼、作者與年份、雙語摘要，以及一段說明證據缺口的反讀。評分重點是來源脈絡與推論是否相稱，而不是對「愛情」提出抽象定義。
 
-### 5.3 袁騰飛式犀利觀察
-戰時「愛情」的歷史，不能只看自願的親密關係，更要看到被國家和軍事體系強加的「親密關係」。日軍慰安婦制度（1937-1945）中約20萬女性被系統性强徵——這是歷史上最大的國家組織性暴力之一。
-
-### 5.4 Deep Q
-1. 1947年印巴分治中女性被綁架和強姦的規模，如何被印度和巴基斯坦兩國的民族主義敘事分別處理和壓制？
-2. 慰安婦制度的國家組織性——軍方參與徵集、運輸和「管理」——如何挑戰了「戰爭中個人行為」的辯護框架？
-3. 戰後「和解」話語（如1965年日韓條約）如何在國家層面壓制了戰時性暴力的歷史記憶？
-
-### 5.5 Mermaid
-```mermaid
-graph TD
-    A[戰時親密關係] --> B[自願親密]
-    A --> C[國家強加親密]
-    A --> D[性別暴力]
-    B --> E[情感歷史]
-    C --> F[軍事制度]
-    D --> G[創傷記憶]
-    F --> G
-    E --> H[歷史檔案]
-    G --> H
-```
-
----
-
-# 深度自測問題詳解
-
-## 1. 邊界穿越的愛情政治前提假設檢驗
-**分析框架**: 這個假設的核心是：愛情從來不是私密的，而是政治性的。殖民法律、民族主義運動和社區權力共同塑造了什麼樣的愛情是「可接受的」。如果去除政治管制維度，愛情史將變成一個去政治化的情感歷史，失去其真正的解釋力。
-
-## 2. 婚姻廣告與diaspora愛情的張力
-**分析框架**: 徵婚廣告揭示了殖民時期婚姻市場如何被重新定義，而diaspora社區的愛情抵抗則揭示了這種重新定義如何在全球離散中產生替代性實踐。兩者的張力在於：全球化帶來了新的選擇自由，但這種自由同時也被家庭、社區和國家權力所限制。
-
-## 3. 戰時性別抽離後的歷史重構
-**分析框架**: 去除戰時性別維度，南亞愛情史將變成一個完全去歷史化的「情感史」。戰爭不僅是政治的延續——它也是性別政治的催化劑：分治暴力、軍事賣淫、慰安制度——這些都是愛情史不可分割的組成部分。
-
-## 4. 電影再現的極致案例分析
-**分析框架**: *Mughal-e-Azam*（1957年）是印度電影史上票房最高的愛情史詩，其成功在於它同時處理了：印度-穆斯林愛情（歷史創傷）、階級差距（宮廷vs舞女）、性別權力（阿姬蔓vs皇帝）。這個「愛情故事」的「極致」在於它承載了印度次大陸集體創傷和願望的雙重投射。
-
-## 5. 史料 vs 意識形態的辯論
-**分析框架**: 愛情史的史料問題比其他歷史領域更加尖銳：因為「私密性」本身就排斥檔案化。學者之間的爭論經常不是關於史料本身，而是關於哪些「愛情的定義」是合法的——這個問題在酷兒研究中尤其尖銳。
-
-## 6-10（其他問題）
-類似結構，結合各theme的特定內容和史料進行深度分析。
-
----
-
-# 5 個 Mermaid 圖解
-
-## 圖 1：南亞愛情政治的管制框架
-```mermaid
-graph TD
-    A[愛情政治] --> B[殖民法律]
-    A --> C[民族主義管制]
-    A --> D[社區權力]
-    B --> E[Section 377]
-    C --> F[家庭榮譽]
-    D --> G[種姓內婚]
-```
-
-## 圖 2：徵婚廣告的歷史變遷
-```mermaid
-graph TD
-    A[1880年代] --> B[傳統語言]
-    A --> C[1950年代]
-    C --> D[教育要求]
-    C --> E[1970年代]
-    E --> F[階級流動]
-    B --> G[當代數字化]
-    D --> G
-    F --> G
-```
-
-## 圖 3：diaspora愛情的抵抗模式
-```mermaid
-graph TD
-    A[契約制度] --> B[種植園生活]
-    B --> C[家庭重建]
-    C --> D[愛情婚姻抵抗]
-    D --> E[混合文化]
-```
-
-## 圖 4：戰時性別暴力的多重維度
-```mermaid
-graph TD
-    A[戰時] --> B[自願親密]
-    A --> C[軍事性剝削]
-    A --> D[分治性暴力]
-    B --> E[情感歷史]
-    C --> F[制度創傷]
-    D --> G[國家記憶政治]
-```
-
-## 圖 5：南亞愛情史的檔案地圖
-```mermaid
-graph TD
-    A[愛情史檔案] --> B[婚姻記錄]
-    A --> C[電影文本]
-    A --> D[口述歷史]
-    A --> E[徵婚廣告]
-    B --> F[法律檔案]
-    C --> F
-    D --> F
-    E --> F
-```
-
----
-
-## 總結 / Summary
-
-南亞與東南亞的現代愛情史（Hist137: A History of Love: Modern South and Southeast Asia）是理解 **19-20世紀** 歷史的關鍵窗口。
-
-**三大核心收穫**:
-1. **邊界穿越的愛情政治** — Politics of Boundary-Crossing Love：Ruth Vanita, *Same-Sex Love in India* (2002); Ashis Nandy, *The Romance of the State* (2003)
-2. **婚姻廣告作為歷史檔案** — Matrimonial Advertisements as Historical Archive：Lakshmi Bandyopadhyay, *Street-corner Secrets* (2020)
-3. **電影作為愛情的歷史證人** — Film as Historical Witness：Rachel Dwyer, *Bollywood's India* (2019)
-
-**終極問題**: 
-在南亞與東南亞的現代愛情史 中，我們看到的是愛情的政治性，還是政治被愛情的抵抗所改變的可能性？這個問題的答案，決定了我們如何理解當代的性/別權利運動。
-
-**推薦閱讀**:
-- Ruth Vanita, *Same-Sex Love in India* (2002)
-- Lakshmi Bandyopadhyay, *Street-corner Secrets* (2020)
-- Rachel Dwyer, *Bollywood's India* (2019)
-- Ritu Menon, *Women of the Partition* (2007)
-- Vijay Prashad, *The Darker Nations* (2007)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+A finished self-study project should make a contestable claim, use at least two unlike primary-source genres, provide exact quotations or timecodes, identify authors and dates, include a bilingual abstract, and offer a counter-reading that names an evidentiary gap. Assessment turns on whether the inference fits its sources, not on an abstract definition of love.

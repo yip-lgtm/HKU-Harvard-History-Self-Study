@@ -1,770 +1,283 @@
 # Hist124 美國法律與秩序 / Law and Order America
 
-**Instructor**: Dr. Aaron Jacobs
-**Department**: History, Harvard
-**Official source**: https://history.fas.harvard.edu/fall-courses
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程 / Course:** Hist 124, *Law and Order America*  
+**院系 / Department:** Harvard Department of History  
+**官方課程資料 / Official listing:** [Harvard History Fall Courses](https://history.fas.harvard.edu/fall-courses)  
+**教師 / Instructor:** Dr. Aaron Jacobs  
+**開課資料 / Offering verified:** Fall 2025; Mondays, 3:00–5:00 p.m. Harvard's listing gives the title, instructor, semester and concentration designation, but no public syllabus or weekly schedule. This guide is a thematic self-study map, not a claim to reproduce the instructor's syllabus. [1]
 
----
+本指南以美國法律與刑事治理的歷史為主線，追問法律如何界定秩序、誰有權執行，以及受管治者如何爭取權利。分析從殖民地至當代，但不把彼此差異巨大的時期壓成一條必然通往大規模監禁的直線。
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
-## What are the 5 core mental models every expert shares?
+This guide follows the history of law and criminal governance in the United States. It asks how law defines order, who may enforce it, and how governed people contest it. It ranges from colonial societies to the present without reducing distinct periods to an inevitable march toward mass incarceration.
 
-1. **法律作為社會控制 / Law as Social Control**
-   美國法律系統並非中立裁判，而是維護特定權力結構的工具。從殖民時代《黑人法典》到現代《犯罪防治法》，法律從來都是統治階級鎮壓被統治階級的武器。Michele Goodwin追蹤生殖正義與藥物政策如何透過法律途徑系統性打壓弱勢群體；Michelle Alexander揭示毒品戰爭如何系統性地將黑人男性納入刑事司法系統（監獄人口從1970年的50萬增至2000年的200萬）。
+## 學習成果 / Learning outcomes
 
-   代表學者: Michele Goodwin, *Policing the Womb* (2022); Michelle Alexander, *The New Jim Crow* (2010)
+完成自學後，讀者應能：
 
-2. **監獄工業複合體 / Prison-Industrial Complex**
-   1970年代起，美國監獄人口爆炸性增長從50萬增至200萬，背後是私人監獄公司（CCA/GeoGroup）、警局工會與製藥業的利益共同體。Michelle Alexander揭示毒品戰爭如何系統性地將黑人男性納入刑事司法系統——快克與粉末可卡因的量刑差異（5克快克=5年，500克粉末可卡因=5年）是國會明確通過的種族歧視立法。
+- 分辨法律文本、法律執行與法律效果，並用具體史料說明三者可能不一致。 / Distinguish legal text, enforcement, and effect, and explain their divergence with evidence.
+- 把殖民地奴隸制、重建、移民排斥、警務擴張及毒品刑罰置於各自的歷史脈絡。 / Situate slavery, Reconstruction, exclusion, policing, and drug sentencing in their distinct contexts.
+- 比較以公共安全、制度中立、種族化治理與社會控制解釋刑事法律的論證。 / Compare arguments about public safety, neutrality, racialized governance, and social control.
+- 直接閱讀法條、憲法、判決及官方統計，辨認其範圍與限制。 / Read statutes, constitutional text, opinions, and official statistics critically.
+- 建立有證據、有反例、能回應不同解釋的歷史論證。 / Build historical arguments that use evidence, address counterevidence, and engage rival interpretations.
 
-   代表學者: Michelle Alexander, *The New Jim Crow* (2010); Ruth Wilson Gilmore, *Abolition Geography* (2022); Naomi Klein, *The Shock Doctrine* (2007)
+## 5 個核心心智模型 / 5 mental models (5MM)
 
-3. **種族與警察的共生關係 / Race and Police Symbiosis**
-   從1693年費城警局建立到2020年弗洛伊德事件，美國警察制度本質是維護奴隸制和種族隔離的武裝力量。Khalil Gibran Muhammad追蹤犯罪學如何將黑人與犯罪本質化——1893年芝加哥世界博覽會展示的「犯罪統計地圖」將黑人社區描繪為天生犯罪傾向的地理證據。
+### 1. 法律秩序是被建構的，不是自然存在 / Legal order is constructed, not given
 
-   代表學者: Khalil Gibran Muhammad, *The Condemnation of Blackness* (2019); Andrea Ritchie, *Invisible No More* (2017); Michelle Pho
+法律把某些行為命名為犯罪，把某些人列為權利主體，也把執法權授予特定機構。重建時期憲法修正案擴張公民權的同時，第十三修正案保留「依法定罪後作為刑罰」的例外條文。讀者須分開法條原文、立法和司法解釋、地方執行以及受影響者的經驗；不能只從法條字面推導實際秩序。[2]
 
-4. **毒品戰爭的政治經濟學 / Political Economy of the War on Drugs**
-   1971年尼克遜宣佈毒品戰爭，實際上是打擊黑人和反戰運動的武器。1986年《反毒品濫用法》規定5克快克可判5年，而同量粉末可卡因僅是輕罪——這種雙重標準到2010年《公平量刑法》才部分糾正。葡萄牙2001年將持有毒品合法化後毒品過量死亡率下降了80%——這個對照組徹底暴露了毒品戰爭的失敗。
+Law names conduct as criminal, defines who holds rights, and grants authority to institutions. The Thirteenth Amendment abolished slavery while retaining an exception for punishment after conviction. Read the text alongside legislation, interpretation, local enforcement, and lived experience; text alone does not establish how legal order worked.[2]
 
-   代表學者: Michael Woodiwiss, *When Gangland Went Wickham* (2021); Caeti et al., *Invisible Punishment* (2011); Carl Hart, *High Price* (2013)
+### 2. 執法由地方制度與歷史脈絡塑形 / Policing takes shape through local institutions and histories
 
-5. **第二修正案的階級政治 / Second Amendment Class Politics**
-   1791年權利法案通過時，第二修正案目的是確保白人民兵能鎮壓黑人奴隸和原住民。今天NRA的政治操作將其轉化為反對槍支管制的意識形態武器——卻對種族動機的大規模槍擊保持沉默。2022年《反紅旗法》研究顯示：槍支管制法律每增加一項，全國槍擊死亡率平均下降10%。
+美國沒有單一、同時誕生的警察制度。南方奴隸巡邏、北方城市守夜與治安機構、州級警務和後來的聯邦執法，彼此有交集但不可互換。以「警察直接起源於奴隸巡邏」概括全國歷史，會抹去地區差異及制度演變；反過來忽略奴隸制社會的強制治理，也會漏掉重要脈絡。可把 Khalil Gibran Muhammad 2010 年對犯罪統計與黑人犯罪觀念的研究，與地方制度史互讀。[3]
 
-   代表學者: Carol Anderson, *The Second* (2018); Radley Balko, *Rise of the Warrior Cop* (2013); Robert Spitzer, *The Politics of Gun Control* (2018)
+The United States did not acquire one national police institution at a single founding moment. Southern slave patrols, northern watch and municipal systems, state policing, and later federal agencies overlapped but were not identical. A direct, uniform-origin story erases regional variation; a story that ignores coercive governance under slavery erases essential context. Read local institutional histories alongside Khalil Gibran Muhammad's 2010 study of crime statistics and the construction of Black criminality.[3]
 
----
+### 3. 法律分類與統計會產生治理效果 / Legal categories and statistics govern
 
+犯罪統計不是犯罪本身的透明鏡像。它們受法律定義、報案、警察部署、記錄方式與人口基數影響。Muhammad 2010 指出，重建後的犯罪統計被用來宣稱黑人具有犯罪傾向，並把種族政治包裝成客觀知識。這提醒我們既要查數字，也要問數字由誰以何種制度生產。[3]
 
+Crime statistics are not transparent mirrors of crime. They depend on legal definitions, reporting, police deployment, recording practices, and population denominators. Muhammad (2010) shows how post-Reconstruction crime statistics were used to depict Black people as innately criminal and present racial politics as objective knowledge. Ask who produced a number, under which rules, and with what denominator.[3]
 
-### Key equations (S.I. units where applicable)
+### 4. 刑罰擴張是政策選擇，且代價分布不均 / Penal expansion is a policy choice with unequal costs
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+戰後監禁增長涉及量刑、假釋、警務、檢控、人口變化與政治選擇，不能歸因於單一政策或私人監獄。司法統計局估算，1974 至 2001 年曾服刑或在服刑的成年人數增加約 380 萬；這是「曾經或正在監禁」人口，不等同某一年的在監人口。[4] Ruth Wilson Gilmore 2007 年以加州為例，研究監獄擴張如何連結土地、勞動、資本與國家能力；她的分析應作解釋框架而非代替逐項因果證據。[5]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+Postwar growth in imprisonment involved sentencing, parole, policing, prosecution, demographic change, and political choices. It cannot be explained by one policy or private prisons alone. The Bureau of Justice Statistics estimated that the number of adults who had served or were serving prison time rose by about 3.8 million from 1974 to 2001; that cumulative measure is not the prison population in a single year.[4] Ruth Wilson Gilmore's 2007 study of California links prison expansion to land, labor, capital, and state capacity. Use it as an interpretive framework, not a substitute for case-specific causal evidence.[5]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 5. 憲法權利的意義在爭辯中改變 / Constitutional rights change through contestation
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+第二修正案原文同時提及「受良好規範的民兵」與人民持有、攜帶武器的權利。2008 年 *District of Columbia v. Heller* 判決認定個人持槍權與民兵服務無關，並明確表示權利並非不受限制。把今日法律解釋當作 1791 年所有人的固定共識，或把建國文本縮成單一階級意圖，都跳過了法庭判決、政治動員與排除性公民制度的歷史。[6]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+The Second Amendment refers both to a “well regulated Militia” and to the people's right to keep and bear arms. In 2008, *District of Columbia v. Heller* recognized an individual right unconnected to militia service while stating that the right is not unlimited. Treating today's interpretation as an uncontested consensus in 1791—or reducing the text to one class intention—skips the history of adjudication, mobilization, and unequal citizenship.[6]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+## 3 個根本分歧 / 3 historiographical disagreements (3DG)
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### 1. 法律究竟是中立規則，還是權力關係的場域？ / Is law neutral rule or a site of power?
 
-## 問題 2：3 個 SPECIFIC 根本分歧
-## What are the 3 fundamental disagreements in this field?
+**制度／程序取向：**一般性規則、正當程序與平等保護可限制任意權力；不平等可能源於執行偏差，故須比較法條與執法資料。  
+**結構／批判取向：**法律分類與制度形成於不平等社會，表面中立的規則也可能延續階級或種族優勢。Muhammad (2010) 展示犯罪知識如何建構黑人犯罪觀念；這並不自動證明每條刑法的唯一目的都是種族控制。  
+**史料裁判法：**選一項法規，並排讀立法文本、辯論、判例和分組結果；區分立法動機、制度機制與可觀察效果。
 
-### 分歧 1：法律中立性 / Legal Neutrality — Race Neutral or Racial Tool
-**核心問題**: 美國法律是維護正義的中立工具還是系統性種族歧視的載體？
+**Institutional or procedural view:** General rules, due process, and equal protection can constrain arbitrary power. Disparity may arise in implementation, so compare statutory text with enforcement evidence.  
+**Structural or critical view:** Legal categories and institutions emerge within unequal societies; formally neutral rules may reproduce racial or class advantage. Muhammad (2010) shows how crime knowledge constructed ideas of Black criminality, but this does not prove that every criminal law had a single racial-control purpose.  
+**How to adjudicate:** Pair a statute with legislative debate, cases, and disaggregated outcomes. Separate motive, mechanism, and measurable effect.
 
-- **一方觀點 / Side A**: 中立 — 第十四修正案保障平等保護，法律的文字本身是中立的，執行中的問題是個別偏差而非制度設計
-- **另一方觀點 / Side B**: 工具 — Michelle Alexander (2010) 證明毒品法如何系統性歧視黑人；Kimberlé Crenshaw (1989) 交叉性理論揭示法律如何忽略非裔女性；Ian Haney Lopez (2006) 證明白人種族意識是美國法律話語的核心組織原則
+### 2. 警務史是制度延續，還是多源發展？ / Is policing a story of institutional continuity or multiple origins?
 
-### 分歧 2：警察角色 / Police Role — Public Safety or Racial Oppression
-**核心問題**: 美國警察制度的本質是保護社區還是鎮壓少數族裔？
+**延續論：**奴隸巡邏與種族化強制治理為後來警務理解提供重要背景。  
+**多源論：**南北城市、州與聯邦機構的制度起源及職能不同；把所有現代警察都說成奴隸巡邏隊直系後代，證據不足。  
+**比較方法：**限定一個城市或機構，追查成立法規、人員、管轄權、目標對象與組織變化，再比較跨地區證據。警務史問題不能以一句起源口號代替制度史。
 
-- **一方觀點 / Side A**: 安全 — 911緊急應對、犯罪預防、社區服務；警察工會指出警察每年處理1000萬次以上緊急呼叫
-- **另一方觀點 / Side B**: 壓迫 — Sidney Watson追蹤警方如何系統性歧視非裔美國人；警察工會反對問責立法；2020年喬治·弗洛伊德事件中警察暴力導致全國400萬人上街
+**Continuity argument:** Slave patrols and racialized coercion are essential contexts for understanding later policing.  
+**Multiple-origin argument:** Municipal, state, and federal institutions developed differently across regions. Evidence does not support treating every modern police force as the direct descendant of slave patrols.  
+**Comparative method:** Select one city or agency and trace its charter, personnel, jurisdiction, targets, and organizational change before comparing regions. An origin slogan cannot replace institutional history.
 
-### 分歧 3：監禁邏輯 / Incarceration Logic — Punishment or Rehabilitation
-**核心問題**: 美國大規模監禁是罪有應得的懲罰還是失敗的公共政策？
+### 3. 監禁增長由政策、犯罪變化，還是政治經濟推動？ / What drove prison growth: policy, crime, or political economy?
 
-- **一方觀點 / Side A**: 懲罰 — 犯罪必須付出代價，監獄隔離保護社會；累犯率下降是監禁威懾效果的證明
-- **另一方觀點 / Side B**: 失敗 — 監獄內教育投資極低、累犯率高達76%；監獄工業複合體靠持續犯罪獲利；荷蘭「伙伴關係」模式（社區警務+戒毒治療）將監禁率降至美國1/5而犯罪率相當
+**公共安全／犯罪控制論：**犯罪趨勢與社會對暴力、毒品和治安的回應，影響執法和刑罰。  
+**政策／政治經濟論：**強制最低刑期、量刑規則、檢控裁量及地方投資等政策選擇，改變監禁風險；制度利益可能影響政策，但須以合同、遊說或決策材料證明，而非推定「監獄需要囚犯」。  
+**可檢驗問題：**比較各州同時期犯罪率與監禁率，並辨認法律變更、人口結構及執法變化。Gilmore (2007) 提供政治經濟分析；BJS 統計提供特定口徑的量化基線。[4][5]
 
----
+**Public-safety or crime-control account:** Crime trends and responses to violence, drugs, and disorder shaped enforcement and punishment.  
+**Policy or political-economy account:** Mandatory penalties, sentencing rules, prosecutorial discretion, and local investment altered imprisonment risks. Institutional interests may shape policy, but claims require evidence such as contracts, lobbying, or decision records—not the assumption that prisons simply “need prisoners.”  
+**Test:** Compare state-level crime and imprisonment trends while identifying legal, demographic, and enforcement changes. Gilmore (2007) offers political-economic analysis; BJS supplies a clearly defined statistical baseline.[4][5]
 
-## 問題 3：10 個 PROBING 深度問題
-## 10 deep questions that distinguish real understanding from memorization
+## 10 個深度問題 / 10 probing questions (10Q)
 
-1. 為什麼 **法律作為社會控制** 是理解 美國法律與秩序 的核心前提？這個假設如果不成立，歷史敘事會如何崩解？
-2. 在 **1607-present** 中，**監獄工業複合體** 與 **種族與警察的共生關係** 的張力如何產生了最具爭議的歷史轉折（如1980年代毒品戰爭的制度化）？
-3. 如果把 **毒品戰爭的政治經濟學** 抽離，美國法律與秩序 的核心邏輯會怎樣變化？哪些事件是噪音？
-4. 哪位歷史人物、事件或文本最能代表 **第二修正案的階級政治** 的極致展現？這個代表性是正當的嗎？
-5. 學者之間關於 **法律作為社會控制** 的爭論，在多大程度上反映了史料解釋的差異，而非意識形態對抗？
-6. 在 **1789-present** 中，**監獄工業複合體** 與 **毒品戰爭的政治經濟學** 的歷史後果，哪個對當代的影響更深？
-7. 對 美國法律與秩序 而言，帝國主義或殖民遺產是分析的核心框架，還是後人強加的？
-8. 如果你是當時的決策者，面對 **種族與警察的共生關係** 與 **第二修正案的階級政治** 的衝突，你的優先選擇是什麼？
-9. 當代哪些政治現象是 **法律作為社會控制** 的延續或反動？這種歷史聯繫是否被過度簡化？
-10. 在數字時代，**監獄工業複合體** 的運作方式與歷史上相比，發生了哪些質的變化？
+1. 第十三修正案的刑罰例外如何改變「廢奴」與刑事治理的關係？ / How did the Thirteenth Amendment's punishment exception shape the relationship between abolition and criminal governance?
+2. 1882 年《排華法》如何把「地方秩序」轉化為聯邦移民限制的理由？誰被定義為危險？[7] / How did the 1882 Chinese Exclusion Act turn “good order” into a reason for federal immigration restriction, and who was defined as dangerous?[7]
+3. 犯罪統計何時能揭示不平等，何時又會把執法選擇誤認為犯罪差異？ / When can crime statistics reveal inequality, and when might they mistake enforcement choices for differences in crime?
+4. 比較 *Terry v. Ohio* (1968) 的「合理懷疑」標準與警方實際盤查紀錄，應使用哪些史料？ / What sources would let you compare *Terry v. Ohio* (1968)'s reasonable-suspicion standard with actual stop practices?
+5. 1986 年聯邦快克與粉末古柯鹼量刑門檻如何形成？5 克與 500 克的法定門檻代表什麼，又沒有代表什麼？[8] / How did the 1986 federal crack and powder cocaine thresholds emerge? What do the 5-gram and 500-gram thresholds show—and not show?[8]
+6. 2010 年《公平量刑法》如何修正 1986 年的聯邦量刑差距？哪些差異仍留存？[9] / How did the 2010 Fair Sentencing Act revise the federal sentencing disparity created in 1986, and what differences remained?[9]
+7. 1974–2001 年「曾經或正在服刑」人數增加，哪些機制可以解釋？哪些資料能區分它們？[4] / What mechanisms could explain the increase in adults who had served or were serving time from 1974 to 2001, and what evidence could distinguish them?[4]
+8. *Heller* 如何解讀第二修正案兩部分的關係？判決的歷史論證有哪些可檢驗前提？[6] / How did *Heller* read the relationship between the amendment's two clauses, and what historical premises in its reasoning can be tested?[6]
+9. 對照一項法條與一份受影響者證言，兩者各自能證明什麼、不能證明什麼？ / What can a statute and an affected person's testimony each establish when read together, and what can neither establish alone?
+10. 若以「秩序」為政策目標，何種歷史證據足以判斷政策提升了安全，同時如何計算其自由與權利成本？ / If order is the policy goal, what historical evidence could establish improved safety, and how should costs to liberty and rights be assessed?
 
----
+## 5 個深度研讀 / 5 deep dives (5DD)
 
-# 核心心智模型深化（中英對照）
+### DD1｜重建、自由與刑罰 / Reconstruction, freedom, and punishment
 
-## 1. 法律作為社會控制 — Law as Social Control
+**中文：**第十三修正案於 1865 年廢除奴隸制及非自願奴役，但保留依法定罪後的刑罰例外。此文本是研究自由與刑事權力交界的起點，不是後來各州勞役制度的完整解釋。追讀地方刑法、法院紀錄與受刑者證言，才可分析各制度如何運作。[2]
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 核心爭議 |
-|---|---|---|---|
-| Law as social control | 法律作為社會控制 | 法律維護統治階級利益 | 中立 vs 工具 |
-| Civil rights law | 公民權利法 | 1866/1964民權法案 | 執行 vs 空洞化 |
-| Racialized policing | 種族化警務 | 截停-搜身數據 | 統計 vs 歧視 |
-| Criminalization | 犯罪化 | 毒品/移民政策 | 必要性 vs 歧視 |
+**English:** The Thirteenth Amendment, ratified in 1865, abolished slavery and involuntary servitude while retaining an exception for punishment after conviction. The text begins an inquiry into freedom and penal power; it does not by itself explain later state labor regimes. Local statutes, court records, and testimony are needed to reconstruct practice.[2]
 
-### 1.2 核心史料 / Primary Sources
-- **統計證據**: FBI統一犯罪報告（UCR）顯示非裔美國人因毒品被捕率是白人的3倍，但使用率相同
-- **法律文本**: 1970年《綜合犯罪防治法》、1986年《反毒品濫用法》、1994年《犯罪防治法》
-- **法院判例**: *Terry v. Ohio* (1968)確立「合理懷疑」標準；*Whren v. United States* (1996)允許任何理由的臨時截停
-- **新聞報道**: ProPublica的「死刑數據分析」（2017）揭示種族偏見的系統性
+### DD2｜種族化犯罪知識 / Racialized knowledge about crime
 
-### 1.3 袁騰飛式犀利觀察
-看待法律作為社會控制，關鍵在於問：誰制訂規則？誰執行規則？誰從規則中獲利？歷史從來不是道德故事，而是權力與利益的博弈。美國建國者嘴上說「法律面前人人平等」，手裡卻寫了「三個五分之一條款」——這個矛盾從奴隸制時代一直延續到今天的毒品戰爭。
+**中文：**Muhammad 的 *The Condemnation of Blackness* (2010) 追蹤十九世紀末、二十世紀初城市犯罪統計如何被用來呈現黑人為天生犯罪群體。閱讀時要辨認統計的分類和比較基準，也要看黑人學者、改革者及社群如何回應。批判統計的種族政治，不等於否認統計可以作為史料。
 
-### 1.4 Deep Q 測試題
-1. 如果抽離法律作為社會控制，美國法律與秩序的核心敘事會如何崩解？
-2. 哪位歷史人物最能代表法律作為社會控制的極端？這個代表性是真實的嗎？
-3. 從當代視角看，法律作為社會控制的哪些面向正在重演？
+**English:** In *The Condemnation of Blackness* (2010), Muhammad traces how urban crime statistics around the turn of the twentieth century were used to portray Black people as innately criminal. Identify the categories and comparison groups in each statistic, and examine responses by Black scholars, reformers, and communities. Critiquing the politics of statistics does not make them unusable as historical evidence.[3]
 
-### 1.5 Mermaid 概念圖
+### DD3｜排斥法與「秩序」語言 / Exclusion law and the language of order
+
+**中文：**1882 年《排華法》序言聲稱華工移入危害某些地方的「良好秩序」，並暫停華工入境十年。國家檔案館保存的法案原件讓讀者直接檢查立法如何把族裔、勞動與秩序連結。再把法條與執行紀錄及華人移民的請願、訴訟並讀，才能看見法律分類如何落到個人身上。[7]
+
+**English:** The 1882 Chinese Exclusion Act declared that Chinese labor migration endangered the “good order” of certain localities and suspended Chinese laborers' entry for ten years. The National Archives' enrolled act lets readers inspect how lawmakers linked ethnicity, labor, and order. Pair it with enforcement records and Chinese migrants' petitions or litigation to trace the effects of legal categories.[7]
+
+### DD4｜毒品刑罰與法定量刑門檻 / Drug punishment and statutory thresholds
+
+**中文：**1986 年《反毒品濫用法》對特定聯邦販運罪設下含快克 5 克與粉末古柯鹼 500 克的五年最低刑門檻；十年門檻分別為 50 克與 5,000 克。這是門檻重量比例 100:1，不表示每宗案件的實際刑期、定罪率或監禁人口也按 100:1 變化。2010 年法案把最低刑門檻比例改為 18:1，並移除簡單持有快克的五年最低刑。[8][9]
+
+**English:** The 1986 Anti-Drug Abuse Act set five-year mandatory-minimum thresholds for specified federal trafficking offenses at 5 grams of crack and 500 grams of powder cocaine; the ten-year thresholds were 50 and 5,000 grams. The 100:1 figure describes statutory quantity thresholds, not actual sentence lengths, conviction rates, or prison populations. The 2010 law changed the threshold ratio to 18:1 and eliminated the five-year mandatory minimum for simple crack possession.[8][9]
+
+### DD5｜第二修正案與憲法解釋 / The Second Amendment and constitutional interpretation
+
+**中文：**憲法原文同時寫入民兵目的與人民持槍權。*Heller* (2008) 將其解讀為個人權利，並承認長期存在的若干槍支限制。歷史閱讀要把原文、判決多數與異議意見、以及後續判例分開；判決是法律史料，也是一種有爭議的歷史解釋。[6]
+
+**English:** The constitutional text includes both a militia purpose and the people's arms right. *Heller* (2008) interpreted it as an individual right while recognizing longstanding categories of firearm regulation. Separate the text, majority and dissenting opinions, and later cases. A judicial opinion is both a legal source and a contestable interpretation of history.[6]
+
+## 10 個史料練習與參考解答 / 10 source labs and model answers (10SL)
+
+每題先讀指定原始或官方史料，再用 120–200 字中英短答。以下解答是可辯論的示範，不是唯一結論。 / Read the named primary or official source first, then write a 120–200-word response in either language. The model answers are defensible examples, not the only conclusions.
+
+### 1. 第十三修正案 / Thirteenth Amendment
+
+**史料：**[美國國家檔案館原文](https://www.archives.gov/milestone-documents/13th-amendment)。摘錄 “except as a punishment for crime whereof the party shall have been duly convicted.” [2]  
+**任務：**說明例外條款的文字範圍，並提出一種需要查閱的地方史料。 / Explain the clause's textual scope and name one local source needed to study implementation.  
+**示範答案：**該條文禁絕奴隸制及非自願奴役，但保留「依法定罪後作為刑罰」的例外。它本身不能證明後來所有刑罰勞動制度的規模或運作；應查州法、判決與監獄紀錄。 / It bars slavery and involuntary servitude but retains a punishment-after-conviction exception. It does not establish the later scope or operation of penal labor; consult state laws, cases, and prison records.
+
+### 2. 《排華法》 / Chinese Exclusion Act
+
+**史料：**[1882 年法案原件與逐字稿](https://www.archives.gov/milestone-documents/chinese-exclusion-act)。找出序言的秩序理由及暫停入境期限。[7]  
+**任務：**法條如何把族裔身分轉為移民管制類別？ / How did the statute turn ethnic identity into an immigration category?  
+**示範答案：**法案以華工身分為入境限制標的，並以地方秩序作理由，設十年禁入期。這顯示聯邦法律把族裔與勞動分類相連；執行和司法救濟仍須另查個案檔案。 / The act targeted Chinese laborers and invoked local order to impose a ten-year suspension. It linked ethnicity and labor in federal law; individual files are needed to study enforcement and remedies.
+
+### 3. *Terry v. Ohio* (1968)
+
+**史料：**[美國最高法院判決全文](https://tile.loc.gov/storage-services/service/ll/usrep/usrep392/usrep392001/usrep392001.pdf)。閱讀 Warren 首席大法官意見中對短暫攔查與搜身的理由。[10]  
+**任務：**法院允許何種行動？其憲法標準是什麼？ / What police action did the Court permit, and under what constitutional standard?  
+**示範答案：**法院認為，警員若有合理懷疑某人犯罪，且合理相信其有武器並構成危險，可進行有限的外衣搜查以找武器。此判決不是無條件搜查許可；要評估實際後果，還需研究後續判例及執法紀錄。 / The Court permitted a limited outer-clothing search for weapons when an officer reasonably suspects crime and reasonably believes the person is armed and dangerous. It is not a blanket search authorization; later cases and enforcement records are needed to assess practice.
+
+### 4. 1986 年《反毒品濫用法》 / Anti-Drug Abuse Act of 1986
+
+**史料：**[美國法典與法案原件](https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3207.pdf)，檢查 21 U.S.C. § 841 門檻。[8]  
+**任務：**計算五年最低刑的快克／粉末門檻比例，並說明比例所量度的對象。 / Calculate the crack-to-powder threshold ratio for the five-year minimum and state what it measures.  
+**示範答案：**500 克除以 5 克等於 100，因此特定販運罪的法定重量門檻比為 100:1。這不是兩種藥物刑期或犯罪率的實測比值。 / 500 divided by 5 equals 100, so the statutory quantity-threshold ratio for specified trafficking offenses was 100:1. It is not a measured ratio of sentence lengths or crime rates.
+
+### 5. 2010 年《公平量刑法》 / Fair Sentencing Act of 2010
+
+**史料：**[2010 年公法 111-220](https://www.govinfo.gov/content/pkg/PLAW-111publ220/html/PLAW-111publ220.htm)。對照 1986 年門檻，並讀美國量刑委員會的[國會報告](https://www.ussc.gov/research/congressional-reports/2015-report-congress-impact-fair-sentencing-act-2010)。[9]  
+**任務：**指出改革內容與其未自動處理的範圍。 / Identify the reform and what it did not automatically resolve.  
+**示範答案：**法案提高快克觸發最低刑的數量門檻，使門檻比由 100:1 降為 18:1，並取消簡單持有快克的五年最低刑。法案沒有使快克與粉末門檻相同，也不能單憑法條判斷地方執法或所有既往刑期的變化。 / The act raised crack thresholds, reducing the ratio from 100:1 to 18:1, and eliminated the five-year minimum for simple crack possession. It did not equalize thresholds or, by itself, establish changes in local enforcement or all past sentences.
+
+### 6. *Heller* (2008)
+
+**史料：**[國會《憲法註釋》對判決的說明](https://constitution.congress.gov/browse/essay/amdt2-4/ALDE_00013264/)，及[最高法院判決全文](https://tile.loc.gov/storage-services/service/ll/usrep/usrep554/usrep554570/usrep554570.pdf)。[6]  
+**任務：**概述多數派如何解讀前言與操作條款。 / Summarize how the majority interpreted the prefatory and operative clauses.  
+**示範答案：**多數派認為民兵條款宣示修正案目的，但不限制操作條款保障個人持有武器的權利；裁決同時說明權利並非無限。讀者應把法院的文本與歷史論證視為判決理由，而非無爭議的歷史定論。 / The majority treated the militia clause as announcing a purpose without limiting the operative clause's individual right. It also said the right is not unlimited. The Court's textual and historical arguments are reasons for judgment, not uncontested historical conclusions.
+
+### 7. 監禁統計 / Imprisonment statistics
+
+**史料：**[司法統計局 1974–2001 年報告](https://bjs.ojp.gov/press-release/prevalence-imprisonment-us-population-1974-2001)。記下測量人口與時點。[4]  
+**任務：**解釋「2001 年底 131.9 萬在監成年人」與「1974–2001 增加 380 萬曾服刑或在服刑者」為何不能互換。 / Explain why the 1.319 million adults in prison at end-2001 and the 3.8 million increase in adults ever imprisoned are not interchangeable.  
+**示範答案：**前者是 2001 年底州或聯邦監獄中的成年人數；後者是跨期累積的曾服刑或正在服刑者人數變化。兩者分子、時間範圍不同，不能把累積值說成單年在監人口。 / The first is a point-in-time count of adults in state or federal prison at end-2001; the second is a change in the cumulative number who had served or were serving time. Their populations and periods differ.
+
+### 8. 官方數據與種族比較 / Official data and racial comparison
+
+**史料：**同讀司法統計局報告中的 2001 年不同群體「曾經或正在服刑」比例，以及 Muhammad 2010 對犯罪統計政治的研究。[3][4]  
+**任務：**提出一個能檢驗統計差異成因的補充資料。 / Name one additional source that could test explanations for the disparity.  
+**示範答案：**司法統計局報告稱，2001 年底黑人男性中 16.6% 曾經或正在州／聯邦監獄服刑，白人男性為 2.6%。這是監禁經驗差異，不是犯罪率或執法歧視的單獨因果證明。可再比對分罪名逮捕、定罪、刑期和人口基數資料。 / BJS reported that 16.6% of Black men and 2.6% of White men had served or were serving in state or federal prison at end-2001. This is a disparity in imprisonment experience, not by itself proof of crime rates or discriminatory enforcement. Compare offense-specific arrests, convictions, sentences, and population denominators.
+
+### 9. 證言與法條 / Testimony and statute
+
+**史料：**選一項本地監獄或警務口述史，與研究對象同時期法規並讀。  
+**任務：**說明兩種史料如何互補。 / Explain how the two sources complement one another.  
+**示範答案：**法規顯示政府授權和正式程序，口述史記錄個人如何經歷或理解制度。證言不能單獨代表全體，法規也不能證明其執行一致；互相比對能提出可查證的落差。 / The statute shows formal authority and procedure; oral history records individual experience and interpretation. One testimony cannot represent everyone, and a statute cannot prove uniform implementation. Comparison identifies gaps for further checking.
+
+### 10. 證據型短論文 / Evidence-based short essay
+
+**史料：**選 1882 年《排華法》、1986 年《反毒品濫用法》或 *Heller* 判決之一，至少配一份不同類型史料。  
+**任務：**用 500 字回答：「秩序」如何被用來界定權利？提出主張、兩項證據及一個反方解釋。 / In 500 words, answer: How was “order” used to define rights? Include a claim, two pieces of evidence, and one rival explanation.  
+**示範答案：**合格短文會把法條中的秩序語言與其執行或受影響者紀錄對照，指出權利界線如何形成；並承認公共安全或行政管理等替代動機，透過來源而非揣測評估其相對解釋力。 / A strong essay compares statutory language about order with enforcement or affected-person records. It explains how rights were bounded, considers alternatives such as public safety or administration, and evaluates them using sources rather than speculation.
+
+## 5 張歷史圖解 / 5 history diagrams (5MR)
+
+### 1. 時間線：法律秩序的幾個轉折 / Timeline: selected legal-order landmarks
+
 ```mermaid
-graph TD
-    A[法律作為社會控制] --> B[權力結構]
-    A --> C[法律工具]
-    A --> D[歷史後果]
-    B --> E[種族/階級]
-    C --> F[執法機構]
-    D --> G[當代迴響]
-    E --> G
-    F --> G
+timeline
+    title 美國法律與秩序：選讀時點 / Law and order: selected dates
+    1865 : 第十三修正案批准 / Thirteenth Amendment ratified
+    1882 : 《排華法》 / Chinese Exclusion Act
+    1968 : Terry v. Ohio 判決 / Terry v. Ohio decided
+    1986 : 《反毒品濫用法》 / Anti-Drug Abuse Act
+    2008 : District of Columbia v. Heller 判決 / Heller decided
+    2010 : 《公平量刑法》 / Fair Sentencing Act
 ```
 
----
+### 2. 因果鏈：刑事司法中的政策路徑 / Causal chain: policy pathways
 
-## 2. 監獄工業複合體 — Prison-Industrial Complex
-
-### 2.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 核心數據 |
-|---|---|---|---|
-| Prison-industrial complex | 監獄工業複合體 | 私營監獄+警局+製藥利益鏈 | 200萬囚犯 |
-| Mass incarceration | 大規模監禁 | 1970-2020監獄人口從50萬到200萬 | 增長300% |
-| Private prison | 私營監獄 | CCA/GeoGroup等上市公司 | 8.7萬床位 |
-| War on Drugs | 毒品戰爭 | 1971年起聯邦政策 | 毒品犯佔聯邦囚犯50% |
-
-### 2.2 核心史料 / Primary Sources
-- **財務數據**: GEO Group年報（2022年營收24億美元）；CCA每股分紅與囚犯數量掛鉤合同條款
-- **政策文件**: 1984年《全面犯罪防治法》；1996年《死法》
-- **統計數據**: NAACP刑事司法事實表；The Sentencing Project累犯率報告（76%五年內再犯）
-- **倖存者證言**: *Just Mercy* (Bryan Stevenson, 2014) 記錄阿拉巴馬州死刑冤案
-
-### 2.3 袁騰飛式犀利觀察
-監獄工業複合體的真相是：它不需要減少犯罪，它需要持續供應囚犯。私人監獄合同通常要求「80%佔床率」——這意味著政府有法律義務不斷送人進監獄。這不是刑事司法，這是商業模式。
-
-### 2.4 Deep Q 測試題
-1. 如果私營監獄消失了，毒品戰爭的邏輯會發生根本變化嗎？
-2. 1970-1994年間，美國兩黨都支持擴大監禁——這種兩黨共識說明了什麼權力結構？
-3. 監獄人口中女性增長速度（1970-2020年增長750%）遠超男性（300%）——這個數據如何挑戰了監獄改革的性別假設？
-
-### 2.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[監獄工業複合體] --> B[私人監獄公司]
-    A --> C[警察工會]
-    A --> D[製藥利益]
-    B --> E[政治捐獻]
-    C --> E
-    D --> F[毒品戰爭政策]
-    E --> F
-    F --> G[持續犯罪供給]
-    G --> B
+flowchart LR
+    L[法律分類與量刑規則<br/>Legal categories and sentencing rules] --> D[執法與檢控裁量<br/>Enforcement and prosecution discretion]
+    D --> C[定罪與刑期<br/>Conviction and sentence]
+    C --> P[監禁及社會後果<br/>Imprisonment and social consequences]
+    S[地方制度、資源與政治<br/>Local institutions, resources, politics] --> D
+    S --> C
+    R[抗爭、訴訟與改革<br/>Protest, litigation, reform] --> L
 ```
 
----
+### 3. 狀態圖：法律如何移動、受挑戰與修訂 / State diagram: law contested and revised
 
-## 3. 種族與警察的共生關係 — Race and Police Symbiosis
-
-### 3.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 關鍵事件 |
-|---|---|---|---|
-| Racialized policing | 種族化警務 | 基於種族的執法 | 截停-搜身數據 |
-| Broken windows policing | 破窗警務 | 1990年代NYC模式 | 1994犯罪防治法 |
-| Qualified immunity | 有限責任 | 警察免於民事起訴 | *Saucier v. Katz* (2001) |
-| Defund the police | 撤資警察 | 2020年#BLM運動口號 | Minneapolis撤資案 |
-
-### 3.2 核心史料 / Primary Sources
-- **數據**: Stanford Open Policing Project（2013-2019年間6900萬次警察互動數據）顯示非裔司機被截停率比白人高20%； ACLU報告（2020）顯示非裔被捕率是白人的3倍
-- **法院判例**: *Terry v. Ohio* (1968)；*Whren v. United States* (1996)；*Graham v. Connor* (1989)
-- **官方報告**: Obama总统警務改革工作組報告（2015）
-
-### 3.3 袁騰飛式犀利觀察
-美國警察制度的真相是：它是奴隸巡邏隊（Slave Patrols, 1704年起）的直接後代。當你理解這一點，2020年弗洛伊德事件就不是「少數壞警察」的問題，而是整個制度設計的問題。
-
-### 3.4 Deep Q 測試題
-1. 如果抽離警察制度的種族歷史，「社區警務」改革能真正改變權力關係嗎？
-2. 從紐約「破窗警務」（1994-2020）到「撤資警察」（2020-），這個180度轉向說明了什麼政治週期？
-3. 英國警察（Peelian原則：警察是公眾，公眾是警察）與美國模式的根本差異揭示了什麼？
-
-### 3.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[警察制度] --> B[奴隸巡邏隊傳統 1704]
-    A --> C[種族隔離執法]
-    A --> D[毒品戰爭動員]
-    B --> E[1693費城警局]
-    C --> F[Jim Crow執法]
-    D --> G[1968年War on Drugs]
-    E --> H[2020弗洛伊德事件]
-    F --> H
-    G --> H
+stateDiagram-v2
+    [*] --> 提案與立法
+    提案與立法 --> 執行
+    執行 --> 訴訟與抗爭
+    訴訟與抗爭 --> 維持現狀
+    訴訟與抗爭 --> 司法解釋
+    司法解釋 --> 執行
+    維持現狀 --> 修法
+    司法解釋 --> 修法
+    修法 --> 執行
 ```
 
----
+### 4. 史學分歧圖：三種解釋層次 / Historiographical map: three explanatory levels
 
-## 4. 毒品戰爭的政治經濟學 — Political Economy of the War on Drugs
-
-### 4.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 核心數據 |
-|---|---|---|---|
-| War on Drugs | 毒品戰爭 | 1971年尼克遜宣佈 | 1970-2020毒品犯從5萬到50萬 |
-| Crack vs powder disparity | 快克vs粉末差距 | 1986年法：100:1量刑比 | 2010年《公平量刑法》降至18:1 |
-| Criminalization | 犯罪化 | 持有即犯罪 | 聯邦囚犯50%毒品犯 |
-| Decriminalization | 去犯罪化 | 葡萄牙2001年模式 | 毒品過量死亡率↓80% |
-
-### 4.2 核心史料 / Primary Sources
-- **政策文本**: 1970年《受管制物質法》；1986年《反毒品濫用法》；2010年《公平量刑法》
-- **數據**: ONDCP（國家毒品管制政策辦公室）年度報告；監獄政策倡議組織（Prison Policy Initiative）報告
-- **歷史檔案**: Nixon White House Tapes（1971年錄音證明「毒品戰爭」目標是打擊黑人和反戰派）
-
-### 4.3 袁騰飛式犀利觀察
-1971年，尼克遜的白宮錄音顯示：「毒品戰爭的目標是打擊黑人和反戰的白人。」——半個世紀後，奧巴馬和特朗普都延續了這個政策。改變一個字，政策不變，這就是美國毒品戰爭的真相。
-
-### 4.4 Deep Q 測試題
-1. 如果將持有毒品合法化（參考葡萄牙模式），美國監獄人口會減少多少？這個數字的政治可行性如何？
-2. 1986年快克vs粉末量刑差距的立法過程中，哪些國會議員明確反對這個雙重標準？他們為什麼失敗了？
-3. 從鴉片戰爭到毒品戰爭，帝國主義如何將毒品用作殖民工具？這個歷史框架如何解釋當代美國的毒品政策？
-
-### 4.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[毒品戰爭] --> B[1971 Nixon:打擊黑人和反戰派]
-    A --> C[1986 Fair Sentencing Act:100:1差距]
-    A --> D[私人監獄利益]
-    B --> E[政治動機]
-    C --> F[種族歧視立法]
-    D --> G[商業模式]
-    E --> H[持續供應]
-    F --> H
-    G --> H
-    H --> I[大規模監禁]
+flowchart TB
+    Q[刑事秩序如何形成？<br/>How is criminal order made?] --> I[制度與程序<br/>Institutions and procedure]
+    Q --> P[政治經濟<br/>Political economy]
+    Q --> K[知識與分類<br/>Knowledge and categories]
+    I --> E1[法條、法院、機構<br/>Statutes, courts, agencies]
+    P --> E2[預算、勞動、土地<br/>Budgets, labor, land]
+    K --> E3[統計、報刊、專家<br/>Statistics, press, experts]
+    E1 --> A[把解釋與證據互相檢驗<br/>Test explanations against evidence]
+    E2 --> A
+    E3 --> A
 ```
 
----
+### 5. 來源讀法：從主張到論證 / Source method: from claim to argument
 
-## 5. 第二修正案的階級政治 — Second Amendment Class Politics
-
-### 5.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 關鍵文本 |
-|---|---|---|---|
-| Second Amendment | 第二修正案 | 1791年權利法案 | 「紀律良好的民兵是自由州的安全」 |
-| Militia clause | 民兵條款 | 國民警兵的歷史背景 | 有爭議的解讀 |
-| NRA lobbying | 全美步槍協會遊說 | 1934年起政治力量 | 每年$1000萬+政治捐獻 |
-| Gun show loophole | 槍展漏洞 | 私人交易無背景核查 | 1993年Brady法未覆蓋 |
-
-### 5.2 核心史料 / Primary Sources
-- **法律文本**: 第二修正案原文；*District of Columbia v. Heller* (2008) 最高法院裁決
-- **歷史檔案**: 殖民時期奴隸法規；NRA成立文件（1871年）；1968年《槍支管制法》立法記錄
-- **數據**: Everytown for Gun Safety統計（2022年39042人死於槍擊）；CDC槍支暴力研究（1996年Dickey修正案禁止資助）
-
-### 5.3 袁騰飛式犀利觀察
-1791年第二修正案通過時，全美只有400萬人口，其中70萬是奴隸。今天NRA把這個修正案包裝成個人自由聖典，卻對桑迪·胡克小學20名兒童的死保持沉默——這不是意識形態，這是商業利益。
-
-### 5.4 Deep Q 測試題
-1. 如果第二修正案的原意是保障白人民兵對付奴隸和原住民，今天的槍支權利運動是否應該重新談判這個歷史契約？
-2. 美國2022年槍擊死亡人數（39042）是日本的100倍（槍支管制嚴格）——這個數據是否足以改變政策共識？
-3. 從歷史視角看，「公民持武權」在奴隸制時期保護的是誰，鎮壓的是誰？這個歷史事實如何影響當代的槍支管制辯論？
-
-### 5.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[第二修正案] --> B[1791原意:白人民兵]
-    A --> C[1871 NRA成立]
-    A --> D[2008 Heller裁決]
-    B --> E[奴隸控制]
-    C --> F[NRA遊說機器]
-    D --> G[個人持武權]
-    F --> H[政治捐獻]
-    H --> I[阻礙管制立法]
-    G --> I
+flowchart LR
+    C[歷史主張<br/>Historical claim] --> S[選定史料<br/>Select source]
+    S --> T[辨認作者、受眾、目的<br/>Identify author, audience, purpose]
+    T --> X[核對脈絡與反證<br/>Check context and counterevidence]
+    X --> J[形成有限度的結論<br/>Make a bounded conclusion]
+    J --> C
 ```
 
----
-
-# 深度自測問題詳解
-
-## 1. 為什麼法律作為社會控制是理解美國法律與秩序的核心前提？
-
-**分析框架**: 
-回答此題需要結合法律作為社會控制、監獄工業複合體和種族與警察三個維度，運用歷史學家常用的「長時段」（longue durée）分析法和權力-結構分析框架。
-
-**關鍵史料**: 
-主要依據Michele Goodwin (2022)和Michelle Alexander (2010)的系統研究，以及FBI統一犯罪報告的統計數據。
-
-**可能的答案方向**:
-- 支持A方（制度設計）: 從1790年歸化法到1882年排華法案，美國立法歷史顯示法律從設計上就是維護特定群體利益的工具
-- 支持B方（執行偏差）: 第十四修正案文字本身提供了平等保護，歧視是執行中的偏差而非立法原意
-- 綜合視角: 法律文字與法律實踐之間的鴻溝，正是美國法律史的核心矛盾
-
-## 2. 監獄工業複合體與毒品戰爭的張力如何產生1980年代的歷史轉折？
-
-**分析框架**: 
-1970年代起的毒品戰爭與監獄人口爆炸存在時間上的高度相關性，1986年《公平量刑法》是這兩個系統性力量的制度化交匯點。
-
-**關鍵史料**: 
-政策文本（1986年法）；私人監獄公司財務報告；Nixon白宮錄音
-
-**可能的答案方向**:
-- 毒品戰爭提供了大量「合法」的監獄人口供給，保證了私人監獄的投資回報
-- 這個歷史轉折的受害者——主要是非裔美國人和拉丁裔——恰好是政治權利最弱的群體
-- 兩黨在此問題上的高度共識（直到2010年代）揭示了跨黨派利益共同體的存在
-
-## 3. 如果把毒品戰爭抽離，法律與秩序的核心邏輯會如何變化？
-
-**分析框架**: 
-毒品戰爭是美國大規模監禁的最主要推動力之一。去除這一因素，美國監獄人口將減少約50%（聯邦層面）和20%（整體）。
-
-**可能的答案方向**:
-- 毒品除罪化後，監獄工業複合體的商業模式將失去最重要的「原料供應」
-- 但種族化警務將繼續以其他罪名（流浪、輕罪等）維持對非裔社區的高監禁率
-- 真正的結構性變化需要同時處理監獄工業複合體的經濟利益和警察制度的種族化執法兩個層面
-
-## 4. 哪位歷史人物最能代表第二修正案階級政治的極致展現？
-
-**分析框架**: 
-這個問題沒有簡單答案，因為第二修正案的「極端」表現在不同歷史時期代表不同群體：奴隸主的武裝權力（1790s）、原住民的軍事失敗（1800s）、後重建時期Klan對黑人的暴力（1870s）、現代NRA的政治遊說（1970s-）。
-
-**可能的答案方向**:
-- **客觀答案**: 歷史上真正的「極端」是試圖將第二修正案應用於被剝奪公民權群體（如內戰前的奴隸或後重建時期的黑人）的失敗努力——這揭示了修正案的種族排他性
-- **當代答案**: NRA的Carlson會長（1977-1985）的策略轉變——從槍支安全倡議轉向激進反管制——代表意識形態工具化的極致
-
-## 5. 法律作為社會控制的學者爭論在多大程度上反映了史料 vs 意識形態？
-
-**分析框架**: 
-這個問題測試學生是否理解歷史解釋的方法論爭論：即使面對相同的史料，學者可能根據政治立場得出截然不同的結論。
-
-**可能的答案方向**:
-- **史料派**: 統計數據（被捕率、量刑數據、監獄人口統計）是硬事實，無法用意識形態解釋——種族歧視在數據中清晰可見
-- **意識形態派**: 統計數據的收集方式（誰被定義為「犯罪」；哪些行為被認定為「需要執法」）本身已經內嵌了意識形態偏見
-- **方法論派**: 真正的方法論爭論在於：統計數據應該與法律文本（第十四修正案）還是法律實踐（實際逮捕和量刑）對照來讀？
-
-## 6. 監獄工業複合體與毒品戰爭的歷史後果，哪個對當代的影響更深？
-
-**分析框架**: 
-毒品戰爭（1971年至今）和監獄工業複合體（1970年代至今）是相互構成的歷史現象，很難完全分開分析。但它們對當代的影響路徑不同：毒品戰爭影響的是公共安全話語和刑事政策；監獄工業複合體影響的是政治捐獻和經濟利益結構。
-
-**可能的答案方向**:
-- **毒品戰爭更深**: 它改變了整整一代人對「犯罪」和「正義」的理解，並將大量非暴力犯罪者永久排除在社會流動之外
-- **監獄工業複合體更深**: 它建立了跨黨派的經濟利益聯盟，改變了美國政治經濟的權力結構
-- **同等深度**: 兩者是同一系統性問題的兩個面向
-
-## 7. 帝國主義或殖民遺產是分析法律與秩序的核心框架嗎？
-
-**分析框架**: 
-帝國主義框架有很強的解釋力——從奴隸制到排華法案到毒品戰爭，美國法律的種族歧視傳統有清晰的大西洋和太平洋帝國主義淵源。但帝國主義框架也有局限：它可能低估了美國內部階級矛盾和性別壓迫的相對自主性。
-
-**可能的答案方向**:
-- **帝國主義框架**: 美國法律史是殖民剝削邏輯在國內的延伸——奴隸法、印第安法、領土法都是帝國主義話語的組成部分
-- **多元框架**: 殖民遺產、性別壓迫、階級矛盾三重維度缺一不可，單一框架會遮蔽其他維度的歷史能動性
-
-## 8. 如果你是決策者，面對種族與警察和第二修正案的衝突，你的優先選擇是什麼？
-
-**分析框架**: 
-這個問題沒有正確答案——它測試學生是否能夠識別真正的政策困境，並在相互競爭的價值觀之間進行透明的權衡。
-
-**可能的答案方向**:
-- **優先警察改革**: 在警察培訓、問責機制和社區警務上進行結構性投資，同時保護合法的槍支權利
-- **優先槍支管制**: 在第二修正案框架內，通過背景核查和攻擊性武器禁令減少槍支暴力，同時保持現有的警察體系
-- **兩者皆優先（資源重新分配）**: 將監獄預算重新分配到教育、住房和就業——從根本上減少犯罪的社會根源
-
-## 9. 當代政治現象是法律作為社會控制的延續或反動？
-
-**分析框架**: 
-#BLM運動（2020年）、削減警察資金運動、「法治」話語在移民爭議中的使用——這些當代政治現象與法律作為社會控制的歷史框架之間的關係是複雜的，不只是簡單的「延續」或「反動」。
-
-**可能的答案方向**:
-- **延續**: #BLM運動揭示的警察暴力問題，與奴隸巡邏隊的歷史傳統一脈相承
-- **反動**: 削減警察資金運動試圖打破監獄工業複合體的經濟循環
-- **複雜混合**: 兩者同時存在——法律話語被權力雙方使用，區分在於誰在使用法律以及為什麼目的
-
-## 10. 在數字時代，監獄工業複合體發生了哪些質的變化？
-
-**分析框架**: 
-數字時代帶來了新型監控技術（臉部識別、算法量刑、數字足跡追蹤），這些技術可能比物理監獄更加高效且隱蔽——這是監獄工業複合體的「去物質化」。
-
-**可能的答案方向**:
-- **物理監獄的數字化**: 臉部識別監控、算法量刑（COMPAS）將警察職能外包給私人科技公司
-- **數字監獄**: 社交媒體審核、數字追蹤、信用評分系統構成新型「監獄」
-- **歷史連續性**: 無論物理還是數字形態，監控的階級和種族指向並未改變
-
----
-
-# 5 個 Mermaid 圖解
-
-## 圖 1：美國法律與秩序的核心機制 — 法律作為社會控制
-```mermaid
-graph TD
-    A[法律作為社會控制] --> B[權力結構:白人精英]
-    A --> C[法律工具:立法+執法]
-    A --> D[歷史後果:大規模監禁]
-    B --> E[種族/階級不平等]
-    C --> F[刑事司法系統]
-    D --> G[當代迴響:#BLM]
-    E --> G
-    F --> G
-```
-
-## 圖 2：監獄工業複合體與毒品戰爭的張力
-```mermaid
-graph TD
-    A[毒品戰爭] --> B[種族化執法]
-    A --> C[監獄人口供給]
-    C --> D[私人監獄利潤]
-    B --> E[政治話語重構]
-    D --> E
-    E --> F[立法:1986/1994法]
-    F --> G[持續循環]
-    G --> A
-```
-
-## 圖 3：警察制度的歷史演變：從奴隸巡邏隊到數字監控
-```mermaid
-graph TD
-    A[1693奴隸巡邏隊] --> B[1800s Jim Crow執法]
-    B --> C[1900s毒品法]
-    C --> D[1970s War on Drugs]
-    D --> E[2000s數字監控]
-    A --> F[當代警察制度]
-    B --> F
-    C --> F
-    D --> F
-    E --> F
-```
-
-## 圖 4：第二修正案的歷史功能轉變
-```mermaid
-graph TD
-    A[1791第二修正案] --> B[奴隸控制]
-    A --> C[1871 NRA成立]
-    A --> D[2008 Heller裁決]
-    B --> E[歷史功能]
-    C --> F[NRA遊說]
-    D --> G[個人持武權話語]
-    F --> H[阻礙管制立法]
-    G --> H
-```
-
-## 圖 5：美國法律與秩序的權力地圖
-```mermaid
-graph TD
-    A[統治階級] --> B[法律制定]
-    A --> C[經濟利益]
-    A --> D[政治捐獻]
-    B --> E[監獄工業複合體]
-    C --> E
-    D --> E
-    E --> F[種族化執法]
-    F --> G[當代權力結構]
-```
-
----
-
-## 總結 / Summary
-
-美國法律與秩序（Hist124: Law and Order America）是理解 **1607-present** 歷史的關鍵窗口。
-
-**三大核心收穫**:
-1. **法律作為社會控制** — Law as Social Control：Michelle Alexander, *The New Jim Crow* (2010); Michelle Goodwin, *Policing the Womb* (2022)
-2. **監獄工業複合體** — Prison-Industrial Complex：Ruth Wilson Gilmore, *Abolition Geography* (2022); Naomi Klein, *The Shock Doctrine* (2007)
-3. **種族與警察的共生關係** — Race and Police Symbiosis：Khalil Gibran Muhammad, *The Condemnation of Blackness* (2019); Andrea Ritchie, *Invisible No More* (2017)
-
-**終極問題**: 
-在 美國法律與秩序 的歷史中，我們看到的是法律的正義執行，還是權力的系統性運作？這個問題的答案，決定了我們如何理解當代的法律與政治。
-
-**推薦閱讀**:
-- Michelle Alexander, *The New Jim Crow* (2010)
-- Ruth Wilson Gilmore, *Abolition Geography* (2022)
-- Khalil Gibran Muhammad, *The Condemnation of Blackness* (2019)
-- Michelle Goodwin, *Policing the Womb* (2022)
-- Carol Anderson, *The Second* (2018)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 建議閱讀 / Suggested reading
+
+- Khalil Gibran Muhammad, *The Condemnation of Blackness: Race, Crime, and the Making of Modern Urban America* (2010). [Harvard University Press excerpt](https://www.hup.harvard.edu/file/feeds/PDF/9780674238145_sample.pdf).  
+- Ruth Wilson Gilmore, *Golden Gulag: Prisons, Surplus, Crisis, and Opposition in Globalizing California* (2007).  
+- Elizabeth Hinton, *From the War on Poverty to the War on Crime: The Making of Mass Incarceration in America* (2016).  
+- Naomi Murakawa, *The First Civil Right: How Liberals Built Prison America* (2014).  
+- Forman Jr., James, *Locking Up Our Own: Crime and Punishment in Black America* (2017). These authors offer different explanatory emphases; compare their questions, cases, and evidence rather than treating the titles as interchangeable authorities.
+
+## 參考資料 / References
+
+[1]: https://history.fas.harvard.edu/fall-courses "Harvard Department of History Fall Courses"
+[2]: https://www.archives.gov/milestone-documents/13th-amendment "National Archives: Thirteenth Amendment"
+[3]: https://www.hup.harvard.edu/file/feeds/PDF/9780674238145_sample.pdf "Khalil Gibran Muhammad, The Condemnation of Blackness, publisher excerpt"
+[4]: https://bjs.ojp.gov/press-release/prevalence-imprisonment-us-population-1974-2001 "Bureau of Justice Statistics: Prevalence of Imprisonment, 1974–2001"
+[5]: https://www.ucpress.edu/book/9780520242012/golden-gulag "Ruth Wilson Gilmore, Golden Gulag"
+[6]: https://tile.loc.gov/storage-services/service/ll/usrep/usrep554/usrep554570/usrep554570.pdf "District of Columbia v. Heller, 554 U.S. 570 (2008), United States Reports"
+[7]: https://www.archives.gov/milestone-documents/chinese-exclusion-act "National Archives: Chinese Exclusion Act, 1882"
+[8]: https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3207.pdf "Public Law 99-570, Anti-Drug Abuse Act of 1986"
+[9]: https://www.govinfo.gov/content/pkg/PLAW-111publ220/html/PLAW-111publ220.htm "Public Law 111-220, Fair Sentencing Act of 2010"
+[10]: https://tile.loc.gov/storage-services/service/ll/usrep/usrep392/usrep392001/usrep392001.pdf "Terry v. Ohio, 392 U.S. 1 (1968), United States Reports"

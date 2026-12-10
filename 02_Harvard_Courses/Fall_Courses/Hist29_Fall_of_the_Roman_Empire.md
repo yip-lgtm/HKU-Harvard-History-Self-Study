@@ -1,739 +1,268 @@
-# Hist 29
-**The Fall of the Roman Empire**
+# Hist 29 — The Fall of the Roman Empire
+# Hist 29——羅馬帝國的衰亡
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**課程識別 / Course record:** Harvard Department of History, Hist 29, *The Fall of the Roman Empire*. 官方課程頁列為 Fall，2025 年開課；授課者列作 Micheal McCormick，時間為週一、週三 12:00–1:15。[Harvard course listing](https://history.fas.harvard.edu/class/hist-29-fall-roman-empire) 本文件是配合課程的自學指南，不是 Harvard 官方 syllabus。該頁沒有提供完整閱讀表或逐週安排，因此以下按史料問題設計自學單元。
 
-- （待填寫）
+**範圍 / Scope:** 約 250–600 CE，以西部帝國從三世紀危機到 476 年後政權重組為主線，同時追蹤君士坦丁堡帝國的延續。年份是研究範圍而非「帝國在同一日全部消失」的主張。Harvard 的數位羅馬計畫以約 250–700 年的晚期帝國為背景，結合考古、翻譯史料、地理資訊與自然科學方法。[Harvard Center for Geographic Analysis](https://gis.harvard.edu/digitizing-fall-roman-empire)
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+**自學目標 / Learning outcomes**
 
-- （待填寫）
+完成本指南後，學習者應能：
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+- 區分西部皇權瓦解、羅馬制度延續、東部帝國存續等不同「衰亡」指標； distinguish regime change from institutional and eastern imperial continuity.
+- 以政治軍事、財政與地區經濟、遷徙與外交、宗教與文化變化建立多因解釋； construct a multi-causal account.
+- 將晚期作者當作有立場的證人，而非透明的事件紀錄； assess genre, audience, purpose, and silence in primary sources.
+- 比較不同史學家所用證據與尺度，並用具體證據判斷論點； compare historiography through evidence.
+- 用時間線、地圖與因果圖呈現證據及不確定性； communicate evidence visually.
 
-1. （待填寫）
+**研究主張 / Working thesis:** 西部皇權在五世紀失去穩定徵稅、軍事動員與任命的能力，是一連串內戰、邊境危機與地區控制權轉移的結果。476 年是義大利皇位更替的醒目標記，不足以代表羅馬生活、法律、基督教會或東羅馬國家的同步終結。Heather（2005）強調帝國對外政策與匈人壓力如何重塑邊境；Ward-Perkins（2005）以物質生活與考古證據反駁「只是和平轉型」的說法；Brown（1971）則推動把晚期古代視為文化與社會變動的歷史時段。三者問題尺度不同，應以證據互相檢驗，而非選一位當唯一答案。
 
-# Hist29 羅馬帝國的衰亡 / Fall of the Roman Empire
-**學期**：200-476 CE
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+## 5MM — 五個核心心智模型 / Five mental models
 
----
+### 1. 「衰亡」是待測量的問題，不是預設結論 / “Fall” is a question to operationalize
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+先說明要解釋的結果：西部皇帝何時失去實際控制？城市人口與遠距貿易何時收縮？羅馬法律和地方精英又延續多久？這些變化並不同步。476 年奧多亞塞廢黜羅慕路斯・奧古斯都路斯，是後世常用的政治分界；東部皇帝仍統治君士坦丁堡，義大利也仍以羅馬制度和名義運作。把多種指標壓成單一「崩潰日」，會把研究結論藏進問題裡。
 
-1. **衰亡的多重原因**
-   **衰亡的多重原因**
+Begin by defining the outcome: western imperial authority, urban production, exchange, or Roman institutional life. They did not end together. The deposition of Romulus Augustulus in 476 is a useful political marker, not a universal end date.
 
-2. **基督教的作用**
-   **基督教的作用**
+### 2. 皇權、軍隊與稅收互相依賴 / Power, armies, and revenue formed a feedback system
 
-3. **蠻族入侵的性質**
-   **蠻族入侵的性質**
+皇帝需要稅收支付軍隊；軍隊決定誰能當皇帝，也保護徵稅地區。內戰會消耗軍費、削弱邊防並讓對手控制資源。失去北非後，西部政府不只少了一塊領土，也失去重要稅收與糧食來源。這不是「財政一項解釋一切」：要把法律、軍事任命、糧運與地方服從放在同一因果鏈檢驗。
 
-4. **東羅馬的延續**
-   **東羅馬的延續**
+The western court relied on revenues to maintain armies, while armies determined succession and defended taxable territory. Civil wars could weaken both sides of that loop. The Vandal conquest of Carthage in 439 mattered because North Africa was a major western resource base; explain the mechanism rather than treating “loss of Africa” as a slogan.
 
-5. **衰亡敘事的政治**
-   **衰亡敘事的政治**
+### 3. 邊境族群不是固定的外敵類別 / Frontier peoples were political actors, not a single “barbarian” bloc
 
----
+「哥德人」「汪達爾人」等名稱涵蓋會改變的政治聯盟。羅馬政府招募、安置、結盟或開戰，邊境群體也會協商、遷徙、分裂和建立政權。378 年阿德里安堡戰役、382 年哥德人定居安排、410 年羅馬遭劫等事件，不能被改寫成一條無差別的「蠻族入侵」直線。Heather（2005）尤其重視匈人壓力如何觸發連鎖反應；要再問羅馬的政策選擇如何擴大或限制危機。
 
+Labels such as Goth and Vandal refer to changing coalitions, not timeless ethnic units. Roman recruitment, settlement, diplomacy, and warfare shaped these groups’ options; they also negotiated and pursued their own goals. Heather (2005) emphasizes how Hunnic pressure altered frontier politics, while the sequence still requires attention to Roman decisions and local circumstances.
 
+### 4. 地區差異與時間尺度會改變答案 / Region and timescale change the answer
 
-### Key equations (S.I. units where applicable)
+帝國西部不是單一經濟體：北非、義大利、高盧、西班牙與不列顛的政治和物質變化不同。法律文本可能顯示中央政府仍在下令，考古遺址卻可顯示貿易網絡縮小；兩者可以同時為真。Brown（1971）把約 150–750 年的轉變置入晚期古代視野；Ward-Perkins（2005）則提醒讀者檢視建築、陶器、貨物流通等物質指標。尺度決定你看見的是延續、斷裂，還是兩者並存。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+The western provinces did not change at one speed. Legal decrees reveal the court’s claims; archaeological distributions test whether institutions and exchange worked locally. Brown (1971) frames a long late-antique transformation, while Ward-Perkins (2005) stresses material disruption. These are different scales of analysis, not mutually exclusive observations.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 5. 史料是行動者的介入，不是監視器錄影 / Sources are interventions, not CCTV
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+奧古斯丁寫《上帝之城》第一卷時，回應的是 410 年羅馬遭劫後「基督教導致災難」的指控；他的文本揭示辯論，不等於中立的災情報告。薩爾維安在《上帝治理論》中以道德和神學語言批判羅馬社會；他的控訴能提供觀念史材料，卻不能直接當作全帝國民意調查。比較作者、受眾、文類、年代和沉默處，並與法律、錢幣、遺址互證。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+Augustine’s *City of God* Book 1 responds to claims, after the sack of 410, that Christianity caused Rome’s misfortunes. Salvian’s *On the Government of God* uses moral and theological argument to criticize Roman society. Both are evidence of contemporary argument, not neutral surveys of public opinion. Compare author, audience, genre, date, and omissions, then test claims against material evidence.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+## 3DG — 三個根本史學分歧 / Three historiographical disagreements
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 1. 崩潰還是轉型？ / Collapse or transformation?
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**轉型論一側：** Brown（1971）以晚期古代框架強調社會、宗教與文化的變動和延續，拒絕把整段歷史只寫成羅馬消失。
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+**崩潰論一側：** Ward-Perkins（2005）指出西部某些地區的物質生活、長距離交換與城市建設出現可觀測退化，不能只用精英文化延續來淡化損失。
 
-### 分歧 1：衰亡 — 必然 vs 偶然 / Fall — Inevitable or Accidental
-**核心問題 / Core question**: 羅馬衰亡是必然還是偶然？
+**裁決方法：** 分開列出文化／制度延續與產量／交換／安全指標；地區和證據類型要明確。延續與退化可能同時發生。
 
-- **一方觀點** / **Side A**: A: 必然 — 結構性腐敗、人口
-- **另一方觀點** / **Side B**: B: 偶然 — 特定皇帝、部落遷徙
+**Transformation:** Brown (1971) emphasizes cultural and social change alongside continuity. **Collapse:** Ward-Perkins (2005) argues that material evidence records serious deterioration in parts of the West. Test both at the same regional and chronological scale; cultural continuity does not by itself disprove economic disruption.
 
-### 分歧 2：基督教 — 原因 vs 結果 / Christianity — Cause or Effect
-**核心問題 / Core question**: 基督教是羅馬衰亡原因還是結果？
+### 2. 帝國自身危機還是外部衝擊？ / Internal weakness or external pressure?
 
-- **一方觀點** / **Side A**: A: 原因 — 吉本、愛德華・吉本傳統
-- **另一方觀點** / **Side B**: B: 結果 — 社會危機反應
+**內部結構側：** 內戰、皇位競逐、財政與軍事指揮的脆弱性，令西部政府難以持續應對危機。此說須證明制度如何失靈，不能把「腐敗」當解釋本身。
 
-### 分歧 3：『衰亡』 — 錯詞 vs 有用 / 'Fall' — Wrong Word or Useful
-**核心問題 / Core question**: 『羅馬衰亡』是錯詞還是有用概念？
+**外部壓力側：** Heather（2005）強調匈人崛起、哥德人移動與羅馬—邊境群體的長期互動，主張外部力量直接削弱西部帝國。
 
-- **一方觀點** / **Side A**: A: 錯詞 — 從未真正『衰亡』，東羅馬延續
-- **另一方觀點** / **Side B**: B: 有用 — 標誌性轉折點
+**裁決方法：** 對每個轉折點追問：外來壓力何時出現？中央有何可行選項？內戰、徵兵及外交如何改變後果？外因和內因不是互斥變項。
 
----
+**Internal accounts** emphasize civil war and the state’s capacity to command resources. **External accounts**, especially Heather (2005), emphasize Hunnic power and frontier coalitions. Evaluate each episode by tracing both the shock and the state’s response; do not use “decadence” as a causal explanation.
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+### 3. 基督教是原因、回應，還是轉型的一部分？ / Was Christianity a cause, response, or part of transformation?
 
-1. 為什麼 **衰亡的多重原因** 是理解 羅馬帝國的衰亡 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 基督教的作用 在多大程度上決定了 Fall of the Roman Empire 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 蠻族入侵的性質 與 東羅馬的延續 之間的張力如何形塑了 200-476 CE 的關鍵轉折？
-4. 如果把 衰亡的多重原因 抽離出來，Fall of the Roman Empire 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 200-476 CE 中，哪個領導人、事件或文本最能代表 衰亡敘事的政治 的極致展現？
-6. 學者之間關於 基督教的作用 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Fall of the Roman Empire 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 蠻族入侵的性質 與 東羅馬的延續 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Fall of the Roman Empire 的哪些歷史經驗正在重演？哪些已經過時？
+**吉本式因果命題：** Gibbon（1776–1789）在《羅馬帝國衰亡史》中把基督教興起列入解釋帝國衰亡的論述。閱讀其第十五、十六章時，需把十八世紀啟蒙史家的論證與當代證據分開。
 
----
+**晚期古代脈絡：** Brown（1971）將基督教化視為帝國社會文化重組的一部分。奧古斯丁對 410 年的回應顯示，基督徒也在解釋帝國災難，而非只造成災難。
 
-# 核心心智模型深化（中英對照）
+**裁決方法：** 說明可辨識的機制（財政、軍隊、皇權、社會網絡），再用同時期基督教與非基督教材料比較。時間上的先後不能單獨證明因果。
 
-## 1. 衰亡的多重原因
+Gibbon (1776–1789) made Christianity part of his explanation in *The History of the Decline and Fall of the Roman Empire*. Brown (1971) places Christianization within wider late-antique change. Augustine’s response to the sack of 410 shows Christians interpreting political catastrophe. A causal claim needs a mechanism and comparative evidence, not chronology alone.
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 衰亡的多重原因 | 衰亡的多重原因 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+## 10Q — 十個深度問題 / Ten deep questions
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+1. 若「西部帝國衰亡」分成皇帝、財政、軍隊、城市交換四個指標，哪一項最先出現可辨識的改變？證據與年代各是什麼？ / Which indicator changes first, and what evidence dates it?
+2. 378 年阿德里安堡戰役的軍事結果，如何與羅馬政府後續的安置、招募或談判政策相連？ / How did Adrianople shape later Roman policy toward Gothic groups?
+3. 若同一批哥德人既曾與羅馬作戰、又曾服役於羅馬，這對「蠻族入侵」一詞造成什麼分析限制？ / What does Gothic service as well as conflict do to the category “invasion”?
+4. 410 年羅馬遭劫，對帝國行政能力與後世羅馬象徵分別造成什麼影響？ / Distinguish administrative consequences from symbolic impact.
+5. 439 年汪達爾人奪取迦太基，透過何種稅收、糧運或海權機制削弱西部皇廷？哪些環節有直接證據？ / Which fiscal, logistical, or naval mechanisms are documented?
+6. 讀奧古斯丁《上帝之城》第一卷時，哪些陳述是回應論敵的修辭？哪些能用其他來源交叉驗證？ / Separate polemic from independently verifiable claims.
+7. 薩爾維安的社會批判可以告訴我們什麼？其神學目的又使哪些推論不可靠？ / What does Salvian reveal, and what does his purpose limit?
+8. 比較 Brown（1971）與 Ward-Perkins（2005）：他們研究的「延續／衰退」使用哪些不同指標？ / Which indicators underlie their competing emphases?
+9. 476 年作為時代分界有何用處？它遮蔽了東羅馬延續、地方政權與制度殘存的哪些事實？ / What does 476 clarify and conceal?
+10. 若用兩件第一手史料和一類考古資料回答「羅馬為何在西方失去皇權」，你會選什麼？如何避免把相關性誤寫成因果？ / Design a defensible evidence set and causal argument.
 
-### 1.3 犀利觀察 / Sharp observation
-講 衰亡的多重原因 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Fall of the Roman Empire 講成偉人故事，忽略了背後的權力結構和物質基礎。
+## 5DD — 五個深度研讀單元 / Five deep dives
 
-### 1.4 Deep test question
-- 請舉出歷史上 衰亡的多重原因 的兩個極端案例，並分析其後果
-- 如果抽離 衰亡的多重原因，Fall of the Roman Empire 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，衰亡的多重原因 怎樣決定了 200-476 CE 的地緣政治？
+### DD1. 476 年：終點、轉折，還是方便的標記？ / 476: end, transition, or marker?
 
-### 1.5 圖解 / Diagram
+西羅馬最後一位通常被稱為皇帝的羅慕路斯・奧古斯都路斯於 476 年被奧多亞塞廢黜。這個政治事件可清楚標出西部皇位不再由另一位皇帝接替；但東部皇帝仍在位，義大利的行政和羅馬法傳統沒有在當年一夜消失。研究者須把「皇帝職位」「地方治理」「帝國認同」分成不同問題。Gibbon 將敘事延伸至 1453 年，也提醒讀者：終點取決於研究者界定的羅馬。
+
+Romulus Augustulus was deposed by Odoacer in 476, a useful marker for the western imperial office. The eastern emperor continued to rule, and Roman administrative practices did not vanish overnight in Italy. Separate the imperial title from local government and Roman political identity. Gibbon’s longer chronology, which ends in 1453, makes clear that definitions of Rome shape the endpoint.
+
+### DD2. 邊境談判、軍事服務與群體形成 / Frontier negotiation and group formation
+
+羅馬的邊境政策包括戰爭，也包括條約、安置、招募與政治交換。「羅馬人對蠻族」的二分法，會遮蔽哥德軍隊在羅馬內戰和皇權競逐中的位置。Heather（2005）把匈人壓力放進跨境連鎖因果；分析時要追蹤特定群體在特定時點如何組成，並區分當事人的自我認同、羅馬史家的外部標籤，以及現代研究者的分類。
+
+Roman frontier policy included warfare, treaty-making, settlement, recruitment, and bargaining. A simple Roman–barbarian binary hides the role of Gothic forces in civil conflict and imperial politics. Heather (2005) traces Hunnic pressure across borders. Follow the formation of particular coalitions and distinguish actors’ identities from labels imposed by Roman writers and modern historians.
+
+### DD3. 迦太基、北非與國家能力 / Carthage, North Africa, and state capacity
+
+汪達爾人在 439 年佔領迦太基，將西部帝國的重要省份與資源移出皇廷控制。要把宏觀說法拆成可驗證問題：哪些稅款或糧食過去送往何處？海上運輸受何影響？後續遠征是否反映財政和軍事限制？Heather（2005）將北非失守置於西部崩解序列；Ward-Perkins（2005）則鼓勵用物質證據觀察地區經濟後果。勿把單一事件直接等同整個帝國的經濟崩潰。
+
+The Vandal capture of Carthage in 439 removed a major province from western imperial control. Break the argument into testable questions about tax flows, grain, maritime transport, and later military options. Heather (2005) places the loss within the political sequence; Ward-Perkins (2005) directs attention to material effects. One provincial loss is not itself proof that every western economy collapsed.
+
+### DD4. 410 年、基督教論辯與歷史記憶 / 410, Christian polemic, and memory
+
+奧古斯丁《上帝之城》第一卷明確回應把羅馬災難歸咎於基督教的異教批評。他的論點是神學辯護，不是事件年表。閱讀時標記他引用或轉述的指控、他選擇的反例，以及他如何把羅馬過往重新敘述。再與不同體裁的記述對讀，問「劫掠」在各作者筆下意味著什麼。該文本可用 New Advent 的 Dods 譯本核讀，譯本源自 1887 年 Schaff 編《尼西亞與後尼西亞教父》第一輯第二卷。[Augustine, *City of God*, Book 1](https://www.newadvent.org/fathers/1201.htm)
+
+Augustine’s *City of God* Book 1 directly answers pagan criticism blaming Christianity for Rome’s calamities. It is theological advocacy, not a neutral chronology. Mark the accusations he reports, the counterexamples he selects, and the Roman past he reconstructs. Compare another genre and ask what “sack” means to each author. The linked English text is Dods’s translation, printed in Schaff’s 1887 *Nicene and Post-Nicene Fathers*, First Series, volume 2.
+
+### DD5. 史料與物質證據如何對話 / How texts and material evidence speak together
+
+政府法令記錄中央政權希望人們遵守什麼；它們本身不能證明每個地方都照辦。薩爾維安的道德指控反映作者的論戰目標；它不能直接證明普遍民意。陶器分布、建築、錢幣與墓葬則有不同的保存偏差和空間涵蓋。Harvard 數位羅馬計畫倡議將翻譯文本、考古材料、地圖與自然科學方法並用。[Harvard DARMC project](https://gis.harvard.edu/digitizing-fall-roman-empire) 強而有力的解釋要讓不同證據互相限制，而不是只挑支持自己的一類。
+
+A law records what the central government wanted enforced, not uniform compliance. Salvian’s moral criticism reflects a polemical purpose, not a representative opinion poll. Pottery, buildings, coins, and burials each have different preservation and spatial biases. Harvard’s digital project combines translated texts, archaeology, maps, and natural-science methods. Strong explanations make these sources constrain one another.
+
+## 10SL — 十個史料研讀與示範解答 / Ten source labs with model answers
+
+每題先寫「來源、作者目的、可支持的推論、不能支持的推論」。原文引句只在指定翻譯可核對處引用；下面的回答以史料定位和分析步驟為主，避免把現代譯文冒充古代原文。
+
+For each lab, identify the source, purpose, warranted inference, and limit. The answers model source criticism rather than present a single final interpretation.
+
+1. **奧古斯丁，《上帝之城》1.1。** 閱讀[第一卷](https://www.newadvent.org/fathers/1201.htm)，列出基督教被指為羅馬失陷禍首的論敵主張。**示範解答：** 此文本確證 410 年後存在把災難與基督教連結的論戰；它不證明所有羅馬人都如此看，也不直接衡量劫掠規模。 / *Augustine, City of God* 1.1: the text establishes a post-410 controversy, not universal public opinion or the scale of damage.
+2. **奧古斯丁，《上帝之城》1.7–1.8（依章節編號）。** 找出他如何討論避難者與聖所。**示範解答：** 將其敘述作為基督教庇護與道德辯護的證言；用其他材料核對避難實況，勿把規範性理想當成完整統計。 / Treat the passage as testimony about sanctuary and Christian moral argument; corroborate actual practice independently.
+3. **薩爾維安，《上帝治理論》Book V。** 閱讀[CCEL 版本全文導覽](https://ccel.org/ccel/salvian/govt/govt)，搜尋對稅負、官員與逃離羅馬統治的段落。**示範解答：** 可分析作者如何把社會不滿納入神意論證；須記錄具體卷章並與法律或其他作者互證，不能從修辭推算帝國人口比例。 / Use the passage to study Salvian’s theological framing; record the exact book/chapter and do not turn rhetoric into demographic statistics.
+4. **薩爾維安，作者序言。** 比較作者自述的寫作目的與其批判語氣。[序言](https://ccel.org/ccel/salvian/govt/govt.iv.i.html)明說其寫作旨在「utility rather than applause」。**示範解答：** 這是作者的自我定位；它有助辨識說服策略，不足以證明作品客觀或無修辭。 / His stated purpose helps identify strategy; it does not make the text neutral.
+5. **奧多亞塞與 476 年。** 比較現代敘事對皇位廢黜的描述與後續東部皇帝的存在。**示範解答：** 476 可標記西部皇位安排改變；應避免說整個羅馬帝國同日終結。以政治名號、控制權和地方行政分層作答。 / Use 476 for a change in western imperial office, not the simultaneous disappearance of Rome.
+6. **Gibbon，《衰亡史》第十五、十六章（1776）。** 讀[可搜尋全文](https://www.ccel.org/ccel/g/gibbon/decline/cache/decline.pdf)，摘錄他對基督教傳播與帝國變化的因果論證。**示範解答：** Gibbon 是十八世紀史學家，需分辨其原始史料引用與自身啟蒙時代論旨；後世引用他不能替代對晚期材料的檢查。 / Separate Gibbon’s use of ancient sources from his eighteenth-century argument.
+7. **Heather（2005）與 Ward-Perkins（2005）。** 對照兩本書的出版社簡介與正文證據：前者強調邊境群體與匈人因素，後者聚焦物質退化。**示範解答：** 出版社簡介只適合定位論旨；正式比較應回到書中注釋、案例與考古證據，不能把簡介當作完整學術論證。[Heather](https://global.oup.com/ushe/product/the-fall-of-the-roman-empire-9780195159547)；[Ward-Perkins](https://global.oup.com/academic/product/the-fall-of-rome-9780192807281)。 / Publisher descriptions orient the debate; verify each author’s evidence in the books.
+8. **法令與實際治理。** 選一份晚期羅馬法令，提出一個其頒行不等於執行的理由，再找地方證據。**示範解答：** 法令首先證明規範與統治意圖；執行範圍須靠文書、考古或後續行政證據。註明法令日期、頒布者和受文對象，不混淆法典編纂日與法律生效日。 / A law shows an intended rule; local evidence is needed to assess enforcement.
+9. **物質證據讀圖。** 以 Harvard 數位羅馬計畫的地圖或考古資料選定一條貿易路線，列出觀察到的材料、地理範圍及替代解釋。**示範解答：** 記錄地圖資料的年代與取樣方式；分布中斷可能來自沉積、發掘或保存差異，需與文本和其他遺址對照。 / State dataset coverage and consider preservation and excavation bias.
+10. **綜合小論證。** 用一件文本、一類物質證據與兩位研究者，回答「476 年是否代表西羅馬帝國衰亡」。**示範解答：** 先界定「衰亡」指西部皇權，論證 476 作為政治標記有效；再以東部延續或地方制度證明它不是文明與羅馬制度的總終點。承認材料所及範圍，避免把「延續」誤當「沒有崩解」。 / Define the claim, use heterogeneous evidence, and distinguish political collapse from institutional continuity.
+
+## 5MR — 五個課程專屬 Mermaid 圖 / Five course-specific Mermaid diagrams
+
+### 1. 主要轉折時間線 / Chronology of key turning points
+
 ```mermaid
-graph TD
-    A[衰亡的多重原因 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title Western Roman Empire: selected turning points
+    284 : Diocletian begins reign
+    312 : Constantine enters Rome after Milvian Bridge
+    378 : Roman defeat at Adrianople
+    395 : Theodosius I dies, sons rule eastern and western courts
+    410 : Alaric's forces sack Rome
+    439 : Vandals capture Carthage
+    451 : Coalition defeats Attila at the Catalaunian Plains
+    455 : Vandal sack of Rome
+    476 : Odoacer deposes Romulus Augustulus
+    480 : Julius Nepos dies, eastern court's claim continues
 ```
 
----
+### 2. 西部皇廷的資源迴路 / Western court resource loop
 
-## 2. 基督教的作用
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 基督教的作用 | 基督教的作用 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 基督教的作用 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Fall of the Roman Empire 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 基督教的作用 的兩個極端案例，並分析其後果
-- 如果抽離 基督教的作用，Fall of the Roman Empire 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，基督教的作用 怎樣決定了 200-476 CE 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[基督教的作用 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    Tax[Taxable provinces] --> Revenue[Imperial revenue]
+    Revenue --> Army[Pay and supply armies]
+    Army --> Security[Frontier and internal security]
+    Security --> Taxable[Ability to collect taxes]
+    Civil[Succession conflict] --> Revenue
+    Civil --> Army
+    Lost[Loss of provinces] --> Revenue
+    Army -->|supports or removes| Court[Western imperial court]
+    Court -->|appoints commanders| Army
 ```
 
----
+### 3. 羅馬與哥德群體關係狀態圖 / Roman–Gothic relations as changing states
 
-## 3. 蠻族入侵的性質
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 蠻族入侵的性質 | 蠻族入侵的性質 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 蠻族入侵的性質 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Fall of the Roman Empire 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 蠻族入侵的性質 的兩個極端案例，並分析其後果
-- 如果抽離 蠻族入侵的性質，Fall of the Roman Empire 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，蠻族入侵的性質 怎樣決定了 200-476 CE 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[蠻族入侵的性質 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+stateDiagram-v2
+    [*] --> FrontierContact
+    FrontierContact --> Conflict: war or failed negotiation
+    FrontierContact --> Recruitment: service in Roman forces
+    Conflict --> Settlement: treaty and land arrangement
+    Recruitment --> CoalitionPolitics: shifting military alliances
+    Settlement --> CoalitionPolitics: bargaining over status and command
+    CoalitionPolitics --> Conflict: renewed war
+    CoalitionPolitics --> SuccessorRule: autonomous political control
+    SuccessorRule --> CoalitionPolitics: diplomacy and service continue
 ```
 
----
+### 4. 因果層級圖：外部壓力不等於自動崩潰 / Causal layers: pressure does not mechanically cause collapse
 
-## 4. 東羅馬的延續
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 東羅馬的延續 | 東羅馬的延續 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 東羅馬的延續 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Fall of the Roman Empire 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 東羅馬的延續 的兩個極端案例，並分析其後果
-- 如果抽離 東羅馬的延續，Fall of the Roman Empire 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，東羅馬的延續 怎樣決定了 200-476 CE 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[東羅馬的延續 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 衰亡敘事的政治
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 衰亡敘事的政治 | 衰亡敘事的政治 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 衰亡敘事的政治 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Fall of the Roman Empire 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 衰亡敘事的政治 的兩個極端案例，並分析其後果
-- 如果抽離 衰亡敘事的政治，Fall of the Roman Empire 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，衰亡敘事的政治 怎樣決定了 200-476 CE 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[衰亡敘事的政治 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Fall of the Roman Empire 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Fall of the Roman Empire 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 羅馬帝國的衰亡，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    H[Hunnic expansion and frontier displacement] --> M[Migration and coalition change]
+    M --> R[Roman admission, recruitment, diplomacy, or war]
+    C[Civil war and rival claimants] --> R
+    R --> F[Military and fiscal consequences]
+    L[Loss of tax-rich regions] --> F
+    F --> W[Reduced western court capacity]
+    W --> P[Regional rulers gain bargaining power]
+    P --> E[Western imperial office ends in 476]
+    E --> Q{What remains?}
+    Q --> East[Eastern Roman government continues]
+    Q --> Local[Local Roman law and administration vary by region]
 ```
 
----
+### 5. 史料互證與推論邊界 / Triangulation and inference limits
 
-# 總結 / Closing 5-Point Deep Insights
+```mermaid
+flowchart LR
+    A[Text: Augustine or Salvian] --> P[Purpose, audience, genre]
+    B[Law or administrative record] --> C[Rule intended by government]
+    D[Archaeology: pottery, buildings, coins] --> E[Material pattern by place and date]
+    P --> X[Claim with stated limits]
+    C --> X
+    E --> X
+    X --> V{Independent corroboration?}
+    V -->|Yes| S[Stronger bounded inference]
+    V -->|No| U[Keep claim provisional and narrow]
+```
 
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
+## 十週自學安排 / Ten-week self-study sequence
 
-**自學建議 / Study tips**: 配合 Fall of the Roman Empire 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 週次 Week | 主題 Focus | 讀寫任務 Output |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 1 | 何謂晚期古代與「衰亡」 / Defining late antiquity and “fall” | 定義四種結果指標；建立初始時間線 / Define four outcomes and draft a timeline |
+| 2 | 皇權重組與軍事動員 / Imperial reorganization and armies | 繪製皇廷—軍隊—稅收因果圖 / Map court, army, and revenue |
+| 3 | 邊境遷徙與哥德政治 / Frontier movement and Gothic politics | 比較入侵、安置、服役三種關係 / Compare invasion, settlement, service |
+| 4 | 阿德里安堡與談判 / Adrianople and negotiation | 用事件前後資料檢驗政策變化 / Test policy change against evidence |
+| 5 | 410 年羅馬遭劫 / The sack of Rome in 410 | 近讀奧古斯丁並標示修辭 / Annotate Augustine’s argument |
+| 6 | 北非與汪達爾政權 / North Africa and Vandal rule | 追蹤迦太基失守的資源機制 / Trace the resource mechanism |
+| 7 | 匈人、阿提拉與聯盟 / Huns, Attila, and coalitions | 把事件時間線與地圖結合 / Combine chronology and map |
+| 8 | 476 及其後 / 476 and after | 區分西部皇位與東部國家延續 / Separate western office from eastern continuity |
+| 9 | 史學爭論 / Historiographical debate | 對讀 Brown、Heather、Ward-Perkins / Compare their evidence and scales |
+| 10 | 綜合研究交付 / Final synthesis | 完成下列一頁研究簡報 / Complete the one-page research brief below |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+**期末交付物 / Final output:** 以 800–1,000 字（中文或英文）回答：「476 年是西羅馬帝國結束的好標記嗎？」提交一張有比例尺或來源說明的地圖、一條至少 8 個節點的時間線、兩段第一手材料分析，以及一段比較兩位現代學者的史學段落。每個事實註明來源；將確定事實、合理推論與未解問題分開標記。
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+**評分準則 / Rubric:** 論題清楚（20%）；第一手史料批判（25%）；不同類證據互證（20%）；史學比較（20%）；圖表、日期與引註可核查（15%）。
 
+## 核心閱讀與來源 / Core readings and sources
 
+### 課程與研究計畫 / Course and research project
 
-## 中文總結 (Bilingual Summary)
+- [Harvard Department of History, Hist 29: The Fall of the Roman Empire](https://history.fas.harvard.edu/class/hist-29-fall-roman-empire). 課程頁列出 Fall、2025 年開課與授課安排。 / Official course listing.
+- [Harvard Center for Geographic Analysis, “Digitizing the Fall of the Roman Empire”](https://gis.harvard.edu/digitizing-fall-roman-empire). 說明考古、翻譯史料、地圖與自然科學研究方法。 / Project description of methods and digital mapping.
 
-呢個 course 涵蓋咗以下核心概念：
+### 一手史料 / Primary sources
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+- [Augustine, *The City of God*, Book 1](https://www.newadvent.org/fathers/1201.htm). 對 410 年羅馬遭劫後的宗教政治論戰作出回應；所連結英文為 Marcus Dods 譯本，收入 Philip Schaff 編 1887 年版本。 / A Christian response to post-410 debate; translated by Dods and printed in Schaff’s 1887 edition.
+- [Salvian, *On the Government of God*](https://ccel.org/ccel/salvian/govt/govt). 第五世紀教士的神學與社會批判；閱讀時把作者修辭目的納入證據分析。 / Fifth-century clerical critique; read as polemic as well as testimony.
+- [Edward Gibbon, *The History of the Decline and Fall of the Roman Empire*](https://www.ccel.org/ccel/g/gibbon/decline/cache/decline.pdf). 第一卷包含第十五、十六章對基督教興起的討論；作品於 1776–1789 年分卷出版。 / Eighteenth-century historical interpretation; volume 1 includes chapters 15–16 on Christianity.
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+### 史學著作 / Modern scholarship
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+- Peter Brown, *The World of Late Antiquity: AD 150–750* (1971). 將羅馬世界置於跨數世紀的社會文化轉型中。 / A long late-antique frame for social and cultural change.
+- Peter Heather, *The Fall of the Roman Empire: A New History of Rome and the Barbarians* (2005). [Oxford University Press 書目頁](https://global.oup.com/ushe/product/the-fall-of-the-roman-empire-9780195159547)列出出版日期及其重視邊境群體、匈人與西部崩解的論旨。 / OUP records its 2005 publication and frontier-focused thesis.
+- Bryan Ward-Perkins, *The Fall of Rome and the End of Civilization* (2005；OUP 平裝版 2006). [Oxford University Press 書目頁](https://global.oup.com/academic/product/the-fall-of-rome-9780192807281)列出作者及版本資料；作品強調晚期西方的物質變化。 / OUP publication page; a material-history challenge to accounts of peaceful transformation.
+- Edward Gibbon, *The History of the Decline and Fall of the Roman Empire* (1776–1789). 作為史學史文本閱讀，不把吉本的論旨直接當作現代共識。 / Read as historiography, not as current scholarly consensus.
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+**術語提示 / Terms:** “Fall”在本文通常指西部皇權失去統治能力；“late antiquity”指一種史學分期而非各地同步變化；“barbarian”是希臘—羅馬來源使用並帶有價值判斷的稱呼，本文在討論古代話語時保留引號，敘述群體時優先使用具體政治名稱。
 
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+**閱讀規則 / Reading discipline:** 先讀史料，再讀二手研究；逐條記下作者、寫作年代、事件年代、文本傳承與翻譯版本。現代學者年份標示作品出版年；古代事件年份須與作品寫作年份區分。引用網頁需記錄章節或卷次，以便回查。

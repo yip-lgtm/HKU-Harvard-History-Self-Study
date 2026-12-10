@@ -1,762 +1,285 @@
 # Hist132 拜占庭世界的旅行者 / Travelers in the Byzantine World
 
-**Instructor**: Prof. Dimiter Angelov
-**Department**: History, Harvard
-**Official source**: https://history.fas.harvard.edu/fall-courses
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程 / Course:** HIST 132 — *Travelers in the Byzantine World*（Seminar）  
+**學期 / Term:** Fall 2025；授課教師 / Instructor: Prof. Dimiter Angelov；週三 3:45–5:45 p.m.  
+**官方課程頁 / Official listing:** [Harvard History Department](https://history.fas.harvard.edu/class/hist-132-travelers-byzantine-world)；[Harvard Center for Jewish Studies 課程說明](https://cjs.fas.harvard.edu/academics/courses/courses-fall-2025/hist-132-travelers-in-the-byzantine-world-seminar/)。[1] [2]
 
----
+Harvard 的課程說明指出，本 seminar 以曾到訪君士坦丁堡及拜占庭其他地區的旅行者第一手記述為起點，探討拜占庭文明、中世紀跨文化接觸、旅行經驗，以及旅行、民族誌與政治的關係；材料從西方、伊斯蘭、猶太與俄羅斯作者中選取。[2] 本指南依這一用途設計自學路線，不冒充該年度實際 syllabus，也不臆造每週閱讀安排。
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
-## What are the 5 core mental models every expert shares?
+The seminar begins with first-hand accounts by travelers who visited Constantinople and other parts of the Byzantine world. Harvard frames its questions around Byzantine civilization, medieval cross-cultural contact, the experience of travel, and the links between travel, ethnography, and politics. Its source pool includes western, Islamic, Jewish, and Russian writers.[2] This guide follows that remit; it does not claim to reproduce the course’s unpublished weekly syllabus.
 
-1. **拜占庭作為帝國轉運點 / Byzantium as Imperial Crossroads**
-   君士坦丁堡（後來的伊斯坦布爾）是絲綢之路西端，控制了歐亞香料、絲綢和奴隸貿易的核心節點。745-1045年間拜占庭與阿拉伯、斯拉夫和維京商人的互動，塑造了中世紀早期的全球貿易網絡。Walter Pohl追蹤了維京人如何在拜占庭的商業網絡中扮演關鍵角色——從基輔到君士坦丁堡的「瓦良格商路」是北歐與拜占庭帝國經濟一體化的關鍵走廊。
+## 自學目標與使用方法 / Learning goals and route
 
-   代表學者: Walter Pohl, *The Vikings* (2018); Cyril Mango, *Byzantinia* (1980); Jonathan Shepard, *Byzantium and its Neighbours* (2010)
+完成本指南後，學習者應能：辨析旅行者的行程、身分與委託關係；把文本當作經過選擇和編輯的證據；比較不同宗教與語言社群對君士坦丁堡的描述；將旅行敘事與外交、商業、朝聖及軍事事件互證；提出能被史料反駁或支持的解釋。建議順序：先讀五個心智模型，再做三項史學分歧，最後完成五篇史料深讀與十題解答。
 
-2. **旅行者文書作為歷史方法 / Travel Writing as Historical Method**
-   拜占庭旅行者文書——從7世紀敘利亞商人到13世紀馬可孛羅——提供了帝國邊緣群體的第一手觀察。Rosamond Mack追蹤了拜占庭如何通過商品和觀念交換與外部世界連接。阿拉伯地理學家伊本·赫勒敦（Ibn Khaldun）在《歷史緒論》(1377)中記錄了他在北非和敘利亞的觀察——這些記載與拜占庭文書形成互補，揭示了中世紀旅行者的多元視角。
+By the end, learners should be able to reconstruct a traveler’s route, social position, and reporting relationship; treat a narrative as shaped evidence rather than transparent reportage; compare accounts across religious and linguistic communities; corroborate travel writing with diplomatic, commercial, pilgrimage, and military evidence; and build an argument that sources can test. Work through the five models, three debates, five source studies, and ten questions in that order.
 
-   代表學者: Rosamond Mack, *Bazaar of Byzantium* (2002); Michael Whitby, *The Emperor's Scroll* (2000); Ibn Khaldun, *Muqaddimah* (1377)
+## 5MM：五個核心心智模型 / Five mental models
 
-3. **十字軍東征與拜占庭的碰撞 / The Crusades and Byzantium**
-   1204年第四次十字軍攻陷君士坦丁堡，是中世紀最嚴重的文化浩劫。威尼斯共和國出於商業利益操縱十字軍，導致拉丁帝國建立（1204-1261），拜占庭流亡政權延續57年。Thomas Madden (2005)揭示了這次「聖戰」背後的商業算計：威尼斯總督恩里科·丹多洛（Enrico Dandolo）——一位失明的80歲老人——親自率軍攻城，他的家族在威尼斯-拜占庭貿易中獲利數代。
+### 1. 旅行是被條件化的接觸 / Travel is structured contact
 
-   代表學者: Thomas Madden, *The Fourth Crusade* (2005); Jonathan Harris, *Byzantium and the Crusades* (2014); Michael Angold, *The Byzantine Empire* (2014)
+Travelers move through permissions, roads, ships, borders, hosts, interpreters, and risks. A route is not a neutral line on a map: officials may regulate access, hosts may guide what visitors see, and weather or conflict can redirect a journey. Constantine VII’s *De Administrando Imperio*, compiled for his son Romanos II around 948–952, describes neighboring peoples and offers political counsel; it is an imperial text about managing relations, not a traveler’s neutral field notebook.[3]
 
-4. **朝聖者、商人與外交官網絡 / Networks of Pilgrims, Merchants, and Diplomats**
-   9-11世紀，拜占庭外交官在阿拉伯哈里發、西部法蘭克和基輔羅斯之間穿梭談判。伊琳娜女皇（797-802）的外交手腕尤其引人注目——她同時與法蘭克和巴格達維持關係以維護帝國安全。拜占庭外交的核心原則——以宗教正統性換取政治承認——塑造了中世紀外交的基本邏輯。
+旅行要經過許可、道路、船舶、邊境、接待者、口譯與風險。路線不是地圖上的中性線條：官員能限制進入，接待者能引導所見，天候或戰事也會改變行程。君士坦丁七世約於 948–952 年為其子羅曼努斯二世編纂《帝國行政論》，談論鄰近族群並提出政治建議；它是治理關係的宮廷文本，不是旅行者的中立田野筆記。[3]
 
-   代表學者: Warren Treadgold, *A History of Byzantine State* (1997); Judith Herrin, *Byzantium* (2007); Dimiter Angelov, *Byzantine Historical Writing* (2019)
+**分析提示 / Analytical prompt:** Who enabled this journey, and whose account of the place did the traveler depend on? / 誰讓這趟旅程成行？旅行者又依賴誰來理解所到之處？
 
-5. **宗教朝聖的網絡效應 / Network Effects of Religious Pilgrimage**
-   從耶路撒冷到君士坦丁堡的朝聖路線，構成了中世紀最重要的文化傳播網絡之一。俄羅斯朝聖者如丹尼爾（1106年）在聖地留下的記錄，揭示了東正教世界如何整合拜占庭、敘利亞和埃及的朝聖經濟。朝聖者攜帶的聖物、經文和手工藝品，構成了一種非正式的「文化物種大交換」。
+### 2. 旅行記是有位置的知識 / Travel writing is situated knowledge
 
-   代表學者: John Collins, *Sacred Commence* (2019); Michael the Syrian on pilgrimage networks; Sergey Ivanov, *Pearled Light* (2011)
+A text records what its author could see, was permitted to see, remembered, and chose to tell a particular audience. Genre matters: pilgrimage itinerary, diplomatic manual, merchant account, chronicle, and retrospective memoir have different purposes. Anna Komnene’s *Alexiad*, written in the twelfth century about her father Alexios I’s reign, is valuable for the First Crusade and Byzantine court politics, but its family perspective and literary design shape what it emphasizes.[4]
 
----
+文本記錄作者能看見、獲准看見、記得住，以及選擇對特定讀者講述的內容。文類會影響證據：朝聖行程、外交手冊、商人記錄、編年史與回憶錄各有目的。安娜·科穆寧的《阿萊克修斯傳》寫於十二世紀，敘述其父阿萊克修斯一世的統治，對第一次十字軍與宮廷政治很重要；家族立場和文學安排也形塑了她的取捨。[4]
 
+### 3. 相遇也在分類 / Encounters produce categories
 
+Travelers describe people through inherited labels—“Roman,” “Frank,” “Saracen,” “Jew,” or “Rus”—and through practical encounters such as worship, food, trade, language, and law. Those labels tell us about the observer’s political and religious vocabulary as much as about the people observed. Read descriptions as acts of classification: ask what distinctions the writer makes and what those distinctions permit the writer to claim.
 
-### Key equations (S.I. units where applicable)
+旅行者會沿用既有稱呼來描寫人群，例如「羅馬人」、「法蘭克人」、「薩拉森人」、「猶太人」或「羅斯人」；也會記錄禮拜、飲食、交易、語言與法律等接觸。這些稱呼同時透露觀察者的政治與宗教語彙。閱讀族群描寫時，要問作者劃了什麼界線，以及這些界線讓作者能提出什麼主張。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### 4. 君士坦丁堡是樞紐，也是政治舞台 / Constantinople is a hub and a political stage
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+The city’s strategic location mattered, but a “crossroads” metaphor can hide the institutions and people that made movement possible. Ports, markets, court ceremony, churches, and diplomatic reception shaped the experience of arrival. The *De Administrando Imperio* offers one elite view of how the court represented its neighbors; travelers’ accounts can be compared against that view rather than treated as proof that the empire controlled every route.[3]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+君士坦丁堡的地理位置重要，但「十字路口」這個比喻會遮蔽促成流動的制度與人群。港口、市場、宮廷儀式、教堂與外交接待共同形塑抵達經驗。《帝國行政論》呈現宮廷如何描繪鄰邦；旅行記可拿來與這種精英視角比較，不能因此推論帝國控制所有路線。[3]
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### 5. 旅行網絡是多中心、會改變的 / Travel networks are plural and change over time
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+There was no single medieval route or uniform “Byzantine world.” A pilgrim’s itinerary, a diplomatic mission, and an army’s passage had different endpoints, patrons, and constraints. The Fourth Crusade illustrates how finance, transport, political bargaining, and religious aims could collide. The surviving accounts by Geoffrey of Villehardouin and Robert of Clari differ in social position and narrative perspective; neither should stand alone as the whole story.[5]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+中世紀沒有唯一的旅行路線，也沒有同質的「拜占庭世界」。朝聖行程、外交使團與軍隊通道，各有目的地、資助者和限制。第四次十字軍顯示資金、運輸、政治交涉與宗教目標如何碰撞。維爾哈杜安與羅伯特·德·克拉里的存世記述，作者社會位置和敘事角度不同；任何一篇都不能獨自代表全貌。[5]
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+## 3DG：三項史學分歧 / Three historiographical debates
 
-## 問題 2：3 個 SPECIFIC 根本分歧
-## What are the 3 fundamental disagreements in this field?
+### 1. 旅行者是觀察者，還是政治行動者？ / Observer or political actor?
 
-### 分歧 1：拜占庭認同 / Byzantine Identity — Roman or Greek?
-**核心問題**: 拜占庭人究竟認為自己是羅馬帝國的繼承者還是希臘文化的代表？
+**A — 資訊蒐集觀點：**旅行者提供地理、制度、風俗和接待方式的觀察，研究者可從細節重建跨文化接觸。  
+**B — 權力關係觀點：**旅行往往依賴宮廷、商業或宗教機構；作者的目的與受眾會篩選資訊。  
+**裁決方法：**把作者自述的行程，與文本用途、寫作時間、贊助關係及其他社群的記錄並讀。*De Administrando Imperio* 是宮廷政治文本，適合研究帝國知識如何組織，不可直接當作所有鄰邦的客觀民族誌。[3]
 
-- **一方觀點 / Side A**: 羅馬 — 拜占庭皇帝自稱「羅馬人的皇帝」（Basileus Rhomaion），東正教會自視為羅馬正教；帝國的官方名稱直到1204年仍然是「羅馬尼亞」（Romania）
-- **另一方觀點 / Side B**: 希臘 — 7世紀阿拉伯征服後，帝國核心區域完全希臘化，米哈伊爾三世正式以希臘語為官方語言；希臘文化（荷馬、柏拉圖）在知識分子中重新獲得崇高地位
+**A — Information-gathering view:** Travelers record geography, institutions, customs, and reception; these details help reconstruct contact.  
+**B — Power-relations view:** Journeys often depend on courts, commercial interests, or religious institutions, while purpose and audience filter what gets recorded.  
+**How to judge:** Compare the reported itinerary with genre, date of composition, patronage, and accounts from other communities. *De Administrando Imperio* is a court text suited to studying imperial knowledge, not a neutral ethnography of every neighboring people.[3]
 
-### 分歧 2：十字軍 — 解放還是掠奪？/ The Crusades — Liberation or Plunder?
-**核心問題**: 十字軍東征對拜占庭帝國的影響是正面接觸還是系統性破壞？
+### 2. 1204 年是威尼斯商業操控，還是多方危機的結果？ / Was 1204 Venetian manipulation or a multilateral crisis?
 
-- **一方觀點 / Side A**: 接觸 — 十字軍帶來了西歐商品和技術，加強了東西方文化交流；拜占庭公主Anna Komnene的《阿萊克修斯傳》(1148)是拜占庭文學的頂峰
-- **另一方觀點 / Side B**: 掠奪 — 1204年洗劫君士坦丁堡，掠走聖馬可遺物，威尼斯拿走青銅馬；城中聖像和手稿被搶劫一空；拉丁帝國統治期間（1204-1261）拜占庭文化幾乎滅絕
+**A — 威尼斯主導說：**船隊合約、欠款與威尼斯的海上能力，讓它對遠征方向具有重大影響。  
+**B — 多因解釋：**十字軍兵力與資金短缺、拜占庭王位爭端及多方決策共同推動事件；「威尼斯從一開始就策畫攻城」不能只憑結果倒推。福特漢大學史料選集所收文本呈現合約、欠款與改道，但不同作者立場不一；因此應比較，而非將一方敘事當作定論。[5]
 
-### 分歧 3：旅行者記述 — 客觀還是偏見？/ Travel Accounts — Objective or Biased?
-**核心問題**: 拜占庭旅行者文書在多大程度上反映了真實觀察，而非意識形態投射？
+**A — Venetian-control thesis:** The fleet contract, unpaid balance, and Venice’s naval capacity gave it substantial influence over the expedition’s direction.  
+**B — Multicausal interpretation:** Shortfalls in men and funds, Byzantine dynastic conflict, and decisions by several parties shaped the outcome; one cannot infer an original Venetian master plan from the final sack. The Fordham source collection preserves documents on the contract, debt, and diversion, but authors differ in perspective. Compare them rather than treating one account as conclusive.[5]
 
-- **一方觀點 / Side A**: 客觀 — 商人文書記錄具體交易路線和商品價格；外交報告通常包含精確的人口和軍事數據
-- **另一方觀點 / Side B**: 偏見 — 東正教朝聖者對伊斯蘭世界充滿宗教偏見；十字軍將拜占庭人視為衰落文明；伊本·白圖泰對中國的記載充滿驚奇和誤解
+### 3. 旅行記能否證明「拜占庭」是一個統一文化？ / Can travel writing prove a unified Byzantine culture?
 
----
+**A — 共享制度與宗教文化：**宮廷儀式、基督教教會和帝國政治語彙，提供跨地區的共同參照。  
+**B — 多樣性與情境：**語言、地方社會、宗教社群與政治忠誠不一；外來者所見的宮廷也不等於地方生活。  
+**裁決方法：**以具體地點、時間、文本類型和群體為單位比較，不把後世「東西方」分類投射成當時人的固定身分。安娜·科穆寧的宮廷敘事和外來旅行者描述可互照，也須分辨作者對象與寫作目的。[2] [4]
 
-## 問題 3：10 個 PROBING 深度問題
-## 10 deep questions that distinguish real understanding from memorization
+**A — Shared institutions and religious culture:** Court ceremony, church structures, and imperial political language created points of reference across regions.  
+**B — Diversity and context:** Language, local society, religious communities, and political allegiance varied; a visitor’s court experience cannot stand for everyday life everywhere.  
+**How to judge:** Compare particular places, dates, genres, and communities; do not project later East–West categories as fixed identities in the past. Anna Komnene’s court narrative can be read beside outside visitors’ accounts, while keeping authorial audience and purpose in view.[2] [4]
 
-1. 為什麼 **拜占庭作為帝國轉運點** 是理解 拜占庭世界的旅行者 的核心前提？這個假設如果不成立，歷史敘事會如何崩解？
-2. 在 **ca. 500-1500** 中，**十字軍東征與拜占庭** 與 **旅行者文書作為歷史方法** 的張力如何產生了最具爭議的歷史轉折？
-3. 如果把 **朝聖者、商人與外交官網絡** 抽離，拜占庭世界的旅行者 的核心邏輯會怎樣變化？
-4. 哪位歷史人物、事件或文本最能代表 **宗教朝聖的網絡效應** 的極致展現？這個代表性是正當的嗎？
-5. 學者之間關於 **拜占庭作為帝國轉運點** 的爭論，在多大程度上反映了史料解釋的差異，而非意識形態對抗？
-6. 在 **ca. 500-1500** 中，**十字軍東征** 與 **宗教朝聖的網絡效應** 的歷史後果，哪個對當代的影響更深？
-7. 對 拜占庭世界的旅行者 而言，「西方中心主義」是分析的核心框架，還是後人強加的？
-8. 如果你是當時的威尼斯商人，面對 **拜占庭作為帝國轉運點** 與 **十字軍東征** 的衝突，你的優先選擇是什麼？
-9. 當代哪些政治現象是 **拜占庭作為帝國轉運點** 的延續或反動？這種歷史聯繫是否被過度簡化？
-10. 在數字時代，**旅行者文書作為歷史方法** 的運作方式與歷史上相比，發生了哪些質的變化？
+## 10Q：十個深度問題 / Ten probing questions
 
----
+1. 一篇旅行記哪些部分能支持「曾親身到訪」的推論？哪些部分可能來自口述、翻譯或後來編輯？ / Which features support an inference of firsthand travel, and which may derive from oral report, translation, or later editing?
+2. 同一座城市若被朝聖者、外交使節和商人描述，哪些差異來自目的，哪些可能來自觀察位置？ / If a pilgrim, envoy, and merchant describe the same city, which differences reflect purpose and which reflect vantage point?
+3. 宮廷接待與儀式如何把外交權力轉成旅行者能看見的場景？ / How did court reception and ceremony turn diplomatic power into a visible experience for visitors?
+4. 「羅馬人」等族群名稱在文本中是自稱、外稱，還是作者的分類？如何判斷？ / In a text, is a label such as “Roman” self-identification, an outsider’s name, or the writer’s category? How can you tell?
+5. 旅行記記載陌生風俗時，如何區分觀察、傳聞、修辭與道德判斷？ / When a travel account describes unfamiliar customs, how do you separate observation, hearsay, rhetoric, and moral judgment?
+6. 第四次十字軍的船運合約與欠款，能說明哪些因果，又有哪些事情仍須其他史料解釋？ / What do the Fourth Crusade’s transport contract and debt explain, and what still requires other evidence?
+7. 比較維爾哈杜安和羅伯特·德·克拉里時，作者的階級位置如何改變「軍隊知道什麼」的敘事？ / How does the social position of Villehardouin and Robert of Clari shape their accounts of what the army knew?
+8. 若旅行者的文本由抄寫者或譯者傳世，研究者如何處理作者聲音與文本傳承之間的距離？ / If a traveler’s work survives through scribes or translators, how should historians handle the distance between authorial voice and textual transmission?
+9. 一則旅行記可以作為「跨文化接觸」的證據，但為何不必然證明雙方平等或互相理解？ / Why can an account document cross-cultural contact without proving equality or mutual understanding?
+10. 若兩篇第一手敘述對同一事件相互矛盾，你會如何設計一個可檢驗、而非先入為主的解釋？ / If two firsthand accounts contradict each other, how would you design a testable explanation rather than assume one is right?
 
-# 核心心智模型深化（中英對照）
+## 5DD：五個深讀單元 / Five deep dives
 
-## 1. 拜占庭作為帝國轉運點 — Byzantium as Imperial Crossroads
+### DD1 — 誰在移動，誰在替他們寫作？ / Who travels, and who writes for them?
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 核心爭議 |
-|---|---|---|---|
-| Byzantium as crossroads | 拜占庭作為轉運點 | 絲路西端+地中海貿易 | 帝國 vs 商業 |
-| Silk Road terminus | 絲綢之路終點 | 香料+絲綢+奴隸 | 東西交流 |
-| Viking trade route | 瓦良格商路 | 基輔-君士坦丁堡 | 北歐-拜占庭 |
-| Golden Horn | 金角灣 | 帝國港口 | 商業樞紐 |
+**English.** Start with the Harvard course’s four source communities—western, Islamic, Jewish, and Russian—and ask who could travel, under what protection, and for which audience. “Firsthand” describes proximity, not freedom from mediation. A traveler may dictate to a scribe, rely on interpreters, or compose after returning. Keep separate the traveler, narrator, compiler, copyist, and translator whenever the evidence permits.[2]
 
-### 1.2 核心史料 / Primary Sources
-- **商人文書**: 敘利亞商人格本哈尼（Ghiben al-Mahall, 9th c.）的商隊記錄；埃及猶太商人文書（Geniza）
-- **外交檔案**: 拜占庭外交手冊（*De Administrando Imperio*, 948年）；與阿拉伯和斯拉夫的條約文本
-- **考古證據**: 斯德哥爾摩博物館藏瓦良格銀器；君士坦丁堡港灣考古
+**中文。** 先從哈佛課程列出的西方、伊斯蘭、猶太與俄羅斯材料出發，追問誰能旅行、依靠何種保護、面向何種讀者。「第一手」表示接近事件，不代表沒有中介。旅行者可能口述給書記、依賴口譯，或返程後才寫作。只要證據允許，就把旅行者、敘述者、編者、抄寫者和譯者分開考察。[2]
 
-### 1.3 袁騰飛式犀利觀察
-看待拜占庭作為帝國轉運點，關鍵在於問：誰控制了交通節點，誰就控制了信息和利潤。君士坦丁堡的地理位置不是天然優勢——是皇帝的商業政策和軍事力量將其轉化為帝國轉運點。
+### DD2 — 旅途中的拜占庭，不等於宮廷的拜占庭 / Byzantium on the road is not Byzantium at court
 
-### 1.4 Deep Q 測試題
-1. 如果威尼斯商人沒有在1204年洗劫君士坦丁堡，拜占庭帝國的歷史會走向何方？
-2. 絲綢之路上的哪些商品同時是宗教傳播的載體？
-3. 拜占庭與維京商路的「北方通道」與南方的「絲路」之間的經濟關係如何？
+**English.** Constantine VII’s *De Administrando Imperio* offers a court-centered view of neighboring peoples and political relations. A traveler’s account may instead foreground a harbor, monastery, market, or lodging. These genres answer different questions. Compare what each text makes visible, and note what each leaves outside its frame.[3]
 
-### 1.5 Mermaid 概念圖
+**中文。** 君士坦丁七世《帝國行政論》從宮廷角度描繪鄰邦與政治關係。旅行者的敘述則可能集中在港口、修道院、市場或住宿。兩種文類回答不同問題。比較它們讓哪些事物可見，也記下哪些事物被排除在敘述之外。[3]
+
+### DD3 — 描寫他者的語言同時暴露作者 / Describing others also reveals the observer
+
+**English.** Ethnographic detail is not an unfiltered catalogue of customs. A writer’s labels and contrasts can make a political argument or affirm religious belonging. Read each description twice: first for the reported practice, then for the work the description performs in the narrative. Check whether another account independently attests the practice.
+
+**中文。** 民族誌式細節不是未經過濾的風俗清單。作者的稱呼和對比可能在論證政治立場，或確認宗教歸屬。每段描寫讀兩遍：先找作者報告了什麼行為，再問這段描寫在敘事中發揮什麼作用；之後檢查其他文本是否獨立記載同一行為。
+
+### DD4 — 1204 年：把契約、欠款與敘事放在一起 / 1204: read contracts, debts, and narratives together
+
+**English.** Fordham’s collection reproduces a Villehardouin account of the Venetian transport agreement and a Robert of Clari account of the crusaders’ inability to pay. Its introductory note explicitly distinguishes Villehardouin, a leader writing an “official” account, from Clari, a poorer knight useful for another view of what the army knew. The collection also cautions against an older allegation of a Venetian pact with Egypt. The exercise is to trace what each source says, then test the causal story against the others.[5]
+
+**中文。** 福特漢大學選集收錄維爾哈杜安對威尼斯運輸協議的敘述，也收錄羅伯特·德·克拉里對十字軍無力付款的記載。導言指出，身為領袖的維爾哈杜安寫出「官方」敘事；較低階的騎士克拉里則能提供軍隊認知的另一角度。選集也提醒讀者，舊說所稱威尼斯與埃及締約，已不為現代學者普遍接受。練習重點是分別追蹤各文本的說法，再互相檢驗因果敘事。[5]
+
+### DD5 — 史料互證與不確定性管理 / Corroboration and disciplined uncertainty
+
+**English.** A travel narrative is evidence for both reported events and the author’s representation of them. Corroborate dates, routes, titles, and political claims with independent sources where possible. If sources disagree, identify the disagreement precisely and state what evidence would discriminate between explanations. Avoid converting a vivid anecdote into a general rule about an entire people or period.
+
+**中文。** 旅行敘事既是事件的證據，也是作者如何呈現事件的證據。可行時，應以獨立來源互證日期、路線、稱號與政治主張。來源相異時，要明確指出分歧，並說明什麼證據能區分不同解釋。不可把生動軼事擴大成整個族群或時代的通則。
+
+## 10SL：十個史料實驗與示範解答 / Ten source labs with model answers
+
+以下是方法示範，答案是可辯護的閱讀路徑，不是唯一標準答案。讀者可先遮住解答，寫出主張、證據與限制，再對照。
+
+These are method demonstrations, not the only acceptable answers. Cover the model answer, write a claim with evidence and a limitation, then compare.
+
+### SL1 — 課程範圍如何定義？ / What defines the course?
+
+**史料 / Source:** Harvard Center for Jewish Studies 課程頁。[2]  
+**任務 / Task:** 列出課程頁明言的四種旅行者傳統及四個議題。  
+**示範解答 / Model answer:** 四種來源群體是西方、伊斯蘭、猶太與俄羅斯旅行者；課程議題包括拜占庭文明、跨文化接觸、旅行經驗，以及旅行、民族誌與政治的交織。這說明課程以文本比較和接觸史為中心，不是單純的交通史。 / The page names western, Islamic, Jewish, and Russian travelers; its questions concern Byzantine civilization, cross-cultural contact, travel experience, and the links among travel, ethnography, and politics. The course is therefore organized around textual comparison and contact, not transport history alone.
+
+### SL2 — 宮廷文本能告訴我們什麼？ / What can a court text tell us?
+
+**史料 / Source:** Constantine VII, *De Administrando Imperio*, ca. 948–952；[Greek and English edition record](https://archive.org/details/porphyrogenitus-1967-dai).[3]  
+**任務 / Task:** 說明文本的預期用途如何影響其證據價值。  
+**示範解答 / Model answer:** 它是皇帝為繼承人提供內外政策建議的文本，並描述周邊政體及群體。因此可用來研究宮廷如何組織對鄰邦的知識；若要推斷鄰邦自身觀點，則須與其本地來源互證。 / It was written as policy counsel for an emperor’s heir and describes neighboring peoples and polities. It is strong evidence for how the court organized knowledge about neighbors; claims about those neighbors’ own views require their sources as well.
+
+### SL3 — 文類與作者位置 / Genre and authorial position
+
+**史料 / Source:** Anna Komnene, *Alexiad*；[Fordham text and edition notes](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad.asp).[4]  
+**任務 / Task:** 為何不能把《阿萊克修斯傳》當作無立場的旅行日誌？  
+**示範解答 / Model answer:** 它是安娜對父親統治的歷史敘述，不是旅行日誌。福特漢版本列出其十五卷所涵蓋的政爭、戰事與第一次十字軍，也說明英譯本的出版資訊。研究者應利用其近宮廷視角，同時分析作者如何安排父親的政治形象。 / It is Anna’s history of her father’s reign, not a travel diary. Fordham’s text and notes identify its coverage of court conflict, warfare, and the First Crusade, as well as translation history. Use its court proximity while analyzing how Anna constructs her father’s political image.
+
+### SL4 — 合約中的運輸計畫 / The transport plan in the contract
+
+**史料 / Source:** Villehardouin’s account of the Venetian compact, reproduced by Fordham.[5]  
+**任務 / Task:** 摘出協議要求的兵員運輸規模，並解釋此數字是什麼類型的證據。  
+**示範解答 / Model answer:** 福特漢所引協議列出可運送 4,500 匹馬、9,000 名侍從、4,500 名騎士與 20,000 名步兵，並計畫供應九個月糧食。這些是合約所規劃的容量，不等於實際到場人數；必須與克拉里的欠款與實到兵力記述區分。[5] / The quoted agreement specifies capacity for 4,500 horses, 9,000 squires, 4,500 knights, and 20,000 infantry, with provisions for nine months. These are contractual plans, not proof of actual attendance; compare them with Clari’s account of the shortfall and debt.[5]
+
+### SL5 — 為何遠征改道？ / Why did the expedition divert?
+
+**史料 / Source:** Fordham’s collection juxtaposes the compact, debt accounts, and narrative of the diversion.[5]  
+**任務 / Task:** 寫出「欠款導致改道」這一說法的證據鏈與缺口。  
+**示範解答 / Model answer:** 合約規模龐大，抵達人數與預期不符；克拉里敘述籌款後仍欠威尼斯款項。這支持財務壓力是重要條件，但單憑此事不能證明唯一原因或最初陰謀。要補查政治邀請、軍中決策與拜占庭王位危機等材料。[5] / The contract required a large force, but fewer crusaders arrived than expected; Clari describes further fundraising that still left a debt. This supports financial pressure as a condition, not as a sole cause or proof of an original plot. Investigate political invitations, army decisions, and the Byzantine dynastic crisis as well.[5]
+
+### SL6 — 比較兩位十字軍敘事者 / Compare two crusader narrators
+
+**史料 / Source:** Fordham 導言對維爾哈杜安與克拉里的作者位置說明。[5]  
+**任務 / Task:** 提出一項比較兩人時可用的問題。  
+**示範解答 / Model answer:** 可問：兩人如何描述全軍知道欠款與改道的程度？維爾哈杜安是遠征領袖，克拉里是較低階騎士；差異可能反映接觸決策資訊的程度，而非單純誰誠實。要逐段比較措辭與事件順序。 / Ask how each describes the army’s knowledge of the debt and diversion. Villehardouin was a leader; Clari was a lower-ranking knight. Differences may reflect unequal access to decisions, not simply honesty. Compare wording and sequence passage by passage.
+
+### SL7 — 檢查被否定的陰謀說 / Test a rejected conspiracy claim
+
+**史料 / Source:** Fordham 對威尼斯與埃及蘇丹締約說的編者註。[5]  
+**任務 / Task:** 如何處理一項曾被學者接受、後來受到否定的說法？  
+**示範解答 / Model answer:** 先辨明該說法依賴哪一文本，再讀編者註所指出的年代與可信度問題。此選集註明現代研究者幾乎都否定該協議說。寫作時應引用相應證據與學術判斷，不要把舊爭論當成既定事實。[5] / Identify the text on which the claim rests, then examine the chronological and reliability problems noted by the editor. Fordham’s note says modern scholars almost all dismiss the alleged pact. Cite the evidence and scholarly reassessment rather than repeating the old claim as fact.[5]
+
+### SL8 — 把「第一手」拆成多個環節 / Break “firsthand” into stages
+
+**史料 / Source:** 任選一篇旅行者敘述，記錄其寫作、抄寫與翻譯資訊；以 Harvard 課程所述 firsthand accounts 為起點。[2]  
+**任務 / Task:** 製作一條傳承鏈，標出未知環節。  
+**示範解答 / Model answer:** 可按「旅程—口述或筆記—成文—抄本—現代版本／翻譯」列出。只有能由版本前言或手稿研究支持的環節才標為確定；缺少資料的環節寫成問題，而不是補造作者本人親筆的假設。 / Map “journey → notes or dictation → composition → manuscript copy → modern edition or translation.” Mark only evidence-supported stages as certain; treat gaps as research questions rather than assuming an autograph by the traveler.
+
+### SL9 — 從族群稱呼讀出政治分類 / Read political classification in ethnonyms
+
+**史料 / Source:** *De Administrando Imperio* 的鄰邦與族群描述。[3]  
+**任務 / Task:** 找出一個稱呼，判定它在文本中如何運作。  
+**示範解答 / Model answer:** 先記錄希臘文或譯文的稱呼、指涉對象和上下文，再判斷它是地理名稱、政治群體、宮廷分類或價值判斷。不同譯本可能改變語氣，故需對照原文或學術註釋。 / Record the Greek or translated label, its referent, and context; then assess whether it functions as a geographic name, political group, court category, or value judgment. Translation can affect tone, so consult the original or scholarly notes where possible.
+
+### SL10 — 建立可檢驗的互證設計 / Design a testable corroboration
+
+**史料 / Source:** Fordham 第四次十字軍選集中的協議、克拉里與維爾哈杜安摘錄。[5]  
+**任務 / Task:** 提出一個能用三類證據檢驗的命題。  
+**示範解答 / Model answer:** 命題：「運輸費用與欠款使遠征軍更容易接受偏離原定目標的方案。」檢驗方法是比較合約條款、兩位敘事者對欠款和軍中決策的說法，再與獨立的拜占庭敘事互證。若證據只顯示欠款而未顯示它如何改變決策，命題就只能保留為部分支持。 / Claim: “Transport costs and debt made the army more receptive to diversion from its original goal.” Test it against the contract, both narrators’ accounts of debt and decision-making, and an independent Byzantine narrative. If sources establish debt but not its effect on decisions, the claim remains only partly supported.
+
+## 5MR：五幅課程專屬圖 / Five course-specific diagrams
+
+### MR1 — 旅行敘事如何形成 / How a travel narrative takes shape
+
 ```mermaid
-graph TD
-    A[君士坦丁堡] --> B[絲綢之路]
-    A --> C[瓦良格商路]
-    A --> D[印度洋貿易]
-    B --> E[香料+絲綢]
-    C --> F[銀器+奴隸]
-    D --> G[珠寶+知識]
-    E --> H[拜占庭市場]
-    F --> H
-    G --> H
+flowchart LR
+    A[出發者與目的 / Traveler and purpose] --> B[路線與准入 / Route and access]
+    B --> C[接待者與口譯 / Hosts and interpreters]
+    C --> D[觀察與記憶 / Observation and memory]
+    D --> E[成文與受眾 / Composition and audience]
+    E --> F[抄寫、編輯、翻譯 / Copying, editing, translation]
+    F --> G[今日可用的史料 / Evidence available today]
+    H[戰爭、疾病、風險 / War, illness, risk] --> B
+    I[贊助與政治利益 / Patronage and politics] --> E
 ```
 
----
+### MR2 — 多方互證，而非單一路線 / Corroboration across distinct sources
 
-## 2. 旅行者文書作為歷史方法 — Travel Writing as Historical Method
-
-### 2.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 關鍵學者 |
-|---|---|---|---|
-| Travel writing as method | 旅行者文書方法 | 第一手觀察文本 | Rosamond Mack |
-| Ghiyāth al-Din | 波斯使節 | 1403-1406使華 | 白圖泰傳統 |
-| Ibn Battuta | 伊本·白圖泰 | 1325-1354全球旅行 | 四大洲見聞 |
-| Marco Polo | 馬可孛羅 | 1271-1295使華 | 東方想像 |
-
-### 2.2 核心史料 / Primary Sources
-- **白圖泰遊記** (1354): 北非到中國的14世紀全球旅行敘述；印度洋季風貿易網絡的第一手描述
-- **馬可孛羅遊記** (1300): 有爭議的使華記述；其口述者是否真的到過中國至今仍有爭論
-- **拜占庭外交報告**: *De Administrando Imperio*附錄；與阿拉伯哈里發談判的記錄
-
-### 2.3 袁騰飛式犀利觀察
-旅行文書從來不是客觀的。它是權力關係的載體：誰允許旅行者進入，旅行者向誰報告，旅行者用誰的語言書寫——這三個問題決定了文書的內容和偏見方向。
-
-### 2.4 Deep Q 測試題
-1. 如果比較伊本·白圖泰和馬可孛羅對中國的記載，誰更可靠？這個比較標準是什麼？
-2. 旅行文書の「虛構」與「事實」邊界在歷史研究中應如何處理？
-3. 數字時代的「旅行者文書」——旅遊博客和社交媒體——與中世紀旅行文書之間有哪些結構相似性？
-
-### 2.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[旅行者文書] --> B[權力關係]
-    A --> C[地理知識]
-    A --> D[文化偏見]
-    B --> E[許可進入]
-    C --> F[貿易路線]
-    D --> G[宗主國想像]
-    E --> H[文本內容]
-    F --> H
-    G --> H
+flowchart TD
+    A[旅行者敘述 / Travel narrative] --> D[可檢驗的歷史主張 / Testable historical claim]
+    B[宮廷文本 / Court text] --> D
+    C[合約或制度記錄 / Contract or institutional record] --> D
+    E[考古或物質證據 / Archaeological or material evidence] --> D
+    D --> F[一致處：暫時支持 / Convergence: provisional support]
+    D --> G[矛盾處：定位差異 / Divergence: locate disagreement]
+    G --> H[提出可區分解釋的新證據 / Seek evidence that discriminates]
 ```
 
----
+### MR3 — 第四次十字軍的證據鏈 / Evidence chain for the Fourth Crusade
 
-## 3. 十字軍東征與拜占庭的碰撞 — The Crusades and Byzantium
-
-### 3.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 核心事件 |
-|---|---|---|---|
-| Fourth Crusade | 第四次十字軍 | 1204年洗劫 | 威尼斯操縱 |
-| Enrico Dandolo | 丹多洛 | 80歲盲總督 | 攻城總指揮 |
-| Latin Empire | 拉丁帝國 | 1204-1261 | 拜占庭流亡 |
-| Sack of Constantinople | 洗劫君士坦丁堡 | 1204年4月 | 聖物掠奪 |
-
-### 3.2 核心史料 / Primary Sources
-- **維爾哈杜安敘事** (c. 1210): 第四次十字軍的拉丁語敘述，揭示丹多洛的商業動機
-- **威尼斯合同** (1204): 威尼斯與十字軍的協議，規定戰利品分配比例
-- **拜占庭流亡文學**: Michael Choniates等流亡詩人的哀歌
-
-### 3.3 袁騰飛式犀利觀察
-十字軍東征的歷史真相是：它從一開始就是商業冒險，宗教只是包裝。丹多洛在1204年攻破君士坦丁堡時已經80歲、雙目失明——他不是十字軍的虔誠將領，他是威尼斯共和國的商業代表。
-
-### 3.4 Deep Q 測試題
-1. 第四次十字軍偏離目的地（耶路撒冷）轉向君士坦丁堡，是偶然的還是結構性的？
-2. 拉丁帝國（1204-1261）對拜占庭文化和政治的長期影響——破壞還是重構？
-3. 從君士坦丁堡的「第二次陷落」（1453年奧斯曼征服）的視角看，1204年的創傷是否預示了最終滅亡？
-
-### 3.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[第四次十字軍] --> B[威尼斯商業利益]
-    A --> C[丹多洛的盲眼戰略]
-    B --> D[1204年洗劫]
-    C --> D
-    D --> E[拉丁帝國建立]
-    D --> F[拜占庭流亡政權]
-    E --> G[1261尼西亞收復]
-    F --> G
+flowchart LR
+    A[1201：威尼斯運輸協議談判 / 1201: transport agreement] --> B[1202：付款不足 / 1202: payment shortfall]
+    B --> C[1202：攻取扎拉 / 1202: capture of Zara]
+    C --> D[1203：抵達君士坦丁堡並介入政局 / 1203: intervention at Constantinople]
+    D --> E[1204：君士坦丁堡遭洗劫 / 1204: sack of Constantinople]
 ```
 
----
+### MR4 — 三種敘事位置 / Three narrative positions
 
-## 4. 朝聖者、商人與外交官網絡 — Networks of Pilgrims, Merchants, and Diplomats
-
-### 4.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 關鍵人物 |
-|---|---|---|---|
-| Pilgrim networks | 朝聖者網絡 | 聖地路線 | 丹尼爾1106 |
-| Commercial diplomacy | 商業外交 | 拜占庭外交傳統 | 伊琳娜女皇 |
-| Orthodox diaspora | 東正教離散 | 俄羅斯+巴爾幹 | 外交+宗教 |
-| Halal/Haram commerce | 清真商業網絡 | 伊斯蘭商業法 | 阿拉伯商人 |
-
-### 4.2 核心史料 / Primary Sources
-- **拜占庭外交手冊**: *De Administrando Imperio* (948年) 羅馬二世皇帝的外交指南
-- **伊琳娜女皇書信**: 797-802年間與查理曼和巴格達哈里發的外交通信
-- **俄羅斯朝聖者記錄**: 丹尼爾（1106年）和安東尼·諾夫哥羅德（1200年）的朝聖日記
-
-### 4.3 袁騰飛式犀利觀察
-伊琳娜女皇（797-802年）的外交手腕是中世紀最被低估的政治天才之一。她同時與查理曼（西方的羅馬皇帝）和巴格達哈里發（伊斯蘭世界的領袖）維持外交關係——靠的不是軍隊，而是宗教正統性的相互承認。
-
-### 4.4 Deep Q 測試題
-1. 拜占庭外交的「宗教外交」模式——用東正教正統性換取政治承認——是否可以被理解為早期國際關係中的「軟實力」？
-2. 伊琳娜女皇的統治（797-802年）失敗的最重要原因，是性別偏見還是政治判斷失誤？
-3. 俄羅斯朝聖者為何在10-12世紀對拜占庭的宗教向心力如此強烈？這種宗教紐帶如何塑造了俄羅斯的國家認同？
-
-### 4.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[拜占庭外交] --> B[伊琳娜女皇:797-802]
-    A --> C[外交手冊:948]
-    A --> D[俄羅斯外交]
-    B --> E[查理曼:西方]
-    B --> F[哈里發:伊斯蘭]
-    C --> G[情報網絡]
-    D --> H[宗教+政治]
-    E --> I[相互承認]
-    F --> I
-    G --> I
-    H --> I
+flowchart TB
+    A[帝國宮廷 / Imperial court] --> A1[鄰邦知識、政策與秩序 / Neighbor knowledge, policy, order]
+    B[十字軍領袖 / Crusade leader] --> B1[決策、協議與遠征辯護 / Decisions, agreements, justification]
+    C[較低階參與者 / Lower-ranking participant] --> C1[軍中所見與所聞 / What the army saw and heard]
+    A1 --> D[比較：作者位置如何篩選所知 / Compare how position filters knowledge]
+    B1 --> D
+    C1 --> D
 ```
 
----
+### MR5 — 從到訪到歷史解釋 / From visit to historical interpretation
 
-## 5. 宗教朝聖的網絡效應 — Network Effects of Religious Pilgrimage
-
-### 5.1 Bilingual 概念對照
-| 英文概念 | 中文術語 | 歷史含義 | 數據 |
-|---|---|---|---|
-| Pilgrimage economy | 朝聖經濟 | 聖地服務產業 | 10-12世紀高峰期 |
-| Reliquary trade | 聖物貿易 | 跨文化商品 | 拜占庭核心 |
-| Jerusalem-Constantinople axis | 耶路撒冷-君士坦丁堡軸線 | 東正教朝聖路線 | 橫跨三大洲 |
-| Material exchange | 物資交換 | 商品+知識 | 朝聖副产品 |
-
-### 5.2 核心史料 / Primary Sources
-- **朝聖者日記**: 俄羅斯朝聖者丹尼爾（1106年）；英國的Bishop Arculf（7世紀）
-- **聖物目錄**: 君士坦丁堡聖索菲亞大教堂聖物清單（8-12世紀）
-- **港口記錄**: 威尼斯和熱那亞在拜占庭港口的商業記錄
-
-### 5.3 袁騰飛式犀利觀察
-宗教朝聖不是純粹的精神運動——它是中世紀最大的跨境服務業。從提供免費食宿的修道院到昂貴的聖物復製品，朝聖經濟支撐了整個地中海世界的旅館、餐飲和手工藝行業。
-
-### 5.4 Deep Q 測試題
-1. 朝聖者攜帶的聖物和經文，與攜帶的商品和貨幣之間的比例關係如何？這種「文化物種大交換」的規模有多大？
-2. 伊斯蘭朝聖（ Hajj ）與基督教朝聖（ Jerusalem ）之間是否存在類似的信息和商品流通？
-3. 從1453年奧斯曼征服之後的視角看，拜占庭-耶路撒冷朝聖軸線的斷裂對東正教世界造成了什麼樣的文化影響？
-
-### 5.5 Mermaid 概念圖
 ```mermaid
-graph TD
-    A[宗教朝聖網絡] --> B[耶路撒冷聖地]
-    A --> C[君士坦丁堡聖地]
-    B --> D[朝聖者流量]
-    C --> D
-    D --> E[經濟產業]
-    D --> F[文化傳播]
-    D --> G[宗教知識]
-    E --> H[當代朝聖旅遊]
-    F --> H
-    G --> H
+stateDiagram-v2
+    [*] --> 到訪或轉述
+    到訪或轉述 --> 觀察與選擇
+    觀察與選擇 --> 敘事成文
+    敘事成文 --> 文本傳承
+    文本傳承 --> 來源批判
+    來源批判 --> 互證
+    互證 --> 暫定解釋
+    暫定解釋 --> 新證據檢驗
+    新證據檢驗 --> 暫定解釋
+    新證據檢驗 --> [*]
 ```
 
----
+## 史學延伸閱讀 / Further scholarship
 
-# 深度自測問題詳解
+以第一手敘述為核心，並用可辨認的現代研究提出爭論問題。Jonathan Phillips, *The Fourth Crusade and the Sack of Constantinople* (2004), 提供第四次十字軍的綜合研究；Jonathan Harris, *Byzantium and the Crusades*, revised second edition (2014), 將拜占庭與十字軍關係置於帝國意識形態及長期互動中考察。[6] [7] 閱讀兩書時，對照本指南 SL4–SL7 的原始文本，不把現代研究的結論誤當成史料原話。
 
-## 1. 拜占庭作為帝國轉運點的前提假設檢驗
+Use modern scholarship to frame debate while keeping primary accounts central. Jonathan Phillips’s *The Fourth Crusade and the Sack of Constantinople* (2004) offers a synthetic study of the crusade; Jonathan Harris’s revised second edition of *Byzantium and the Crusades* (2014) places Byzantine-crusader relations in the context of imperial ideology and long-term interaction.[6] [7] Compare these interpretations with the primary accounts in SL4–SL7; do not mistake a modern historian’s conclusion for a source’s own words.
 
-**分析框架**: 
-回答此題需要結合拜占庭作為帝國轉運點、十字軍東征和朝聖網絡三個維度，運用中世紀全球史（Global Medieval History）分析框架。
+## 史料工作表 / Source analysis worksheet
 
-**關鍵史料**: 
-拜占庭外交手冊（*De Administrando Imperio*）；維京商路考古；威尼斯商業記錄
+每次閱讀都填寫六欄：作者／敘述者；旅行或事件日期；成文與傳本日期（若可知）；預期讀者和目的；可直接引用的細節；需由別的來源檢驗的主張。用一句話寫論點，再以兩項具體文本細節支持，最後列出一個可能推翻或修正論點的證據。
 
-**可能的答案方向**:
-- 假設成立：拜占庭的地理位置決定了其歷史角色的核心——沒有君士坦丁堡的控制權，就沒有中世紀歐亞貿易的結構
-- 假設不成立：拜占庭的帝國轉運點地位是其政治和軍事力量的結果，而非地理決定的——奧斯曼帝國接管伊斯坦布爾後，轉運點功能隨之轉移
+For each reading, record six items: author or narrator; date of journey or event; date of composition and surviving witness, if known; audience and purpose; a specific detail that can be cited; and a claim needing corroboration. State one argument, support it with two textual details, and identify one piece of evidence that could revise or overturn it.
 
-## 2. 十字軍東征與旅行者文書的張力分析
+## 參考資料 / References
 
-**分析框架**: 
-1204年洗劫君士坦丁堡是十字軍東征中最具爭議的事件，其敘述在拉丁文（十字軍）和希臘文（拜占庭）史料中存在根本差異。
+[1]: https://history.fas.harvard.edu/class/hist-132-travelers-byzantine-world "Harvard History Department Hist 132 listing"
+[2]: https://cjs.fas.harvard.edu/academics/courses/courses-fall-2025/hist-132-travelers-in-the-byzantine-world-seminar/ "Harvard Center for Jewish Studies course description"
+[3]: https://archive.org/details/porphyrogenitus-1967-dai "Constantine Porphyrogenitus, De Administrando Imperio, Greek text and English translation, Dumbarton Oaks edition"
+[4]: https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad.asp "Anna Komnene, The Alexiad, Fordham Medieval Sourcebook edition information and text"
+[5]: https://sourcebooks.fordham.edu/source/4cde.asp "Fordham Medieval Sourcebook, Fourth Crusade 1204 collected sources"
+[6]: https://searchworks.stanford.edu/view/5674985 "Jonathan Phillips, The Fourth Crusade and the Sack of Constantinople, 2004 library record"
+[7]: https://books.google.com/books/about/Byzantium_and_the_Crusades.html?id=s6tOBAAAQBAJ "Jonathan Harris, Byzantium and the Crusades, revised second edition, 2014 bibliographic record"
 
-**可能的答案方向**:
-- 拉丁敘述強調「解放」聖地，反對將其理解為「侵略」
-- 拜占庭敘述將1204年視為「背叛」——十字軍對基督教兄弟的背叛
-- 現代史學家的「後殖民」視角對兩種敘述都持批判態度
+## 自學完成標準 / Completion standard
 
-## 3. 朝聖網絡抽離後的歷史重構
+完成者應能以至少兩種不同作者位置的一手敘述，清楚區分文本明言、作者推論與自己的推論；對每項關鍵日期或數字說明它出自何種來源；並寫出一段雙語短論，回答旅行敘事如何同時記錄接觸與塑造政治知識。不得用單一生動故事概括整個拜占庭世界。
 
-**分析框架**: 
-如果去除朝聖網絡，拜占庭世界的文化傳播路徑將被重構。替代性傳播機制包括：商業翻譯、軍事技術轉移、宮廷外交。
-
-**可能的答案方向**:
-- 商業翻譯（尤其是希臘-阿拉伯-拉丁翻譯運動）將填補部分空白
-- 但宗教朝聖提供了一種無法被純粹商業替代的精神動機和社會網絡
-- 東正教認同的凝聚力——部分由朝聖文化塑造——是理解俄羅斯國家認同形成的關鍵
-
-## 4. 宗教朝聖網絡效應的極致案例分析
-
-**分析框架**: 
-丹尼爾（1106年）的朝聖記錄是俄羅斯朝聖文學的奠基文本，但其歷史重要性在於它同時是宗教文本、地理描述和外交報告。
-
-**可能的答案方向**:
-- 丹尼爾的文本代表了俄羅斯-拜占庭宗教紐帶的制度化
-- 但這也揭示了拜占庭宗教外交的「軟實力」——它成功地在斯拉夫世界建立了文化向心力
-- 這種宗教向心力在1204年遭受打擊後並未消失：俄羅斯教堂在拜占庭流亡期間成為東正教世界的新中心
-
-## 5. 史料 vs 意識形態的辯論
-
-**分析框架**: 
-拜占庭研究中「拉丁vs拜占庭」史料對立的問題，是方法論層面的經典難題。拉丁史料和希臘史料不僅描述同一事件，往往還給出截然不同的因果解釋。
-
-**可能的答案方向**:
-- 史料派：考古證據（港口沉船、銀器風格、書寫材料）可以客觀地驗證或否證文書記載
-- 意識形態派：即使是「硬」考古證據，其解釋也無法擺脫當代意識形態框架
-- 批判史學派：後殖民視角同時批判拉丁和拜占庭史料中的帝國主義預設
-
-## 6. 十字軍東征與宗教朝聖的當代迴響
-
-**分析框架**: 
-當代「文明衝突」話語與十字軍東征的歷史記憶之間存在直接聯繫。Samuel Huntington的「文明衝突」論（1993）直接引用了十字軍的歷史記憶作為其理論的歷史依據。
-
-**可能的答案方向**:
-- 十字軍東征的歷史記憶在穆斯林世界被理解為「西方對伊斯蘭的戰爭」的歷史起點
-- 在基督教世界，同一歷史被理解為「信仰的犧牲」和「騎士精神的黃金時代」
-- 這種記憶的不對稱性，與當代國際政治中的話語權力分配直接相關
-
-## 7. 「西方中心主義」框架的批判性分析
-
-**分析框架**: 
-拜占庭研究長期以來都是西方（法語/德語/英語）學術傳統的專屬領域。直到20世紀末，希臘和土耳其學者才開始以自己的視角重構拜占庭歷史。
-
-**可能的答案方向**:
-- 西方中心主義框架：拜占庭是「羅馬」傳統的衰落版本，十字軍是「西歐」的崛起時刻
-- 去中心化框架：拜占庭、阿拉伯和中國在同一時期都是「超帝國」（super-empires），歐洲的「崛起」只是15世紀後的事情
-- 全球史框架：拜占庭的「重要性」在於它是絲綢之路和印度洋貿易的連接點，而非其「西方」血統
-
-## 8. 威尼斯商人的決策困境分析
-
-**分析框架**: 
-如果你是13世紀的威尼斯商人，面對十字軍和拜占庭的衝突，你會優先選擇商業利益還是宗教忠誠？這個假設性問題揭示了中世紀商業精英的實際決策邏輯。
-
-**可能的答案方向**:
-- 優先商業：丹多洛的決策——80歲失明的他親自率軍攻城——是商業算計壓倒宗教情感的典型案例
-- 商業和宗教的融合：中世紀商業精英同時是宗教捐贈者，兩者並不矛盾
-- 當代類比：今天的跨國公司在人權和利潤之間的選擇，與威尼斯商人的邏輯驚人相似
-
-## 9. 當代政治現象的歷史迴響
-
-**分析框架**: 
-「文明衝突」（Huntington, 1993）和「西方vs其餘」（Fukuyama, 1992）等當代話語，與十字軍東征的歷史記憶之間存在直接話語借用關係。
-
-**可能的答案方向**:
-- 延續：「911」事件後，布希總統使用「十字軍」一詞引發巨大爭議
-- 反動：「後殖民」史學試圖重新解讀十字軍東征，將其理解為帝國主義的早期形態
-- 複雜混合：奧巴馬時期的「伊斯蘭國」問題同時使用了十字軍和宗教戰爭的歷史隱喻
-
-## 10. 數字時代的旅行者文書方法論
-
-**分析框架**: 
-數字時代的旅行者文書——TripAdvisor評論、YouTube vlog、Google地圖——與中世紀旅行文書之間存在驚人的結構相似性：同樣是權力關係的載體，同樣包含主觀性和虛構成分。
-
-**可能的答案方向**:
-- 連續性：兩者都是「授權」的文本——誰有技術和經濟能力出行，決定了誰的聲音被記錄
-- 斷裂：數字時代旅行者文書的規模（每分鐘數十億字節）是中世紀任何旅行者文書庫無法比擬的
-- 方法論：數字時代的「大數據」旅行者文書（如Google旅遊趨勢分析）與人類學的民族誌研究方法，正在形成新的跨學科領域
-
----
-
-# 5 個 Mermaid 圖解
-
-## 圖 1：拜占庭世界旅行者網絡的地理結構
-```mermaid
-graph TD
-    A[君士坦丁堡] --> B[耶路撒冷:朝聖]
-    A --> C[基輔:外交]
-    A --> D[威尼斯:商業]
-    B --> E[拜占庭市場]
-    C --> E
-    D --> E
-    E --> F[當代伊斯坦布爾]
-```
-
-## 圖 2：第四次十字軍的歷史轉折
-```mermaid
-graph TD
-    A[十字軍:1200年] --> B[威尼斯合同:1202]
-    A --> C[目的地:耶路撒冷]
-    B --> D[1204年洗劫]
-    C --> D
-    D --> E[拉丁帝國]
-    D --> F[拜占庭流亡]
-```
-
-## 圖 3：拜占庭外交網絡（9-11世紀）
-```mermaid
-graph TD
-    A[拜占庭外交] --> B[伊琳娜女皇:797-802]
-    A --> C[外交手冊:948]
-    B --> D[查理曼]
-    B --> E[哈里發]
-    C --> F[情報網絡]
-    D --> G[相互承認]
-    E --> G
-```
-
-## 圖 4：宗教朝聖的經濟和文化效應
-```mermaid
-graph TD
-    A[朝聖者] --> B[經濟消費]
-    A --> C[文化傳播]
-    A --> D[宗教知識]
-    B --> E[修道院收入]
-    C --> F[藝術風格]
-    D --> G[東正教認同]
-    E --> H[拜占庭經濟]
-    F --> H
-    G --> H
-```
-
-## 圖 5：拜占庭轉運點的歷史變遷
-```mermaid
-graph TD
-    A[拜占庭:500-1000] --> B[君士坦丁堡繁盛]
-    B --> C[1204年打擊]
-    C --> D[拉丁帝國]
-    D --> E[1261尼西亞收復]
-    E --> F[1453奧斯曼征服]
-    F --> G[伊斯坦布爾新生]
-```
-
----
-
-## 總結 / Summary
-
-拜占庭世界的旅行者（Hist132: Travelers in the Byzantine World）是理解 **ca. 500-1500 CE** 歷史的關鍵窗口。
-
-**三大核心收穫**:
-1. **拜占庭作為帝國轉運點** — Byzantium as Imperial Crossroads：Walter Pohl, *The Vikings* (2018); Jonathan Shepard, *Byzantium and its Neighbours* (2010)
-2. **十字軍東征與拜占庭的碰撞** — The Crusades and Byzantium：Thomas Madden, *The Fourth Crusade* (2005); Jonathan Harris, *Byzantium and the Crusades* (2014)
-3. **旅行者文書作為歷史方法** — Travel Writing as Historical Method：Rosamond Mack, *Bazaar of Byzantium* (2002)
-
-**終極問題**: 
-在 拜占庭世界的旅行者 的歷史中，我們看到的是帝國的興衰，還是商人和朝聖者的網絡塑造了歷史的方向？這個問題的答案，決定了我們如何理解今天全球化時代的權力運作。
-
-**推薦閱讀**:
-- Thomas Madden, *The Fourth Crusade* (2005)
-- Judith Herrin, *Byzantium* (2007)
-- Rosamond Mack, *Bazaar of Byzantium* (2002)
-- Walter Pohl, *The Vikings* (2018)
-- Warren Treadgold, *A History of Byzantine State* (1997)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+A successful learner can compare at least two firsthand narratives from different social positions, separate what the text states from the author’s and the learner’s inferences, identify the source behind each key date or number, and write a short bilingual argument on how travel narratives both record contact and shape political knowledge. One vivid anecdote cannot stand for the Byzantine world as a whole.
