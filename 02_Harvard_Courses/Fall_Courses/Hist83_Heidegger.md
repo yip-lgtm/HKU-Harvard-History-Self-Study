@@ -1,572 +1,247 @@
 # Hist83 海德格的《存在與時間》/ Heidegger's Being and Time
 
-**Instructor**: Prof. Peter Gordon
-**Department**: History, Harvard
-**Official source**: https://history.fas.harvard.edu/class/hist-83-heideggers-being-and-time
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程代碼 / Course:** Hist 83  
+**官方課程名 / Official title:** *Heidegger's Being and Time*  
+**教師 / Instructor:** Peter E. Gordon  
+**官方課程資料 / Official listing:** [Harvard History Department course page](https://history.fas.harvard.edu/class/hist-83-heideggers-being-time)（Fall 2025; Tuesdays and Thursdays, 9:00–10:15）  
+**本指南用途 / Purpose:** 以歷史脈絡閱讀哲學原典的自學課程指南，不是 Harvard 正式 syllabus，也不推定每年開課。
 
----
+## 課程問題與學習目標 / Course question and outcomes
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+本課程追問：海德格如何從人的日常在世方式，重新提出存在的意義問題？《存在與時間》1927 年刊出的是一部明言未完成的計畫；它的時間性分析、納粹時期政治行動與晚期技術批判，必須分層閱讀，不能把晚期概念倒灌成 1927 年原書的結論。[Harvard Hist 83](https://history.fas.harvard.edu/class/hist-83-heideggers-being-time); [Wrathall, “Martin Heidegger,” *Stanford Encyclopedia of Philosophy* (2025)](https://plato.stanford.edu/entries/heidegger/)
 
-1. **存在的問題 / The Question of Being (Seinsfrage)**
-   海德格（1889-1976）在《存在與時間》(1927)中重新激活了被遺忘的「存在的問題」（Seinsfrage）——不是問「什麼存在」，而是問「存在本身意味著什麼」。這個問題從巴門尼德以來就被「存在者」（beings）的研究所遮蔽。海德格稱之為「存在的遺忘」（Seinsvergessenheit）。
+By the end, learners should be able to explain the question of Being, interpret Dasein's being-in-the-world and temporality, distinguish ontological claims from biographical evidence, compare competing interpretations of Heidegger's politics, and read a short primary passage with a defensible claim and citation. 學習者應能說明存在問題、詮釋此在的在世存在與時間性、區分存在論主張和生平證據、比較海德格政治思想的競爭解讀，並以引文支撐一段原典分析。
 
-   代表學者: Martin Heidegger, *Being and Time* (1927); Thomas Sheehan, *Kehre* (2014)
+## 建議進度 / Suggested sequence
 
-2. **此在的生存論分析 / Dasein's Existential Analysis**
-   海德格從分析「此在」（Dasein，即「那裡的存在」）開始，追問人的存在方式。與傳統主體性哲學不同，海德格強調此在總是已經被「拋入」（geworfen）世界之中，存在不是孤立的自我意識，而是「在世界之中存在」（In-der-Welt-sein）。
+| 單元 | 閱讀與工作 / Reading and task |
+|---|---|
+| 1 | 《存在與時間》§§1–8：存在問題、現象學方法；寫下存在者與存在的區別。 |
+| 2 | §§12–18、§§25–27：在世存在、器具、共同世界與「常人」；用一件日常物分析用途網絡。 |
+| 3 | §§29–38、§§40、§§46–53：情緒、理解、焦慮、死亡與本真性；比較日常焦慮與面向死亡。 |
+| 4 | §§65、§§72–77：時間性與歷史性；畫出三重時間化及傳承關係。 |
+| 5 | 1933 校長演講及 1945 自述：以同時代文件與事後辯護交叉閱讀。 |
+| 6 | 1953〈技術的追問〉：比較 1927 與晚期的揭示/技術論述；完成短文。 |
 
-   代表學者: Dreyfus, *Being-in-the-World* (1991); Richard Polt, *Heidegger* (1999)
+英文版 Macquarrie–Robinson 常用節碼供定位；不同譯本頁碼不一，優先引用節號。原書只完成計畫中的第一部一、二篇，這不是整個原定計畫的完成版。[SEP, “Martin Heidegger”](https://plato.stanford.edu/entries/heidegger/)
 
-3. **常人與本真性 / The They and Authenticity**
-   「常人」（das Man）是海德格對現代社會的診斷：我們總是已經被「常人」的話語和規範所塑造，真正的自我認識被遮蔽。本真性（Eigentlichkeit）意味著對這種平均化的覺醒和承擔個體的死亡。
+## 5 個核心心智模型 / Five mental models (5MM)
 
-   代表學者: Hubert Dreyfus, *Being-in-the-World* (1991); Michael Inwood, *Heidegger* (1997)
+### 1. 存在問題與存在論差異 / The question of Being and ontological difference
 
-4. **時間性與歷史性 / Temporality and Historicity**
-   海德格的核心命題：理解存在意味著理解時間。此在的存在的意義是時間性——過去（已被拋入）、當下（投射未來）和死亡（有限性）。這個時間觀念徹底不同於傳統的現在-過去-未來的三分法。
+Heidegger distinguishes beings (entities, *Seiendes*) from Being (*Sein*), the intelligibility in virtue of which beings show up as what they are. The opening §§1–4 argues that Being is not another entity and that Dasein is the being for whom its own Being is at issue. This is a research question, not a claim that pre-Heidegger thinkers literally never discussed existence. 海德格區分存在者與存在；存在不是另一件物品，而是存在者得以作為某種東西被理解的意義脈絡。§§1–4 把此在的存在理解能力作為追問入口。讀者應把「存在被遺忘」當作海德格對哲學史的診斷，而非已證明所有前人均未觸及存在。原典：Heidegger 1927, §§1–4；學術概述：[SEP (2025)](https://plato.stanford.edu/entries/heidegger/)。
 
-   代表學者: Heidegger, *Being and Time* Division II; Richardson, *Heidegger* (1963)
+### 2. 在世存在與關聯整體 / Being-in-the-world and practical involvement
 
-5. **技術的本質 / The Essence of Technology**
-   海德格晚期轉向追問技術的本質，批判現代技術將世界「框架化」（Gestell）為待開發的「持存」（Bestand）。這個批判不僅是技術批判，更是對整個現代性形而上學的診斷。
+Dasein is not first a sealed mind that later infers an external world. In §§12–18, involvement, significance, equipment, and world form a practical context: a hammer is intelligible through hammering, materials, projects, and other people. The point is not that objects are unreal; it is that detached observation is not the only or first way things matter. 此在不是先封閉於心內、再推論外界的主體。§§12–18 以器具關聯說明世界如何在實踐中有意義：錘子牽連敲打、材料、工作目的和他人。這不是否認物件存在，而是指出旁觀式認知不是唯一、也非首要的理解方式。原典：§§12–18；Dreyfus, *Being-in-the-World* (1991)。
 
-   代表學者: Heidegger, *The Question Concerning Technology* (1954); Andrew Mitchell, *The True Life* (2016)
+### 3. 共同世界、「常人」與本真性 / The shared world, das Man, and authenticity
 
----
+Section 27 describes the anonymous norms of “the they” (*das Man*): what “one” reads, says, or does. This shared world makes intelligibility possible, so authenticity cannot mean escaping society or discovering a pristine private self. In §§54–60, owning one's finite choices means taking responsibility within inherited possibilities. §27 的「常人」指匿名日常規範，不是某個階級或特定人群。共同規範既讓行動可理解，也可能讓個人逃避承擔；§§54–60 所說本真性，是在有限、承接而來的可能性中承認自己的抉擇，不是離群索居或保證道德正確。Heidegger 1927, §§27, 54–60；[SEP, “Authenticity”](https://plato.stanford.edu/entries/authenticity/)。
 
+### 4. 死亡、時間性與歷史性 / Death, temporality, and historicity
 
+Being-toward-death (§§46–53) concerns the ownmost, non-substitutable possibility that makes Dasein's possibilities finite; it is not advice to seek death. Section 65 describes temporality through future, having-been, and making-present as interwoven “ecstases,” not three isolated containers. §§72–77 connect finite existence to historical inheritance and repetition. 向死而在不是鼓勵死亡，而是分析不可由他人代替的終極可能性如何揭示人生有限。§65 的未來、已曾與當下不是三個互不相干的盒子；它們共同構成時間化。§§72–77 再把此有限性連到歷史承接與重取。Heidegger 1927, §§46–53, 65, 72–77；[SEP (2025)](https://plato.stanford.edu/entries/heidegger/)。
 
-### Key equations (S.I. units where applicable)
+### 5. 哲學文本的歷史位置 / Philosophical texts in political and intellectual history
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+The book appeared in 1927; Heidegger became Freiburg rector in 1933, joined the Nazi Party on 1 May 1933, resigned the rectorship in 1934, and remained a party member until 1945. These facts do not mechanically settle how every concept relates to Nazism. Read the May 1933 rectorial address alongside Heidegger's 1945 account, and assess the arguments of Hugo Ott (1988), Richard Wolin (1990), and Peter E. Gordon (2015). 《存在與時間》出版於 1927 年。海德格於 1933 年出任弗萊堡大學校長，5 月 1 日加入納粹黨，1934 年辭職，黨籍延續至 1945 年。這些事實既不能自動替每個哲學概念定罪，也不能被抽離其政治脈絡。應對讀 1933 年演講、1945 年自述，並比較 Ott (1988)、Wolin (1990)、Gordon (2015) 的分析。[SEP (2025)](https://plato.stanford.edu/entries/heidegger/); [Heidegger, “The Rectorate 1933/34” (written 1945)](https://la.utexas.edu/users/hcleaver/330T/350kPEEHeideggerRectorate.pdf)。
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+## 3 個根本分歧 / Three genuine disagreements (3DG)
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### A. 本真性是倫理理想，還是形式性的存在結構？
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**倫理性解讀：**本真性要求個人以清醒、負責的方式承接承諾；Charles Guignon 在 *On Being Authentic* (2004) 代表把它連回生活實踐的解讀。**形式性批評：**《存在與時間》刻意不規定何種具體選擇較善，故本真性可能只說明「如何選」，不足以提供政治或道德標準。SEP 的 authenticity 條目呈現這個規範性難題。分辨依據：§§60、74 是否能從「承擔」推出可公開辯護的行動標準？
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**Ethical reading:** authenticity can illuminate responsible commitment (Guignon 2004). **Formal-ontological criticism:** the text offers little substantive ranking of projects, so resoluteness alone may not yield public moral criteria. Test whether §§60 and 74 support more than a description of how one chooses. Source: [SEP, “Authenticity”](https://plato.stanford.edu/entries/authenticity/).
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### B. 納粹參與與哲學：可分離、相互照明，還是內在連續？
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**可分離論：**Julian Young, *Heidegger, Philosophy, Nazism* (1997)，認為核心哲學可與納粹政治區分。**連續論：**Emmanuel Faye, *Heidegger: The Introduction of Nazism into Philosophy* (2005; English 2009)，主張納粹內容深入作品。**中間路線：**Peter E. Gordon, *Heidegger in Question* (2015)，把哲學、生平與政治語境相互對讀，不以單一還原取代分析。作業須先定義「關聯」是直接主張、共享語彙、制度行動，還是接受史，再用文本證據判斷。SEP 亦記錄此爭論及兩端立場：[SEP (2025)](https://plato.stanford.edu/entries/heidegger/)。
 
-## 問題 2：3 個根本分歧
+**Separability:** Young (1997) argues that core philosophy can be distinguished from Nazi politics. **Continuity:** Faye (2005; English translation 2009) argues that Nazi content entered philosophy. **Contextual reading:** Gordon (2015) studies their interaction without collapsing one into the other. Define the kind of connection at stake—explicit doctrine, shared vocabulary, institutional action, or reception—before judging evidence.
 
-### 分歧 1：海德格哲學 — 原創 vs 延續
-**核心問題**: 海德格哲學在多大程度上是原創的突破，vs對前賢（亞里士多德、胡塞爾、狄爾泰）的重新解讀？
+### C. 《存在與時間》與晚期思想：斷裂，還是轉向中的延續？
 
-- **A**: 原創 — 海德格的「存在的問題」和「此在分析」是哲學史的範式轉移，不可被歸約到任何傳統
-- **B**: 延續 — 海德格的方法（Hermeneutic circle）和核心概念（生活世界、現象學）都來自前賢，他的貢獻是重新激活被遺忘的問題
+**延續論：**後期仍追問存在如何顯現，只是重心由此在分析移向存在歷史、語言與技術。**斷裂論：**晚期「存在的歷史」改變分析起點，不能當成 1927 年時間性分析的簡單續篇。判讀可比較 1927 年 §§65–69 與 1953 年〈技術的追問〉；文本演變應描述為轉向而非單純「早期/晚期同一套」。Heidegger 1954；Wrathall 2025；Sheehan, *Making Sense of Heidegger* (2015)。
 
-### 分歧 2：納粹主義 — 暫時偏離 vs 系統連貫
-**核心問題**: 海德格的1933年納粹入黨和他的哲學之間是什麼關係？
+**Continuity:** the later work retains the question of how Being is disclosed, while shifting attention toward history, language, and technology. **Discontinuity:** the history-of-Being framework changes the point of departure and cannot simply be read back into the 1927 analytic. Compare §§65–69 with “The Question Concerning Technology” (lecture 1953; published 1954).
 
-- **A**: 暫時偏離 — 海德格的納粹經歷是政治幼稚和機會主義，與他的哲學無關
-- **B**: 系統連貫 — 他的「領袖原則」（Führerschaft）概念和對民主的批判與納粹意識形態有深層結構關係
+## 10 個深度問題 / Ten deep questions (10Q)
 
-### 分歧 3：技術批判 — 洞察 vs 空洞化
-**核心問題**: 海德格的技術批判對當代數字技術的分析是否仍有解釋力？
+1. 為什麼海德格認為存在問題「已被預先理解」卻仍須重問？請用§§1–4 作證。 / Why reopen a question that is already pre-understood? Use §§1–4.
+2. §15 的錘子例子如何挑戰把認知視作首要關係？此例有何界限？ / How does the hammer in §15 challenge cognitive primacy, and what are its limits?
+3. §27 的「常人」是社會批判，還是日常理解的必要條件？ / Is *das Man* social critique, or a condition of everyday intelligibility?
+4. 若共同世界不可逃離，本真性如何可能？§§27、54–60 提供何種回答？ / If the shared world cannot be escaped, how is authenticity possible?
+5. 海德格的死亡分析描述心理恐懼、事實死亡，還是存在可能性？ / Does the analysis of death concern fear, biological death, or an existential possibility?
+6. §65 的三重時間性如何解釋日常計畫與回憶，而非只提出抽象三分法？ / How does §65 explain planning and remembering in ordinary life?
+7. §74 的歷史性與民族共同體語言有何張力？ / What tension links §74's historicity to its language of community?
+8. 1933 校長演講哪些詞句呈現制度政治？哪些可能延續 1927 概念？ / Which phrases in the 1933 address show institutional politics, and which may echo 1927?
+9. 1945 自述應如何與 1933 文件對讀，避免讓事後辯護取代同時代證據？ / How should the 1945 account be checked against contemporary evidence?
+10. 1953 年技術論中的 *Gestell* 能否分析數位平台？提出一個可反駁、可由案例檢驗的主張。 / Can *Gestell* illuminate digital platforms? State a falsifiable, case-based claim.
 
-- **A**: 洞察 — 他的「框架化」（Gestell）概念精確捕捉了社交媒體和算法決策對人類的存在論影響
-- **B**: 空洞化 — 他的技術批判無法區分不同類型的技術（如核技術vs社交媒體），過度普遍化導致分析能力喪失
+## 5 個深度研讀 / Five deep dives (5DD)
 
----
+### DD1 — 存在問題不是宇宙起源問題 / The question of Being is not a question about cosmic origins
 
-## 問題 3：10 個深度問題
+**中文：**§2 的關鍵不是再列一種存在者，而是問我們如何理解「是」。海德格採取循環式研究：先從此在已有的存在理解出發，再澄清使理解成為可能的條件。這個方法承擔一個風險：研究者可能把自己時代的理解誤當普遍結構。原典閱讀要追蹤他如何論證，而不是把「存在遺忘」當成所有哲學史的定論。
 
-1. 為什麼「存在的問題」是理解海德格《存在與時間》的核心前提？
-2. 在1927年《存在與時間》中，「此在的生存論分析」與「常人與本真性」的張力如何產生最具爭議的哲學轉折？
-3. 如果把「時間性與歷史性」抽離，《存在與時間》的核心邏輯會怎樣變化？
-4. 哪位思想家、文本最能代表「技術的本質」的極致展現？
-5. 學者之間關於海德格納粹爭論的爭論，反映了史料還是意識形態差異？
-6. 在1927-1976年，海德格哲學的「轉向」（Kehre）與《存在與時間》的關係，哪個對當代解釋學的影響更深？
-7. 對海德格《存在與時間》而言，「現象學方法」是分析核心還是限制？
-8. 如果你是1933年的海德格，面對大學校長職位與哲學良心的衝突，你的優先選擇是什麼？
-9. 當代哪些政治現象是海德格技術批判的延續或反動？
-10. 在數字時代，「常人」（das Man）的話語如何在社交媒體中被放大或挑戰？
+**English:** Section 2 does not add another entity to the inventory of the universe. It asks how “is” becomes intelligible. Heidegger starts from Dasein's tacit understanding and tries to clarify its conditions. That circular method risks treating a historically local understanding as universal. Readers should test the argument rather than accept “forgetfulness of Being” as settled historiography.
 
----
+### DD2 — 器具揭示實踐世界 / Equipment discloses a practical world
 
-# 核心心智模型深化（中英對照）
+**中文：**§§15–16 中，順手使用的錘子不會先以中性物體出現；它在工作中指向釘子、木材、建造目的與熟練者。器具損壞或缺席時，關聯才變得醒目。這是對笛卡兒式主體—客體模型的挑戰，不是實驗證明「世界只存在於使用中」。可以反問：照護、自然物或災難如何納入這套器具分析？
 
-## 1. 存在的問題 — The Question of Being
+**English:** In §§15–16, a working hammer refers to nails, timber, a task, and skilled users. Breakdown makes normally unobtrusive relations visible. This challenges a subject–object starting point; it does not experimentally prove that reality exists only through use. Ask how care, natural things, and disaster fit the equipment analysis.
 
-### 1.1 Bilingual
-| 英文 | 中文 | 含義 | 核心文本 |
-|---|---|---|---|
-| Seinsfrage | 存在的問題 | 追問存在本身 | *Being and Time* §1 |
-| Seinsvergessenheit | 存在的遺忘 | 西方哲學的問題 | 海德格診斷 |
-| Onto-theology | 本體神學 | 形而上學傳統 | *What is Metaphysics* |
-| Difference | 存在與存在者的差異 | 海德格核心區分 | *Identity and Difference* |
+### DD3 — 本真性不等於個人主義 / Authenticity is not individualism
 
-### 1.3 袁騰飛式犀利觀察
-海德格問：「為什麼存在者存在而非無？」（"Why are there beings at all instead of nothing?"）這個問題看起來荒謬，但它是西方哲學最原初的問題——我們之所以不再問這個問題，是因為我們已經接受了「存在」是理所當然的。
+**中文：**「常人」提供共享語言和做事方式。若把它只當敵人，就會漏掉此在本來就是共同在世。向死而在使某些選擇不能由他人代替，卻不會自動決定應選哪個政治目的。用 §27 和 §§54–60 並讀，辨認海德格描述的個體化與尚未解決的倫理規範問題。
 
-### 1.5 Mermaid
+**English:** The “they” supplies shared language and practices. Treating it only as an enemy misses Dasein's essentially shared world. Being-toward-death individualizes responsibility but does not choose a political end. Read §27 beside §§54–60 to distinguish existential individuation from the ethical question the text leaves open.
+
+### DD4 — 從存在論時間到歷史行動 / From existential time to historical action
+
+**中文：**§65 的時間性不是鐘錶時間；此在在投向可能性時，也帶著已曾的處境並回應眼前事物。§74 把歷史性說成承接與重取可能性。此處的「命運共同體」措辭值得仔細查讀：它可能把個體化重新置於共同命運中，也引出共同體政治的危險。不可把這節直接等同納粹政治，但也不可略過其政治可供性。
+
+**English:** Section 65 treats temporality as the interweaving of projection, having-been, and making-present. Section 74 describes historicity through inherited and repeated possibilities. Its language of communal destiny merits scrutiny: it situates individual existence in shared history and raises political risks. It neither simply equals Nazism nor warrants ignoring its political affordances.
+
+### DD5 — 技術不是器具清單 / Technology is not just a list of tools
+
+**中文：**在 1953 年演講（1954 年刊行）中，海德格先承認工具性定義正確，再追問它是否充分。*Gestell* 指一種揭示方式，使自然與人顯為可調度的「持存物」（*Bestand*）。此分析提供觀察資料排序、能源與勞動如何被計量的角度；但若不比較具體制度，容易把差異很大的技術一概而論。來源：[原文〈技術的追問〉](https://nissenbaum.tech.cornell.edu/papers/heidegger_concerningtechnology.pdf)。
+
+**English:** In the 1953 lecture, published in 1954, Heidegger grants that the instrumental definition of technology is correct, then asks whether it is sufficient. *Gestell* names a mode of revealing in which nature and people appear as orderable standing-reserve (*Bestand*). It directs attention to how data, energy, and labor are ordered, but can overgeneralize unless applied to specific institutions. Primary text: [“The Question Concerning Technology”](https://nissenbaum.tech.cornell.edu/papers/heidegger_concerningtechnology.pdf).
+
+## 10 個史料分析練習與示範解答 / Ten source-led exercises and model solutions (10SL)
+
+### SL1 — §1：被遺忘的問題
+
+**史料 / Source:** Heidegger, *Being and Time* (1927), §1；[英譯全文](https://www.beyng.com/pages/en/BeingandTimeMR/BeingandTimeMR.ToC.html)（目錄與原典定位）。**任務 / Task:** 解釋他為何說「存在」概念最普遍，卻仍不清楚。**示範答案 / Model:** 普遍使用不等於概念透明。§1 以「每個人都懂『是』」與「無法界定其意義」形成張力，替後續追問建立理由。歷史上這是海德格的問題設定，不是中立的哲學史總結。 / Familiarity does not equal clarity. Section 1 contrasts ordinary use of “is” with the difficulty of defining its meaning. This is Heidegger's framing, not a neutral verdict on all earlier philosophy.
+
+### SL2 — §15：錘子
+
+**史料:** *Being and Time*, §15。**任務:** 列出錘子使用所牽連的三個關係，說明它們如何改變物件的意義。**示範答案:** 錘子指向敲打、釘子與建造工作；只有在用途網絡中才顯為「合手」器具。這一分析說明實踐理解的優先性，不表示客觀材料不存在。 / Hammering, nails, and building make the tool intelligible as ready-to-hand. This demonstrates practical involvement, not the non-existence of material objects.
+
+### SL3 — §27：「常人」
+
+**史料:** *Being and Time*, §27。**任務:** 抄錄你所用譯本對 *das Man* 的譯詞，指出此節批評什麼、又依賴什麼。**示範答案:** 它批評匿名平均化如何讓人把判斷交給「大家」，同時依賴共享規範使溝通成立。故「常人」不能簡化成一群壞人。 / It criticizes anonymous conformity while relying on shared norms for intelligibility; the “they” is not simply a group of bad people.
+
+### SL4 — §§40、53：焦慮與死亡
+
+**史料:** *Being and Time*, §§40, 53。**任務:** 比較焦慮與對某件事物的害怕；指出死亡為何不可由他人代替。**示範答案:** 害怕有明確威脅對象；焦慮使日常意義網絡整體失去安定。死亡作為「最本己」可能性不是預測何時死亡，而是揭示可能性有限。 / Fear has a determinate threat; anxiety unsettles the familiar network as a whole. Death is not a prediction but the non-substitutable limit of possibilities.
+
+### SL5 — §65：時間三重結構
+
+**史料:** *Being and Time*, §65。**任務:** 以「準備明日考試」為例，指出未來、已曾、當下如何同時運作。**示範答案:** 目標預期構成未來；此前學習與可用時間是已曾處境；此刻選擇讀哪一章是當下呈現。三者相互牽連，不是先後發生的三個獨立階段。 / The goal projects a future; prior preparation and available time shape the having-been; choosing a chapter is making-present. These are interwoven, not successive boxes.
+
+### SL6 — §74：歷史性
+
+**史料:** *Being and Time*, §74。**任務:** 解釋「承接可能性」與單純復古的差別，並標記共同體語言。**示範答案:** 重取不是照抄過去，而是在當下重新承擔傳承的可能性。該節的共同命運用語應作原文分析，不能用後來政治事件替代細讀。 / Repetition reappropriates an inherited possibility rather than copying the past. Analyze the section's communal-destiny language directly instead of letting later events substitute for close reading.
+
+### SL7 — 1933 年校長演講：制度與政治
+
+**史料:** Heidegger, “The Self-Assertion of the German University” (May 1933), [英譯資料頁](https://archive.org/details/HeideggerMay1933.Rektoratsredeeng)。**任務:** 從原文找一處把大學使命連到民族或國家政治的語句，分析其制度意涵。**示範答案:** 演講以大學自我主張為題，將知識共同體的重組置於「德意志」歷史使命之中。精確措辭須依所用英譯或德文版本引用；不可把後世摘要冒充原文引句。 / The address frames university reform through a German historical mission. Quote the wording from the edition actually consulted; do not pass a later summary off as a primary quotation.
+
+### SL8 — 1945 年自述：自我辯護的證據性
+
+**史料:** Heidegger, “The Rectorate 1933/34: Facts and Thoughts” (written 1945), [全文 PDF](https://la.utexas.edu/users/hcleaver/330T/350kPEEHeideggerRectorate.pdf)。**任務:** 摘出一項作者對自己動機的陳述，再說明它如何與 1933 年演講互證或衝突。**示範答案:** 自述稱他希望引導或限制政治運動、保護大學；這是重要的作者自我解釋，但寫於戰後。它可證明 1945 年他如何敘述過去，不能單獨證明 1933 年實際動機。需與當時演講及制度行動比較。 / The 1945 account presents his stated wish to guide or restrain the movement. It is evidence for his postwar self-interpretation, not conclusive proof of his 1933 motives; compare contemporary speeches and actions.
+
+### SL9 — 史學分歧：Young、Faye、Gordon
+
+**史料 / Scholarship:** Young (1997), Faye (2005/2009), Gordon (2015)；[SEP 綜述](https://plato.stanford.edu/entries/heidegger/)。**任務:** 選兩位作者，列出他們各自的核心主張與所用證據類型。**示範答案:** Young 強調哲學可與納粹政治區分；Faye 主張納粹內容進入哲學；Gordon 強調需把思想和政治語境交叉檢視。比較應聚焦各自如何定義「關聯」與如何讀文本，而不是用政治立場標籤取代論證。 / Young argues for separability, Faye for deep continuity, and Gordon for contextual examination. Compare definitions of “connection” and evidentiary method, not political labels alone.
+
+### SL10 — 1953/54 技術演講：概念應用
+
+**史料:** Heidegger, “The Question Concerning Technology” (lecture 1953; published 1954), [全文](https://nissenbaum.tech.cornell.edu/papers/heidegger_concerningtechnology.pdf)。**任務:** 用 *Gestell* 分析一個資料平台，並列一項該概念難以解釋的差異。**示範答案:** 可檢視平台如何把使用者注意力和行為變成可計量、可調度的資源；再比較使用者是否能拒絕、改變排序或形成替代制度。若概念不能區分平台的商業模式與治理規則，它作為因果解釋便不夠精確。 / Examine how a platform renders attention and behavior measurable and orderable; then test whether users can refuse, alter ranking, or build alternatives. If the concept cannot distinguish business models and governance, it is too blunt as a causal explanation.
+
+## 5 個專屬圖表 / Five course-specific diagrams (5MR)
+
+### 1. 原典概念路徑 / Conceptual route through the text
+
 ```mermaid
-graph TD
-    A[存在者] --> B[桌子、椅子]
-    A --> C[存在本身]
-    C --> D[「存在」的意義]
-    B --> E[傳統哲學研究]
-    D --> F[海德格的問題]
+flowchart TD
+    A[存在問題 §1] --> B[此在分析 §§2-4]
+    B --> C[在世存在 §§12-18]
+    C --> D[日常共同世界 §27]
+    D --> E[死亡與本真性 §§46-60]
+    E --> F[時間性 §65]
+    F --> G[歷史性 §§72-77]
 ```
 
----
+### 2. 器具關聯網 / Equipmental context
 
-## 2. 此在的生存論分析 — Dasein's Existential Analysis
-
-### 2.1 Bilingual
-| 英文 | 中文 | 含義 | 核心文本 |
-|---|---|---|---|
-| Dasein | 此在 | 「那裡的存在」 | *Being and Time* §4 |
-| In-der-Welt-sein | 在世界之中存在 | 此在的存在方式 | 海德格核心 |
-| Befindlichkeit | 現身在世 | 總是已經被拋入情緒中 | *Being and Time* §29 |
-| Geworfenheit | 被拋性 | 被拋入世界的有限性 | 海德格概念 |
-
-### 2.3 袁騰飛式犀利觀察
-海德格說：你不是一個飄浮在真空中的靈魂，你總是已經被「拋入」一個世界——你的時代、你的語言、你的身體。這就是為什麼「認識你自己」不是一個純粹的智力問題，而是一個存在論的冒險。
-
-### 2.5 Mermaid
 ```mermaid
-graph TD
-    A[此在] --> B[被拋入世界]
-    A --> C[在世中存在]
-    B --> D[情緒現身]
-    C --> E[理解世界]
+flowchart LR
+    H[錘子] --> W[敲打]
+    W --> N[釘子與木材]
+    N --> P[建造目的]
+    P --> C[共同工作者]
+    C --> H
+    H -.損壞時顯露關聯.-> R[器具網絡變得醒目]
 ```
 
----
+### 3. 死亡與本真性論證鏈 / Death and authenticity
 
-## 3. 常人與本真性 — The They and Authenticity
-
-### 3.1 Bilingual
-| 英文 | 中文 | 含義 | 核心文本 |
-|---|---|---|---|
-| das Man | 常人 | 匿名平均化話語 | *Being and Time* §27 |
-| Man spricht | 人們說 | 話語的匿名性 | 海德格描述 |
-| Eigentlichkeit | 本真性 | 承擔個體存在 | *Being and Time* §54 |
-| Entschlossenheit | 決心 | 本真的當下 | 海德格概念 |
-
-### 3.3 袁騰飛式犀利觀察
-「人們都這麼說」——這句話是哲學最大的敵人。海德格說，我們日常話語中的「人們」是一個匿名的主人，它比任何專制君主更有權力，因為它無需強制就讓我們順從。
-
-### 3.5 Mermaid
 ```mermaid
-graph TD
-    A[常人] --> B[匿名話語]
-    A --> C[平均化規範]
-    C --> D[本真性覺醒]
-    B --> E[個體責任]
-    D --> E
+flowchart TD
+    A[日常可能性] --> B[焦慮使熟悉意義動搖]
+    B --> C[死亡揭示可能性有限]
+    C --> D[良知召喚承擔]
+    D --> E[決意：在處境中選擇]
+    E --> F[非道德正確性的自動保證]
 ```
 
----
+### 4. 海德格與納粹時期時間線 / Political chronology
 
-## 4. 時間性與歷史性 — Temporality and Historicity
-
-### 4.1 Bilingual
-| 英文 | 中文 | 含義 | 核心文本 |
-|---|---|---|---|
-| Temporalität | 時間性 | 此在存在的意義 | *Being and Time* §65 |
-| Gewesenheit | 已被性 | 作為過去的未來 | 時間三維度 |
-| Vorlaufen zum Tode | 向死而在 | 本真時間性的頂峰 | 海德格核心 |
-| Geschichtlichkeit | 歷史性 | 本真存在的歷史性 | 海德格概念 |
-
-### 4.3 袁騰飛式犀利觀察
-海德格說：只有意識到自己會死的人，才能真正活在當下。這個看似簡單的洞見，其實是對整個西方時間觀念的倒轉——時間不是一條直線，而是「向死亡投射」的結構。
-
-### 4.5 Mermaid
 ```mermaid
-graph TD
-    A[時間性] --> B[已被性]
-    A --> C[當下性]
-    A --> D[投射性]
-    B --> E[被拋入]
-    C --> F[決心]
-    D --> G[向死而在]
+timeline
+    title Heidegger: texts and political chronology
+    1927 : Being and Time published
+    1933-04 : Elected rector at Freiburg
+    1933-05-01 : Joins Nazi Party
+    1933-05 : Rectorial address
+    1934-04 : Resigns rectorship
+    1945 : Writes retrospective account of rectorate
+    1945 : Nazi regime ends and party membership ends
+    1954 : The Question Concerning Technology published
 ```
 
----
+### 5. 史學解讀光譜 / Interpretive spectrum
 
-## 5. 技術的本質 — The Essence of Technology
-
-### 5.1 Bilingual
-| 英文 | 中文 | 含義 | 核心文本 |
-|---|---|---|---|
-| Gestell | 框架化 | 現代技術的存有論 | *The Question Concerning Technology* |
-| Bestand | 持存 | 待開發的資源 | 海德格概念 |
-| Enframing | 框架化 | 技術思維方式 | 技術本質 |
-| Ge-stell | 置架 | 德語雙關 | 命運安排 |
-
-### 5.3 袁騰飛式犀利觀察
-海德格說：技術不是工具，技術是一種「框架」——它決定了我們如何思考和處理世界。當你用Google搜索一個問題，你已經被Google的演算法框架化了——你只能看到Google讓你看到的東西。
-
-### 5.5 Mermaid
 ```mermaid
-graph TD
-    A[技術] --> B[工具觀念]
-    A --> C[框架化Gestell]
-    C --> D[世界作為持存]
-    C --> E[挑戰極限]
-    D --> F[新能源]
+flowchart LR
+    Y[Young 1997<br/>可分離論] --- G[Gordon 2015<br/>歷史脈絡化閱讀] --- F[Faye 2005/2009<br/>深層連續論]
+    D[共同題目：哲學論述與政治承諾如何相關？] --> Y
+    D --> G
+    D --> F
 ```
 
----
+## 參考與原典 / Sources and further reading
 
-# 深度自測問題詳解
+### 官方與學術來源 / Official and scholarly sources
 
-## 1-5: 分析框架
-運用存在論現象學、批判理論和後結構主義方法，分析海德格哲學的核心概念和當代相關性。
+- Harvard Department of History, [“Hist 83 Heidegger's Being and Time”](https://history.fas.harvard.edu/class/hist-83-heideggers-being-time), Fall 2025 listing.
+- Michael Wheeler / Mark Wrathall, [“Martin Heidegger,” *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/heidegger/), first published 2003; substantive revision 2025. Consulted for chronology, concepts, political debate, and bibliography.
+- Somogy Varga and Charles Guignon, [“Authenticity,” *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/authenticity/), on Heidegger and the normative problem of authenticity.
 
-## 6-10: 當代迴響
-- 社交媒體對「常人」（das Man）話語的放大與挑戰
-- 人工智能時代的存在論問題（機器是否有Dasein？）
-- 海德格技術批判對當代數字資本主義的分析能力
+### 第一手文本 / Primary texts
 
----
+- Martin Heidegger, *Sein und Zeit* (1927), especially §§1–4, 12–18, 27, 40, 46–60, 65, 72–77. English translation: John Macquarrie and Edward Robinson, *Being and Time* (1962; translation of 1927 text).
+- Heidegger, “The Self-Assertion of the German University” (rectorial address, May 1933), [Internet Archive record and scans](https://archive.org/details/HeideggerMay1933.Rektoratsredeeng).
+- Heidegger, “The Rectorate 1933/34: Facts and Thoughts” (written 1945; English translation in *Martin Heidegger and National Socialism*, 1990), [transcribed PDF](https://la.utexas.edu/users/hcleaver/330T/350kPEEHeideggerRectorate.pdf).
+- Heidegger, “The Question Concerning Technology” (lecture delivered 1953; published 1954), trans. William Lovitt, *The Question Concerning Technology and Other Essays* (1977), [text](https://nissenbaum.tech.cornell.edu/papers/heidegger_concerningtechnology.pdf).
 
-# 5 個 Mermaid 圖解
+### 具名研究者與年份 / Named scholarship and dates
 
-## 圖 1：海德格哲學的基本結構
-```mermaid
-graph TD
-    A[存在的問題] --> B[存在的遺忘]
-    B --> C[此在分析]
-    C --> D[時間性]
-```
+- Hubert Dreyfus, *Being-in-the-World: A Commentary on Heidegger's Being and Time, Division I* (1991).
+- Julian Young, *Heidegger, Philosophy, Nazism* (1997).
+- Charles Guignon, *On Being Authentic* (2004).
+- Emmanuel Faye, *Heidegger: The Introduction of Nazism into Philosophy* (French 2005; English translation 2009).
+- Peter E. Gordon, *Heidegger in Question: The Art of Existing* (2015).
+- Thomas Sheehan, *Making Sense of Heidegger: A Paradigm Shift* (2015).
 
-## 圖 2：此在的存在論結構
-```mermaid
-graph TD
-    A[此在] --> B[在世界之中存在]
-    B --> C[被拋性]
-    C --> D[情緒現身]
-    D --> E[理解世界]
-```
+## 完成作業 / Final output
 
-## 圖 3：常人與本真性的張力
-```mermaid
-graph TD
-    A[常人] --> B[平均化]
-    A --> C[匿名話語]
-    C --> D[本真性]
-```
+提交 1,200–1,500 字雙語短論（或英文 1,000–1,200 字並附中文摘要），題目為「《存在與時間》的本真性如何連到歷史性？這種連結能否與海德格 1933 年的政治行動分開理解？」至少引用兩個《存在與時間》節號、一份 1933–45 年第一手文本，以及兩位立場不同的研究者；清楚區分原典措辭、作者事後自述與你的推論。評分看論點可爭辯性、引文準確、時間線正確、雙方解讀公平，不以結論立場給分。
 
-## 圖 4：時間性結構
-```mermaid
-graph TD
-    A[已被性] --> B[當下性]
-    B --> C[投射性]
-    C --> D[向死而在]
-```
-
-## 圖 5：技術批判的框架
-```mermaid
-graph TD
-    A[框架化Gestell] --> B[持存化]
-    B --> C[挑戰極限]
-```
-
----
-
-## 總結
-
-海德格《存在與時間》（Hist83: Heidegger's Being and Time）是理解 **1927-present** 哲學史的關鍵窗口。
-
-**三大核心收穫**:
-1. **存在的問題** — Martin Heidegger, *Being and Time* (1927)
-2. **此在的生存論分析** — Hubert Dreyfus, *Being-in-the-World* (1991)
-3. **技術的本質** — Heidegger, *The Question Concerning Technology* (1954)
-
-**終極問題**: 
-海德格哲學的最終問題是：在一個「常人」話語主宰一切的時代，個體如何找到自己的本真聲音？這個問題在社交媒體時代比1927年更尖銳。
-
-**推薦閱讀**:
-- Martin Heidegger, *Being and Time* (1927)
-- Hubert Dreyfus, *Being-in-the-World* (1991)
-- Richard Polt, *Heidegger* (1999)
-- Thomas Sheehan, *Kehre* (2014)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+Submit a 1,200–1,500-word bilingual essay (or 1,000–1,200 words in English plus a Chinese abstract) on authenticity, historicity, and whether they can be separated from Heidegger's 1933 political conduct. Cite at least two *Being and Time* sections, one primary text from 1933–45, and two scholars in disagreement. Distinguish the text, retrospective self-account, and your inference. Assessment rewards contestable argument, accurate citation, chronology, and fair treatment of competing readings—not a predetermined verdict.

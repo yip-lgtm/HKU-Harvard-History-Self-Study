@@ -1,574 +1,275 @@
 # Hist86 種族與公共衛生危機 / Race and Public Health Crises: From TB to AIDS to COVID-19
 
-**Instructor**: Prof. George Aumoithe
-**Department**: History, Harvard
-**Official source**: https://aaas.fas.harvard.edu/courses-fall-2025
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程 / Course:** Harvard Hist 86, Fall 2025  
+**授課 / Instructor:** Professor George Aumoithe  
+**官方課程頁 / Official listing:** [Harvard History Fall Courses](https://history.fas.harvard.edu/fall-courses)（課程頁列明 Hist 86、2025 秋季、教授及課程範圍；連往 [Harvard Canvas course](https://canvas.harvard.edu/courses/158074)）  
+**課程定位 / Scope:** 以結核病（TB）、HIV/AIDS 與 COVID-19 為案例，追問種族分類、醫療知識、國家政策與疾病風險如何在歷史中彼此塑造。以下是自學指南，不是 Harvard 官方 syllabus，也不宣稱重現未公開的課堂週次或指定閱讀。
 
----
+## 本課的核心問題 / Guiding question
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+疾病由病原體造成，疾病負擔卻由社會制度分配。讀這門課時，把「誰感染、誰被診斷、誰得到治療、誰被責怪、誰有權定義證據」連成一條歷史問題鏈。比較 TB、AIDS 和 COVID-19 時，既要辨認制度延續，也要看病原、醫療技術、行動者與政策環境的差異。
 
-1. **種族作為公共衛生的組織範疇 / Race as an Organizing Category in Public Health**
-   公共衛生歷史從未是中性的科學——它一直是種族政治的載體。從19世紀「種族科學」（phrenology）到20世紀「新遺傳學」（sociobiology），「種族」作為公共衛生分類範疇從未被質疑過。Vanessa Agyeman追蹤了COVID-19期間非裔美國人死亡率是白人的3倍的結構性原因：住房擁擠、無法遠程工作、醫療保險覆蓋不足。
+> **袁騰飛啟發的讀史提醒：** 病原體不會畫住宅紅線、決定誰能請病假，亦不會替研究對象簽同意書。制度會。這句話是提問的起點，不是預設每個公共衛生決策都只有單一動機。
 
-   代表學者: Dorothy Roberts, *Killing the Black Body* (1997); Vanessa Agyeman, *Epidemic Illiteracy* (2020)
+## 5MM：五個核心心智模型 / Five mental models
 
-2. **結核病與19世紀城市公共衛生 / Tuberculosis and 19th Century Urban Public Health**
-   19世紀結核病（TB）在歐洲和北美城市肆虐——它不是「自然」疾病，而是工業化城市生活的社會產物。1848年倫敦死亡率是1000人中34人；1880年代巴塞爾是1000人中30人。Mary J. H.追蹤了TB如何成為19世紀公共衛生運動的道德話語載體：窮人臥室通風不良被視為疾病的道德根源。
+### MM1｜種族是歷史形成的分類，不是病因的捷徑 / Race is a historical classification, not a shortcut for causation
 
-   代表學者: René Dubos, *The White Plague* (1953); Linda Long, TB archives
+美國人口普查、醫院表格與公共衛生統計會把人分入種族類別；這些類別能揭示不平等，但不會自行解釋其機制。Zinzi Bailey、Justin Feldman 與 Mary T. Bassett（2020）把結構性種族主義界定為嵌入政策、機構與經濟安排的制度過程，並以住宅隔離、監禁及醫療差異說明其健康效應。讀數據時，先問分類由誰制定、測量何種結果、漏掉了哪些人，再問可能的制度路徑。
 
-3. **HIV/AIDS與性/別政治的公共衛生化 / HIV/AIDS and the Politicization of Public Health**
-   1981年CDC首次報告5例「同性戀免疫缺乏症」（GRID）——這個疾病的命名本身就是政治：它被命名為「同性戀瘟疫」（gay plague），而非公共衛生危機。直到1997年「雞尾酒療法」出現，AIDS危機已導致全球2000萬人死亡。沿沿延到2020年，抗逆轉錄病毒藥物（ART）覆蓋了全球2800萬人——但非洲撒哈拉以南仍佔全球新感染者60%。
+**English.** Racial categories in censuses, hospital records, and public-health statistics can expose unequal outcomes, but they do not explain those outcomes by themselves. Bailey, Feldman, and Bassett (2020) describe structural racism as a set of institutional and policy processes that shape health through such mechanisms as residential segregation and unequal care. Ask who created the categories, what was measured, who is missing, and which mechanisms connect classification to outcome.
 
-   代表學者: Randy Shilts, *And the Band Played On* (1987); Susan Sontag, *Illness as Metaphor* (1978)
+### MM2｜疾病的社會分布是因果鏈，不是族群本質 / Social distribution is a causal chain, not an ethnic essence
 
-4. **COVID-19與種族健康不平等的結構性根源 / COVID-19 and Structural Roots of Racial Health Disparities**
-   2020年COVID-19揭示了美國種族健康不平等的結構性根源：非裔美國人COVID死亡率是白人的3倍，拉美裔是1.5倍。這不是「生物種族差異」的結果，而是住房（裔裔社區人口密度高）、就業（必需工作者、無法遠程）和醫療保險（無保險率最高）的系統性不平等的結果。
+結核菌造成 TB 感染；擁擠住房、營養、工作暴露、診斷可及性與治療連續性影響暴露和病程。Randall Packard（1989）在南非 TB 史中分析疾病與勞動、種族秩序及殖民經濟的連繫。因果分析應把病原、暴露、脆弱性、醫療照護和政治經濟分開，再說明它們如何交互作用；「某族群 TB 較多」不是分析終點。
 
-   代表學者: Mary T. Bassett, *COVID-19 and Health Equity* (2021); Nancy Krieger on structural racism
+**English.** *Mycobacterium tuberculosis* causes TB infection, while housing, nutrition, work, diagnosis, and continuity of treatment shape exposure and disease. Randall Packard’s history of TB in South Africa (1989) links illness to labor, racial order, and colonial political economy. Separate pathogen, exposure, vulnerability, care, and political economy, then trace their interactions. A group-level disparity is a question to explain, not an explanation.
 
-5. **公共衛生的殖民主義 / Colonialism of Public Health**
-   19世紀公共衛生的「文明使命」（civilizing mission）將歐洲城市公共衛生標準強加於殖民地——而在歐洲內部，同樣的標準對工人階級適用。這揭示了公共衛生話語的雙重標準：殖民地的「落後」vs歐洲的「進步」。
+### MM3｜疾病命名會分配可信度與責任 / Disease naming allocates credibility and blame
 
-   代表學者: Randall Packard, *A History of Global Health* (2016); Paul Farmer, *AIDS and Accusation* (1992)
+1981 年 6 月 5 日的 CDC《Morbidity and Mortality Weekly Report》（MMWR）記錄洛杉磯五名男性的肺囊蟲肺炎；原文稱五人為「active homosexuals」，並推測可能與同性戀生活方式或性接觸疾病有關。這是帶有當時偏見的第一手文件，不能把其推測當成已證實病因。Susan Sontag（1989）分析 AIDS 隱喻如何把疾病變成道德判決。細讀命名與分類，可以看見醫學觀察如何和社會偏見相接。
 
----
+**English.** The CDC’s June 5, 1981 MMWR report described five men with Pneumocystis pneumonia in Los Angeles. It used the phrase “active homosexuals” and speculated about a possible link to lifestyle or sexual contact. That language is evidence of the report’s historical framing, not proof of causation. Susan Sontag (1989) examined how AIDS metaphors turned illness into moral judgment. Read disease labels as part of the history of medical authority and stigma.
 
+### MM4｜公共衛生同時保護人口，也擴張治理 / Public health protects populations and extends governance
 
+監測、隔離、疫苗與治療可以減少疾病傷害，也能使某些群體承受特別密集的監督、強制或剝奪。Charles Rosenberg（1989）把疾病危機理解為社會如何界定、回應並賦予疾病意義的過程。評估一項措施，需同時檢查其證據、受益者、受規管者、申訴程序與可替代方案；「科學」和「權力」不是非此即彼。
 
-### Key equations (S.I. units where applicable)
+**English.** Surveillance, quarantine, vaccination, and treatment can reduce harm while placing particular groups under intensified monitoring or coercion. Charles Rosenberg (1989) treats epidemics as events that societies define, respond to, and interpret. Evaluate evidence, beneficiaries, regulated groups, due process, and alternatives together. Scientific practice and political power can operate at the same time.
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### MM5｜比較危機要比較制度，不要抹平差異 / Compare institutions without flattening crises
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+TB、AIDS 與 COVID-19 都涉及疾病知識、資源分配和社會差異，但病原傳播方式、可用治療、疾病持續時間、患者組織與國家回應並不相同。Packard（2016）指出，全球衛生計畫若只針對單一疾病投放技術，卻不建構持久的照護基礎設施，可能留下根本服務缺口。比較時以同一組問題檢視三案，不可把它們寫成同一場危機的重演。
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**English.** TB, AIDS, and COVID-19 all raise questions about knowledge, resources, and social difference, but they differ in transmission, treatment, duration, activism, and state response. Randall Packard (2016) argues that disease-specific technologies can save lives yet leave basic care systems weak. Compare cases through common questions without treating them as repetitions of one crisis.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+## 3DG：三個史學與政策分歧 / Three historiographical and policy debates
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### DG1｜差異來自個體風險，還是結構性條件？ / Individual risk or structural conditions?
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+- **A｜個體及臨床路徑：** 年齡、合併症、行為及個別暴露有助說明特定感染與病程；流行病學需要可測量的近端風險因素。
+- **B｜制度及人口路徑：** 工作安排、隔離、住房、收入與醫療可及性決定暴露和照護機會的分布。Bailey、Feldman、Bassett（2020）主張，將政策和制度納入因果分析，才能解釋群體差距如何持續。
+- **裁決方法：** 畫出近端與上游因素，再問有何史料支持每條因果連線。兩種層次可以互補，不能把種族本身當生物機制。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### DG2｜公共衛生是中立技術，還是治理與社會控制？ / Neutral technique or governance and social control?
 
-## 問題 2：3 個根本分歧
+- **A｜專業治理論：** 傳染病監測及防治需要標準、專業知識和集體行動；部分規範即使不平等，也可能源於資源有限或技術限制。
+- **B｜權力批判論：** 誰被監測、誰的證詞獲信、誰被迫承擔成本，反映既有種族與階級權力。Rosenberg（1989）與 Packard（2016）促使讀者分析制度史及治理後果，而非只看政策宣稱。
+- **裁決方法：** 對照正式政策、執行紀錄與受影響者證言；辨認政策目的、實際效果及未預期後果。
 
-### 分歧 1：種族 — 生物 vs 社會建構
-- **A**: 生物 — 存在可測量的遺傳差異；某些疾病在特定人群中有更高患病率
-- **B**: 社會建構 — 「種族」是社會分類，不是生物類別；健康差異的根源是結構性種族主義
+### DG3｜普遍規則還是按不平等調整資源？ / Universal rules or equity-weighted allocation?
 
-### 分歧 2：公共衛生 — 中立科學 vs 權力工具
-- **A**: 中立 — 公共衛生提供客觀的疾病預防數據；傳染病控制不區分種族
-- **B**: 工具 — 公共衛生從一開始就是種族政治的載體；隔離令、疫苗分配總是體現現有權力結構
+- **A｜普遍規則：** 相同資格和程序能限制任意歧視，維持政策可預測性與公眾信任。
+- **B｜按需要分配：** 起點不平等時，表面相同的資格可能維持既有差距；按暴露、疾病負擔和照護障礙調整資源，才可能實現實質公平。
+- **裁決方法：** 比較兩種分配規則的可觀察後果，並以歷史資料檢查指標是否涵蓋未登記、無保險或難以接觸服務的人群。
 
-### 分歧 3：強制公共衛生 — 公共利益 vs 個人權利
-- **A**: 公共利益 — 強制疫苗、隔離令是保護集體的必要手段；個人權利在此情境下必須讓位
-- **B**: 個人權利 — 強制公共衛生措施從歷史上看總是優先針對邊緣化群體；當代政策如「 essential workers」定義的不公平
+## 10Q：由識讀史料到提出解釋 / Ten questions
 
----
+1. 「種族」在一份疾病統計裡是怎樣被操作化的？這種分類能回答甚麼，不能回答甚麼？
+2. 1882 年 Robert Koch 公布結核菌發現後，病菌理論改變了哪些解釋？哪些住房及工作條件仍在疾病史中？
+3. CDC 1981 年首份 MMWR 的標題、患者描述和編者按，如何把觀察轉成推測？
+4. 為何把 AIDS 叫作「同性戀疾病」既是錯誤的流行病學推論，也是一種政治分類？
+5. Tuskegee 研究的同意、欺瞞與治療問題，如何改變對公共衛生研究倫理的理解？
+6. TB、AIDS 和 COVID-19 各自如何呈現診斷、藥物與照護基礎設施之間的落差？
+7. COVID-19 住院比例的種族差異，為何不能直接改寫成「死亡率三倍」？
+8. ACT UP 的倡議如何改變患者、研究者與藥物監管機構的關係？
+9. 在殖民地衛生計畫與當代全球衛生中，誰決定「問題」及其優先次序？
+10. 如何設計一項既可比較群體差異、又不把種族誤當病因的歷史研究？
 
-## 問題 3：10 個深度問題
+## 5DD：五個雙語深讀 / Five bilingual deep dives
 
-1. 為什麼種族作為公共衛生的組織範疇是理解這個領域的核心前提？
-2. 在1800-2025中，HIV/AIDS與COVID-19的張力如何產生最具爭議的歷史轉折？
-3. 如果把公共衛生的殖民主義抽離，種族與公共衛生的核心邏輯會怎樣變化？
-4. 哪位歷史人物最能代表公共衛生話語被武器化的極致展現？
-5. 學者之間關於種族是否為生物類別的爭論，反映了史料還是意識形態差異？
-6. 在1800-2025中，TB與COVID-19的歷史後果，哪個對當代的影響更深？
-7. 對種族與公共衛生而言，「公共衛生中立性」是分析核心還是意識形態？
-8. 如果你是1980年代的公共衛生官員，優先選擇是什麼？
-9. 當代哪些政治現象是公共衛生話語被武器化的延續或反動？
-10. 在數字時代，公共衛生的運作方式與歷史上相比發生了哪些質的變化？
+### DD1｜結核病、工業勞動與「白色瘟疫」 / Tuberculosis, industrial labor, and the “white plague”
 
----
+**中文。** TB 史常被寫成從無知走向微生物科學的勝利故事。Koch 在 1882 年公布結核菌，確實改變了診斷與病因知識；但病菌發現本身不會縮短工時、改善通風或降低居住擁擠。Packard（1989）研究南非礦工與 TB，顯示勞動制度、遷徙和種族秩序如何塑造暴露及照護。以病菌為起點，再向外追蹤勞動和生活條件，能避免把社會病因重新包裝成個人道德缺陷。
 
-# 核心心智模型深化（中英對照）
+**English.** TB history is often told as a triumphal passage from ignorance to microbiology. Koch’s 1882 identification of the tubercle bacillus changed knowledge and diagnosis, but discovery alone could not shorten working hours, improve ventilation, or reduce overcrowding. Packard (1989) shows how mining labor, migration, and racial order shaped exposure and care in South Africa. Begin with the pathogen, then trace labor and living conditions rather than recasting social causes as personal moral failure.
 
-## 1. 種族作為公共衛生的組織範疇
+### DD2｜公共衛生文件如何製造「風險群體」 / How public-health documents make “risk groups”
 
-### 1.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Structural racism | 結構性種族主義 | 制度歧視 | COVID-19:3倍 |
-| Social determinants | 社會健康決定因素 | 住房+就業+醫療 | 差異根源 |
-| Racial health gap | 種族健康差距 | 可測量不平等 | 壽命差距10年 |
-| Environmental racism | 環境種族主義 | 有毒物質選址 | 非裔社區 |
+**中文。** CDC 1981 年 6 月 5 日報告描述五名洛杉磯男性患者，並把同性戀身份寫入病例群的解釋。這份文件不能證明身份造成疾病；它能證明當時機構如何處理有限證據，並將患者群體化。讀者應分開「觀察到的病例」、「作者推測的關聯」和「後來確認的病因」。這種區分可用於任何危機檔案：標籤既能提高警覺，也會將責任錯置到受污名者身上。
 
-### 1.3 袁騰飛式犀利觀察
-COVID-19期間，非裔美國人的COVID死亡率是白人的3倍——這個數字不是「種族生物差異」的證明，這是美國結構性種族主義在公共衛生領域的結果。
+**English.** The CDC’s June 5, 1981 report described five men in Los Angeles and made their sexuality part of its interpretation. The document cannot prove that identity caused disease; it does show how an institution handled limited evidence and grouped patients. Separate observed cases, authors’ hypotheses, and subsequently established causes. Labels can direct attention while also shifting blame onto stigmatized people.
 
-### 1.5 Mermaid
+### DD3｜Tuskegee：研究者的知識與受試者的權利 / Tuskegee: researchers’ knowledge and participants’ rights
+
+**中文。** 美國公共衛生服務署與 Tuskegee Institute 於 1932 年開始追蹤梅毒自然史的研究，納入 600 名黑人男性；CDC 記錄指出研究未取得知情同意，研究人員以「bad blood」描述受試者病況。盤尼西林在 1940 年代成為梅毒治療選項後，參與者仍未獲提供治療。1972 年報導曝光後研究停止，1997 年 5 月 16 日 Clinton 總統正式道歉。以此案例討論研究倫理時，重點不只是「過去不道德」，還包括欺瞞、拒絕照護與制度問責如何同時運作。
+
+**English.** The U.S. Public Health Service and Tuskegee Institute began a study of syphilis in 1932 involving 600 Black men. The CDC notes that participants’ informed consent was not obtained and that researchers used “bad blood” to describe their condition. Penicillin became the treatment of choice in the 1940s, yet participants were not offered treatment. The study ended after public exposure in 1972; President Clinton apologized on May 16, 1997. Analyze deception, withheld care, and institutional accountability together.
+
+### DD4｜AIDS 行動主義與專業知識的重新分配 / AIDS activism and the redistribution of expertise
+
+**中文。** AIDS 行動者不只要求同情，也要求更快取得試驗、藥物與決策資訊。患者和社群組織挑戰了「專家說了算」的模式，主張受影響者有能力討論試驗設計、風險與可近性。Sontag（1989）提醒讀者，疾病隱喻會把疾病道德化；ACT UP 等倡議團體則讓污名政治成為政策與制度的爭論。把抗議標語、會議紀錄及藥物政策並讀，可檢視知識權威如何改變。
+
+**English.** AIDS activists demanded more than sympathy: they pressed for access to trials, medicines, and decision-making information. Community organizations challenged the assumption that expertise belonged only to professionals, arguing that affected people could engage with trial design, risk, and access. Sontag (1989) shows how metaphors moralize illness; ACT UP and related groups made stigma a policy dispute. Read protest materials alongside meeting records and drug policy to trace changes in authority.
+
+### DD5｜COVID-19 指標與結構性不平等 / COVID-19 measures and structural inequality
+
+**中文。** CDC 對 2020 年 3 至 12 月 655 家醫院資料的研究，涵蓋 3,780,251 次住院及 298,066 名 COVID-19 住院患者。研究按美國人口普查區計算年齡調整後比例住院比；西部拉丁裔相對白人的比值為 3.9（95% 信賴區間 3.2–4.8），不是全國死亡率倍數。作者指出暴露風險與住房、職業及社會經濟狀況相關。要使用這個數字，必須交代期間、地區、結果變項和資料來源。
+
+**English.** A CDC study of 655 hospitals from March through December 2020 included 3,780,251 hospital discharges and 298,066 COVID-19 hospitalizations. It calculated age-adjusted proportionate hospitalization ratios by U.S. Census region. In the West, the adjusted ratio for Hispanic patients compared with White patients was 3.9 (95% CI 3.2–4.8); this was not a national mortality ratio. The authors connect exposure to occupational, housing, and socioeconomic conditions. Always state the period, region, outcome, and data source when quoting a disparity.
+
+## 10SL：史料研讀與完整解答 / Ten source-based studies with worked solutions
+
+每題先分辨史料性質，再提出可被證據推翻的解釋。英文引文保留原文；中文說明是分析，不是假裝逐字翻譯。
+
+### SL1｜Harvard 官方課程目錄 / Harvard course catalogue
+
+**史料：** [Harvard History Fall Courses](https://history.fas.harvard.edu/fall-courses)，Hist 86 條目。  
+**問題：** 這份課程目錄能證明甚麼？  
+**解答：** 它證明 Harvard 將 Hist 86 列為 2025 秋季課程，列出 George Aumoithe 為授課教授，並給出 TB、AIDS、COVID-19 的課程題名。它不提供完整課程週次或閱讀清單，因此本指南不虛構這些資料。
+
+### SL2｜Koch 的 1882 年結核菌報告 / Koch’s 1882 report on the tubercle bacillus
+
+**史料：** Robert Koch, “Die Aetiologie der Tuberculose” (1882)，原刊 *Berliner Klinische Wochenschrift* 19:221–230；可由 [Robert Koch-Institut 的 Koch 研究史料入口](https://www.rki.de/EN/Content/Institute/History/Robert_Koch/robert_koch_node.html) 尋找相關背景及史料。  
+**問題：** 微生物學突破如何改變 TB 解釋？  
+**解答：** Koch 提出可觀察的結核病原，將病因論推向病原體證據；這不足以解釋誰更常暴露、誰能休養或誰有治療機會。答案應並列微生物因果與社會分布，而非拿其中一種取代另一種。
+
+### SL3｜CDC 的 AIDS 首份 MMWR 報告 / The CDC’s first AIDS-related MMWR report
+
+**史料：** CDC, “Pneumocystis Pneumonia—Los Angeles,” *MMWR* 30(21), June 5, 1981, pp. 1–3, [原始報告](https://www.cdc.gov/mmwr/preview/mmwrhtml/june_5.htm)。原文：“In the period October 1980-May 1981, 5 young men, all active homosexuals, were treated...”  
+**問題：** 將原文中的觀察與推測分開。  
+**解答：** 觀察是五名男性患者在洛杉磯醫院接受肺囊蟲肺炎治療，兩人死亡；編者按將同性戀身份及性接觸列為可能關聯。這不是疾病已被命名為 GRID，也非證實同性戀身份是病因。初讀者須把後來的知識與 1981 年文件當時的不確定性分開。
+
+### SL4｜美國 AIDS 命名的制度史 / Institutional history of AIDS naming
+
+**史料：** CDC 的 1981 MMWR 是可直接檢視的同期文本；對照 1982 年疾病名稱 AIDS 的採用，可參閱 CDC 對 AIDS 監測史的回顧 [Twenty-five years of HIV/AIDS—United States, 1981–2006](https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5521a1.htm)。  
+**問題：** 為何流行病早期的標籤會影響公共認知？  
+**解答：** 早期報告用患者特徵建立病例群，當時病因未明；若暫時關聯被簡化成身份標籤，便會將傳播風險錯置為群體本質。以後來 AIDS 命名回看，能辨認監測分類如何逐步從污名化身份移向臨床症候群，但仍須讀出早期語言的制度效應。
+
+### SL5｜Tuskegee 研究的官方時間線 / Official Tuskegee timeline
+
+**史料：** [CDC Tuskegee Timeline](https://www.cdc.gov/tuskegee/about/timeline.html)。CDC 記錄 1932 年開始、600 名參與者、未收取知情同意、1972 年終止及 1997 年道歉。  
+**問題：** 哪些事實使此案成為研究倫理史的核心案例？  
+**解答：** 受試者被告知接受「bad blood」照護，未被告知完整研究目的；研究在有效治療可用後仍未提供治療。官方時間線既記錄制度事實，也反映 CDC 今日如何界定機構責任。可再比讀 [1997 年總統道歉原文](https://clintonwhitehouse4.archives.gov/textonly/New/Remarks/Fri/19970516-898.html)，觀察正式道歉如何描述受害者與政府責任。
+
+### SL6｜病人權益的道歉文本 / A presidential apology as a public document
+
+**史料：** William J. Clinton, “Remarks by the President in Apology for Study Done in Tuskegee,” May 16, 1997, [白宮檔案逐字稿](https://clintonwhitehouse4.archives.gov/textonly/New/Remarks/Fri/19970516-898.html)。  
+**問題：** 道歉是否等於問責？  
+**解答：** 道歉是承認傷害與國家責任的官方行動，但須再檢查補償、醫療照護、制度改革及受害者參與。研究者可把演說中的責任語句與 CDC 的後續健康福利計畫記錄比較，避免把象徵承認當成完整修復。
+
+### SL7｜ACT UP 的行動檔案 / ACT UP’s activist archive
+
+**史料：** ACT UP New York 文獻入口及宣傳材料，可由 [ACT UP NY Documents](https://actupny.org/documents/) 尋找；另可用 Douglas Crimp 編 *AIDS: Cultural Analysis/Cultural Activism*（1988）理解藝術與抗議的交會。  
+**問題：** 抗議如何成為疾病知識的一部分？  
+**解答：** 行動者的海報、請願和政策主張記錄了患者如何要求藥物試驗透明、加快審批並承認社群知識。讀者須把倡議者主張作為政治介入的證據，而非把所有倡議口號當流行病學結論；再與藥品監管文件交叉核對。
+
+### SL8｜COVID-19 住院差異的測量 / Measuring COVID-19 hospitalization disparities
+
+**史料：** Romano et al.（2021）, “Trends in Racial and Ethnic Disparities in COVID-19 Hospitalization,” [CDC MMWR](https://www.cdc.gov/mmwr/volumes/70/wr/mm7015e2.htm)。  
+**問題：** 解讀西部拉丁裔調整後比例住院比 3.9（95% CI 3.2–4.8）。  
+**解答：** 這是 2020 年 3–12 月特定 655 家醫院資料、以白人為參照並依年齡調整的比例住院比，不是感染率、人口死亡率或全美固定風險。信賴區間表示估計的不確定程度；解釋時還要指出資料限於住院與參與醫院，並討論職業和住房等暴露路徑。
+
+### SL9｜結核病全球負擔的年度估計 / Annual estimates of global TB burden
+
+**史料：** WHO, [Global Tuberculosis Report 2024](https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2024)。WHO 估計 2023 年約 10.8 million 人罹患 TB、1.25 million 人死於 TB。  
+**問題：** 這些年度估計可以支援甚麼歷史論點？  
+**解答：** 它們證明 TB 在當代仍有龐大負擔，可作為對照歷史上宣稱「病菌發現即解決疾病」的進步敘事。它們本身不證明特定殖民政策造成今日負擔；此論點需另找國別、制度與長期序列證據。注意 WHO 估計年份是 2023，報告年份是 2024。
+
+### SL10｜全球衛生的政策批判 / Critiques of global-health policy
+
+**史料：** Randall Packard, *A History of Global Health: Interventions into the Lives of Other Peoples*（2016），[Johns Hopkins University Press 書目及章節](https://jhupbooks.press.jhu.edu/title/history-global-health)。  
+**問題：** Packard 如何區分疾病專案與衛生系統建設？  
+**解答：** 他指出以疫苗或單一疾病技術為主的專案可以救命，但若忽略地方照護基礎設施及健康社會決定因素，其效益可能受限。分析時不要把此批判誤解成反對技術；要比較疾病控制成果、持續照護能力及社區需求是否相符。
+
+## 5MR：五個本課專屬 Mermaid 圖 / Five course-specific diagrams
+
+### MR1｜三種疾病的比較時間軸 / Comparative chronology
+
 ```mermaid
-graph TD
-    A[結構性種族主義] --> B[住房隔離]
-    A --> C[就業歧視]
-    A --> D[醫療不平等]
-    B --> E[COVID-19高風險]
-    C --> E
-    D --> E
+timeline
+    title 疾病知識與公共回應 / Disease knowledge and public response
+    1882 : Koch 報告結核菌 / Koch reports tubercle bacillus
+    1981 : CDC 發表洛杉磯五病例 / CDC reports five Los Angeles cases
+    1982 : AIDS 作為疾病名稱採用 / AIDS adopted as disease name
+    1997 : Clinton 就 Tuskegee 正式道歉 / Clinton formally apologizes for Tuskegee
+    2020 : COVID-19 全球大流行 / COVID-19 pandemic
 ```
 
----
+### MR2｜疾病差距的制度因果路徑 / Institutional pathways to unequal outcomes
 
-## 2. 結核病與19世紀城市公共衛生
-
-### 2.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| TB epidemic | 結核病流行 | 19世紀城市 | 倫敦1848:34/1000 |
-| Sanitary movement | 公共衛生運動 | 維多利亞時代 | 1850年代 |
-| Tenement reform | 公寓改革 | 紐約廉租房 | 1879年Tenement Act |
-| Germ theory | 病菌理論 | 1880年代 | Koch's bacillus 1882 |
-
-### 2.3 袁騰飛式犀利觀察
-19世紀公共衛生運動被批評者稱為「窮人監視」——它用科學語言將階級問題重新定義為衛生問題。窮人的「骯髒」被視為疾病的道德根源，而非住房不足和工資過低的經濟後果。
-
-### 2.5 Mermaid
 ```mermaid
-graph TD
-    A[工業化城市] --> B[TB流行]
-    A --> C[公共衛生運動]
-    B --> D[窮人道德話語]
-    C --> D
-    D --> E[住房改革vs道德指責]
+flowchart LR
+    P[政策與政治經濟 / Policy and political economy] --> H[住房與工作條件 / Housing and work]
+    P --> C[醫療可及性 / Access to care]
+    H --> E[感染暴露 / Exposure]
+    C --> D[診斷與治療 / Diagnosis and treatment]
+    E --> O[疾病結果 / Health outcomes]
+    D --> O
+    R[種族化制度 / Racialized institutions] --> P
+    R --> H
+    R --> C
 ```
 
----
+### MR3｜從病例觀察到公共敘事 / From case observation to public narrative
 
-## 3. HIV/AIDS與性/別政治
-
-### 3.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| GRID | 同性戀免疫缺乏症 | 1981年CDC首報 | 男同性戀 |
-| AIDS crisis | AIDS危機 | 1981-1997 | 全球2000萬死亡 |
-| ACT UP | AIDS行動起來 | 1987年成立 | 激進倡議 |
-| ART coverage | 抗逆轉錄病毒覆蓋 | 2020年 | 全球2800萬 |
-
-### 3.3 袁騰飛式犀利觀察
-1981年CDC首次報告5例GRID（「同性戀免疫缺乏症」）——這個疾病的命名本身是政治：它是「同性戀瘟疫」，而非公共衛生危機。 Reagan政府直到1987年才公開討論 AIDS——此時已有2萬美國人死亡。
-
-### 3.5 Mermaid
 ```mermaid
-graph TD
-    A[1981 CDC報告] --> B["同性戀免疫缺乏症"命名]
-    B --> C[政治話語失敗]
-    A --> D[Reagan沉默]
-    D --> E[2萬美國人死亡]
-    E --> F[1987 ACT UP]
+flowchart TD
+    A[病例與臨床觀察 / Cases and clinical observations] --> B[監測分類 / Surveillance categories]
+    B --> C[假說與病因研究 / Hypotheses and causal research]
+    B --> S[媒體與公共標籤 / Public labels]
+    C --> D[政策與照護 / Policy and care]
+    S --> E[污名或倡議 / Stigma or activism]
+    E --> D
+    D --> F[新資料與修正 / New evidence and revision]
+    F --> C
 ```
 
----
+### MR4｜Tuskegee 研究的制度責任時間線 / Tuskegee and institutional accountability
 
-## 4. COVID-19與種族健康不平等
-
-### 4.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| COVID mortality | COVID死亡率 | 2020-2022 | 非裔3倍 |
-| Essential workers | 必需工作者 | 無法遠程 | 非裔占比高 |
-| Vaccine equity | 疫苗公平分配 | 2021年 | 種族差距 |
-| Long COVID | 長期新冠 | 2022年+ | 持續性健康負擔 |
-
-### 4.3 袁騰飛式犀利觀察
-COVID-19危機不是公共衛生系統的「失敗」——它是公共衛生系統設計的「成功」：它精確地按階級和種族分配了死亡風險。
-
-### 4.5 Mermaid
 ```mermaid
-graph TD
-    A[COVID-19] --> B[結構性不平等]
-    B --> C[必需工作暴露]
-    B --> D[住房密度高]
-    B --> E[醫療保險不足]
-    C --> F[死亡率3倍]
-    D --> F
-    E --> F
+timeline
+    title Tuskegee: 研究、曝光與道歉 / Study, exposure, and apology
+    1932 : 研究開始，600 名黑人男性參與 / Study begins with 600 Black men
+    1940s : 盤尼西林成為梅毒治療選項，參與者仍未獲治療 / Penicillin becomes standard treatment, participants still untreated
+    1972 : 媒體報導後研究停止 / Study ends after press exposure
+    1997 : 總統正式道歉 / Presidential apology
+    2004 : 最後一名研究參與者逝世 / Last participant dies
 ```
 
----
+### MR5｜研究問題的因果尺度 / Levels of historical explanation
 
-## 5. 公共衛生的殖民主義
-
-### 5.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| Civilizing mission | 文明使命 | 殖民公共衛生話語 | 19世紀 |
-| Colonial medicine | 殖民醫學 | 實驗對象 | 塔斯基吉梅毒實驗1932 |
-| Global health | 全球衛生 | 殖民主義遺產 | 當代 |
-| Decolonizing global health | 去殖民化全球衛生 | 當代運動 | 話語重構 |
-
-### 5.3 袁騰飛式犀利觀察
-1932-1972年的塔斯基吉梅毒實驗——美國公共衛生服務局對阿拉巴馬州600名非裔男性故意不治療梅毒，長達40年——是美國公共衛生種族主義的最大恥辱。直到1997年Clinton總統才正式道歉。
-
-### 5.5 Mermaid
 ```mermaid
-graph TD
-    A[殖民主義話語] --> B[雙重標準]
-    B --> C[塔斯基吉實驗1932]
-    C --> D[40年不治療]
-    D --> E[1997道歉]
+flowchart TB
+    M[微觀 / Individual] --> X[暴露與病程 / Exposure and illness]
+    I[制度 / Institutions] --> M
+    I --> G[群體分布 / Population distribution]
+    S[社會結構 / Social structures] --> I
+    S --> G
+    G --> Q[歷史問題：差距如何形成？ / Historical question: how did disparity form?]
+    X --> Q
 ```
 
----
+## 自學順序與交付 / Study sequence and portfolio output
 
-# 深度自測問題
+1. 先讀 Harvard 官方課程目錄，記錄 Hist 86 的已知範圍與沒有公開的細節。
+2. 閱讀 Koch 1882、CDC 1981 MMWR、Tuskegee 時間線與 1997 道歉；每份史料分列作者、日期、受眾、目的和沉默之處。
+3. 用 MM1–MM5 整理 TB、AIDS、COVID-19 的因果路徑，再以 DG1–DG3 寫出兩種解釋及各自的證據需求。
+4. 完成十題史料研讀，至少選三題以第一手文件逐句引證。
+5. 交付一篇 1,200–1,500 字雙語比較短論，附一張經核實的時間線、一個制度因果圖及 5 條註明史料類型的參考文獻。論文須有主張、反證、尺度限制及結論，不以統計相關性直接宣稱因果。
 
-## 1-5: 分析框架
-運用批判公共衛生學（critical public health）、結構性種族主義理論和後殖民批判，分析公共衛生歷史中的權力-知識關係。
+## 核心閱讀與史料 / Selected scholarship and primary sources
 
-## 6-10: 當代迴響
-- COVID-19與TB的歷史對照
-- 全球疫苗分配公平性問題
-- 數字健康數據的種族偏見
+### 史學與研究 / Scholarship
 
----
+- Packard, Randall M. *White Plague, Black Labor: Tuberculosis and the Political Economy of Health and Disease in South Africa*. University of California Press, 1989.
+- Rosenberg, Charles E. *Explaining Epidemics and Other Studies in the History of Medicine*. Cambridge University Press, 1992（其中〈What Is an Epidemic? AIDS in Historical Perspective〉初刊於 1989）。
+- Sontag, Susan. *AIDS and Its Metaphors*. Farrar, Straus and Giroux, 1989；與 *Illness as Metaphor*（1978）合讀。
+- Bailey, Zinzi D., Justin M. Feldman, and Mary T. Bassett. “How Structural Racism Works—Racist Policies as a Root Cause of U.S. Racial Health Inequities.” *New England Journal of Medicine* 384 (2021): 768–773. [文章](https://www.nejm.org/doi/full/10.1056/NEJMms2025396)（線上發表 2020-12-16）。
+- Packard, Randall M. *A History of Global Health: Interventions into the Lives of Other Peoples*. Johns Hopkins University Press, 2016. [出版社書目](https://jhupbooks.press.jhu.edu/title/history-global-health)。
+- Crimp, Douglas, ed. *AIDS: Cultural Analysis/Cultural Activism*. MIT Press, 1988.
 
-# 5 個 Mermaid 圖解
+### 第一手與官方資料 / Primary and official sources
 
-## 圖 1：公共衛生話語中的權力結構
-```mermaid
-graph TD
-    A[公共衛生] --> B[科學話語]
-    A --> C[權力結構]
-    B --> D[話語建構]
-    C --> D
-```
+- Koch, Robert. “Die Aetiologie der Tuberculose.” *Berliner Klinische Wochenschrift* 19 (1882): 221–230.
+- Centers for Disease Control. “Pneumocystis Pneumonia—Los Angeles.” *MMWR* 30, no. 21 (June 5, 1981): 1–3. [原文](https://www.cdc.gov/mmwr/preview/mmwrhtml/june_5.htm)。
+- U.S. Public Health Service Untreated Syphilis Study at Tuskegee, [CDC 官方時間線](https://www.cdc.gov/tuskegee/about/timeline.html)。
+- Clinton, William J. “Remarks by the President in Apology for Study Done in Tuskegee.” May 16, 1997. [白宮檔案](https://clintonwhitehouse4.archives.gov/textonly/New/Remarks/Fri/19970516-898.html)。
+- Centers for Disease Control and Prevention, “Trends in Racial and Ethnic Disparities in COVID-19 Hospitalization,” *MMWR* 70 (2021). [研究及表格](https://www.cdc.gov/mmwr/volumes/70/wr/mm7015e2.htm)。
+- World Health Organization, *Global Tuberculosis Report 2024*. [WHO 報告入口](https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2024)。
 
-## 圖 2：種族健康不平等的結構性根源
-```mermaid
-graph TD
-    A[結構性種族主義] --> B[住房]
-    A --> C[就業]
-    A --> D[醫療]
-    B --> E[健康差距]
-    C --> E
-    D --> E
-```
+## 統計讀法與術語 / Statistical and terminology note
 
-## 圖 3：HIV/AIDS危機的歷史時間線
-```mermaid
-graph TD
-    A[1981] --> B[CDC首報]
-    A --> C[Reagan沉默]
-    C --> D[ACT UP 1987]
-    D --> E[雞尾酒1997]
-```
+2020 年 CDC COVID-19 住院研究以 655 家醫院資料估算各區年齡調整後比例住院比。西部拉丁裔相對白人的估計為 3.9，95% CI 3.2–4.8；研究涵蓋 2020 年 3–12 月。這不是全國死亡率，也不是生物差異的測量。WHO《Global Tuberculosis Report 2024》報告的是 2023 年估計：全球約 10.8 million 新發 TB 病例及 1.25 million TB 死亡。不同疾病的病例、住院、死亡、年齡調整率和比例比不可互換。
 
-## 圖 4：COVID-19的種族不平等
-```mermaid
-graph TD
-    A[COVID-19] --> B[必需工作者]
-    A --> C[住房密度]
-    C --> D[死亡率3倍]
-```
-
-## 圖 5：公共衛生的殖民主義遺產
-```mermaid
-graph TD
-    A[殖民主義] --> B[雙重標準]
-    B --> C[塔斯基吉]
-    C --> D[話語遺產]
-```
-
----
-
-## 總結
-
-種族與公共衛生危機（Hist86: Race and Public Health Crises）是理解 **1800-2025** 歷史的關鍵窗口。
-
-**三大核心收穫**:
-1. **種族作為公共衛生的組織範疇** — Dorothy Roberts, *Killing the Black Body* (1997)
-2. **HIV/AIDS與性/別政治的公共衛生化** — Randy Shilts, *And the Band Played On* (1987)
-3. **公共衛生的殖民主義** — Randall Packard, *A History of Global Health* (2016)
-
-**終極問題**: 
-在公共衛生的漫長歷史中，我們看到的是科學的中立性，還是權力的科學話語武裝？這個問題的答案，決定了我們如何理解COVID-19之後的公共衛生未來。
-
-**推薦閱讀**:
-- Dorothy Roberts, *Killing the Black Body* (1997)
-- Randy Shilts, *And the Band Played On* (1987)
-- Randall Packard, *A History of Global Health* (2016)
-- Susan Sontag, *Illness as Metaphor* (1978)
-- Paul Farmer, *AIDS and Accusation* (1992)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+本指南以「種族」指涉特定歷史及制度脈絡中的社會分類；談疾病時，使用「HIV」指病毒、「AIDS」指感染晚期相關症候群。把 1981 年 CDC 文件中的歷史用語保留在引文內，是為了分析其時代框架，不代表本指南採用該標籤。

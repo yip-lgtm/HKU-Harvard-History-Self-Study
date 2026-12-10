@@ -1,573 +1,239 @@
 # Hist55 早期現代歐洲 / Early Modern Europe
 
-**Instructor**: Dr. Jin-Woo Choi
-**Department**: History, Harvard
-**Official source**: https://history.fas.harvard.edu/fall-courses
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程 / Course:** Harvard Hist 55: *Early Modern Europe*  
+**課程識別 / Listing:** Harvard History Department 列為 Fall 2025；Dr. Jin-Woo Choi；星期二、四 1:30–2:30。課程安排會按學期改變，選課時間與地點以 My.Harvard 為準。[1] [2]  
+**本指南時段 / Study span:** 約 1450–1789，與 Harvard History & Literature 對 Hist 55 的題名標示相符。[3]  
+**用途 / Purpose:** 這是自學課程指南，不是 Harvard 正式 syllabus。它以五個歷史模型、三場史學分歧、十題討論、五個雙語深讀、十項史料練習及五幅圖，引導讀者比較政治權力、信仰、知識、帝國與日常生活。
 
----
+## 課程地圖 / Course map
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
-
-1. **宗教改革的深遠影響 / Profound Impact of the Reformation**
-   1517年馬丁·路德的95條論綱不僅是神學論戰，更是歐洲權力版圖重構的起點。1555年《奧格斯堡和約》確立「教隨邦定」原則，歐洲政治版圖永久分裂為天主教和新教兩大陣營。
-
-   代表學者: Heiko Oberman, *Luther* (1984); Carlos Eire, *Reformations* (2016); Brad Gregory, *The Unintended Reformation* (2012)
-
-2. **科學革命與知識權威的轉移 / Scientific Revolution and Transfer of Intellectual Authority**
-   1543年哥白尼《天體運行論》到1687年牛頓《自然哲學的數學原理》，一個半世紀的科學革命將知識權威從教會轉移到實驗室。
-
-   代表學者: Steven Shapin, *The Scientific Revolution* (1996); Margaret Jacob, *The Enlightenment* (2016)
-
-3. **歐洲擴張與殖民資本主義 / European Expansion and Colonial Capitalism**
-   15-18世紀，葡萄牙、西班牙、荷蘭、英國相繼建立了全球殖民體系。蔗糖、棉花、奴隸——這些商品構成的「三角貿易」（1500-1850年間1200萬非洲人被運往美洲）是早期現代資本主義的核心引擎。
-
-   代表學者: Sven Beckert, *Empire of Cotton* (2014); Joseph Inikori, *Africans and the Industrial Revolution* (2002)
-
-4. **獵巫運動的社會根源 / Social Roots of Witch-Hunting**
-   1450-1750年間，歐洲估計有4-6萬人被以巫術罪名處死，其中80%是女性。Keith Thomas追蹤了宗教改革、社會危機和性別壓迫如何共同塑造了這場歐洲歷史上最大的宗教恐慌。
-
-   代表學者: Keith Thomas, *Religion and the Decline of Magic* (1971); Owen Davies, *Grimoires* (2003); Brian Levack, *Witch-Hunting* (2016)
-
-5. **啟蒙運動的雙刃性 / Dual Character of the Enlightenment**
-   啟蒙運動同時催生了人權宣言（1789法國大革命）和奴隸制度的理性化。這個矛盾是理解現代世界衝突的關鍵。
-
-   代表學者: Jonathan Israel, *Radical Enlightenment* (2001); Dan Edelstein, *The Terror of Natural Rights* (2009)
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：3 個根本分歧
-
-### 分歧 1：宗教改革 — 靈性覺醒 vs 政治革命
-- **A**: 靈性 — 路德的因信稱義是真實的神學革命，影響了數百萬普通信徒的宗教經驗
-- **B**: 政治 — 諸侯利用宗教改革對抗皇帝和教宗，農民戰爭（1524-1525）才是改革真正群眾基礎的暴露
-
-### 分歧 2：科學革命 — 解放 vs 控制
-- **A**: 解放 — 實驗方法使人類首次系統性地認識自然，擺脫宗教蒙昧
-- **B**: 控制 — Foucault揭示科學分類如何構成新型權力-知識機制
-
-### 分歧 3：殖民暴力 — 交換 vs 掠奪
-- **A**: 交換 — 哥倫布大交換（1492）促進了動植物和人員的全球流動，某些互利
-- **B**: 掠奪 — 征服美洲消滅了90%的原住民人口（1500-1650）
-
----
-
-## 問題 3：10 個深度問題
-
-1. 為什麼宗教改革的深遠影響是理解早期現代歐洲的核心前提？
-2. 在1450-1789中，科學革命與殖民暴力的張力如何產生最具爭議的歷史轉折？
-3. 如果把獵巫運動抽離，早期現代歐洲的核心邏輯會怎樣變化？
-4. 哪位歷史人物、事件或文本最能代表啟蒙運動雙刃性的極致展現？
-5. 學者之間關於科學革命的爭論反映了史料還是意識形態差異？
-6. 在1450-1789中，殖民暴力與宗教改革的歷史後果，哪個對當代影響更深？
-7. 對早期現代歐洲而言，「科學革命」話語是分析核心還是歐洲中心主義的限制？
-8. 如果你是哥倫布，面對「新大陸」的「發現」與原住民的衝突，你的優先選擇是什麼？
-9. 當代哪些政治現象是殖民暴力的延續或反動？
-10. 在多元文化時代，早期現代歐洲的「進步」敘事是否應該被重新檢視？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 宗教改革的深遠影響
-
-### 1.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| 95 Theses | 95條論綱 | 1517年 | 宗教改革起點 |
-| Augsburg Peace | 奧格斯堡和約 | 1555年 | 教隨邦定原則 |
-| Peace of Westphalia | 威斯特伐利亞和約 | 1648年 | 宗教戰爭終結 |
-| Counter-Reformation | 反宗教改革 | 1545-1648年 | 特倫特大公會議 |
-
-### 1.3 袁騰飛式犀利觀察
-1517年路德把95條論綱釘在維滕貝格教堂門上——他不是要發動革命，他只是不滿的修道院院長。但這張紙在古騰堡印刷術的幫助下，在兩週內傳遍了整個德意志——這就是媒體革命的原型。
-
-### 1.5 Mermaid
-```mermaid
-graph TD
-    A[95條論綱1517] --> B[印刷術傳播]
-    B --> C[群眾動員]
-    C --> D[宗教戰爭]
-    A --> E[諸侯政治]
-    E --> F[教隨邦定]
-```
-
----
-
-## 2. 科學革命與知識權威的轉移
-
-### 2.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| Copernican Revolution | 哥白尼革命 | 1543年 | 日心說 |
-| Galileo's telescope | 伽利略望遠鏡 | 1609年 | 觀測證據 |
-| Newton's Principia | 牛頓自然哲學 | 1687年 | 經典力學體系 |
-| Scientific Method | 科學方法 | 17世紀 | 實驗驗證 |
-
-### 2.3 袁騰飛式犀利觀察
-1633年，宗教裁判所強迫伽利略放棄日心說——但這個「勝利」是短暫的。科學革命的真正勝利不在於戰勝宗教裁判所，而在於它最終改變了「什麼是知識」的定義。
-
-### 2.5 Mermaid
-```mermaid
-graph TD
-    A[哥白尼1543] --> B[伽利略1609]
-    B --> C[牛頓1687]
-    A --> D[教會權威]
-    B --> E[實驗證據]
-    C --> F[知識權威轉移]
-    D --> G[宗教裁判所1633]
-    E --> F
-    G --> F
-```
-
----
-
-## 3. 歐洲擴張與殖民資本主義
-
-### 3.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Triangle Trade | 三角貿易 | 1500-1850年 | 1200萬非洲人 |
-| Columbian Exchange | 哥倫布大交換 | 1492年後 | 農作物+疾病 |
-| Sugar plantation | 蔗糖種植園 | 16-19世紀 | 奴隸勞動力 |
-| Atlantic slavery | 大西洋奴隸制 | 1500-1888年 | 人類最大強制遷移 |
-
-### 3.3 袁騰飛式犀利觀察
-哥倫布大交換（1492年）不是「文化接觸」——它是物種入侵。一個西班牙水手帶來的天花，在兩年內殺死了安的列斯群島95%的原住民人口——這不是歷史的偶然，這是生態帝國主義的系統性後果。
-
-### 3.5 Mermaid
-```mermaid
-graph TD
-    A[歐洲擴張] --> B[三角貿易]
-    A --> C[哥倫布大交換]
-    A --> D[蔗糖帝國]
-    B --> E[大西洋奴隸制]
-    C --> F[原住民人口崩潰]
-    D --> E
-```
-
----
-
-## 4. 獵巫運動的社會根源
-
-### 4.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Witch trials | 獵巫運動 | 1450-1750年 | 4-6萬人死亡 |
-| Gendered persecution | 性別化迫害 | 80%受害者為女性 | 父權恐懼 |
-| Reformation link | 宗教改革連結 | 宗教戰爭期間最激烈 | 宗教恐慌 |
-| Decline | 衰落 | 18世紀 | 理性主義 |
-
-### 4.3 袁騰飛式犀利觀察
-1486年《女巫之槌》（Malleus Maleficarum）——由多米尼加修士親手撰寫的天主教獵巫手冊——在接下來的200年間暢銷了29版。它告訴讀者：女人天生比男人更容易與魔鬼勾結。這不是神學，這是父權制用宗教語言武裝自己的系統性操作。
-
-### 4.5 Mermaid
-```mermaid
-graph TD
-    A[獵巫運動] --> B[宗教改革恐慌]
-    A --> C[社會危機]
-    A --> D[性別壓迫]
-    B --> E[宗教戰爭時期高峰]
-    C --> E
-    D --> F[父權制度化]
-    E --> G[4-6萬死亡]
-```
-
----
-
-## 5. 啟蒙運動的雙刃性
-
-### 5.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| Rights of Man | 人權宣言 | 1789年 | 法國大革命 |
-| Haitian Revolution | 海地革命 | 1791-1804年 | 奴隸起義成功建國 |
-| Natural rights | 自然權利 | 天賦人權話語 | 洛克-盧梭傳統 |
-| Enlightenment racism | 啟蒙種族主義 | 18世紀 | 人類學話語 |
-
-### 5.3 袁騰飛式犀利觀察
-1789年《人權和公民權宣言》第一條：「人人生而自由，在權利上一律平等。」——法國大革命領袖在巴黎宣讀這些話語的同時，法國殖民地海地的蔗糖種植園裡，50萬奴隸正在被迫勞動。
-
-### 5.5 Mermaid
-```mermaid
-graph TD
-    A[啟蒙運動] --> B[人權宣言]
-    A --> C[奴隸制度理性化]
-    A --> D[科學種族主義]
-    B --> E[法國大革命]
-    C --> F[海地革命1791]
-    D --> G[帝國主義話語]
-```
-
----
-
-# 深度自測問題詳解
-
-## 1-5: 分析框架
-運用比較歷史學、環境歷史學和後殖民主義方法，批判性分析早期現代歐洲的「進步」敘事。
-
-## 6-10: 當代迴響
-哥倫布大交換與當代全球化；啟蒙人權話語與殖民主義暴力的張力；獵巫運動與當代性別政治的歷史根源。
-
----
-
-# 5 個 Mermaid 圖解
-
-## 圖 1：宗教改革的歐洲影響
-```mermaid
-graph TD
-    A[95條論綱1517] --> B[宗教戰爭]
-    B --> C[威斯特伐利亞1648]
-    C --> D[歐洲分裂]
-```
-
-## 圖 2：科學革命的認識論轉向
-```mermaid
-graph TD
-    A[哥白尼1543] --> B[牛頓1687]
-    A --> C[教會權威]
-    B --> D[實驗知識]
-```
-
-## 圖 3：殖民暴力的全球規模
-```mermaid
-graph TD
-    A[三角貿易] --> B[奴隸]
-    A --> C[蔗糖帝國]
-    B --> D[1200萬非洲人]
-```
-
-## 圖 4：獵巫運動的社會根源
-```mermaid
-graph TD
-    A[宗教改革] --> B[社會恐慌]
-    B --> C[性別壓迫]
-    C --> D[4-6萬死亡]
-```
-
-## 圖 5：啟蒙運動的雙重遺產
-```mermaid
-graph TD
-    A[啟蒙運動] --> B[人權]
-    A --> C[殖民理性化]
-    B --> D[法國大革命]
-    C --> E[帝國主義]
-```
-
----
-
-## 總結
-
-早期現代歐洲（Hist55: Early Modern Europe）是理解 **1450-1789** 歷史的關鍵窗口。
-
-**三大核心收穫**:
-1. **宗教改革的深遠影響** — Carlos Eire, *Reformations* (2016)
-2. **科學革命與知識權威的轉移** — Steven Shapin, *The Scientific Revolution* (1996)
-3. **歐洲擴張與殖民資本主義** — Sven Beckert, *Empire of Cotton* (2014)
-
-**終極問題**: 
-早期現代歐洲的「進步」敘事——宗教改革、科學革命、啟蒙運動——掩蓋了同等的暴力：宗教戰爭、殖民掠奪、奴隸貿易。這個歷史的雙重性，是理解現代世界的起點。
-
-**推薦閱讀**:
-- Carlos Eire, *Reformations* (2016)
-- Steven Shapin, *The Scientific Revolution* (1996)
-- Sven Beckert, *Empire of Cotton* (2014)
-- Keith Thomas, *Religion and the Decline of Magic* (1971)
-- Jonathan Israel, *Radical Enlightenment* (2001)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 時段 / Period | 導讀問題 / Guiding question | 建議抓手 / Evidence to examine |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 約 1450–1517 | 印刷、國家與信仰如何相互依存？ / How did print, states, and faith interact? | 書籍與布道、城市與王權、路德《九十五條論綱》 |
+| 1517–1648 | 宗教改革如何改變教會與政治共同體？ / How did reform reshape church and polity? | 路德、特倫特大公會議、宗教戰爭與《威斯特伐利亞和約》 |
+| 1492–1700 | 大西洋擴張如何連結歐洲、美洲與非洲？ / How did Atlantic expansion connect Europe, the Americas, and Africa? | 征服敘事、殖民法令、奴隸航程資料 |
+| 約 1550–1750 | 自然知識與司法如何改寫權威？ / How did natural knowledge and law remake authority? | 科學論著、法庭紀錄、女巫審判研究 |
+| 約 1680–1789 | 啟蒙政治語言如何變成革命主張？ / How did Enlightenment political language become revolutionary claims? | 小冊子、稅制爭論、1789《人權和公民權宣言》 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+這些時段彼此重疊，不是單線進步的五個階段。早期現代歐洲也不能只由西歐國家代表；應追問奧斯曼帝國、非洲社會、美洲原住民與被奴役者如何進入歐洲人的制度與思想世界。Fordham 的 Modern History Sourcebook 目錄可按宗教改革、全球接觸、日常生活、政治體制、科學革命與啟蒙分題找原文。[4]
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+## 5MM：五個心智模型 / Five mental models
 
+### 1. 複合君主制：權力靠協商運作 / Composite monarchy: power through negotiation
 
+早期現代君主常統治由不同法律、議會、教會特權與地方菁英構成的領土。把國家想成單一中央機器，會看漏徵稅、徵兵與宗教治理都必須經過地方中介。Charles Tilly 在 *Coercion, Capital, and European States, AD 990–1990*（1990）把戰爭、資源汲取與國家形成放在同一分析框架；它有助於比較，但不應把所有國家都塞入同一條發展路徑。
 
-## 中文總結 (Bilingual Summary)
+Early modern rulers governed territories made up of different laws, representative bodies, ecclesiastical privileges, and local elites. A state was not a uniform central machine: taxation, recruitment, and religious policy depended on intermediaries. Charles Tilly’s *Coercion, Capital, and European States, AD 990–1990* (1990) links war, resource extraction, and state formation; use it comparatively rather than as a single universal path.
 
-呢個 course 涵蓋咗以下核心概念：
+### 2. 宗教改革是競逐中的多重改革 / The Reformations were plural and contested
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+1517 年的馬丁．路德《九十五條論綱》以贖罪券爭議為起點，原本以辯論形式提出；美國國會圖書館記錄指出，印刷品在 1517 年已於德國城市出版，幫助文本迅速流通。[5] 但宗教改革並非一份文本造成的單一事件。路德宗、改革宗、激進改革與天主教改革交疊，統治者、教士與信徒各有選擇。Carlos Eire 的 *Reformations: The Early Modern World, 1450–1650*（2016）適合用來追蹤多元改革。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+Martin Luther’s *Ninety-Five Theses* (1517) began as a disputation over indulgences. The Library of Congress records that printed editions appeared in German cities in 1517, helping the text circulate.[5] Yet the Reformation was not a single event caused by one document. Lutheran, Reformed, Radical, and Catholic reforms overlapped, as rulers, clergy, and lay people made different choices. Carlos Eire’s *Reformations: The Early Modern World, 1450–1650* (2016) offers a route into that plurality.
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+### 3. 帝國與大西洋世界共同塑形 / Empire and the Atlantic world made one another
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+歐洲海外擴張並非歐洲內部故事的附錄。征服、傳教、疾病、土地轉移、商品種植與強迫遷徙，重組了大西洋兩岸的社會。SlaveVoyages 資料庫估算，約 1,252 萬名被奴役者自非洲啟程，約 1,070 萬人抵達美洲；這些是資料庫的估算，不是完整逐人名冊。[6] Sven Beckert 的 *Empire of Cotton*（2014）展示棉花、強制勞動與全球資本主義的連結；應把「歐洲成長」與被迫承擔成本的人群一併分析。
 
-### Career Pathways
+European overseas expansion is not an appendix to an inward-looking European story. Conquest, missions, disease, land transfers, commodity cultivation, and forced migration reshaped societies on both sides of the Atlantic. The SlaveVoyages database estimates that about 12.52 million captives embarked from Africa and about 10.7 million disembarked in the Americas; these are database estimates, not a complete person-by-person register.[6] Sven Beckert’s *Empire of Cotton* (2014) traces the links among cotton, coerced labor, and global capitalism. Analyze European growth alongside the people who bore its costs.
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+### 4. 知識權威由制度與實踐建構 / Knowledge authority was built through institutions and practice
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+十六、十七世紀的自然哲學變化，不宜概括成「科學打敗宗教」。觀測、數學、實驗、印刷、贊助網絡與學術機構共同改變什麼算作可信知識；宗教信念也持續存在於自然哲學家之中。Steven Shapin 在 *The Scientific Revolution*（1996）提醒讀者，「科學革命」本身是需要解釋的史學標籤。伽利略與教會的衝突應放回特定文本、審查程序和政治情境理解。
 
+Changes in sixteenth- and seventeenth-century natural philosophy cannot be reduced to “science defeating religion.” Observation, mathematics, experiment, print, patronage, and scholarly institutions reshaped what counted as credible knowledge; natural philosophers remained religious. In *The Scientific Revolution* (1996), Steven Shapin treats “the Scientific Revolution” itself as a historiographical label to explain. Read Galileo’s conflict with church authorities through specific texts, censorship procedures, and political circumstances.
 
+### 5. 權利普遍語言與排除並存 / Universal rights language coexisted with exclusion
 
-## Extended Notes (袁騰飛式)
+啟蒙思想與革命政治提出普遍權利、人民主權及法律平等，也在殖民地、奴隸制度與性別秩序中遭遇界限。1789 年 8 月 26 日通過的《人權和公民權宣言》宣稱人生而自由平等，並明定主權本源在國民；讀者應把宣言的普遍措辭和誰能實際行使權利一併檢驗。[7] Lynn Hunt 的 *The Family Romance of the French Revolution*（1992）分析革命政治文化；Laurent Dubois 的 *Avengers of the New World*（2004）則將海地革命置於大西洋革命史中。兩者可避免把法國革命寫成歐洲內部的終點。
 
-### Historical Context
+Enlightenment thought and revolutionary politics advanced universal rights, popular sovereignty, and legal equality, yet those claims met limits in colonies, slavery, and gender relations. The Declaration of the Rights of Man and of the Citizen, approved on 26 August 1789, asserted that people were born free and equal and located sovereignty in the nation; test that universal language against who could exercise rights in practice.[7] Lynn Hunt’s *The Family Romance of the French Revolution* (1992) analyzes revolutionary political culture, while Laurent Dubois’s *Avengers of the New World* (2004) places the Haitian Revolution in Atlantic revolutionary history. Together they resist treating the French Revolution as an exclusively European endpoint.
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+## 3DG：三場史學分歧 / Three historiographical debates
 
-### Modern Applications
+### 1. 宗教改革：信徒的宗教經驗，還是統治者的政治工程？ / Reformation: lived religion or rulers’ political project?
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**A｜宗教經驗與社群重組：** Eire（2016）將改革理解為多個宗教傳統、儀式與信仰實踐彼此競逐；若只看諸侯外交，就會把普通信徒和教區變化消音。  
+**B｜制度與權力重組：** Heinz Schilling 的 *Martin Luther: Rebel in an Age of Upheaval*（2017）把路德放回帝國秩序與政治危機；統治者選邊改變教會財產、服從與地方治理。  
+**裁決練習：** 比較一份神學文本與一份城市／領地法令；辨別教義主張、制度利益與受眾，別把動機化約成單一原因。
 
-### Experimental Methods
+**A | Lived religion and community:** Eire (2016) treats reform as competition among religious traditions, rituals, and practices. A story told only through princely diplomacy erases lay people and parish change.  
+**B | Institutions and power:** Heinz Schilling’s *Martin Luther: Rebel in an Age of Upheaval* (2017) places Luther in imperial order and political crisis. Rulers’ choices altered church property, obedience, and local government.  
+**Test:** Compare a theological text with a town or territorial ordinance. Separate doctrine, institutional interest, and audience; do not reduce motives to one cause.
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+### 2. 科學革命：單一斷裂，還是漸進且多地的知識轉變？ / Scientific Revolution: one rupture or gradual, distributed change?
 
-### Computational Tools
+**A｜革命性斷裂：** 傳統敘事強調哥白尼、伽利略與牛頓改變宇宙觀和自然定律的數學化；這種框架能辨識概念變化。  
+**B｜漸進、多元實作：** Shapin（1996）質疑把變化講成一場有清楚起訖的革命；工匠技藝、學院、贊助與宗教文化都參與知識生產。  
+**裁決練習：** 用一段伽利略觀測記錄與一段同時代反應，分辨新證據、解釋框架和制度接受度。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+**A | A revolutionary break:** Conventional narratives emphasize how Copernicus, Galileo, and Newton changed cosmology and mathematical accounts of nature. This frame makes conceptual change visible.  
+**B | Gradual, distributed practices:** Shapin (1996) questions a revolution with a neat beginning and end. Craft knowledge, academies, patronage, and religious culture also shaped knowledge.  
+**Test:** Pair a passage from Galileo’s observations with a contemporary response. Distinguish new evidence, interpretive frameworks, and institutional acceptance.
 
-### Self-Study Path
+### 3. 啟蒙與帝國：普遍主義的解放，還是有界限的公民權？ / Enlightenment and empire: emancipatory universalism or bounded citizenship?
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**A｜普遍主義的政治效力：** Hunt（1992）分析權利語言如何改變政治想像；宣言將主權與法律正當性置於公開辯論。  
+**B｜普遍性受帝國秩序限制：** Dubois（2004）追蹤海地革命者如何把自由語言用於反奴隸制鬥爭；從殖民地出發，可看見宣言未自動解決奴役與政治排除。  
+**裁決練習：** 對讀 1789 年宣言與一份殖民地／反奴隸制文本，判斷誰在何種法律身分下取得發言權。
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+**A | The political force of universalism:** Hunt (1992) analyzes how rights language altered political imagination. The Declaration made sovereignty and legal legitimacy matters of public debate.  
+**B | Universalism bounded by empire:** Dubois (2004) follows Haitian revolutionaries as they mobilized the language of freedom against slavery. A colonial perspective shows that the Declaration did not itself end enslavement or political exclusion.  
+**Test:** Read the 1789 Declaration beside a colonial or antislavery text. Ask who could speak and under what legal status.
 
+## 10Q：由理解到論證 / Ten questions from comprehension to argument
 
+1. 路德《九十五條論綱》針對什麼問題？印刷流通如何改變文本的受眾？ / What issue did Luther’s *Ninety-Five Theses* address, and how did print change its audience?
+2. 「宗教改革」一詞掩蓋了哪些不同教派、地區與改革者？ / Which confessions, regions, and reformers disappear under the singular term “Reformation”?
+3. 1555 年《奧格斯堡和約》是永久宗教寬容，還是帝國內部的有限妥協？ / Was the Peace of Augsburg (1555) permanent religious toleration or a limited imperial compromise?
+4. 征服美洲的同時代敘述，如何替征服者與原住民分配行動力？ / How do contemporary accounts of American conquest assign agency to conquerors and Indigenous people?
+5. 如何以航程資料估算跨大西洋奴隸貿易，又有哪些人名與經驗無法從資料庫復原？ / How can voyage records estimate the transatlantic slave trade, and whose names and experiences remain unrecoverable?
+6. 女巫審判為何在地區、司法制度與性別比例上差異很大？ / Why did witch trials vary by region, legal system, and gender ratio?
+7. 伽利略事件能否證明宗教與科學必然衝突？哪些原始材料可檢驗此說？ / Does Galileo’s case prove an inevitable conflict between religion and science? Which primary sources could test that claim?
+8. 國家財政與戰爭如何增加統治者對地方社會的依賴？ / How did state finance and war increase rulers’ dependence on local society?
+9. 1789 年宣言如何界定主權、平等與財產？這些定義留下哪些爭議？ / How did the 1789 Declaration define sovereignty, equality, and property, and what disputes did these definitions leave open?
+10. 以「歐洲崛起」作為總敘事時，哪些跨區域連結與暴力容易消失？ / What connections and violence disappear when “Europe’s rise” becomes the master narrative?
 
-## 深度解析 (Detailed Analysis 中文)
+## 5DD：五個雙語深讀 / Five bilingual deep dives
 
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
+### DD1｜印刷與宗教改革 / Print and the Reformation
 
-### 概念拆解
+**中文：** 國會圖書館所藏 1517 年《九十五條論綱》目錄，指出該文原為學術辯論提綱，並記錄同年在萊比錫、紐倫堡與巴塞爾出現未署名印本。[5] 這組材料支持「印刷助長擴散」，但不支持「路德事先策劃一場媒體革命」。分析時要問：文本怎樣被改印、翻譯或摘錄？哪一類讀者能讀到？出版者與地方政治又如何影響傳播？
 
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
+**English:** The Library of Congress record for the 1517 *Ninety-Five Theses* describes an academic disputation and records anonymous editions published that year in Leipzig, Nuremberg, and Basel.[5] This supports the claim that print aided circulation, not the claim that Luther planned a media revolution. Ask how the text was reprinted, translated, or excerpted; who could read it; and how printers and local politics shaped its circulation.
 
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
+### DD2｜帝國治理與宗教妥協 / Imperial government and religious compromise
 
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
+**中文：** 把《奧格斯堡和約》（1555）放回神聖羅馬帝國的憲制與宗教衝突中讀。它承認帝國內路德宗與天主教等級的共存安排，但不能簡化成所有個人皆可自由選教的現代宗教自由。用條約條文、領地教會法令與 1648 年和約的差異，檢查政治共同體如何界定合法宗教。此處需區分「統治者的宗教選擇」與「個人良心自由」。
 
-### 學習方法論
+**English:** Read the Peace of Augsburg (1555) within the constitution and confessional conflicts of the Holy Roman Empire. It recognized an accommodation between Lutheran and Catholic estates; it should not be reduced to modern freedom of individual conscience. Compare treaty language, territorial church ordinances, and the 1648 settlements to see how a political community defined lawful religion. Distinguish a ruler’s confessional choice from personal religious liberty.
 
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
+### DD3｜大西洋奴隸制與數字史料 / Atlantic slavery and quantitative evidence
 
-### 中英對照嘅重要性
+**中文：** SlaveVoyages 將航程資料和既有研究結合，估算約 1,252 萬人離開非洲、約 1,070 萬人抵達美洲；資料庫亦指出，它記錄三萬六千多次航程，且每一國家、年代的資料完整度不同。[6] 這些數字呈現強迫遷徙的尺度，不等於每名被奴役者都留有個人紀錄。練習時，先寫清楚數字量度的是「離港」還是「抵達」，再討論缺漏、推估方法與人的主體性。
+
+**English:** SlaveVoyages combines voyage records and scholarship to estimate about 12.52 million departures from Africa and about 10.7 million arrivals in the Americas. The database reports records for more than 36,000 voyages and varying completeness across national trades and periods.[6] These estimates convey the scale of forced migration; they are not individual records for every captive. State whether a figure measures embarkation or disembarkation, then discuss gaps, estimation, and human agency.
 
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
+### DD4｜獵巫、司法與地方社會 / Witch trials, law, and local society
 
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
+**中文：** 早期現代女巫審判不是整個歐洲均勻發生的單一狂熱。Britannica 概述歷史學者估算約有近十萬人受審、四萬至六萬人遭處決，且地區差異顯著；被告多數為女性，但比例依地區而變。[8] 司法程序、酷刑、地方衝突與性別觀念都值得檢查。Brian Levack 的 *The Witch-Hunt in Early Modern Europe*（1987；後續修訂版）提供跨區比較；不要把人口估算寫成精確點數，也不要把所有指控化約為父權單一原因。
 
+**English:** Early modern witch trials were not a uniform European frenzy. Britannica summarizes historians’ estimates of nearly 100,000 prosecutions and 40,000–60,000 executions, with substantial regional variation; most accused were women, but proportions differed by region.[8] Examine legal procedure, torture, local conflict, and gender. Brian Levack’s *The Witch-Hunt in Early Modern Europe* (1987; later revised editions) supports comparative study. Do not turn estimates into exact counts or reduce every accusation to one cause.
+
+### DD5｜1789 的權利與主權 / Rights and sovereignty in 1789
+
+**中文：** 耶魯 Avalon 計畫保存的英譯《人權和公民權宣言》標示法國國民議會於 1789 年 8 月 26 日通過。第一條宣稱人生而自由平等；第三條把主權本源置於國民；第十七條將財產稱為不可侵犯的權利。[7] 逐條讀能看見平等、法律與財產如何共同構成革命秩序。再用海地革命及女性政治請願等材料，檢查「人」與「公民」在實踐中涵蓋哪些人。
+
+**English:** Yale’s Avalon Project presents an English translation of the Declaration of the Rights of Man and of the Citizen and dates its approval by the French National Assembly to 26 August 1789. Article 1 asserts freedom and equality at birth; Article 3 locates sovereignty in the nation; Article 17 protects property.[7] Close reading shows how equality, law, and property jointly structured revolutionary order. Use Haitian revolutionary sources and women’s political petitions to ask whom “man” and “citizen” included in practice.
 
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 10SL：史料實驗與示範解答 / Ten source labs with model answers
+
+每題先觀察作者、受眾、文類與權力位置，再從文本推論。示範答案是可辯護的論證起點，不是唯一答案。Fordham Sourcebook 提供跨主題入口；直接使用原文時，請引用其原始文件與版本資訊。[4]
+
+For each exercise, identify author, audience, genre, and position within power relations before interpreting the text. The model answer is a defensible starting argument, not the only answer. Fordham’s Sourcebook offers a cross-topic index; cite the underlying document and edition when using a text.[4]
+
+1. **路德《九十五條論綱》（1517）／Luther, *Ninety-Five Theses* (1517).** 原始影像與館藏說明：[Library of Congress](https://www.loc.gov/item/2021667736/)。讀前言及第 27–32 條。**示範：** 論綱質疑贖罪券與教會懺悔權威；館藏說明將它界定為學術辯論文本，故傳播效果不等於原作者意圖。對照 1517 年印本資訊，可見出版市場介入了宗教爭論。[5] / Read the preface and theses 27–32. **Model:** The theses challenge indulgences and ecclesiastical authority over penance. The catalog describes a disputation, so later reach is not identical to authorial intent. The 1517 print record shows how publishers entered the controversy.[5]
+2. **《奧格斯堡和約》（1555）／Peace of Augsburg (1555).** 讀 1555 年 9 月 25 日條約第 15–17、24 條的[GHDI 英譯全文](https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555.pdf)。[10] **示範：** 先標出締約者與被承認的信仰群體，再問地方臣民是否擁有相同選擇權。把條約稱作「宗教自由」會混淆等級間的協議與個人權利。 / Use Fordham’s Reformation and empire source index to locate the text.[4] **Model:** Identify the parties and recognized confessions, then ask whether subjects had the same choice. Calling the settlement “religious freedom” confuses an agreement among estates with an individual right.
+3. **巴托洛梅．德拉斯卡薩斯，〈關於印度諸島的簡述〉（1552）／Bartolomé de las Casas, *A Short Account of the Destruction of the Indies* (1552).** 從 Fordham 拉丁美洲殖民史料索引進入。[4] **示範：** 作者以見證者及改革倡議者身份控訴暴力；修辭性誇張與具體事件要分開讀。再找行政紀錄或原住民證言互證，不可把控訴文本當中立人口統計。 / Locate the text through Fordham’s colonial Latin America index.[4] **Model:** Las Casas writes as witness and reform advocate. Separate rhetorical amplification from specific reported events; compare administrative records and Indigenous testimony rather than treating polemic as neutral demographic data.
+4. **塞繆爾．德．尚普蘭《航海記》（1603 起）／Samuel de Champlain, *Voyages* (from 1603).** 由 Fordham 新世界史料索引選取一段接觸敘述。[4] **示範：** 觀察作者如何命名土地與人民、記錄交換或衝突。作者描述呈現法國殖民計畫的視角，不能代替原住民觀點；須與原住民口述及考古研究並讀。 / Select an encounter passage through Fordham’s New World index.[4] **Model:** Track how the author names lands and peoples and records exchange or conflict. The account reflects French colonial aims, not Indigenous perspectives; pair it with Indigenous oral histories and archaeology.
+5. **奴隸航程紀錄／Slave-ship voyage record.** 在 SlaveVoyages 資料庫選一航次，記下出發港、登船地、抵達地與估計人數。[6] **示範：** 航程欄位能比較路線與規模；欄位缺失、航程未完成及估算誤差都會影響總數。船務紀錄把被奴役者呈現為貨物欄位，研究者須補回名字、家庭與抵抗的史料線索。 / Select one voyage in SlaveVoyages and record port of departure, embarkation region, destination, and estimated number.[6] **Model:** Voyage fields enable route and scale comparisons, but missing data, incomplete voyages, and estimation affect totals. Shipping records reduce captives to cargo fields; seek sources that recover names, kinship, and resistance.
+6. **《女巫之槌》（約 1486）／*Malleus Maleficarum* (c. 1486).** 讀 Fordham《女巫審判文件》中的 1484 年教宗詔書及《女巫之槌》審訊節錄。[11] **示範：** 將文本當作 demonology 論述，不可由規範性手冊直接推論每個地方社群都照章行動。與審判紀錄對讀，檢驗書本觀念如何被接受、改寫或拒絕。 / Use an excerpt located through Fordham’s witchcraft and everyday-life index.[4] **Model:** Read it as demonological argument, not proof that every community followed its prescriptions. Compare trial records to see how book knowledge was adopted, adapted, or rejected.
+7. **伽利略《關於兩大世界體系的對話》（1632）／Galileo, *Dialogue Concerning the Two Chief World Systems* (1632).** 對讀 1632 年《對話》與 Fordham 所錄 1633 年判決／撤回文本。[12]**示範：** 對話體使知識論證成為修辭表演；角色不能簡單等同作者本人。把 1633 年審判當作制度與政治事件分析，而非「科學／宗教」永恆衝突的單一證明。 / Compare the preface, speakers, and censorship context. **Model:** Dialogue turns epistemic argument into rhetoric; a character is not automatically the author’s mouthpiece. Analyze the 1633 trial as an institutional and political event, not proof of an eternal science–religion conflict.
+8. **英國《權利法案》（1689）／English Bill of Rights (1689).** 使用英國國會「光榮革命」材料及其文件連結。[9] **示範：** 條文限制王權並規定議會權利；它不能直接代表全體居民享有普遍平等。問政治權利如何依財產、宗教與性別分配。 / Use UK Parliament’s Glorious Revolution materials and linked documents.[9] **Model:** The provisions constrained the Crown and defined parliamentary rights; they did not establish equal political rights for all residents. Ask how rights were distributed by property, religion, and gender.
+9. **《百科全書》或啟蒙小冊子／Encyclopédie or an Enlightenment pamphlet.** 從 Fordham 啟蒙原典索引挑一篇作者與年份明確的文本。[4] **示範：** 分辨知識分類、出版市場與政治論戰。文本中的「理性」不是抽象共識；要問誰能出版、審查如何作用、何種知識被排除。 / Choose a text with named author and date from Fordham’s Enlightenment index.[4] **Model:** Distinguish knowledge classification, publishing markets, and political polemic. “Reason” was not an abstract consensus; ask who could publish, how censorship operated, and what knowledge was excluded.
+10. **《人權和公民權宣言》（1789）／Declaration of the Rights of Man and of the Citizen (1789).** 使用耶魯 Avalon 原文，對讀第 1、3、6、17 條。[7] **示範：** 文本同時主張平等、國民主權、代議參與與財產權；它們可能互相支持，也可能產生排除。將措辭、法律效力與實際公民資格分成三層論證。 / Use Yale Avalon’s text and compare Articles 1, 3, 6, and 17.[7] **Model:** The text advances equality, national sovereignty, representative participation, and property rights; these can reinforce one another or produce exclusions. Analyze wording, legal force, and actual citizenship as separate questions.
+
+## 5MR：五幅歷史專屬圖 / Five history-specific diagrams
+
+### 1. 印刷與宗教改革 / Print and reform
+
+```mermaid
+flowchart LR
+    T[1517 論綱 / Theses] --> P[印刷版本 / Printed editions]
+    P --> R[跨城流通 / Inter-city circulation]
+    R --> D[神學辯論 / Theological debate]
+    D --> I[地方制度選擇 / Territorial choices]
+    I --> C[多元教會秩序 / Confessional plurality]
+```
+
+### 2. 帝國妥協的邊界 / Limits of imperial compromise
+
+```mermaid
+flowchart TD
+    A[帝國等級與領地 / Imperial estates] --> B[1555 奧格斯堡安排 / Augsburg settlement]
+    B --> C[統治者宗派選擇 / Ruler's confession]
+    B --> D[臣民的地方處境 / Subjects' local situation]
+    C --> E[教會與財產治理 / Church and property]
+    D --> F[服從、遷徙或異議 / Conformity, migration, dissent]
+    E --> G[1648 後續重整 / Later settlement in 1648]
+    F --> G
+```
+
+### 3. 大西洋強迫遷徙的證據鏈 / Evidence chain for Atlantic forced migration
+
+```mermaid
+flowchart LR
+    A[航運與港口記錄 / Shipping and port records] --> B[航次資料庫 / Voyage database]
+    C[檔案缺漏與來源偏差 / Archival gaps and bias] --> B
+    B --> D[離港估算 / Embarkation estimates]
+    B --> E[抵達估算 / Disembarkation estimates]
+    D --> F[總量推估 / Aggregate estimates]
+    E --> F
+    F --> G[與個人經驗互證 / Reconnect with individual lives]
+```
+
+### 4. 女巫審判的比較框架 / Comparative framework for witch trials
+
+```mermaid
+flowchart TD
+    A[地方指控 / Local accusation] --> B[司法程序 / Legal procedure]
+    C[ demonology 文本 / Demonological texts] --> D[法官與神學論述 / Judicial and theological arguments]
+    D --> B
+    E[酷刑與證詞規則 / Torture and evidentiary rules] --> F[審判擴張或受限 / Escalation or constraint]
+    B --> F
+    G[地區差異 / Regional variation] --> F
+    F --> H[定罪與處刑結果 / Convictions and executions]
+```
+
+### 5. 1789 權利主張與公民資格 / Rights claims and citizenship in 1789
+
+```mermaid
+flowchart LR
+    A[宣言文本 / Declaration] --> B[自由與平等 / Liberty and equality]
+    A --> C[國民主權 / National sovereignty]
+    A --> D[財產權 / Property rights]
+    B --> E[誰是公民？ / Who counts as a citizen?]
+    C --> E
+    D --> F[誰的財產受保障？ / Whose property is protected?]
+    E --> G[殖民地與性別爭議 / Colonial and gender disputes]
+    F --> G
+```
+
+女巫圖中的英文標籤已用一般字詞，不將 demonology 當成因果定論。所有圖以 Mermaid `flowchart` 語法書寫，避免不支援的時間軸標記。
+
+## 閱讀路徑 / Reading path
+
+建議先讀一項原始文本，再讀一部史學作品，最後寫一頁比較論證。原始文本需註明版本、作者及日期；翻譯須註明譯者或館藏頁面。以下作品為入門與爭論入口，不代表唯一書單：
+
+- Carlos M. N. Eire, *Reformations: The Early Modern World, 1450–1650* (2016)：改革多樣性與宗教生活。
+- Charles Tilly, *Coercion, Capital, and European States, AD 990–1990* (1990)：戰爭、資源與國家形成。
+- Steven Shapin, *The Scientific Revolution* (1996)：科學革命概念的史學檢視。
+- Brian P. Levack, *The Witch-Hunt in Early Modern Europe* (1987)：女巫審判的比較史。
+- Lynn Hunt, *The Family Romance of the French Revolution* (1992)：革命政治文化。
+- Laurent Dubois, *Avengers of the New World: The Story of the Haitian Revolution* (2004)：海地革命與大西洋政治。
+- Sven Beckert, *Empire of Cotton: A Global History* (2014)：棉花、帝國與強制勞動。
+
+## 參考資料 / References
+
+[1]: https://history.fas.harvard.edu/class/hist-55-early-modern-europe "Harvard History Department, Hist 55 Early Modern Europe"  
+[2]: https://history.fas.harvard.edu/fall-courses "Harvard History Department, Fall Courses"  
+[3]: https://histlit.fas.harvard.edu/CTC-europe "Harvard History & Literature, European Studies"  
+[4]: https://sourcebooks.fordham.edu/mod/modsbook.asp "Fordham University, Internet Modern History Sourcebook"  
+[5]: https://www.loc.gov/item/2021667736/ "Library of Congress, Ninety-Five Theses"  
+[6]: https://www.slavevoyages.org/voyage/about "SlaveVoyages, The Trans-Atlantic Slave Trade Database: Methodology"  
+[7]: https://avalon.law.yale.edu/18th_century/rightsof.asp "Yale Law School Avalon Project, Declaration of the Rights of Man, 1789"  
+[8]: https://www.britannica.com/topic/early-modern-witch-trial "Encyclopaedia Britannica, Early Modern Witch Trials"  
+[9]: https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/ "UK Parliament, The Glorious Revolution"  
+[10]: https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555.pdf "German History in Documents and Images, The Religious Peace of Augsburg"  
+[11]: https://sourcebooks.web.fordham.edu/source/witches1.asp "Fordham University, Witchcraft Documents"  
+[12]: https://sourcebooks.web.fordham.edu/mod/1630galileo.asp "Fordham University, The Crime of Galileo"

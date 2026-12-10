@@ -1,589 +1,215 @@
 # Hist39 現代世界的猶太人 / Jews in the Modern World
 
-**Instructor**: Prof. Derek Penslar
-**Department**: History, Harvard
-**Official source**: https://cjs.fas.harvard.edu/academics/courses/courses-fall-2025/hist-39-jews-in-the-modern-world/
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程 / Course:** Harvard HIST 39（舊號 HIST 1017）  
+**學期 / Term:** Fall 2025  
+**授課者 / Instructor:** Derek Penslar  
+**課程頁 / Official course page:** [Harvard Center for Jewish Studies](https://cjs.fas.harvard.edu/academics/courses/courses-fall-2025/hist-39-jews-in-the-modern-world/) · [Harvard History Department](https://history.fas.harvard.edu/class/hist-39-jews-modern-world)
 
----
+哈佛將本課定位為近三百年猶太史概論，將猶太人置於相互影響的世界文明中，並以中東與北非、歐洲、北美為主要地理中心。官方主題包括現代性、猶太教轉型與世俗猶太身份、反猶太主義新形式、大屠殺、現代猶太政治運動及以色列。[Harvard CJS 課程說明](https://cjs.fas.harvard.edu/academics/courses/courses-fall-2025/hist-39-jews-in-the-modern-world/)
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+本指南依課程範圍組織自學，不冒充官方每週教學大綱。核心方法是追問：公民權、民族身份、帝國治理與國家暴力如何改變猶太生活？同一歷史轉型又為何會在不同地區產生不同結果？
 
-1. **現代性對猶太社會的衝擊 / Impact of Modernity on Jewish Society**
-   18世紀歐洲啟蒙運動（Haskalah）打破了猶太隔離區（Ghetto）的物理和精神圍牆。Moses Mendelssohn（1729-1786）代表"融入"路線，試圖證明猶太教與德國文化完全相容——這個實驗在1933年悲劇性地失敗了。David Sorkin追蹤了這場"猶太啟蒙"如何在柏林、維也納和布拉格形成獨特的"德語猶太文化"（Deutsch-Jüdische Kultursprache）。
+## 5 個核心心智模型 / Five mental models
 
-   代表學者: David Sorkin, *The Transformation of Jewish Identity* (1987); Todd Endelman, *The Jews of Britain* (2002)
+### 1. 解放以權利交換自治 / Emancipation exchanged corporate autonomy for individual rights
 
-2. **反猶太主義的現代轉型 / Modern Transformation of Antisemitism**
-   1879年威廉·馬爾的《猶太問題的解決》首次創造"Anti-Semitism"一詞，將宗教偏見升級為種族意識形態——這標誌著現代種族主義反猶太主義的誕生。Hannah Arendt (1951)追蹤了這種意識形態如何最終通向滅絕政治，並在《艾希曼在耶路撒撒冷》(1963)中記錄了"平庸的惡"的哲學意義。
+1791年9月27日，法國國民議會准許符合憲法條件並宣誓公民誓詞的猶太人享有公民權；法令同時要求放棄先前享有的團體特權。這不是單純「接納」：普遍公民身份打開政治參與之門，也要求猶太人以個人而非自治社群成員的方式進入國家。[法令文本與編者說明，George Mason University CHNM](https://revolution.chnm.org/d/287/) David Sorkin 在 *The Transformation of German Jewry, 1780–1840*（1987）分析德語地區猶太啟蒙、社會整合與社群改造；其案例提醒我們，解放並非一項法令便完成的直線進步。
 
-   代表學者: Hannah Arendt, *The Origins of Totalitarianism* (1951); Robert Wistrich, *Antisemitism* (2001); Omar Bartov
+**English.** On 27 September 1791, France admitted Jews who met constitutional requirements and swore the civic oath. The decree also revoked earlier corporate privileges. Emancipation thus expanded individual citizenship while recasting the terms on which Jewish communal autonomy could operate. Sorkin’s *The Transformation of German Jewry, 1780–1840* (1987) shows that Jewish Enlightenment and integration unfolded unevenly rather than as a single legal event.
 
-3. **大屠殺的系統性分析 / Systematic Analysis of the Holocaust**
-   Raul Hilberg的三卷本《納粹滅絕機器》(1961, 2003) 揭示大屠殺如何動員了整個國家機器：鐵路時刻表精確到分鐘，納粹統計局追蹤每個"處理"地點的效率。1942年萬塞會議（1月20日）的15克協調會議記錄（2017年解密）顯示：22個政府部門代表參與了600萬猶太人的滅絕協調。
+### 2. 現代身份是協商與制度的產物 / Modern identity was negotiated through institutions
 
-   代表學者: Raul Hilberg, *The Destruction of the European Jews* (2003); Saul Friedlander, *Nazi Germany and the Jews* (2008); Ian Kershaw, *Hitler* (2008)
+Haskalah（猶太啟蒙）、宗教改革、正統派反應、意第緒語與希伯來語文化、社會主義及世俗民族主義，並非同一條世俗化道路上的先後階段。它們提供彼此競爭的生活方案。Moses Mendelssohn 的《耶路撒冷》（1783）主張宗教信仰與公民社會可分開；但各地國家制度、語言環境和社群網絡決定了哪些身份組合可行。把「融入」當作同化終點，會看不見雙重身份、宗教更新與文化創造。
 
-4. **錫安主義與以色列建國 / Zionism and the Founding of Israel**
-   1897年巴塞爾錫安主義大會（600名代表）標誌著猶太民族主義運動的誕生。Theodor Herzl的《猶太國》(1896)將猶太人從宗教共同體重構為政治民族。1948年5月14日以色列建國的歷史正當性至今仍充滿爭議——Benny Morris的《1948》(2008)等修正主義史學與傳統錫安主義史學之間存在尖銳對立。
+**English.** Haskalah, religious reform, Orthodox responses, Yiddish and Hebrew cultures, socialism, and secular nationalism were competing projects, not steps on one road to secularization. In *Jerusalem* (1783), Moses Mendelssohn argued that religious belief and civil society could be distinguished. Local law, language, and communal institutions shaped how people combined Jewish belonging with citizenship.
 
-   代表學者: Derek Penslar, *Zionism and Technocracy* (2022); Benny Morris, *1948* (2008); Nur Masalha, *The Palestine Expedition* (2012)
+### 3. 反猶太主義會隨政治制度改變形式 / Antisemitism changes form with political institutions
 
-5. **美國猶太人的同化與創新 / American Jewish Assimilation and Creativity**
-   1880-1920年200萬東歐猶太人移居美國，在低八大道（Lower East Side）建立了可能是歷史上密度最高的猶太文化生產基地：報紙、劇院、工會、社區組織——這些創新徹底改變了猶太人在美國的文化影響力。Hasia Diner追蹤了這種"美國猶太例外論"如何與歐洲猶太歷史形成尖銳對照。
+宗教敵意並未在現代消失；它與民族主義、種族分類、陰謀論及群眾政治重新結合。Wilhelm Marr 在1879年以「反猶太主義」推廣新政治標籤，但不能把這個詞的出現誤寫成偏見的起點。Shulamit Volkov 在〈Antisemitism as a Cultural Code〉（1978）指出，德意志帝國時期反猶太主義也能成為表達政治與文化立場的「文化代碼」。概念史必須追蹤舊觀念如何被新政黨、媒體和國家分類重新部署。
 
-   代表學者: Hasia Diner, *The Jews of the United States* (2004); Eli Lederhendler, *American Jewish History* (2009)
+**English.** Religious hostility did not vanish in modernity; it was recombined with nationalism, racial classification, conspiracy, and mass politics. Wilhelm Marr popularized the label “antisemitism” in 1879, but that date is not the beginning of anti-Jewish hostility. Shulamit Volkov’s “Antisemitism as a Cultural Code” (1978) explains how the label could signal broader political and cultural alignments in imperial Germany.
 
----
+### 4. 大屠殺是政策、佔領與合作網絡的歷史過程 / The Holocaust was a process involving policy, occupation, and networks of complicity
 
+迫害、剝奪、驅逐、隔都化、槍殺與殺戮中心構成相互連接而非單次會議決定的過程。萬塞會議於1942年1月20日召開；其議定書記錄跨部門協調和把「最終解決」擴及歐洲猶太人的規畫，卻不是大屠殺的起點，也不是逐字會議紀錄。美國大屠殺紀念館指出文件由 Adolf Eichmann 根據筆記編成並經修訂。[USHMM：Wannsee Protocol](https://encyclopedia.ushmm.org/content/en/article/wannsee-protocol) Christopher Browning 的 *The Path to Genocide*（1992）與 Saul Friedländer 的 *Nazi Germany and the Jews*（1997、2007）分別提供制度、行動者與受害者經驗的分析尺度。
 
+**English.** Persecution, dispossession, deportation, ghettoization, mass shooting, and killing centers formed an evolving process, not the consequence of one meeting. The Wannsee Conference met on 20 January 1942. Its edited protocol documents coordination and plans concerning European Jews; it was neither the beginning of the Holocaust nor a verbatim transcript. The US Holocaust Memorial Museum explains that Adolf Eichmann compiled and revised the minutes. Browning (1992) and Friedländer (1997, 2007) offer complementary institutional, perpetrator, and victim-centered approaches.
 
-### Key equations (S.I. units where applicable)
+### 5. 猶太民族主義與國家建構包含多方能動性 / Jewish nationalism and state-making involved competing agencies
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+Theodor Herzl 在 *Der Judenstaat*（1896）把猶太問題提出為國際政治問題。1897年巴塞爾第一屆錫安主義大會建立跨國組織政治，但錫安主義內部對語言、階級、宗教、領土與外交策略並無一致答案。1947年聯合國大會第181號決議提出分治方案；以色列於1948年5月14日宣布成立。這些里程碑不能取代對巴勒斯坦阿拉伯人、英國託管當局及區域戰爭的研究。Derek Penslar 的 *Zionism: An Emotional State*（2023）分析錫安主義政治與情感；Benny Morris 的 *The Birth of the Palestinian Refugee Problem Revisited*（2004）與 Rashid Khalidi 的 *The Hundred Years’ War on Palestine*（2020）呈現不同問題設定與解釋重心。
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**English.** In *Der Judenstaat* (1896), Theodor Herzl framed the Jewish question as an issue of international politics. The First Zionist Congress in Basel (1897) built transnational political organization, but Zionists disagreed over language, class, religion, territory, and strategy. UN General Assembly Resolution 181 proposed partition in 1947; Israel declared independence on 14 May 1948. These milestones must be studied alongside Palestinian Arab agency, British Mandate rule, and regional war. Penslar (2023), Morris (2004), and Khalidi (2020) ask different questions about Zionism, state-building, and displacement.
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+## 3 個史學分歧 / Three historiographical debates
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### 1. 解放帶來整合，還是附條件的同化？ / Did emancipation enable integration or conditional assimilation?
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**A｜公民整合。** 法律平等擴展了教育、職業與政治參與空間；Sorkin（1987）展示猶太人如何創造新的德語公民文化。  
+**B｜條件式納入。** 法律上的個人平等可能削弱社群自治，並要求少數群體以多數文化可辨識的方式自我呈現。1791年法令既授予權利，也撤銷既有特權，足以讓這場爭論落在制度細節上。[CHNM 原始法令](https://revolution.chnm.org/d/287/)  
+**判讀方法。** 比較法律文本、社群規章、教育及職業資料；避免把西歐法制經驗概括到東歐、北非或奧斯曼地區。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**A｜Integration.** Legal equality widened access to education, occupations, and politics; Sorkin (1987) traces new German-Jewish civic cultures. **B｜Conditional inclusion.** Individual equality could restrict corporate autonomy and demand cultural legibility to the majority. The 1791 decree both granted rights and revoked privileges. Compare laws, communal rules, and social evidence across regions.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### 2. 大屠殺決策是集中意圖還是逐步激進化？ / Was the Holocaust driven by central intent or cumulative radicalization?
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+**A｜意圖論取徑。** 強調希特勒與納粹領導層的意識形態目標及決策作用；Lucy Dawidowicz 在 *The War Against the Jews, 1933–1945*（1975）代表較強的預先計畫解釋。  
+**B｜結構／功能論取徑。** 強調戰爭、佔領競逐、官僚分工與政策逐步激進化；Martin Broszat（1970年代研究）與 Browning（1992）展示制度過程及執行者選擇。  
+**判讀方法。** 不以「有無一紙命令」取代因果分析；把命令、會議記錄、地方行動與受害者遭遇按時間對讀。Wannsee議定書證明協調，不能單獨回答何時、如何形成滅絕政策。[USHMM 文件說明](https://encyclopedia.ushmm.org/content/en/article/wannsee-protocol)
 
-### 分歧 1：現代化 vs 同化 / Modernization vs Assimilation
-**核心問題**: 猶太人接受現代性是否必然意味著放棄猶太文化認同？
+**A｜Intentionalist emphasis.** Dawidowicz’s *The War Against the Jews, 1933–1945* (1975) stresses leadership ideology and prior intent. **B｜Structuralist or functionalist emphasis.** Broszat’s work and Browning’s *The Path to Genocide* (1992) examine war, occupation, bureaucratic competition, and radicalization. Read orders, minutes, local actions, and victims’ experiences chronologically; Wannsee documents coordination, not the entire causal history.
 
-- **A**: 必然 — 世俗化是現代化的前提，宗教將退居私人領域；Haskalah運動的目標就是"正常化"
-- **B**: 可選 — 美國猶太人展示了"多元認同"的可能：既是猶太人也是美國人，且兩者並不衝突
+### 3. 錫安主義是民族解放、殖民計畫，還是兩者交纏？ / Is Zionism national liberation, a colonial project, or an entangled history?
 
-### 分歧 2：錫安主義 — 解放還是殖民主義？/ Zionism — Liberation or Colonialism?
-**核心問題**: 以色列建國運動是猶太民族的民族解放運動，還是歐洲殖民主義在中東的延伸？
+**A｜民族解放。** 從歐洲反猶迫害、猶太民族自決與跨國民族主義看錫安主義；Penslar（2023）研究其情感與政治動員。  
+**B｜殖民定居批判。** 從土地、移民、帝國支持及巴勒斯坦人的失地與流離看其殖民結構；Khalidi（2020）把巴勒斯坦經驗置於長時段政治史。  
+**判讀方法。** 分清分析概念與道德判決，逐地追查土地制度、人口移動、國際權力及不同群體的自我理解；同時檢驗「民族解放」與「定居殖民」是否在具體政策中並存。
 
-- **A**: 解放 — 歐洲反猶主義證明猶太人需要自己的民族國家才能保障安全；錫安主義是19世紀民族主義運動的合理組成部分
-- **B**: 殖民 — 巴勒斯坦的土地所有權數據顯示錫安主義定居者運動與歐洲殖民邏輯相同；Edward Said的《巴勒斯坦問題》(1979)開創了後殖民批判
+**A｜National liberation.** This interpretation foregrounds antisemitic persecution, Jewish self-determination, and transnational nationalism; Penslar (2023) studies Zionist political emotion. **B｜Settler-colonial critique.** This approach foregrounds land, migration, imperial sponsorship, and Palestinian dispossession; Khalidi (2020) centers Palestinian experience. Test each framework against specific laws, places, and policies rather than treating labels as conclusions.
 
-### 分歧 3：大屠殺記憶政治 / Memory Politics of the Holocaust
-**核心問題**: 大屠殺記憶在當代公共話語中應該扮演什麼角色？
+## 10 個深度問題 / Ten probing questions
 
-- **A**: 普世 — "不再重演"是對所有人的道德命令；反猶太主義在歐洲和美國的復甦證明大屠殺記憶有其現實政治功能
-- **B**: 特殊 — 大屠殺的獨特性（Shoah）不能被泛化，否則會淡化其独特历史意义；過度政治化大屠殺記憶會成為以色列外交政策的工具
+1. 為何1791年法令同時能被理解為公民權擴張與社群自治受限？ / Why can the 1791 decree signify both expanded citizenship and constrained communal autonomy?
+2. Haskalah、宗教改革與正統派反應如何共同塑造現代猶太身份？ / How did Haskalah, religious reform, and Orthodox responses jointly shape modern Jewish identities?
+3. 為何「同化」不足以描述德語、意第緒語、希伯來語與阿拉伯語猶太生活？ / Why is “assimilation” inadequate for Jewish lives in German, Yiddish, Hebrew, and Arabic contexts?
+4. 1879年「反猶太主義」一詞的出現改變了什麼，又沒有改變什麼？ / What changed—and what did not—with the appearance of the term “antisemitism” in 1879?
+5. 如何用法律、選舉、報刊或社團紀錄檢驗 Volkov 的「文化代碼」論？ / How could laws, elections, newspapers, or associations test Volkov’s “cultural code” thesis?
+6. 對大屠殺因果的解釋，如何避免把意識形態、戰爭與行政執行割裂？ / How can Holocaust explanations connect ideology, war, and administrative implementation?
+7. Wannsee議定書的修訂性質如何影響我們對它的證據解讀？ / How does the edited character of the Wannsee Protocol shape its evidentiary use?
+8. Herzl 的1896年方案與1897年組織政治之間，哪些構想被保留或改寫？ / Which ideas in Herzl’s 1896 proposal were retained or revised by Zionist organizing in 1897?
+9. 如何把以色列建國史與巴勒斯坦阿拉伯人的歷史經驗放在同一分析框架中？ / How can histories of Israel’s founding and Palestinian Arab experience be analyzed together?
+10. 美國猶太生活如何同時呈現移民限制、社群創新、公民融入與文化差異？ / How does American Jewish life reveal immigration restriction, communal creativity, civic integration, and cultural difference at once?
 
----
+## 5 個深度研讀 / Five deep dives
 
-## 問題 3：10 個 PROBING 深度問題
+### DD1｜1791：平等的法律形式 / 1791: The legal form of equality
 
-1. 為什麼 **現代性對猶太社會的衝擊** 是理解 現代世界的猶太人 的核心前提？
-2. 在 **1650-present** 中，**反猶太主義的現代轉型** 與 **大屠殺的系統性** 的張力如何產生了最具爭議的歷史轉折？
-3. 如果把 **錫安主義與以色列建國** 抽離，現代世界猶太人 的核心邏輯會怎樣變化？
-4. 哪位歷史人物、事件或文本最能代表 **美國猶太人的同化與創新** 的極致展現？
-5. 學者之間關於 **錫安主義 vs 殖民主義** 的爭論，在多大程度上反映了史料 vs 意識形態？
-6. 在 **1650-present** 中，**反猶太主義** 與 **大屠殺記憶政治** 的歷史後果，哪個對當代的影響更深？
-7. 對 現代世界的猶太人 而言，"受害者"身份是分析的起點還是限制？
-8. 如果你是19世紀的東歐猶太知識分子，面對 **現代化** 與 **傳統宗教** 的衝突，你的優先選擇是什麼？
-9. 當代哪些政治現象是 **反猶太主義現代轉型** 的延續或反動？
-10. 在後殖民主義時代，**錫安主義** 的歷史解釋話語權屬於誰？
+**中文。** 逐句讀法令：公民資格被憲法條件界定，誓詞成為享有權利的門檻，舊有團體特權則被撤銷。這份文件顯示普遍主義如何透過國家制度落地，也顯示「成為平等個人」可能重畫宗教社群的公共位置。把法令與 Sorkin（1987）的德語猶太史比較，可檢驗法律平等與社會接受是否同步。
 
----
+**English.** Read the decree closely: constitutional qualifications define citizenship, the civic oath is a condition, and earlier corporate privileges are revoked. The text shows how universalism operated through state institutions and how equal individual status could redraw a religious community’s public position. Compare it with Sorkin (1987) to test whether legal equality and social acceptance moved together.
 
-# 核心心智模型深化（中英對照）
+### DD2｜多重現代性而非單線世俗化 / Multiple modernities, not one secularization path
 
-## 1. 現代性對猶太社會的衝擊 — Impact of Modernity
+**中文。** Mendelssohn 的《耶路撒冷》（1783）把宗教與國家強制權區分；其後猶太人對現代性的回應卻包括改革宗、正統派、文化自治、社會主義與民族主義。研究者應問誰掌握學校、語言出版、會堂與社團，並比較中東北非、歐洲和北美，不能把柏林經驗當作普遍模型。
 
-### 1.1 Bilingual
-| 英文 | 中文 | 含義 | 核心數據 |
-|---|---|---|---|
-| Haskalah | 猶太啟蒙運動 | 18世紀德國猶太世俗化 | Mendelssohn |
-| Emancipation | 猶太解放 | 西歐各國猶太公民權 | 1791法國-1871德國 |
-| Ghetto | 隔離區 | 威尼斯1516-1797 | 物理隔離制度 |
-| assimilation | 同化 | 融入主流社會 | 德語猶太文化 |
+**English.** Mendelssohn’s *Jerusalem* (1783) distinguished religion from state coercion. Later Jewish responses included Reform, Orthodoxy, cultural autonomy, socialism, and nationalism. Ask who controlled schools, print languages, synagogues, and associations. Compare the Middle East and North Africa, Europe, and North America rather than universalizing Berlin.
 
-### 1.3 袁騰飛式犀利觀察
-Moses Mendelssohn是18世紀最著名的猶太知識分子——他在柏林與康德、萊辛同桌論哲學，他的臉被印刷在茶葉罐上。但他的女兒約Josephine在1834年皈依基督教後，她的猶太丈夫仍然被普魯士法律禁止在普魯士境內定居。這個細節說明：猶太啟蒙的承諾從未完全兌現。
+### DD3｜反猶太主義的政治語法 / The political grammar of antisemitism
 
-### 1.5 Mermaid
+**中文。** Marr 在1879年推廣一個新詞，但詞語史不等於仇恨史。Volkov（1978）讓我們追問反猶太主義如何把民族、宗教與階級焦慮接合成政治身份。以一份選舉傳單或報刊作微觀史料，標記其指涉、受眾和政治用途，再與更早的宗教論戰文本比較。
+
+**English.** Marr popularized a new label in 1879, but the history of a word is not the history of hatred. Volkov (1978) prompts us to ask how antisemitism joined anxieties about nation, religion, and class into political identity. Use an election leaflet or newspaper as a microhistorical source: identify its targets, audience, and political use, then compare it with earlier religious polemic.
+
+### DD4｜Wannsee 文件作為證據，而非完整敘事 / The Wannsee document as evidence, not a complete narrative
+
+**中文。** 文件標示1942年1月20日、會議參與者和跨部門協調；USHMM 說明會議記錄經 Eichmann 編寫與修訂，並非逐字稿。表格列出納粹對歐洲猶太人口的估算，包含錯誤且帶有迫害分類的數字；讀者應把數字當作加害者行政想像的證據，不當作受害者人口的可靠統計。與 Browning（1992）和 Friedländer（1997、2007）對讀，可以避免把一份官僚文件誤認為整個決策過程。
+
+**English.** The document is dated 20 January 1942 and records participants and interagency coordination. USHMM notes that Eichmann compiled and revised it; it is not a verbatim transcript. Its table of European Jewish populations contains errors and reflects persecutory categories. Treat those figures as evidence of perpetrators’ administrative imagination, not as reliable demographic data. Read alongside Browning (1992) and Friedländer (1997, 2007), it cannot stand in for the full decision-making process.
+
+### DD5｜民族主義、帝國與流離 / Nationalism, empire, and displacement
+
+**中文。** Herzl 的 *Der Judenstaat*（1896）是政治介入文本，不是對錫安主義全體的完整描述。對讀其主張、巴塞爾大會綱領、英國1917年貝爾福宣言和聯合國1947年第181號決議，並加入巴勒斯坦阿拉伯人的請願、土地紀錄或口述材料。Penslar（2023）、Morris（2004）與 Khalidi（2020）可用來比較研究問題；不要把作者分成簡單的「中立／偏頗」兩箱。
+
+**English.** Herzl’s *Der Judenstaat* (1896) is a political intervention, not a complete account of Zionism. Compare it with the Basel Program, Britain’s 1917 Balfour Declaration, and UN Resolution 181 (1947), while adding Palestinian Arab petitions, land records, or oral histories. Penslar (2023), Morris (2004), and Khalidi (2020) help compare research questions; do not sort historians into simplistic “neutral” and “biased” camps.
+
+## 10 個史料分析練習與解題方向 / Ten source-analysis exercises and solution guides
+
+每題依序辨識作者、受眾、目的、制度位置與沉默，再把文件放回年代和地理脈絡。以下提供可檢驗的解題方向，不把單一文件當作全貌。
+
+1. **1791法令｜**標記公民資格、誓詞與撤銷特權三處。**方向：**權利以個人化形式授予，社群自治的法律位置同時改變。[法令全文](https://revolution.chnm.org/d/287/)
+2. **Mendelssohn，《耶路撒冷》（1783）｜**找出作者如何區分宗教與國家強制。**方向：**檢驗他是否在主張私人化宗教，並與當時公共教育及猶太社群機構比較。
+3. **Herzl，《猶太國》（1896）｜**摘錄他如何界定「猶太問題」及解決方案。**方向：**這是有說服目的的政治文本；比較其構想與後來組織文件，而非把它當成全體猶太人的共識。[文本版本說明與正文](https://www.gutenberg.org/files/25282/25282-h/25282-h.htm)
+4. **巴塞爾綱領（1897）｜**核對代表組織提出的政治目標。**方向：**分辨文本宣示、組織能力和實際政策，勿由綱領直接推論土地現況。
+5. **貝爾福宣言（1917）｜**圈出「猶太民族家園」及非猶太社群權利措辭。**方向：**比較承諾對象和未明確界定之處，再置於英國戰時外交和託管史中。
+6. **《錫安賢人議定書》（20世紀初傳播）｜**查明文本來源與偽造史。**方向：**作為陰謀論及反猶宣傳史料使用，絕不可引用其指控作為事實。
+7. **納粹法令或人口登記表（1933–1941）｜**追蹤法律分類如何轉為日常剝奪。**方向：**將規則與地方執行、受害者證言互證，記錄分類者權力。
+8. **Wannsee議定書（1942-01-20）｜**比較「遣送」官僚用語與文件實際所述計畫。**方向：**文件顯示協調而非逐字對話；表格數字是納粹估算，應作加害行政史證據。[USHMM 說明](https://encyclopedia.ushmm.org/content/en/article/wannsee-protocol) · [Yad Vashem 議定書文本](https://www.yadvashem.org/docs/wannsee-conference-protocol.html)
+9. **美國移民法與社區報刊（1880–1924）｜**比較准入政策與移民社群的自我描述。**方向：**把移民數量與法令年份對照；區分語言社群、階級及宗教差異，不把 Lower East Side 等同所有美國猶太人。
+10. **巴勒斯坦阿拉伯請願、土地紀錄或口述史（1917–1948）｜**確認作者經驗、制度對象與時間層次。**方向：**將個人材料與託管行政、人口移動及地方史對讀，避免只從國家宣言重建建國史。
+
+## 5 張歷史圖 / Five history diagrams
+
+### 1. 公民解放的制度交換 / The institutional bargain of emancipation
+
 ```mermaid
-graph TD
-    A[Haskalah] --> B[猶太啟蒙]
-    A --> C[物理隔離打破]
-    A --> D[德語猶太文化]
-    B --> E[同化]
-    C --> E
-    D --> F[1933納粹失敗]
+flowchart LR
+    A[Enlightenment and revolution<br/>啟蒙與革命] --> B[Individual citizenship<br/>個人公民權]
+    B --> C[Equal legal status<br/>法律地位平等]
+    B --> D[Corporate privileges revoked<br/>團體特權撤銷]
+    C --> E[New participation<br/>新的政治與社會參與]
+    D --> F[Autonomy renegotiated<br/>自治重新協商]
+    E --> G[Uneven integration<br/>不均等的整合]
+    F --> G
+```
+
+### 2. 現代猶太身份的多路徑 / Multiple paths of modern Jewish identity
+
+```mermaid
+flowchart TD
+    A[Modern state and society<br/>現代國家與社會] --> B[Haskalah / education<br/>猶太啟蒙／教育]
+    A --> C[Religious reform and Orthodoxy<br/>宗教改革與正統派]
+    A --> D[Secular culture and socialism<br/>世俗文化與社會主義]
+    A --> E[National movements<br/>民族運動]
+    B --> F[Negotiated identities<br/>協商中的身份]
+    C --> F
+    D --> F
     E --> F
+    F --> G[Regional variation<br/>區域差異]
 ```
 
----
+### 3. 反猶政治語法的轉換 / Changing political languages of antisemitism
 
-## 2. 反猶太主義的現代轉型 — Modern Transformation of Antisemitism
-
-### 2.1 Bilingual
-| 英文 | 中文 | 含義 | 核心事件 |
-|---|---|---|---|
-| Anti-Semitism | 反猶太主義 | 1879年威廉·馬爾造詞 | 種族意識形態 |
-| Racial antisemitism | 種族性反猶太主義 | 宗教→種族 | 納粹意識形態基礎 |
-| Protocols of Elders | 錫安賢人議定書 | 1905年偽造文件 | 20世紀最暢銷阴谋論 |
-| Holocaust inversion | 大屠殺逆轉 | 當代反猶太主義話語 | 陰謀論話語 |
-
-### 2.3 袁騰飛式犀利觀察
-1879年威廉·馬爾創造"反猶太主義"（Anti-Semitism）一詞——這不僅是術語的發明，而是認識論的革命：它將猶太人從宗教類別轉化為種族類別。宗教偏見是可以通過教育和接觸改變的，但"種族特性"是本質的、不可改變的。這就是現代種族主義反猶太主義比中世紀宗教迫害更危險的原因。
-
-### 2.5 Mermaid
 ```mermaid
-graph TD
-    A[宗教偏見] --> B[種族意識形態]
-    B --> C[1879年Anti-Semitism造詞]
-    C --> D[納粹意識形態]
-    B --> E[本質化猶太人]
-    D --> F[600萬大屠殺]
-    E --> F
+flowchart LR
+    A[Religious polemic<br/>宗教論戰] --> C[Modern political mobilization<br/>現代政治動員]
+    B[Nationalism and race<br/>民族主義與種族分類] --> C
+    D[Conspiracy media<br/>陰謀論媒體] --> C
+    C --> E[Exclusionary laws and violence<br/>排斥性法律與暴力]
+    E --> F[Context-specific outcomes<br/>依情境而異的後果]
 ```
 
----
+### 4. 大屠殺的過程及史料位置 / Holocaust process and evidentiary position
 
-## 3. 大屠殺的系統性 — Systematic Nature of the Holocaust
-
-### 3.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Wannsee Conference | 萬塞會議 | 1942年1月20日 | 15部門協調 |
-| Final Solution | 最終解決方案 | 600萬猶太人滅絕 | 1942-1945 |
-| Einsatzgruppen | 特遣隊 | 東歐大規模槍殺 | 100萬+ |
-| Perpetrator research | 加害者研究 | 施害者動機分析 | Goldhagen 1996 |
-
-### 3.3 袁騰飛式犀利觀察
-大屠殺的真正恐怖不在於納粹的意識形態，而在於整個歐洲行政體系的配合。Hilberg (2003)揭示：沒有德意志鐵路局的時刻表、沒有銀行職員的財產凍結、沒有地方政府的人口統計，大屠殺不可能如此高效。這是現代官僚制度的悲劇性頂峰。
-
-### 3.5 Mermaid
 ```mermaid
-graph TD
-    A[最終解決方案] --> B[萬塞1942]
-    B --> C[22部門協調]
-    C --> D[鐵路局執行]
-    C --> E[銀行凍結]
-    D --> F[600萬死亡]
-    E --> F
+flowchart LR
+    A[Persecution and exclusion<br/>迫害與排斥] --> B[Dispossession and deportation<br/>剝奪與驅逐]
+    B --> C[Ghettos and mass shootings<br/>隔都與大規模槍殺]
+    C --> D[Killing centers<br/>殺戮中心]
+    E[Wannsee Protocol<br/>萬塞議定書 1942-01-20] --> F[Interagency coordination evidence<br/>跨部門協調的證據]
+    F -. not the origin or whole process<br/>非起點亦非全貌 .-> C
+    F --> D
 ```
 
----
+### 5. 錫安主義與建國：相競的視角 / Zionism and state-making: competing lenses
 
-## 4. 錫安主義與以色列建國 — Zionism and the Founding of Israel
-
-### 4.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| Basel Congress | 巴塞爾大會 | 1897年 | 錫安主義運動誕生 |
-| Balfour Declaration | 貝爾福宣言 | 1917年 | 英國支持猶太家園 |
-| UN Partition Plan | 聯合國分割方案 | 1947年11月29日 | 1817號決議 |
-| Israel Independence | 以色列建國 | 1948年5月14日 | 阿拉伯聯盟反對 |
-
-### 4.3 袁騰飛式犀利觀察
-1897年巴塞爾錫安主義大會，Theodor Herzl預言："在巴塞爾，我建立了猶太國……如果它現在還不存在，它遲早會存在。"55年後（1948年），這個預言成為了歷史。但歷史的諷刺在於：Herzl建立的是一個猶太民主國家，而今天的以色列在如何定義"猶太民主"問題上正處於深刻的內部危機。
-
-### 4.5 Mermaid
 ```mermaid
-graph TD
-    A[1897巴塞爾] --> B[錫安主義]
-    A --> C[1896猶太國]
-    B --> D[1917貝爾福]
-    C --> D
-    D --> E[1947聯合國分割]
-    E --> F[1948建國]
+flowchart TD
+    A[European antisemitism<br/>歐洲反猶主義] --> C[Zionist movements<br/>錫安主義運動]
+    B[Jewish national self-determination<br/>猶太民族自決] --> C
+    C --> D[British Mandate and imperial policy<br/>英國託管與帝國政策]
+    D --> E[1947 UN Partition Resolution 181<br/>1947 聯合國分治決議181]
+    E --> F[Israel declares independence<br/>以色列宣布獨立 1948-05-14]
+    G[Palestinian Arab society and agency<br/>巴勒斯坦阿拉伯社會與能動性] --> D
+    G --> E
+    G --> H[Displacement and competing memories<br/>流離與相競記憶]
+    F --> H
 ```
 
----
-
-## 5. 美國猶太人的同化與創新 — American Jewish Assimilation and Creativity
-
-### 5.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Lower East Side | 低八大道 | 紐約猶太文化中心 | 1880-1920 |
-| Forward newspaper | 前進報 | 1897年創刊 | 意第緒語左翼報紙 |
-| Yiddish theater | 意第緒語劇院 | 1880年代 | 紐約百老匯前身 |
-| Jewish exceptionalism | 猶太例外論 | 美國模式 | 高教育水平 |
-
-### 5.3 袁騰飛式犀利觀察
-低八大道是20世紀初地球上文化密度最高的空間之一：每隔三個街口就有一份意第緒語報紙，每週有新的劇院演出，每個社區都有自己的工會和互助組織。這些在不到50年的時間裡創造了現代美國猶太文化——然後這個文化本身在二戰後的郊區化中被"正常化"了。
-
-### 5.5 Mermaid
-```mermaid
-graph TD
-    A[低八大道] --> B[意第緒語報紙]
-    A --> C[猶太劇院]
-    A --> D[工會運動]
-    B --> E[美國猶太文化]
-    C --> E
-    D --> E
-    E --> F[二戰後郊區化]
-```
-
----
-
-# 深度自測問題詳解（精要）
-
-## 1-5: 分析框架
-運用比較歷史學（大屠殺研究）、後殖民批判（錫安主義）和身份政治理論，分析現代猶太歷史中的核心矛盾。
-
-## 6-10: 當代迴響
-- 反猶太主義在歐美復甦的歷史根源
-- 大屠殺記憶政治與當代以色列外交政策
-- 錫安主義vs反錫安主義話語在當代大學校園的政治化
-
----
-
-# 5 個 Mermaid 圖解
-
-## 圖 1：猶太現代性的歷史結構
-```mermaid
-graph TD
-    A[猶太現代性] --> B[Haskalah]
-    A --> C[Emancipation]
-    A --> D[Antisemitism轉型]
-    B --> E[同化]
-    C --> E
-    D --> F[大屠殺]
-    E --> F
-```
-
-## 圖 2：反猶太主義從宗教到種族的轉型
-```mermaid
-graph TD
-    A[宗教迫害] --> B[1879年Anti-Semitism]
-    B --> C[種族意識形態]
-    C --> D[納粹意識形態]
-```
-
-## 圖 3：大屠殺的官僚滅絕系統
-```mermaid
-graph TD
-    A[萬塞1942] --> B[鐵路局]
-    B --> C[銀行]
-    B --> D[地方行政]
-    C --> E[600萬死亡]
-    D --> E
-```
-
-## 圖 4：錫安主義運動的歷史結構
-```mermaid
-graph TD
-    A[1897巴塞爾] --> B[巴塞爾大會]
-    A --> C[Herzl猶太國]
-    B --> D[1917貝爾福]
-    C --> D
-    D --> E[1948建國]
-```
-
-## 圖 5：美國猶太文化的形成
-```mermaid
-graph TD
-    A[東歐移民] --> B[低八大道]
-    A --> C[意第緒語文化]
-    A --> D[工會運動]
-    B --> E[美國猶太文化]
-```
-
----
-
-## 總結 / Summary
-
-現代世界的猶太人（Hist39: Jews in the Modern World）是理解 **1650-present** 歷史的關鍵窗口。
-
-**三大核心收穫**:
-1. **現代性對猶太社會的衝擊** — David Sorkin, *The Transformation of Jewish Identity* (1987)
-2. **反猶太主義的現代轉型** — Hannah Arendt, *The Origins of Totalitarianism* (1951)
-3. **大屠殺的系統性** — Raul Hilberg, *The Destruction of the European Jews* (2003)
-
-**終極問題**: 
-在 現代世界猶太人 的漫長歷史中，我們看到的是受害者的悲劇，還是歷史能動性的勝利？這個問題的答案，決定了我們如何理解當代的身份政治。
-
-**推薦閱讀**:
-- David Sorkin, *The Transformation of Jewish Identity* (1987)
-- Hannah Arendt, *The Origins of Totalitarianism* (1951)
-- Raul Hilberg, *The Destruction of the European Jews* (2003)
-- Derek Penslar, *Zionism and Technocracy* (2022)
-- Hasia Diner, *The Jews of the United States* (2004)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 延伸閱讀 / Further reading
+
+- Moses Mendelssohn, *Jerusalem* (1783) — 宗教、國家與公民社會 / religion, state, and civil society.
+- David Sorkin, *The Transformation of German Jewry, 1780–1840* (1987) — 德語猶太社會與解放 / German Jewry and emancipation.
+- Shulamit Volkov, “Antisemitism as a Cultural Code” (1978) — 反猶太主義的政治文化分析 / political-cultural analysis of antisemitism.
+- Lucy Dawidowicz, *The War Against the Jews, 1933–1945* (1975) — 意圖論取徑的重要代表 / a major intentionalist interpretation.
+- Christopher R. Browning, *The Path to Genocide* (1992) — 警察部隊與大屠殺過程 / police battalions and the process of genocide.
+- Saul Friedländer, *Nazi Germany and the Jews*, vol. 1 (1997), vol. 2 (2007) — 納粹政策、受害者經驗與旁觀者 / Nazi policy, victims, and bystanders.
+- Theodor Herzl, *Der Judenstaat* (1896) — 錫安主義第一手政治文本 / a primary political text of Zionism.
+- Derek Penslar, *Zionism: An Emotional State* (2023) — 錫安主義的情感與政治 / emotion and politics in Zionism.
+- Benny Morris, *The Birth of the Palestinian Refugee Problem Revisited* (2004) — 巴勒斯坦難民問題研究 / the Palestinian refugee question.
+- Rashid Khalidi, *The Hundred Years’ War on Palestine* (2020) — 巴勒斯坦視角的現代政治史 / modern political history from a Palestinian perspective.
+
+## 課程收束 / Course synthesis
+
+讀完本指南後，應能以具體史料說明：現代猶太史不是單一歐洲經驗，而是法律、社群、帝國、民族運動與暴力在多地交錯的歷史。最好的解釋須同時交代制度如何運作、人物如何選擇、不同群體如何經歷其後果，並清楚指出證據能支持哪些結論。
+
+**English.** Modern Jewish history is not one European story. It is a connected history of law, community, empire, national movements, and violence across regions. A strong explanation links institutions to choices and consequences, and states precisely what its sources can establish.

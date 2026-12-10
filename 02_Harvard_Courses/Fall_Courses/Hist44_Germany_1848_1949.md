@@ -1,588 +1,214 @@
-# Hist44 德國史1848-1949 / Germany, 1848-1949
+# Hist44 德國史1848–1949 / Germany, 1848–1949
 
-**Instructor**: Prof. Alison Frank Johnson
-**Department**: History, Harvard
-**Official source**: https://history.fas.harvard.edu/fall-courses
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程識別 / Course:** Harvard History Hist 44，Fall 2025 課程頁列授課者 Alison Frank Johnson 教授；每週二、四 10:30–11:45。頁面將課程列為「Beyond North America」。本文件是自學指南，不是 Harvard 官方 syllabus。[1]
 
----
+**核心問題 / Central question:** 德意志政治共同體如何在1848年的自由憲政嘗試、1871年的帝國統一、1918年後的共和政治、納粹獨裁及1945年後的佔領重建之間改變？將這段歷史讀成必然走向納粹的直線，會遮蔽制度選擇、社會衝突與偶發危機。
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+**自學成果 / Learning outcomes:** 能比較民族統一與自由憲政；分析帝國、共和國及獨裁政權的權力結構；使用選舉、法律、演說和外交文件區分當事人論述與歷史解釋；評估「特殊道路」論及納粹上台的多因解釋；說明1945至1949年分區佔領如何形成兩個德國國家。
 
-1. **1848革命的失敗遺產 / Failed Legacy of the 1848 Revolutions**
-   1848年革命是德國自由主義的高潮也是終點。革命失敗後，統一普魯士的鐵血宰相俾斯麥（1862-1890）用現實政治（Realpolitik）取代了自由主義意識形態——這個政治文化基因直接延續到魏瑪共和國的失敗。David Blackbourn追蹤了1848年革命的「失敗」如何塑造了德國政治文化中對權力的現實主義態度。
+## 5MM｜五個核心心智模型 / Five mental models
 
-   代表學者: David Blackbourn, *The Long Nineteenth Century* (1998); James Retallack, *Germany 1866-1945* (2009)
+### 1. 民族統一與自由憲政並非同一工程 / National unity and constitutional liberty were separate projects
 
-2. **一戰與德國極端主義的誕生 / WWI and the Birth of German Extremism**
-   1918年11月革命和《凡爾賽和約》的屈辱條款——特別是戰爭罪條款（Article 231）——創造了納粹意識形態的土壤。1932年納粹党已有1300萬党员，占全部選票的37.4%。
+1848年革命者要求民族代表、基本權利與統一。法蘭克福國民議會在保羅教堂開會，並於1849年制定《德意志帝國憲法》；普魯士國王腓特烈·威廉四世拒絕議會提供的皇帝冠冕，議會的統一計畫遂告失敗。這不是「德國人不適合民主」的證明，而是革命派缺乏控制軍隊、宮廷與邦國政府的能力。俾斯麥時代的統一由普魯士王權與戰爭外交完成，並不等於1848年憲政目標獲勝。閱讀 Christopher Clark《Revolutionary Spring》(2023) 與 James J. Sheehan《German History, 1770–1866》(1989)。一手材料可讀《德意志帝國憲法》與議會辯論。[2]
 
-   代表學者: Vejas Liulevicius, *The German Myth of the East* (2009); Ian Kershaw, *Hitler* (2008)
+**English:** In 1848–49, liberals linked national representation, civil rights, and unity. The Frankfurt Parliament drafted an imperial constitution, but Frederick William IV rejected its crown. The episode shows a contest over institutional power, not an inevitable national aversion to democracy. Prussian-led unification later achieved a nation-state without fulfilling the Frankfurt constitutional project. Compare Christopher Clark, *Revolutionary Spring* (2023), and James J. Sheehan, *German History, 1770–1866* (1989), alongside the Frankfurt constitution and debates.
 
-3. **魏瑪共和國的雙重失敗 / The Double Failure of the Weimar Republic**
-   1919-1933年的魏瑪共和國同時面臨共產主義和納粹主義的挑戰。1923年惡性通貨膨脹（1美元=42萬馬克）和1929年大蕭條，先後摧毀了中產階級對共和國的信心。
+### 2. 帝國的制度混合留下衝突，不是單一「威權基因」 / Imperial institutions produced tensions, not a single authoritarian gene
 
-   代表學者: Hans Mommsen, *The Rise and Fall of Weimar Democracy* (1996); Peter Fritzsche, *Germans into Nazis* (1998)
+1871年成立的德意志帝國具有男性普選產生的帝國議會，但政府由皇帝任命的宰相領導，並不對帝國議會負責；普魯士在聯邦體制中居主導地位。因而不能把選舉存在等同議會主權，也不宜把後來的納粹獨裁直接倒推成帝國必然結果。比較地方、階級、宗教與政黨組織，才能解釋帝國政治如何運作。Margaret Lavinia Anderson《Practicing Democracy》(2000) 展示帝國選舉政治的實作；David Blackbourn《History of Germany 1780–1918》(2003) 可對讀社會與國家形成。德國聯邦議院的制度史頁指出宰相不依賴議會多數信任，並列出男性公民選舉權與投票率變化。[7]
 
-4. **納粹主義的日常政治 / Everyday Politics of Nazism**
-   納粹主義不僅是意識形態，更是日常生活的組織方式。Robert Gellately追蹤了1933-1945年間普通德國人如何在納粹組織中自願參與——「平庸的惡」（Hannah Arendt語）遠比大規模意識形態動員更普遍。
+**English:** The 1871 Empire combined universal male suffrage for the Reichstag with executive authority centered on the Kaiser and a chancellor not responsible to parliament. Prussia dominated the federal structure. Elections therefore mattered without making the system a parliamentary democracy. Avoid turning this institutional mix into a deterministic “authoritarian gene.” Margaret Lavinia Anderson, *Practicing Democracy* (2000), and David Blackbourn, *History of Germany 1780–1918* (2003), offer ways to test the claim.
 
-   代表學者: Robert Gellately, *Backing Hitler* (2001); Daniel Goldhagen, *Hitler's Willing Executioners* (1996)
+### 3. 戰敗、革命與共和國合法性競爭 / Defeat, revolution, and contested republican legitimacy
 
-5. **戰後分裂與三個德國 / Postwar Division into Three Germanies**
-   1945年德國被分割為佔領區，1949年正式分裂為西德、東德和奧地利。Mary Fulbrook追蹤了東德如何成為冷戰意識形態實驗室，以及兩德之間人員流動如何持續挑戰各自的合法性。
+1918年11月德意志帝國崩潰，革命與停戰先於魏瑪憲政秩序。1919年《凡爾賽條約》第231條屬於賠償部分；其文字規定德國及其盟國對盟國損失承擔責任。美國外交文件所收談判註釋指出，條文原意關乎賠償責任範圍，德國國內政治論戰則將其轉化為「戰爭罪責條款」。兩者須分開分析，不能把第231條簡化為單獨造成納粹主義的原因。[3] 閱讀 Detlev Peukert《The Weimar Republic》(1987) 與 Eric D. Weitz《Weimar Germany》(2007)。
 
-   代表學者: Mary Fulbrook, *A History of Germany* (1991); Konrad Jarausch, *The Rush to German Unity* (1994)
+**English:** The imperial collapse and November Revolution preceded the Weimar constitutional order. Article 231 of the 1919 Treaty of Versailles appears in the reparations section and established responsibility for losses. The U.S. diplomatic record explains its reparations context, while German political actors recast it as a war-guilt clause. Distinguish legal drafting, public reception, and later political use; no single clause explains Nazism.[3] See Detlev Peukert, *The Weimar Republic* (1987), and Eric D. Weitz, *Weimar Germany* (2007).
 
----
+### 4. 納粹上台是脆弱民主中的政治選擇與暴力 / Nazi accession involved political choices and violence within a fragile democracy
 
+納粹黨在1932年7月國會選舉取得約37.3%選票，成為最大黨，但沒有過半數；1932年11月其票數下滑。希特勒於1933年1月30日由總統興登堡任命為總理。納粹利用群眾支持、街頭暴力、宣傳、憲政工具與保守派精英的政治交易；任命不是全民投票直接授權，也非不可避免。美國大屠殺紀念館的專業條目明確指出，支持率與保守派政客的密室操作皆為因素。[4] 比較 Ian Kershaw《Hitler, 1889–1936: Hubris》(1998) 與 Richard J. Evans《The Coming of the Third Reich》(2003)。
 
+**English:** In July 1932 the Nazis won about 37.3 percent, the largest share but not a majority; their vote fell in November. President Paul von Hindenburg appointed Hitler chancellor on January 30, 1933. Mass support, intimidation, propaganda, constitutional maneuvering, and conservative elite decisions interacted. Appointment was not a direct popular election of Hitler and was not inevitable.[4] Compare Ian Kershaw, *Hitler, 1889–1936: Hubris* (1998), and Richard J. Evans, *The Coming of the Third Reich* (2003).
 
-### Key equations (S.I. units where applicable)
+### 5. 1945後的處置與國家重建相互交織 / Postwar reckoning and state-building were entangled
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+1945年戰敗後，德國由四個盟國分區佔領；1949年5月23日《基本法》生效，德意志聯邦共和國成立，10月7日德意志民主共和國成立。兩國建立於不同佔領區及冷戰政治下，不是「三個德國」；奧地利是獨立國家。去納粹化、戰爭罪審判、財產與人口流離、賠償及政治合法性是戰後生活的一部分。比較 Mary Fulbrook《The Divided Nation》(1992) 與 Konrad H. Jarausch《After Hitler》(2006)，並使用德國歷史研究所文件集。[5]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**English:** After defeat in 1945, Germany was divided into four occupation zones. The Federal Republic took effect on May 23, 1949; the German Democratic Republic was founded on October 7. These were two German states, not “three Germanies”; Austria was a separate country. Denazification, war-crimes trials, displacement, reparations, and political legitimacy shaped reconstruction. Compare Mary Fulbrook, *The Divided Nation* (1992), and Konrad H. Jarausch, *After Hitler* (2006), with the German Historical Institute’s document collection.[5]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+## 3DG｜三個根本史學分歧 / Three historiographical divergences
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### A. 德國特殊道路 Sonderweg：長期偏離，還是比較史的陷阱？
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**一方：** Hans-Ulrich Wehler《The German Empire, 1871–1918》(1973；英譯1985) 強調快速工業化與政治權力結構不相稱，支持 Sonderweg 的結構性解釋。**另一方：** David Blackbourn 與 Geoff Eley《The Peculiarities of German History》(1984) 質疑把英國當作正常標準、再將德國寫成偏差的比較方法。判讀時問：比較基準是什麼？跨期連續性是否由材料證成？這是因果解釋爭議，不宜把任何一邊化約成政治立場。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**English:** Wehler’s *The German Empire, 1871–1918* (1973; English translation 1985) stresses the mismatch between industrial modernization and political power. Blackbourn and Eley’s *The Peculiarities of German History* (1984) challenge the British benchmark and the idea of a deviant German path. Ask what comparison is being made and whether continuity is demonstrated rather than presumed.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### B. 納粹主義：領袖意圖與制度危機，還是社會動員與支持？
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+**一方：** Kershaw 的希特勒研究解釋領袖權威、政策激進化與官僚機構「朝元首方向工作」的動態。**另一方：** Detlev Peukert、Peter Fritzsche《Germans into Nazis》(1998) 等研究把制度崩解、日常政治、地方社會與選民選擇放入解釋。兩者並非只能二選一；應用時間序列和不同層級材料，檢驗領袖決策如何與社會支持及國家機器互動。US Holocaust Memorial Museum 概述亦指出上台涉及民眾支持、制度操弄和保守派交易。[4]
 
-### 分歧 1：德國特殊道路 / German Sonderweg
-**核心問題**: 德國歷史是否存在獨特的專制主義傾向，使其比其他西歐國家更易走向納粹主義？
+**English:** Kershaw explains leadership, radicalization, and agencies working “towards the Führer.” Peukert and Peter Fritzsche, *Germans into Nazis* (1998), foreground institutional breakdown, everyday politics, local society, and voter choices. Treat leadership and social mobilization as interacting levels, then test their timing against sources.
 
-- **A**: 存在 — 德國資產階級民主化失敗（對比英法），保留了威權主義政治文化
-- **B**: 不存在 — 德國是歐洲正常國家，納粹主義有歐洲普世根源
+### C. 戰後記憶與清算：民主化、延續，抑或兩者並存？
 
-### 分歧 2：納粹主義 — 精英陰謀 vs 群眾運動 / Nazism — Elite Conspiracy or Mass Movement
-**核心問題**: 納粹主義是德國精英操縱群眾的陰謀，還是群眾自發的意識形態狂熱？
+**一方：** Konrad H. Jarausch《After Hitler》(2006) 研究戰後「再文明化」與民主秩序建立。**另一方：** Norbert Frei《Adenauer’s Germany and the Nazi Past》(1996；英譯2002) 分析大赦、社會整合與對納粹過去的政治處理。把審判、行政人事、賠償與公共記憶分開考察，避免用「沉默共謀」概括整個西德，也避免把制度重建寫成清算已完成。東西德的記憶政治亦有不同脈絡。[5]
 
-- **A**: 陰謀 — 工業資助、軍官團支持、保守派聯盟是納粹上台的決定性因素
-- **B**: 群眾 — 納粹有200萬黨員、600萬志願突擊隊員，這是群眾運動
+**English:** Jarausch’s *After Hitler* (2006) examines recivilization and democratic reconstruction. Norbert Frei’s *Adenauer’s Germany and the Nazi Past* (1996; English translation 2002) studies amnesties, social integration, and political management of the Nazi past. Examine trials, personnel, reparations, and public memory separately; neither “silence” nor completed reckoning describes the whole process.[5]
 
-### 分歧 3：戰後清算 — 轉型正義 vs 沉默共謀 / Postwar Reckoning — Transitional Justice or Silent Complicity
-**核心問題**: 西德如何處理納粹歷史？
+## 10Q｜十個深度問題 / Ten probing questions
 
-- **A**: 轉型正義 — 紐倫堡審判、補償法（1952年28億馬克赔款）
-- **B**: 沉默共謀 — 大量納粹官員在战后西德担任要职，「泯灭良心」是社会共识
+1. 法蘭克福議會的失敗，主要是其憲法方案、軍事權力不足，還是邦國利益衝突？應用1849年憲法條文及王室回應作證。
+2. 1871年帝國的選舉代表制和行政權結構，如何同時擴大參與又限制議會問責？
+3. 用哪幾項可觀察證據支持或反駁 Sonderweg？比較英國必須如何選取對照期？
+4. 第231條在條約賠償架構中的法律作用，如何與德國國內「戰爭罪責」論述區分？
+5. 魏瑪共和國的政治暴力、經濟危機和文化活力如何並存？「失敗」是否過度簡化其歷史？
+6. 為何1932年7月納粹黨取得最大票數仍未過半？其後選票下滑對「必然上台」論有何影響？
+7. 希特勒1933年1月30日受任總理，哪些憲法規則和政治交易起作用？
+8. 從一份納粹法律、一份受害者證詞和一份普通民眾日記，如何辨別迫害政策、經驗與社會反應？
+9. 去納粹化、審判和賠償分別測量何種戰後正義？它們可能彼此衝突嗎？
+10. 1949年的兩國建立如何回應佔領秩序與冷戰分歧？哪些共同制度遺產仍然存在？
 
----
+**English:** Use these questions to move from document reading to causal argument: test constitutional limits in 1848 and 1871; separate treaty language from political memory; explain Nazi electoral support without mistaking it for a majority; trace appointment and coercion; and compare forms of postwar justice and state-building.
 
-## 問題 3：10 個 PROBING 深度問題
+## 5DD｜五個深度研讀 / Five deep dives
 
-1. 為什麼1848革命的失敗遺產是理解德國史1848-1949的核心前提？
-2. 在1848-1949中，納粹主義的日常政治與魏瑪共和國的失敗張力如何產生最具爭議的歷史轉折？
-3. 如果把戰後清算抽離，德國史1848-1949的核心邏輯會怎樣變化？
-4. 哪位歷史人物、事件或文本最能代表納粹主義的極致展現？
-5. 學者之間關於德國特殊道路的爭論，反映了史料還是意識形態差異？
-6. 在1848-1949中，一戰與德國極端主義的誕生與戰後清算的歷史後果，哪個對當代影響更深？
-7. 對德國史1848-1949而言，Sonderweg框架是分析核心還是限制？
-8. 如果你是1932年的德國選民，面對納粹主義與共產主義的選擇，你的優先選擇是什麼？
-9. 當代哪些政治現象是納粹主義的延續或反動？
-10. 在歐洲一體化時代，德國如何處理納粹歷史的記憶政治？
+### 1. 法蘭克福議會：主權從何而來？ / Frankfurt: where did sovereignty reside?
 
----
+**中文：** 1848年議會以民族代表名義制定憲法，卻沒有可命令的軍隊，也無法迫使普魯士接受其君主立憲安排。閱讀《德意志帝國憲法》時，標記人民代表、皇帝、邦國與基本權利的權限。再將文本與1849年國王拒冠的政治結果對讀。重點不是稱議會「空談」，而是辨認規範權威與強制能力分離時的制度弱點。
 
-# 核心心智模型深化（中英對照）
+**English:** The assembly claimed national representation but could not command an army or compel Prussia to accept its settlement. In the 1849 constitution, mark the powers assigned to representation, emperor, states, and fundamental rights. Read the text beside Frederick William IV’s rejection of the crown. The analytical issue is the gap between constitutional authority and coercive capacity.
 
-## 1. 1848革命的失敗遺產 — Failed Legacy of the 1848 Revolutions
+### 2. 1871帝國：普選不等於議會政府 / The Empire: suffrage did not equal parliamentary government
 
-### 1.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| 1848 Revolutions | 1848革命 | 德國自由主義高潮 | 柏林街頭戰鬥 |
-| Frankfurt Parliament | 法蘭克福議會 | 統一方案失敗 | 1848年5月-1849年5月 |
-| Bismarck's Realpolitik | 俾斯麥現實政治 | 權力優於原則 | 1862-1890 |
-| Sonderweg | 德國特殊道路 | 專制主義傳統 | 歷史爭議 |
+**中文：** 將帝國議會選舉、聯邦參議院與宰相任命分開繪製。普選使政治動員成為常態，但行政首長不必取得帝國議會信任。以Anderson (2000) 的選舉研究檢查選民參與、政黨與地方組織，避免把制度描述成單純專制或成熟議會民主。
 
-### 1.3 袁騰飛式犀利觀察
-1848革命的悲劇在於：德國自由主義者在街頭戰士的鮮血和議會的空洞辯論之間，選擇了後者。當他們最終意識到需要拿起武器時，時機已經喪失——俾斯麥的現實政治（"權力優於原則"）在這個歷史時刻宣告了勝利。
+**English:** Map Reichstag elections, the Bundesrat, and appointment of the chancellor separately. Male suffrage made electoral mobilization consequential, while the executive did not depend on Reichstag confidence. Anderson (2000) helps test how voters, parties, and local organizations operated within this mixed system.
 
-### 1.5 Mermaid
+### 3. 凡爾賽第231條：法律文字如何變成政治記憶？ / Article 231: how legal language became political memory
+
+**中文：** 條文位於第八部「賠償」的第231至247條之內。美國外交文件附錄追述草案形成，並說明第231條與第232條共同界定賠償責任及範圍。將原文、條約相鄰條文、德國代表抗議及戰後宣傳分層閱讀。這可避免把後來的政治解讀倒置成原始法律文本的唯一目的。[3]
+
+**English:** Article 231 sits in Part VIII on reparations. The U.S. diplomatic record traces its drafting and reads it with Article 232, which limited the reparations framework. Compare the text, neighboring clauses, German protests, and later propaganda as distinct source layers. This prevents later political reception from replacing the original legal context.[3]
+
+### 4. 魏瑪崩解：選舉、任命與暴力 / Weimar’s collapse: elections, appointment, and coercion
+
+**中文：** 1932年7月納粹得票約37.3%，11月降至約33.1%，兩次均未取得過半。1933年1月30日的總理任命則來自總統任命權與保守派政治交易。US Holocaust Memorial Museum 將民眾支持、制度操弄與興登堡周邊反民主政客的交易並列。[4] 用這些數字和決策節點檢驗「希特勒由選舉直接當選」的錯誤說法。
+
+**English:** The Nazi vote was about 37.3 percent in July 1932 and about 33.1 percent in November; neither was a majority. Hitler became chancellor through presidential appointment and elite bargaining on January 30, 1933. The USHMM account identifies popular support, manipulation of institutions, and deals by anti-democratic politicians around Hindenburg.[4] These distinctions refute the claim that Hitler was directly elected chancellor.
+
+### 5. 1945–49：佔領、重建與分裂 / 1945–49: occupation, reconstruction, and division
+
+**中文：** 將四國佔領政策、德國地方行政重建及冷戰對峙放在同一時間軸。西部區域的《基本法》於1949年5月23日生效；蘇聯佔領區的德意志民主共和國於同年10月7日成立。德國歷史研究所文件集提供佔領政策、戰爭罪審判、兩國成立及社會生活的不同類型材料。[5] 以文件來源、發話對象與制度利益判斷其敘述。
+
+**English:** Put Allied occupation policy, German local administration, and Cold War conflict on one timeline. The Basic Law took effect in the western zones on May 23, 1949; the GDR was founded in the Soviet zone on October 7. The German Historical Institute collection brings together documents on occupation, war-crimes trials, state-foundation, and social life.[5] Read each document for provenance, audience, and institutional interest.
+
+## 10SL｜十項史料研習與示範解答 / Ten source labs with model answers
+
+每題先記錄作者／機構、日期、體裁、預期受眾，再區分「文件明說什麼」與「研究者可以推論什麼」。引文只摘必要詞句；答案示範論證方式，而非唯一結論。
+
+1. **1849年《德意志帝國憲法》：** 在憲法條文中找出人民代表、君主與邦國的權限。**示範：** 若憲法宣稱全德人民主權，卻將執行依賴各邦接受，文本便同時提出新的合法性並暴露執行困境。勿把未落實的條款描述成實際制度。
+2. **腓特烈·威廉四世拒絕帝冠的通信或演說：** 誰提出冠冕？君主如何描述其來源？**示範：** 對「由人民代表授予」的拒斥顯示王朝合法性與議會主權衝突；需核對版本、場合和編者翻譯，不能只憑後世名言概括。
+3. **1871年帝國憲法：** 標示皇帝、宰相、帝國議會與聯邦參議院。**示範：** 選舉機構存在不代表宰相須對議會負責；權力圖應顯示任命與立法／預算權各自位置。
+4. **1918年11月革命公告或工兵代表會議文件：** 比較其受眾與政治訴求。**示範：** 革命語言可能同時要求和平、社會改革和新代表形式；一份公告不能代表所有工人或士兵。
+5. **1919年凡爾賽條約第231條：** 讀其所在的第八部並比較第232條。**示範：** 文本談及責任與損害賠償；法律功能須置於賠償條款脈絡。後來「戰爭罪責」的政治稱呼是接受史，不能冒充原文標題。[3]
+6. **魏瑪憲法第48條：** 摘出緊急權力的條件及總統權限。**示範：** 緊急權力是憲法設計，使用及議會制衡才是歷史問題；引用條文時須讀完整段落而非孤立句。
+7. **1932年納粹競選海報或政綱：** 記錄視覺符號、承諾與排斥對象。**示範：** 宣傳材料證明政黨如何向選民呈現自身，不能單獨證明所有選民相信或支持每一項主張。
+8. **1933年《國會縱火法令》：** 比較法令文字與其後執行材料。**示範：** 緊急法令暫停基本權利，揭示合法形式如何服務鎮壓；法律文本與警察實踐需分開取證。
+9. **1945年波茨坦公告／盟國文件：** 找出去納粹化、解除武裝及佔領管理目標。**示範：** 盟國政策文件表達制定者目標，不足以證明各區執行一致；須與地方及受管制者材料交叉閱讀。[5]
+10. **1949年《基本法》序言及生效條款：** 對照德意志民主共和國成立文件。**示範：** 兩份建國文本各自宣稱合法性，反映冷戰制度分歧；稱它們為「三個德國」會把奧地利錯算為德國的一個政權。
+
+## 5MR｜五幅課程專屬 Mermaid 圖 / Five course-specific Mermaid diagrams
+
+### 1. 年表：1848至1949 / Timeline
+
 ```mermaid
-graph TD
-    A[1848革命] --> B[法蘭克福議會]
-    B --> C[失敗]
-    A --> D[街頭戰士]
-    C --> E[俾斯麥崛起]
-    D --> E
-    E --> F[現實政治]
+timeline
+    title Germany, 1848–1949 / 德國史年表
+    1848 : Revolution spreads in the German Confederation
+    1848 : Frankfurt National Assembly convenes
+    1849 : Imperial constitution adopted and crown rejected
+    1871 : German Empire proclaimed at Versailles
+    1918 : Revolution and armistice
+    1919 : Treaty of Versailles signed
+    1932 : Nazi Party wins largest vote share, not a majority
+    1933 : Hitler appointed chancellor
+    1945 : German surrender and Allied occupation
+    1949 : Basic Law takes effect in Federal Republic
+    1949 : GDR founded
 ```
 
----
+### 2. 憲政權力流：1848與1871 / Constitutional power, 1848 and 1871
 
-## 2. 一戰與德國極端主義的誕生 — WWI and the Birth of German Extremism
-
-### 2.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Versailles Treaty | 凡爾賽和約 | 1919年屈辱條款 | 1320億金馬克赔款 |
-| Article 231 | 第231條 | 戰爭罪條款 | 納粹動員口號 |
-| Dolchstoßlegende | 背刺神話 | "德國未能在前線失敗" | 軍官團甩鍋政治 |
-| Nazi vote share | 納粹得票率 | 1932年高峰 | 37.4% |
-
-### 2.3 袁騰飛式犀利觀察
-凡爾賽和約第231條——"德國及其盟國對戰爭造成的損失和破壞承擔責任"——是歷史上最具諷刺性的法律條款之一。它不僅是巨額赔款的法律依據，更是納粹意識形態動員的最強工具："Schmachparagraph"（恥辱條款）。
-
-### 2.5 Mermaid
 ```mermaid
-graph TD
-    A[凡爾賽1919] --> B[戰爭赔款]
-    A --> C[231條款]
-    B --> D[通貨膨脹]
-    C --> E["背刺神話"]
-    D --> F[納粹動員]
-    E --> F
+flowchart LR
+    V[1848 voters and revolutionaries] --> A[Frankfurt Assembly]
+    A --> C[1849 constitutional proposal]
+    C -->|crown rejected| K[Prussian king]
+    P[Prussian state power] --> U[1871 unification]
+    U --> E[German Empire]
+    E --> R[Reichstag elected by male suffrage]
+    E --> X[Emperor appoints chancellor]
+    X -. not responsible to .-> R
 ```
 
----
+### 3. 魏瑪危機至獨裁：不把因果寫成必然 / From Weimar crisis to dictatorship, without inevitability
 
-## 3. 魏瑪共和國的雙重失敗 — The Double Failure of the Weimar Republic
-
-### 3.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Weimar Republic | 魏瑪共和國 | 1919-1933 | 14年歷史 |
-| 1923 inflation | 1923年通貨膨脹 | 1美元=42萬馬克 | 惡性通貨膨脹 |
-| Great Depression | 大蕭條 | 1929年金融危機 | 失業率30% |
-| Reichstag fire | 國會大廈火災 | 1933年2月27日 | 緊急狀態 |
-
-### 3.3 袁騰飛式犀利觀察
-1923年你在一個咖啡館坐下，咖啡的價格是5000馬克；等你喝完，它已經是8000馬克了——不是咖啡變貴了，是馬克變得一文不值。這就是魏瑪共和國的日常——經濟失序摧毁了中產階級對共和國的最後信心。
-
-### 3.5 Mermaid
 ```mermaid
-graph TD
-    A[1919共和國建立] --> B[1923通貨膨脹]
-    B --> C[1929大蕭條]
-    C --> D[1933納粹上台]
-    A --> E[共產主義挑戰]
-    E --> D
+flowchart TD
+    D[Defeat and revolution, 1918] --> W[Weimar Republic]
+    W -->|economic and political crises| S[Polarization and declining confidence]
+    W -->|elections| N[Nazi vote rises in 1930-32]
+    N -->|largest party, no majority| B[Conservative bargaining]
+    B --> H[Hindenburg appoints Hitler, 30 Jan 1933]
+    V[Political violence and propaganda] --> S
+    H --> T[Dictatorship consolidated in 1933]
 ```
 
----
+### 4. Sonderweg爭論：需以材料檢驗的兩種解釋 / Sonderweg as a testable debate
 
-## 4. 納粹主義的日常政治 — Everyday Politics of Nazism
-
-### 4.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Volksgenossen | 民族同志 | 納粹群眾政治術語 | 納粹意識形態核心 |
-| DAF | 德國勞工前線 | 納粹群眾組織 | 2500萬會員 |
-| Willy-Nilly | 自願參與 | 群眾自願而非強迫 | 歷史爭議 |
-| Bystander effect | 旁觀者效應 | 群眾沉默 | Hannah Arendt |
-
-### 4.3 袁騰飛式犀利觀察
-Hannah Arendt說「平庸的惡」——這句話的意思不是大多數德國人是邪惡的，而是大多數德國人在納粹主義面前選擇了不作為。這種不作為不是因為恐懼，而是因為自我利益：納粹主義提供了就業、住房和社會流動——為什麼要反對？
-
-### 4.5 Mermaid
 ```mermaid
-graph TD
-    A[納粹主義] --> B[意識形態動員]
-    A --> C[日常政治]
-    A --> D[經濟利益]
-    B --> E[群眾自願參與]
-    C --> E
-    D --> E
+flowchart LR
+    Q[Why did democracy fail?] --> A[Structural continuity thesis]
+    Q --> B[Comparative-normality critique]
+    A --> A1[Wehler 1973]
+    A --> A2[Political power and social change]
+    B --> B1[Blackbourn and Eley 1984]
+    B --> B2[Question the British benchmark]
+    A1 --> E[Compare institutions, parties, and evidence]
+    B1 --> E
 ```
 
----
+### 5. 戰後國家形成：四區佔領至兩國 / From four occupation zones to two states
 
-## 5. 戰後分裂與三個德國 — Postwar Division into Three Germanies
-
-### 5.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| Potsdam Agreement | 波茨坦協議 | 1945年7月 | 佔領區分割 |
-| Federal Republic | 西德 | 1949年5月23日 | 阿登納政府 |
-| GDR | 東德 | 1949年10月7日 | 統一社會黨執政 |
-| German reunification | 德國統一 | 1990年10月3日 | 冷戰結束 |
-
-### 5.3 袁騰飛式犀利觀察
-兩個德國——一個是美國反共盟友，一個是蘇聯衛星國——在冷戰中同時聲稱自己是「真正的德國」。這個歷史悖論在1990年10月3日解決時，一個新問題出現了：統一後的德國是西德的擴張還是兩個德國的真正和解？
-
-### 5.5 Mermaid
 ```mermaid
-graph TD
-    A[1945分割] --> B[1949兩個德國]
-    B --> C[西德:市場經濟]
-    B --> D[東德:計劃經濟]
-    C --> E[1990統一]
-    D --> E
+flowchart LR
+    O[Germany defeated, 1945] --> Z[Four Allied occupation zones]
+    Z --> W[Western zones and Basic Law]
+    Z --> S[Soviet occupation zone]
+    W --> F[FRG founded, 23 May 1949]
+    S --> G[GDR founded, 7 Oct 1949]
+    F --> C[Competing claims to German legitimacy]
+    G --> C
 ```
 
----
-
-# 深度自測問題詳解
-
-## 1-5: 運用結構分析框架
-- **長時段結構主義**: 1848年失敗→俾斯麥→納粹主義的連續性
-- **比較歷史法**: 德國vs英法民主化路徑差異
-- **群眾政治學**: Gellately vs Goldhagen的納粹群眾動員解釋
-
-## 6-10: 當代迴響分析
-- 歐洲一體化對德國特殊道路話語的影響
-- 當代新納粹主義與歷史納粹主義的話語連續性
-- 德國記憶政治（Holocaustgedenken）對歐洲記憶政治的影響
-
----
-
-# 5 個 Mermaid 圖解
-
-## 圖 1：德國1848-1949的歷史結構
-```mermaid
-graph TD
-    A[1848革命] --> B[俾斯麥崛起]
-    B --> C[1914-1918一戰]
-    C --> D[1919魏瑪]
-    D --> E[1923危機]
-    E --> F[1929大蕭條]
-    F --> G[1933納粹]
-```
-
-## 圖 2：魏瑪共和國的雙重失敗
-```mermaid
-graph TD
-    A[魏瑪] --> B[共產主義挑戰]
-    A --> C[納粹主義挑戰]
-    B --> D[極左暴力]
-    C --> E[極右暴力]
-    D --> F[共和國失敗]
-    E --> F
-```
-
-## 圖 3：納粹群眾動員的機制
-```mermaid
-graph TD
-    A[納粹意識形態] --> B[經濟利益]
-    A --> C[民族主義]
-    A --> D[恐懼動員]
-    B --> E[群眾自願]
-    C --> E
-    D --> E
-```
-
-## 圖 4：戰後德國分裂
-```mermaid
-graph TD
-    A[1945波茨坦] --> B[1949分裂]
-    B --> C[西德]
-    B --> D[東德]
-    C --> E[阿登納]
-    D --> F[烏布里希特]
-```
-
-## 圖 5：德國記憶政治的演變
-```mermaid
-graph TD
-    A[戰後沉默] --> B[1968年學生運動]
-    B --> C[Bitburg爭議1985]
-    C --> D[Holocaustgedenken]
-    D --> E[當代記憶政治]
-```
-
----
-
-## 總結
-
-**三大核心收穫**:
-1. **1848革命的失敗遺產** — David Blackbourn, *The Long Nineteenth Century* (1998)
-2. **魏瑪共和國的雙重失敗** — Hans Mommsen, *Weimar Democracy* (1996)
-3. **納粹主義的日常政治** — Robert Gellately, *Backing Hitler* (2001)
-
-**終極問題**: 
-德國1848-1949年的歷史，是一部權力與意識形態共同塑造命運的歷史——俾斯麥的現實政治、馬克的惡性通貨膨脹、群眾的自願參與——這些因素共同創造了20世紀最黑暗的政治實驗。
-
-**推薦閱讀**:
-- David Blackbourn, *The Long Nineteenth Century* (1998)
-- Ian Kershaw, *Hitler* (2008)
-- Hans Mommsen, *Weimar Democracy* (1996)
-- Robert Gellately, *Backing Hitler* (2001)
-- Mary Fulbrook, *A History of Germany* (1991)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 史料路徑與延伸閱讀 / Primary-source and further-reading path
+
+- **課程頁 / Official course listing:** [Harvard History, Hist 44 Germany, 1848–1949](https://history.fas.harvard.edu/class/hist-44-germany-1848-1949)。官方頁列出2025年秋季、Alison Frank Johnson教授及上課時間。[1]
+- **1848–49 / Revolutions:** [German History in Documents and Images, Revolutions of 1848–49](https://germanhistorydocs.org/en/the-revolutions-of-1848-49)；尋找法蘭克福議會、憲法文本與革命者文件。[2]
+- **凡爾賽 / Versailles:** [Treaty Article 231, German History in Documents and Images](https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/the-official-responsibility-the-treaty-of-versailles-article-231-june-28-1919)；另讀美國國務院《巴黎和會文件》卷13的第231條編者註。[3]
+- **1933年上台 / Nazi rise:** [United States Holocaust Memorial Museum, “Adolf Hitler and the Nazi Rise to Power, 1918–1933”](https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power)。
+- **1945–49 / Occupation and two states:** [German Historical Institute, “Occupation and the Emergence of Two States, 1945–1961”](https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961)。
+- **整體閱讀 / Historiography:** Christopher Clark (2023), *Revolutionary Spring*; Margaret Lavinia Anderson (2000), *Practicing Democracy*; David Blackbourn (2003), *History of Germany 1780–1918*; Detlev Peukert (1987), *The Weimar Republic*; Ian Kershaw (1998), *Hitler, 1889–1936: Hubris*; Richard J. Evans (2003), *The Coming of the Third Reich*; Mary Fulbrook (1992), *The Divided Nation*; Konrad H. Jarausch (2006), *After Hitler*.
+
+## References
+
+[1]: https://history.fas.harvard.edu/class/hist-44-germany-1848-1949 "Harvard History Hist 44 Germany, 1848–1949"
+[2]: https://germanhistorydocs.org/en/the-revolutions-of-1848-49 "German History in Documents and Images Revolutions of 1848–49"
+[3]: https://history.state.gov/historicaldocuments/frus1919Parisv13/ch17subch1 "Foreign Relations of the United States: Paris Peace Conference 1919, Volume XIII, Article 231"
+[4]: https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power "United States Holocaust Memorial Museum: Adolf Hitler and the Nazi Rise to Power, 1918–1933"
+[5]: https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961 "German Historical Institute: Occupation and the Emergence of Two States, 1945–1961"
+[6]: https://www.bundestag.de/resource/blob/940964/1853fa82d8e80d8fd80f6233ab1886a5/booklet_constitution_1849.pdf "German Bundestag: The Frankfurt Constitution of 28 March 1849"
+[7]: https://www.bundestag.de/en/parliament/history/parliamentarism/empire "German Bundestag: The Empire 1871–1918"

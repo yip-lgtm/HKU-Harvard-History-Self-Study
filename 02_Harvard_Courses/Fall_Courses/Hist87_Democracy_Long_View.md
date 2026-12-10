@@ -1,564 +1,283 @@
 # Hist87 民主的漫長視角 / Democracy: The Long View and the Bumpy History
 
-**Instructor**: Prof. Alexander Keyssar
-**Department**: History, Harvard
-**Official source**: https://history.fas.harvard.edu/fall-courses
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**課程 / Course:** Harvard HIST 87（與 Harvard Kennedy School DPI-703 聯合開設）  
+**學期與開課年份 / Term and year:** Fall 2025  
+**授課者 / Instructor:** Alexander Keyssar（Harvard History；Matthew W. Stirling, Jr. Professor of History and Social Policy）  
+**官方課程頁 / Official course page:** [Harvard Kennedy School: Democracy—The Long View and the Bumpy History](https://www.hks.harvard.edu/courses/democracy-long-view-and-bumpy-history)；[Harvard History Fall Courses](https://history.fas.harvard.edu/fall-courses)  
+**文件用途 / Purpose:** 按原課程介紹建立雙語自學指南，不冒充官方 syllabus 或實際課堂閱讀清單。官方介紹列出古代希臘與近東、美國革命、工業化中的歐洲、十九至二十世紀拉丁美洲、印度與巴基斯坦、第三波民主化，以及近三十年的民主挑戰。[1][2]
 
----
+## 核心問題與學習成果 / Driving questions and outcomes
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+課程的兩個問題是：哪些條件推動民主思想、價值與制度的發展、深化和存續？哪些力量會阻礙或威脅民主的出現、強化與生存？[1] 完成指南後，讀者應能比較不同時期的公民資格、代表制度與國家能力；用一手文本辨析民主承諾與實際參與的落差；提出制度、社會結構與政治選擇如何交互作用的因果解釋；並評估民主化與去民主化是否同一歷史過程的兩面。
 
-1. **古代民主的局限性 / Limitations of Ancient Democracy**
-   雅典民主（公元前508-322年）是歷史上第一個大規模民主實驗——但它的「公民」（politeia）僅包括成年男性公民，佔總人口不超過10%。婦女、奴隸和外邦人（Metoikoi）被明確排除在外。這個民主的「排他性」是理解民主歷史的起點而非終點。
+民主在此不等同「有選舉」。Charles Tilly 將民主程度連繫於國家與公民關係是否廣泛、平等、受保護且具相互約束；他以信任網絡進入公共政治、公共政治免受類別不平等支配、獨立強制力量受抑制等過程分析民主化與去民主化。[3] 這提供本指南的比較工具，而非唯一正確定義。
 
-   代表學者: Josiah Ober, *Mass and Elite in Democratic Athens* (1989); Mogens Herman Hansen, *The Athenian Democracy* (1991)
+## 5MM｜五個核心心智模型 / Five mental models
 
-2. **民主崩潰的歷史模式 / Historical Patterns of Democratic Collapse**
-   從古希臘到20世紀，民主崩潰的模式驚人地一致：經濟危機→群眾動員→精英聯盟→威權政變。Juan Linz and Alfred Stepan追蹤了20世紀民主崩潰的系統模式。
+### MM1. 民主是「誰算人民」的制度工程 / Democracy is institutional work over who counts as “the people”
 
-   代表學者: Juan Linz & Alfred Stepan, *Problems of Democratic Transition and Consolidation* (1996); Steven Levitsky & Lucan Way, *Competitive Authoritarianism* (2010)
+**English.** Athenian democracy offers a sharp starting point because participation was direct for eligible male citizens, while women, enslaved people, and resident foreigners were outside the citizen body. Avoid a false precision: surviving evidence does not yield one stable percentage of the whole population who qualified. Aristotle’s *Constitution of the Athenians* narrates political change alongside debt, landholding, and status conflict; it is a retrospective account, not a neutral census. Read it to ask how political membership was constructed and contested, not to project modern universal suffrage backward.[4]
 
-3. **民主擴展的長線運動 / Long-term Movement of Democratic Expansion**
-   從英國光榮革命（1688）到法國大革命（1789），民主權利經過數百年的群眾抗爭逐步擴展。T.H. Marshall追蹤了英國公民權的三重擴展（civil→political→social rights）。
+**中文。** 雅典民主適合作為起點，因符合資格的男性公民直接參與政治，但婦女、奴隸與外邦居留者不屬於公民群體。不要把全人口公民比例寫成精確定值：現存證據無法支持一個穩定百分比。《雅典政制》把政治變遷與債務、土地及身分衝突並寫；它是後來的敘述，不是中立人口普查。讀者應追問政治成員資格如何建立與爭奪，而不是把現代普選觀念倒投回去。[4]
 
-   代表學者: T.H. Marshall, *Citizenship and Social Class* (1950); Charles Tilly, *Democracy* (2007)
+### MM2. 民主承諾可被後來世代用來擴大權利 / Democratic promises can be redeployed to widen rights
 
-4. **冷戰與民主的全球傳播 / Cold War and Global Diffusion of Democracy**
-   1974-1990年的「第三波民主化」（Samuel Huntington）將民主從30個國家擴展到100多個。但「第四波」（2010年代至今）遭遇了重大挫折。
+**English.** The Declaration of Independence (4 July 1776) grounds legitimate government in consent and asserts equality, yet its political world did not include equal participation by all inhabitants. The 1848 Seneca Falls Declaration of Sentiments deliberately echoes its language—“all men and women are created equal”—and recasts exclusion as a grievance. Compare the two texts as acts of political argument: the later document borrows the founding idiom to expose the limits of its application.[5][6]
 
-   代表學者: Samuel Huntington, *The Third Wave* (1991); Larry Diamond, *The Spirit of Democracy* (2008)
+**中文。** 1776 年 7 月 4 日《獨立宣言》以被治理者同意說明政府正當性，並宣稱人人平等，但當時政治參與並未平等涵蓋所有居民。1848 年《塞內卡瀑布宣言》刻意改寫其語言，提出「男人和女人生而平等」，把排除轉化為政治控訴。比較兩文時，應看後者如何借用建國語彙，揭露其適用範圍的限制。[5][6]
 
-5. **民主當代的危機 / Contemporary Crisis of Democracy**
-   2008年金融危機、2016年英國退歐和特朗普當選、2021年1月6日國會山事件——這些事件是否預示著民主的倒退？ Steven Levitsky提出「競逐威權主義」（competitive authoritarianism）框架，描述民主倒退的新模式。
+### MM3. 選舉之外，國家能力與平等影響民主品質 / Beyond elections, state capacity and equality shape democratic quality
 
-   代表學者: Steven Levitsky, *How Democracies Die* (2018); Yascha Mounk, *The People vs. Democracy* (2018)
+**English.** Tilly’s comparative framework asks whether citizens can make claims on the state and whether public politics is insulated from categorical inequalities. A ballot can coexist with clientelism, coercion, or unequal access. Track mechanisms, not labels: who can organize, petition, vote, obtain protection, and hold officeholders accountable? Tilly’s *Democracy* (2007) treats democratization and de-democratization as processes, not a one-way ladder.[3]
 
----
+**中文。** Tilly 的比較框架追問公民能否向國家提出要求，以及公共政治能否避免類別不平等支配。投票可以與庇護網絡、強制及不平等參與並存。分析時要追蹤機制，不只看政體標籤：誰能組織、請願、投票、獲得法律保障，又能否追究掌權者？Tilly 的《Democracy》（2007）把民主化與去民主化視為過程，而非只向上的階梯。[3]
 
+### MM4. 民主轉型由國內衝突與跨國環境共同塑造 / Democratic transitions arise from domestic conflicts and transnational settings
 
+**English.** The course’s inclusion of Latin America, South Asia, and the “third wave” invites comparison beyond a single European sequence.[1] Huntington’s *The Third Wave* (1991) names a broad transition pattern beginning in 1974; it is a comparative thesis to test against cases, not proof that every transition had the same cause. Examine domestic coalitions and institutions alongside war, empire, international pressure, and models circulating across borders.[7]
 
-### Key equations (S.I. units where applicable)
+**中文。** 課程納入拉丁美洲、南亞與「第三波」，要求比較不同區域，而不是把歐洲經驗當成普遍單一路徑。[1] Huntington 在《The Third Wave》（1991）中以 1974 年為一段廣泛民主轉型的起點；這是需要用個案檢驗的比較論題，不能證明各地轉型原因相同。分析國內聯盟與制度時，也要檢查戰爭、帝國、國際壓力和跨境流動的政治模式。[7]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### MM5. 民主既可能擴張，也可能被逐步掏空 / Democracy can expand and can be hollowed out
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**English.** A regime can preserve elections while weakening equal competition, legal protection, or the ability to organize. That is why historical analysis must separate formal rules from political practice and identify who benefits from each change. Tilly’s account explicitly includes de-democratization; use that concept to compare episodes without assuming a single universal collapse sequence.[3]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**中文。** 政權可以保留選舉，卻削弱平等競爭、法律保障或組織能力。因此歷史分析要區分正式規則與政治實踐，並辨認制度變動使誰得利。Tilly 的研究明確納入去民主化；可用此概念比較個案，但不預設所有民主崩潰都遵循同一固定劇本。[3]
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+## 3DG｜三個史學與分析分歧 / Three debates
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### DG1. 民主是普遍原則，還是特定歷史產物？ / Universal principle or historically specific formation?
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**A — 普遍原則。** 1776 年《獨立宣言》把政治權力繫於同意，1848 年婦女權利宣言再把平等主張擴展到女性。這些文本顯示，排除者也能援引普遍語言要求制度履行承諾。[5][6]
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**B — 歷史產物。** 制度形式、財產關係、帝國和社會階序深刻影響誰可參與；抽離其歷史條件，容易把特定國家的道路誤當成必然標準。Tilly 的過程取向要求研究國家—公民關係及權力變化，而非只套抽象定義。[3]
 
-## 問題 2：3 個根本分歧
+**考證焦點 / Test:** 分清規範主張（應有何權利）與歷史解釋（權利何以落實），再比較兩者如何互相影響。
 
-### 分歧 1：民主 — 普世價值 vs 西方特定
-- **A**: 普世 — 人權和民主是普世價值；非西方民主（如印度、台灣）證明民主非西方專屬
-- **B**: 特定 — 民主是特定歷史條件（市場經濟、個人主義）的產物；儒家和伊斯蘭傳統對民主的接受是有條件的
+### DG2. 民主化是制度設計，還是集體動員？ / Institutional design or collective mobilization?
 
-### 分歧 2：民主倒退 — 結構 vs 偶然
-- **A**: 結構 — 民主倒退是結構性危機（經濟不平等、全球化失敗）的結果；任何領導人都只是結構力量的代理人
-- **B**: 偶然 — 民主倒退是關鍵轉折點上少數人的選擇造成的；廈尔鐵托的決定比結構力量更重要
+**A — 制度優先。** 選舉規則、法院、政黨和行政能力決定競爭能否持續，並把抗爭要求轉成可執行的權利。只講街頭動員，可能忽略新權利如何獲法律保障。
 
-### 分歧 3：民主 — 最好制度 vs 最不壞制度
-- **A**: 最好 — 民主是保障人權和自由的唯一合法制度；其他制度必然導向威權
-- **B**: 最不壞 — 民主只是「最不壞」的選擇；它在歷史上的失敗次數與成功次數相當
+**B — 動員優先。** 權利常由被排除群體組織、施壓與改寫政治語言而取得。1848 年塞內卡瀑布會議及宣言顯示，請願、集會和文本本身都是政治行動；制度改革並非自動發生。[6]
 
----
+**考證焦點 / Test:** 以同一案例追蹤組織、衝突、法律變更及執行，辨析何者是必要條件、促成條件或結果。
 
-## 問題 3：10 個深度問題
+### DG3. 民主倒退源於結構壓力，還是政治選擇？ / Structural pressures or political choices?
 
-1. 為什麼民主崩潰的歷史模式是理解民主的漫長視角的核心前提？
-2. 在古希臘-present中，民主擴展與民主倒退的張力如何產生最具爭議的歷史轉折？
-3. 如果把冷戰與民主的全球傳播抽離，民主的核心邏輯會怎樣變化？
-4. 哪位歷史人物最能代表民主倒退的極致案例？
-5. 學者之間關於民主倒退是結構vs偶然的爭論，反映了史料還是意識形態差異？
-6. 在古希臘-present中，古代民主的局限性與當代民主的危機，哪個對民主理論的影響更深？
-7. 對民主的漫長視角而言，民主倒退的話語是否是分析的起點？
-8. 如果你是1922年墨索里尼時期的義大利選民，優先選擇是什麼？
-9. 當代哪些政治現象是民主倒退的延續或反動？
-10. 在民粹主義時代，民主的定義是否正在被重新協商？
+**A — 結構解釋。** 不平等、經濟震盪、國家脆弱及社會分裂會改變政治聯盟和制度誘因。Tilly 的長期比較提醒我們，民主品質嵌在更廣的國家—社會關係中。[3]
 
----
+**B — 行動者解釋。** 結構限制不會自行制定法律或鎮壓反對者。領導者、政黨及官僚在具體轉折點仍作出選擇；若只說「危機造成倒退」，便漏掉責任如何實際落地。
 
-# 核心心智模型深化（中英對照）
+**考證焦點 / Test:** 建立有日期的事件序列，標出長期條件、決策者選擇與制度後果；若移除其中一環，解釋是否仍成立？
 
-## 1. 古代民主的局限性
+## 10Q｜由閱讀到比較的深度問題 / Ten questions
 
-### 1.1 Bilingual
-| 英文 | 中文 | 含義 | 數據 |
-|---|---|---|---|
-| Politeia | 公民資格 | 民主的門檻 | 10%總人口 |
-| Excluded groups | 被排除群體 | 婦女+奴隸+外邦人 | 90% |
-| Kleisthenes reforms | 克里斯提尼改革 | 508 BCE | 雅典民主基礎 |
-| Ostracism | 陶片放逐制 | 公民投票流放 | 603-417 BCE |
+1. 雅典公民資格如何界定政治共同體？《雅典政制》哪些段落把政治變化與債務、財產或身分聯繫起來？[4]
+2. 1776 年《獨立宣言》如何說明政府正當性？「被治理者同意」在本文中用來支持何種政治主張？[5]
+3. 1848 年《塞內卡瀑布宣言》怎樣改寫 1776 年文本？改寫如何把排除變成可公開辯論的控訴？[6]
+4. 兩份宣言的作者和受眾不同，這些差異如何影響其語言、訴求與政治策略？[5][6]
+5. 用 Tilly 的「廣泛、平等、受保護、相互約束」等面向評估一個歷史案例時，應蒐集哪些證據？[3]
+6. Huntington 所稱「第三波」如何幫助比較 1974 年以後的民主轉型？它可能遮蔽哪些地區差異？[7]
+7. 為何不能僅憑是否舉行選舉，判斷政治制度是否民主？請提出一項制度證據與一項社會實踐證據。
+8. 在民主權利擴展的歷史中，法律改革與群眾動員各扮演什麼角色？以一手史料和後來制度變化回答。
+9. 結構條件與政治領導人的選擇如何共同促成民主倒退？請以因果鏈而非單因解釋。
+10. 若把民主定義由「選舉競爭」改為「平等且受保障的公民—國家關係」，哪些歷史案例會需要重新分類？說明你的判準。
 
-### 1.3 袁騰飛式犀利觀察
-雅典民主是歷史上第一個大規模民主實驗——但它的公民只有10%人口。蘇格拉底被民主投票處死（399 BCE）——這是民主暴政（tyranny of the majority）的第一個經典案例。柏拉圖目睹了這一切，這就是為什麼他對民主如此不信任。
+## 5DD｜五個雙語深讀 / Five bilingual deep dives
 
-### 1.5 Mermaid
+### DD1. 雅典民主：參與、資格與不平等 / Athens: participation, membership, inequality
+
+**English.** Read Aristotle’s *Constitution of the Athenians* as a source that describes constitutional change and social conflict. Its account of debt bondage and Solon’s reforms connects political institutions with material relations. Ask whose voices the text records and whose status it treats as an object of reform. Do not convert ancient categories directly into modern citizenship statistics.[4]
+
+**中文。** 把《雅典政制》當作描述政制變遷與社會衝突的史料。它對債務奴役及梭倫改革的敘述，把政治制度與物質關係連在一起。追問文本記錄了誰的聲音，又把誰的身分當作改革對象。不要把古代身分類別直接換算成現代公民比例。[4]
+
+### DD2. 革命語言與政治正當性 / Revolutionary language and legitimacy
+
+**English.** The 1776 Declaration is both a statement of political principles and a case for separation. Its claim that governments derive power from consent supplies a standard by which later actors could criticize exclusion. Read the asserted principle beside the document’s specific grievances; identify how a universal phrase serves a particular political struggle.[5]
+
+**中文。** 1776 年《獨立宣言》既陳述政治原則，也為脫離英國提出理由。「政府權力來自被治理者同意」成為後來批評排除現象的標準。把普遍性主張與文本列出的具體控訴並讀，辨認普遍語句如何服務於一場特定政治鬥爭。[5]
+
+### DD3. 塞內卡瀑布：借用文本、組織要求 / Seneca Falls: textual reuse and organized demands
+
+**English.** The 1848 Declaration of Sentiments reworks the Declaration of Independence and lists grievances concerning voting, law, employment, education, and marriage. Its language shows political borrowing; its resolutions show that rhetorical equality was tied to organized claims. Sally G. McMillen’s account also flags the document’s limits: it largely reflects northern, white, middle-class reformers, not every group excluded from power.[6]
+
+**中文。** 1848 年《情感宣言》重寫《獨立宣言》，列出投票、法律、工作、教育與婚姻方面的不平等。文本語言呈現政治借用，決議則顯示平等修辭與組織化要求相連。Sally G. McMillen 也指出其界限：文件主要反映北方白人中產階級改革者的經驗，並未涵蓋所有遭排除群體。[6]
+
+### DD4. 民主化不是一條單一路線 / Democratization has no single route
+
+**English.** The course juxtaposes Europe, Latin America, India, Pakistan, and the third wave.[1] Use this geographic range to test whether a theory travels: does it explain who mobilized, how institutions changed, and which groups remained excluded? Huntington’s 1991 synthesis is useful for naming a comparative pattern, but case evidence must establish local sequences and causes.[7]
+
+**中文。** 課程並置歐洲、拉丁美洲、印度、巴基斯坦與第三波民主化。[1] 可用這個地理跨度檢驗理論是否適用：它能否解釋誰發動動員、制度如何改變、哪些群體仍被排除？Huntington 於 1991 年提出的綜合框架有助辨認比較模式，但地方因果與事件順序仍須以個案證據建立。[7]
+
+### DD5. 逆轉：程序存在不代表實質平等 / Reversal: procedure does not guarantee substantive equality
+
+**English.** Tilly’s process model makes it possible to ask not only whether institutions were created but whether public politics became more protected and less unequal. A historical diagnosis should name the mechanism—loss of access, selective coercion, weakened accountability, or renewed categorical exclusion—and identify the evidence for it. Avoid treating “backsliding” as an explanation by itself.[3]
+
+**中文。** Tilly 的過程模型讓分析者不只問制度是否建立，也追問公共政治是否更受保障、是否減少不平等。判斷倒退時要指出具體機制，例如參與管道收窄、選擇性強制、問責減弱或類別排除回潮，並交代證據。「民主倒退」只是待解釋現象，不是因果答案。[3]
+
+## 10SL｜十題史料分析與解答 / Ten source labs with model answers
+
+### SL1. 《雅典政制》第二章：債務與政治排除 / *Athenian Constitution*, chapter 2: debt and exclusion
+
+**史料 / Source:** Aristotle, *Constitution of the Athenians*, ch. 2；[英譯全文](https://classics.mit.edu/Aristotle/athenian_const.1.1.html)。
+
+**題目 / Prompt:** 文本如何把貧困者的不滿與政制連結？指出一項文本證據及一項解讀限制。
+
+**參考解答 / Model answer:** 文本描述窮人耕種富人土地、欠租可能遭奴役，並稱他們在政制中「沒有任何部分」。這支持「物質依附和政治無權相連」的解讀。限制是文本由後來作者整理，不能單獨代表所有階層的聲音；應與其他古代證據互證。
+
+### SL2. 《雅典政制》第六章：梭倫改革的敘事 / Chapter 6: Solon’s reform narrative
+
+**史料 / Source:** 同上，ch. 6。
+
+**題目 / Prompt:** 作者如何描述解除債務負擔？此段如何同時塑造梭倫形象？
+
+**參考解答 / Model answer:** 文本說梭倫禁止以債務人本人作抵押，並敘述取消公私債務的改革。敘事隨即處理有人指控其朋友預先借款購地的傳聞，並以梭倫其他行為為其辯護。因此此段既提供改革記憶，也呈現作者如何替政治人物評判動機；不應把作者的辯護當作無爭議事實。
+
+### SL3. 1776《獨立宣言》：同意與革命權 / Declaration of Independence: consent and revolution
+
+**史料 / Source:** 美國國家檔案館，[逐字稿](https://www.archives.gov/founding-docs/declaration-transcript)。
+
+**題目 / Prompt:** 摘錄「政府正當權力來自被治理者同意」的原句，說明其論證功能。
+
+**參考解答 / Model answer:** 原文稱政府「deriving their just powers from the consent of the governed」。它把政府正當性繫於同意，並為人民改變或廢除破壞權利的政府提供理據。它首先服務於殖民地脫離英國的論證；文本宣稱平等本身不代表當時所有居民都享有平等政治參與。
+
+### SL4. 1776《獨立宣言》：控訴清單作為證據 / Grievance list as political evidence
+
+**史料 / Source:** 同 SL3。
+
+**題目 / Prompt:** 找出一項與代表權、司法或軍事權力有關的控訴，說明列舉控訴如何建立說服力。
+
+**參考解答 / Model answer:** 文本控訴國王拒絕讓殖民地人民代表進入立法，亦控訴常備軍凌駕民政權力。逐項列舉將抽象的暴政指控轉成可辨認的政策與制度問題。作歷史分析時，仍須把宣言中的主張與英國法令、殖民地請願及其他紀錄對讀。
+
+### SL5. 1848《情感宣言》：改寫與政治要求 / Declaration of Sentiments: revision and demands
+
+**史料 / Source:** National Park Service，[宣言史料頁](https://www.nps.gov/wori/learn/historyculture/declaration-of-sentiments.htm)；Gilder Lehrman 專業史家說明。[8]
+
+**題目 / Prompt:** 比較其開首與 1776 宣言，找出改寫如何將政治原則轉為婦女權利訴求。
+
+**參考解答 / Model answer:** 1848 年文本把「all men are created equal」改為「all men and women are created equal」。這不是單純修辭，而是借用受尊崇的建國語言，把女性排除描述為共和國自我矛盾。比對兩份文書原文可確認文字關係；歷史家 McMillen 指出文件同時反映其起草者的社會位置與盲點。[6][8]
+
+### SL6. 1848《情感宣言》：不滿如何組織成政治綱領 / From grievance to platform
+
+**史料 / Source:** 同 SL5。
+
+**題目 / Prompt:** 從投票、工作、教育、婚姻四類訴求各舉一例，解釋作者如何把私人生活轉成公共議題。
+
+**參考解答 / Model answer:** 文件控訴女性無投票權、受限於有酬職業、被排除於高等教育，已婚婦女的財產亦受丈夫支配。這些例子把家庭與職場中的權力關係轉成公民權、法律及制度問題。分析時須將宣言的規範性主張，與各州法律和實際執行紀錄分開。
+
+### SL7. 檢驗「普遍平等」的適用範圍 / Testing the scope of equality
+
+**史料 / Source:** 1776《獨立宣言》及 1848《情感宣言》；[國家檔案館](https://www.archives.gov/founding-docs/declaration-transcript)、[NPS](https://www.nps.gov/wori/learn/historyculture/declaration-of-sentiments.htm)。
+
+**題目 / Prompt:** 兩份文件都使用平等語言。這些語言能證明什麼，又不能單獨證明什麼？
+
+**參考解答 / Model answer:** 它們能證明政治行動者如何提出正當性標準、組織訴求並批評排除。它們不能單獨證明法律如何改變、誰實際投票或群體生活是否平等。須配合法規、選民紀錄、報刊及組織檔案重建落差。
+
+### SL8. 把 Tilly 的概念變成史料問題 / Turning Tilly into archival questions
+
+**學術來源 / Scholarship:** Charles Tilly, *Democracy* (Cambridge University Press, 2007)。[出版社說明](https://www.cambridge.org/core/books/democracy/26A098816E37F7FB60873348D1BBEBD3)。
+
+**題目 / Prompt:** 以「廣泛、平等、受保護、相互約束」作分析維度，為一個歷史案例各提出一種可觀察證據。
+
+**參考解答 / Model answer:** 廣泛可看選舉或公職資格名冊；平等可看不同群體的實際參與差異；受保護可查法律保障與政治暴力紀錄；相互約束可查公民如何要求國家回應及官員是否受監督。Tilly 的概念需由可查證的制度和實踐證據操作化，不能只貼「民主」標籤。
+
+### SL9. 第三波作為比較假說 / The third wave as a comparative hypothesis
+
+**學術來源 / Scholarship:** Samuel P. Huntington, *The Third Wave: Democratization in the Late Twentieth Century* (University of Oklahoma Press, 1991)。[出版社頁](https://www.oupress.com/9780806125169/the-third-wave/)。
+
+**題目 / Prompt:** 如何檢驗一國的民主轉型是否符合 Huntington 的「第三波」框架？
+
+**參考解答 / Model answer:** 先界定轉型的起訖日期及制度變化，再檢查軍方、執政菁英、反對派和社會運動的角色，最後與其他國家比較。相同時段不等於相同原因；要以個案材料證明轉型機制，並記錄未納入框架的反例。
+
+### SL10. 建立一項可反駁的民主倒退論證 / Build a falsifiable argument about de-democratization
+
+**學術來源 / Scholarship:** Tilly, *Democracy* (2007)；課程官方問題要求追問哪些力量威脅民主存續。[1][3]
+
+**題目 / Prompt:** 選一個具體歷史個案，寫出「背景條件 → 行動者決策 → 制度變化 → 公民後果」四環因果鏈，並提出可能推翻解釋的證據。
+
+**參考解答 / Model answer:** 合格答案應為每一環指定具體日期、行動者及文件來源。例如主張法律改變限制反對派，需引法條或裁決；主張其造成公民權利收縮，需證明執行方式與受影響群體。若獨立機構仍有效阻止執行，或權利變化早於所稱決策，便需修正因果解釋。
+
+## 5MR｜五個歷史專屬圖解 / Five history-specific diagrams
+
+### MR1. 概念時間線：公民資格與平等語言 / Timeline of membership and equality claims
+
 ```mermaid
-graph TD
-    A[雅典民主] --> B[10%公民]
-    A --> C[90%排除]
-    B --> D[蘇格拉底之死]
-    C --> E[民主暴政]
+timeline
+    title 民主的公民資格與平等主張 / Membership and equality claims
+    古代 : 雅典城邦政治參與受公民身分限制
+    1776 : 美國《獨立宣言》提出同意與平等原則
+    1848 : 塞內卡瀑布《情感宣言》明確提出男女平等
+    1974 : Huntington 後來用以標示第三波起點
+    現代 : 課程追問近三十年民主面臨的挑戰
 ```
 
----
+### MR2. 一手史料閱讀因果鏈 / Reading primary sources as an argument
 
-## 2. 民主崩潰的歷史模式
-
-### 2.1 Bilingual
-| 英文 | 中文 | 含義 | 案例 |
-|---|---|---|---|
-| Economic crisis | 經濟危機 | 崩潰前提 | 1929大蕭條 |
-| Elite coalition | 精英聯盟 | 崩潰條件 | 軍官+商界 |
-| Democratic backsliding | 民主倒退 | 漸進侵蝕 | 匈牙利2010 |
-| Autocratization | 威權化 | 民主崩潰模式 | 土耳其2000s |
-
-### 2.3 袁騰飛式犀利觀察
-民主崩潰從來不是一夜之間發生的——它是漸進的、系統性的侵蝕。匈牙利2010年後的「憲法改造」（Fidesz黨）提供了民主倒退的現代原型：每次一個步驟，每次一個看起來都很合理，但加起來就是威權。
-
-### 2.5 Mermaid
 ```mermaid
-graph TD
-    A[經濟危機] --> B[群眾動員]
-    B --> C[精英聯盟]
-    C --> D[威權政變]
-    D --> E[民主崩潰]
+flowchart LR
+    A[社會與政治衝突] --> B[史料作者界定不公]
+    B --> C[提出合法性或平等原則]
+    C --> D[提出制度要求]
+    D --> E[追查法律與實踐的後續變化]
+    E --> F[比較受益者與仍被排除者]
 ```
 
----
+### MR3. 民主品質的過程分析 / Process model of democratic quality
 
-## 3. 民主擴展的長線運動
-
-### 3.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| First wave | 第一波 | 1828-1926 | 英美普選 |
-| Second wave | 第二波 | 1943-1962 | 二戰後 |
-| Third wave | 第三波 | 1974-1990 | Huntington |
-| Fourth wave? | 第四波？ | 2010至今 | 倒退 |
-
-### 3.3 袁騰飛式犀利觀察
-民主擴展不是線性進步——它是抗爭、鎮壓、妥協和逆轉的歷史。英國女性投票權（1918年）是用激烈抗爭換來的，不是統治者自動給予的。
-
-### 3.5 Mermaid
 ```mermaid
-graph TD
-    A[第一波] --> B[第二波]
-    B --> C[第三波]
-    C --> D[第四波倒退]
+flowchart TD
+    A[公民能否進入公共政治] --> B[政治參與是否更廣泛]
+    B --> C[不同群體是否更平等]
+    C --> D[權利是否受制度保障]
+    D --> E[公民能否要求國家回應]
+    E --> F[民主化或去民主化的可觀察結果]
 ```
 
----
+### MR4. 兩份宣言的文本關係與差異 / Textual relationship between two declarations
 
-## 4. 冷戰與民主的全球傳播
-
-### 4.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| Cold War | 冷戰 | 民主vs共產 | 1947-1991 |
-| Jimmy Carter | 卡特 | 人權外交 | 1977-1981 |
-| Reagan | 雷根 | 民主推動 | 1981-1989 |
-| 1989 | 1989 | 第三波高峰 | 東歐民主化 |
-
-### 4.3 袁騰飛式犀利觀察
-第三波民主化（1974-1990）不是民主的「自然勝利」——它是地緣政治（冷戰結束）、經濟全球化（市場需求）和群眾抗爭（團結工會）三者合力的結果。
-
-### 4.5 Mermaid
 ```mermaid
-graph TD
-    A[冷戰結束] --> B[第三波]
-    A --> C[經濟全球化]
-    A --> D[群眾抗爭]
-    B --> E[民主擴展]
-    C --> E
-    D --> E
+flowchart LR
+    A[1776 獨立宣言
+同意與自然權利] -->|借用政治語言| B[1848 情感宣言
+男女平等與婦女訴求]
+    A --> C[革命與國家獨立的論證]
+    B --> D[投票、教育、工作、婚姻等改革要求]
+    B --> E[起草者與受眾仍有社會界限]
 ```
 
----
+### MR5. 建立民主轉型的多層解釋 / A multilevel explanation of transition
 
-## 5. 民主當代的危機
-
-### 5.1 Bilingual
-| 英文 | 中文 | 含義 | 事件 |
-|---|---|---|---|
-| 2008 crisis | 2008危機 | 民主正當性危機 | 全球 |
-| Jan 6 | 國會山事件 | 民主倒退 | 2021年1月6日 |
-| Hungary | 匈牙利 | 民主倒退原型 | 2010年後 |
-| Turkey | 土耳其 | 民主倒退 | 2000s厄爾多安 |
-
-### 5.3 袁騰飛式犀利觀察
-匈牙利2010年後的「非自由民主」（illiberal democracy）——用民主程序摧毁民主——是民主倒退的巧妙形式。它不是打破民主，它是利用民主的規則摧毁民主。
-
-### 5.5 Mermaid
 ```mermaid
-graph TD
-    A[民主倒退] --> B[匈牙利模式]
-    A --> C[土耳其模式]
-    A --> D[美國國會山]
-    B --> E[用民主摧毁民主]
-    C --> E
-    D --> E
+flowchart TB
+    A[跨國環境
+戰爭、帝國、示範效應] --> D[轉型過程]
+    B[社會結構
+階級、種族、性別、財產] --> D
+    C[政治行動者
+執政者、反對派、組織] --> D
+    D --> E[制度變化
+資格、選舉、法律、問責]
+    E --> F[公民的實際權利與參與]
+    F --> G[深化、停滯或逆轉]
 ```
 
----
-
-# 深度自測問題（精要）
-
-## 1-5
-運用民主化理論、比較政治學和歷史社會學方法，分析民主擴展和倒退的結構性因素和偶然因素。
-
-## 6-10
-- 雅典民主的「排他性」與當代民主的「排他性」（選舉制度）對照
-- 中國模式（一黨專政+經濟增長）對民主話語的挑戰
-- 數字時代的民粹主義與民主倒退
-
----
-
-# 5 個 Mermaid 圖解
-
-## 圖 1：民主崩潰的歷史模式
-```mermaid
-graph TD
-    A[經濟危機] --> B[群眾動員]
-    B --> C[精英聯盟]
-    C --> D[威權政變]
-```
-
-## 圖 2：民主擴展的歷史波浪
-```mermaid
-graph TD
-    A[第一波] --> B[第二波]
-    B --> C[第三波]
-    C --> D[第四波倒退]
-```
-
-## 圖 3：古代民主的局限性
-```mermaid
-graph TD
-    A[雅典民主] --> B[10%公民]
-    A --> C[奴隸+婦女+外邦]
-```
-
-## 圖 4：民主倒退的現代模式
-```mermaid
-graph TD
-    A[民主倒退] --> B[匈牙利Fidesz]
-    A --> C[土耳其厄爾多安]
-    A --> D[美國國會山]
-```
-
-## 圖 5：民主擴展的長線運動
-```mermaid
-graph TD
-    A[1688光榮革命] --> B[1789法國大革命]
-    B --> C[第三波]
-    C --> D[當代危機]
-```
-
----
-
-## 總結
-
-民主的漫長視角（Hist87: Democracy: The Long View）是理解 **古希臘-present** 歷史的關鍵窗口。
-
-**三大核心收穫**:
-1. **古代民主的局限性** — Josiah Ober, *Mass and Elite in Democratic Athens* (1989)
-2. **民主崩潰的歷史模式** — Juan Linz & Alfred Stepan, *Problems of Democratic Transition* (1996)
-3. **民主當代的危機** — Steven Levitsky, *How Democracies Die* (2018)
-
-**終極問題**: 
-民主的歷史告訴我們：民主從來不是「自然而然」的，它需要抗爭、制度和文化的持續支撐。民主倒退的威脅永遠存在。
-
-**推薦閱讀**:
-- Steven Levitsky, *How Democracies Die* (2018)
-- Samuel Huntington, *The Third Wave* (1991)
-- Juan Linz & Alfred Stepan, *Problems of Democratic Transition* (1996)
-- Larry Diamond, *The Spirit of Democracy* (2008)
-- Charles Tilly, *Democracy* (2007)
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 自學安排 / Self-study sequence
+
+1. **定義與比較：** 閱讀 Tilly (2007) 出版社介紹，為「民主」列出可觀察的制度與社會指標。[3]
+2. **古代個案：** 閱讀《雅典政制》第 2、5–7 章，記錄債務、改革與政治資格如何相連。[4]
+3. **革命文本：** 對讀 1776《獨立宣言》與 1848《情感宣言》，完成 SL3、SL5。[5][6]
+4. **跨區域比較：** 閱讀 Huntington (1991) 的第三波框架，依 Harvard 課程列出的拉丁美洲、印度、巴基斯坦等區域選一例，建立同一套比較問題。[1][7]
+5. **綜合寫作：** 以一手材料提出一個可反駁論點，使用「條件—行動—制度—結果」結構，並指出反證可能來自何處。
+
+**建議交付物 / Suggested output:** 1,200–1,500 字雙語短論文；至少分析兩份一手史料、引用兩項具名學術作品，附一張時間線或因果圖。題目可為：「政治平等主張如何改變公民資格的邊界？」評分要點：主張可爭辯、史料引文準確、背景與作者位置交代清楚、因果鏈有證據、反例得到處理。
+
+## 參考資料 / References
+
+[1] Harvard Kennedy School, “Democracy: The Long View and the Bumpy History,” official course description. https://www.hks.harvard.edu/courses/democracy-long-view-and-bumpy-history  
+[2] Harvard FAS Department of History, “Fall Courses,” Hist 87 entry, Fall 2025; instructor, meeting time, and concentration designation. https://history.fas.harvard.edu/fall-courses  
+[3] Charles Tilly, *Democracy* (Cambridge University Press, 2007). https://www.cambridge.org/core/books/democracy/26A098816E37F7FB60873348D1BBEBD3  
+[4] Aristotle, *The Athenian Constitution*, trans. Frederic G. Kenyon, Internet Classics Archive, MIT; text introduction identifies work as written c. 350 BCE. https://classics.mit.edu/Aristotle/athenian_const.1.1.html  
+[5] U.S. National Archives, “Declaration of Independence: A Transcription,” dated in Congress, 4 July 1776. https://www.archives.gov/founding-docs/declaration-transcript  
+[6] Sally G. McMillen, “A Second Declaration of Independence: The 1848 Declaration of Sentiments,” Gilder Lehrman Institute of American History. https://www.gilderlehrman.org/history-resources/essays/second-declaration-independence-1848-declaration-sentiments  
+[7] Samuel P. Huntington, *The Third Wave: Democratization in the Late Twentieth Century* (University of Oklahoma Press, 1991). https://www.oupress.com/9780806125169/the-third-wave/  
+[8] National Park Service, Women’s Rights National Historical Park, “Declaration of Sentiments.” https://www.nps.gov/wori/learn/historyculture/declaration-of-sentiments.htm
