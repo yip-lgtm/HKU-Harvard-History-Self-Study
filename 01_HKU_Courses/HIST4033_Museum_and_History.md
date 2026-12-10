@@ -1,650 +1,249 @@
 # HIST4033 博物館與歷史 / Museums and History
 
-/** HKU | 6 credits | Capstone Experience */
+**HKU History | 官方課程目錄題名／Official catalogue title: “Museum and History” | 課程教師／Course instructor: John Carroll | 評核／Assessment: 100% coursework**
 
-/**Instructor**: John Carroll | Department: History, HKU
-**John Carroll** is Professor of History and Associate Dean of the Faculty of Arts at HKU. BA Oberlin; MA Iowa; PhD Harvard. Teaches courses on Hong Kong history, British imperial history, and museums and history. Published widely on Hong Kong history and the British community in early-nineteenth-century China. Key publications: *A Concise History of Hong Kong* (2020); *Edge of Empires: Chinese Elites and British Colonials in Hong Kong* (2007); "Displaying and Selling History: Museums and Heritage Preservation in Post-Colonial Hong Kong" *Twentieth-Century China* 31.1 (2005): 76-103.
-**Official source**: [HKU History Course Description](https://history.hku.hk/ug_cd/), [HIST-2425.pdf](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Course Description**: Museums have become one of the most popular ways of telling history. Many scholars argue that museums are not neutral places; rather, they are often used for a wide range of strategic purposes: regulating social behavior, building citizenship and national identity, and expanding state power. But museums also face a variety of constraints and challenges: culture, money, politics, physical space, locating and selecting appropriate artifacts, and forming narratives. This course considers these issues by looking at history museums and heritage preservation in Hong Kong. The goals of the course are to familiarize students with a range of theoretical approaches to museum studies; explore the ways in which museums and heritage preservation can be used to further certain political, cultural, and commercial agendas; and help students learn to write an analytical research essay based on readings and museum fieldwork.
-**Assessment**: 100% coursework.
-**Style**: research-based — 犀利、聚焦博物館作為政治工具——香港的博物館如何塑造你的歷史認知？
+The requested index title uses the plural “Museums and History”; the current HKU course catalogue gives the official course title as singular, “Museum and History.” The catalogue lists HIST4033, John Carroll as instructor, and 100% coursework assessment. It frames museums as ways of telling history, asks how they shape citizenship, identity, and state power, and identifies constraints including culture, finance, politics, space, objects, and narrative. Its aims are to compare museum-studies approaches, analyze political, cultural, and commercial agendas in museums and heritage preservation, and write an analytical research essay based on readings and museum fieldwork. [1] [2]
 
----
+HKU’s current public profile identifies Carroll as Principal Lecturer, records HIST4033 among the courses he teaches, and lists “Displaying and Selling History: Museums and Heritage Preservation in Post-Colonial Hong Kong” (2005), *Edge of Empires* (2005), and *A Concise History of Hong Kong* (2007). Do not confuse the 2005 book publication date with the 2007 Hong Kong University Press edition of *A Concise History*. [1]
 
-## 問題 1：5 個核心心智模型
+This file is a self-study course guide, not an official semester syllabus. The HKU course-description PDF linked by the earlier course page was unavailable to extract during this revision; no semester-specific weekly schedule, assessment percentage, or current enrollment status is asserted here. The numbered sequence below is a self-study route, not official HKU week numbering.
 
-### 1. 博物館作為政治工具（The Museum as Political Tool）
-**定義**: 博物館從來不是「中性的知識空間」——它們是政治權力的空間化。誰的文化被展示、誰的故事被記住，是由博物館背後的政治權力決定的。
+## 學習路線 / Self-study route
 
-**學者**: **Tony Bennett** — *The Birth of the Museum: History, Theory, Politics* (1995, Routledge)。Bennett 分析：19 世紀博物館的創建，是歐洲資產階級國家向大眾展示「文明標準」的權力裝置——博物館是資產階級國家用來「教育」工人階級和殖民地人民「文明行為」的裝置。
+1. Establish the museum’s institutional mission through the International Council of Museums (ICOM) definition adopted on 24 August 2022. [3]
+2. Read Tony Bennett’s account of public museums, exhibitions, governance, and visitor conduct (1995), then compare it with Eilean Hooper-Greenhill’s analysis of meaning-making and visual interpretation (2000). [4] [5]
+3. Examine John Carroll’s Hong Kong case study (2005), using the article’s question about displaying and selling the past rather than assuming that a single political reading explains all museum work. [1]
+4. Analyze the current Hong Kong Museum of History permanent exhibition page (version stated to apply from 1 April 2026) alongside the official 2006 government record on the Star Ferry Pier debate. [6] [7]
+5. Produce an object-and-label analysis and a short research essay that distinguishes what the source says from what the student infers.
 
-**學者**: **Sharon Macdonald** — *The Politics of Display: Museums, Science, Culture* (1998, Routledge)。研究博物館展示的政治性——科學博物館、自然歷史博物館如何服務於民族主義和帝國主義話語。
+## 5MM：五個核心心智模型 / Five mental models
 
-**學者**: **Eilean Hooper-Greenhill** — *Museums and the Interpretation of Visual Culture* (2000, Routledge)。建議使用「話語分析」（discourse analysis）方法解讀博物館敘事。
+### 1. 展示是選擇，選擇形成公共歷史 / Display is selection; selection shapes public history
 
-**學者**: **John Carroll** (HKU) — *A Concise History of Hong Kong* (2020); *Edge of Empires* (2007)。
+A museum cannot exhibit every object or account. Selection, ordering, labels, and omission make some histories easier to see than others. This is a research question, not proof that every decision is a deliberate political act. Bennett (1995) links museum arrangements and visitor practices to modern governance; Carroll (2005) examines how Hong Kong museums and heritage preservation present the past for contemporary purposes. [1] [4]
 
-**驗證**: 
-- **香港歷史博物館的「香港故事」展覽**——這是一個關於香港華人日常生活的展覽，但它的組織方式強烈暗示了香港作為「英帝國與中國文化交匯點」的官方話語。John Carroll 在 *Twentieth-Century China* (2005) 中指出：回歸後的香港博物館話語經歷了從「殖民現代化」到「中華文化弘揚」的轉向。
+博物館無法展示所有物件與說法。選件、排序、標籤和省略，會令某些歷史較容易被看見。這是研究問題，不能直接推成每項策展決定都是刻意操控。Bennett（1995）把博物館陳列與參觀行為放回現代治理脈絡；Carroll（2005）則研究香港博物館和遺產保存如何為當下呈現過去。[1] [4]
 
-- **香港故宫文化博物館**（2022 年開放，西九文化區）——對北京故宮文物和香港本地文化遺產的展覽話語，服務於香港作為「中外文化交流中心」的國家定位。
+**用法 / Test:** For one gallery, record the first and last object, the section headings, who speaks in labels, and which people appear only as background. Separate observation from interpretation.
 
-### 2. 遺產保存的選擇性（The Selectivity of Heritage Preservation）
-**定義**: 什麼被保存、什麼被拆除——這不是歷史保護的決定，是政治選擇。我們對「遺產」的選擇，揭示的是當下的政治需要，而非過去的客觀價值。
+### 2. 物件不會自行說話 / Objects do not speak for themselves
 
-**學者**: **David Lowenthal** — *The Past is a Foreign Country* (1985, Cambridge University Press); *The Heritage Crusade and the Spoils of History* (1996)。Lowenthal 被稱為「遺產研究之父」，他揭示了「遺產政治」的全球現象——從英國古蹟保護到中國歷史文化名城申報。
+An artifact’s historical meaning depends on provenance, use, survival, collecting, and display. A label can connect an object to a claim, but the claim must be checked against catalogues, archival records, oral testimony, or other evidence. Hooper-Greenhill (2000) treats museum meaning as interpretation shaped by visual and institutional contexts. [5]
 
-**學者**: **Barbara Kirshenblatt-Gimblett** — *Destination Culture: Tourism, Museums, and Heritage* (1998, University of California Press)。研究旅遊業如何重塑博物館和遺產的功能。
+文物的歷史意義取決於來源、用途、保存、收藏與展示。標籤可以把物件連到某項主張，但仍須以藏品目錄、檔案、口述證詞或其他證據核對。Hooper-Greenhill（2000）指出，博物館意義由視覺呈現和制度脈絡共同建構。[5]
 
-**驗證**: 
-- **香港的殖民建築保護 vs 華人社區拆遷**：
-  - 天星碼頭（1912 年建成，2006 年拆卸）——保育運動失敗，約 2,000 名市民簽名反對拆卸，但政府堅持拆卸
-  - 皇后碼頭（1875 年建成，2007 年拆卸）——拆卸時引發激烈抗爭，保育人士在碼頭露宿抗議
-  - 舊最高法院大樓（1912 年建成，現為終審法院）——被列為「法定古蹟」，但周圍的華人社區被拆遷
-  - 灣仔拆卸事件（2006-2008 年）——拆卸戰前唐樓，引發社區保育運動
+**用法 / Test:** Write a two-column note: “directly observable” versus “claim requiring external evidence.” Include object number or catalogue entry whenever available.
 
-- **保育政治的階級性**: 殖民時期留下來的「英式建築」（如終審法院大樓、港督府）被列為古蹟，而同時期華人聚居區（如上環、西環的戰前建築）被拆卸——這種「選擇性保育」揭示了誰的「集體記憶」被優先考慮。
+### 3. 遺產價值與保存制度並不相同 / Heritage value and protection status are not the same
 
-### 3. 觀眾的能動性（Audience Agency）
-**定義**: 博物館觀眾不是被動的接收者——他們在解讀博物館敘事時會進行能動的協商。不同背景的觀眾，對同一個博物館展覽的解讀差異巨大。
+Public attachment, historical significance, legal designation, and practical survival are different variables. Hong Kong’s Antiquities and Monuments Ordinance (Cap. 53) came into force in 1976. A building’s grade or public controversy should not be casually described as equivalent to statutory monument status. [8]
 
-**學者**: **Sharon Macdonald** — *The Politics of Display* (1998)。研究不同背景觀眾對同一博物館展覽的不同解讀。
+公眾情感、歷史價值、法定地位和實際保存是不同變項。香港《古物及古蹟條例》（第53章）於1976年實施。建築評級或社會爭議，不應被混稱為法定古蹟身份。[8]
 
-**學者**: **Vivian L. Cameron** — *The Museum Effect* (2014)。研究博物館對觀眾認知和態度的影響。
+**用法 / Test:** For each site, distinguish (a) legal designation, (b) advisory assessment, (c) government decision, and (d) eventual physical outcome.
 
-**學者**: **John Falk** 和 **Lynn Dierking** — *The Museum Experience* (1992)。研究觀眾的博物館體驗——為什麼有些人喜歡博物館，有些人排斥？
+### 4. 博物館的使命包含多項相互牽制的責任 / Museums balance several duties
 
-**驗證**: 
-- **對「香港抗戰」的展覽**：內地遊客、香港本地人和外國遊客的解讀差異——內地遊客看到的是「抗日民族統一戰線的勝利」，香港本地人看到的是「英帝國的殖民失敗」，外國遊客看到的是「二戰亞洲戰場的一部分」
+ICOM’s adopted definition describes a museum as a permanent, not-for-profit institution serving society through research, collecting, conservation, interpretation, and exhibition of tangible and intangible heritage. It also names public access, inclusion, diversity, sustainability, ethical practice, community participation, education, enjoyment, reflection, and knowledge-sharing. These commitments provide standards for critique; they do not establish that every museum fulfils them. [3]
 
-- **對「大館 Tai Kwun」（前域多利監獄）的解讀**：有些人看到的是「殖民暴力的歷史見證」，有些人看到的是「優雅的餐飲和藝術空間」，有些人看到的是「旅遊消費的新地點」——這些解讀之間存在深刻矛盾。
+ICOM 通過的定義把博物館界定為服務社會的常設非牟利機構，工作包括研究、收藏、保存、詮釋和展示有形與無形遺產。定義亦提出公共近用、共融、多元、可持續、倫理、專業、社群參與、教育、享受、反思和知識分享。這些承諾可作評估標準，並不代表每間博物館已做到。[3]
 
-### 4. 博物館類型學（Museum Typology）
-**定義**: 不同類型的博物館有不同的意識形態功能。
+**用法 / Test:** Evaluate one exhibit against two duties that may conflict—for example, conservation and access, or expert authority and community participation.
 
-**學者**: **Francesco de Captitiis** 等人分類：
+### 5. 觀眾會協商意義，但解讀仍受展場證據限制 / Visitors negotiate meaning, but readings remain evidence-bound
 
-| 類型 | 功能 | 香港案例 |
-|---|---|---|
-| 國家博物館 | 建構民族認同 | 中國國家博物館 |
-| 地方博物館 | 地方身份認同 | 香港歷史博物館 |
-| 戰爭博物館 | 軍事記憶政治 | 香港海防博物館 |
-| 企業博物館 | 商業話語 | 中銀香港行史館 |
-| 數位博物館 | 新聞公共化 | HK Memory Project |
+Visitors bring language, memory, knowledge, and expectations. Their readings may differ, but an interpretation is not automatically supported just because someone holds it. Study visitor agency through observation, interviews, or visitor research rather than assigning fixed opinions to whole demographic groups. Falk and Dierking’s *The Museum Experience* (1992) offers a visitor-centered framework; use it as a question-set, not a substitute for local evidence. [9]
 
-**學者**: **John Carroll** — 研究香港博物館的類型和話語。
+觀眾帶着語言、記憶、知識和期待入場，因此解讀可能不同；但某人持有一種解讀，不代表展覽證據必然支持它。研究觀眾能動性應採用觀察、訪談或觀眾研究，不要把固定觀點套到整個人口群體。Falk 與 Dierking 的 *The Museum Experience*（1992）提供以觀眾為中心的分析框架；應把它當作提問工具，而非本地實證的替代品。[9]
 
-**驗證**: 
-- **香港歷史博物館**（香港科學館側）——「香港故事」展覽，組織方式暗示香港作為「中西文化交匯的國際都會」
-- **香港故宮文化博物館**（2022 年，西九文化區）——展覽北京故宮文物，服務於「中外文化交流中心」的國家定位
-- **香港海防博物館**（筲箕灣）——原為鯉魚門要塞，展覽二戰香港保衛戰歷史，話語偏重英帝國軍事敘事
+**用法 / Test:** Compare two documented responses to the same label, then identify which differences derive from the display and which require evidence about the visitors.
 
-### 5. 策展話語分析（Curatorial Discourse Analysis）
-**定義**: 博物館展覽的策展話語——什麼被展示、什麼被隠藏、什麼被組織成「故事」——本身是一種意識形態表達。
+## 3DG：三個根本分歧 / Three consequential debates
 
-**學者**: **Eilean Hooper-Greenhill** — *Museums and the Interpretation of Visual Culture* (2000)。
+### 1. 博物館作公共教育機構，還是治理制度的一部分？ / Public educators or instruments of governance?
 
-**驗證方法**:
-1. **什麼被展示？什麼被隠藏？**
-2. **什麼順序展示？**
-3. **使用什麼語言？（學術？大眾？政治？）**
-4. **觀眾被引導到什麼結論？**
+**教育與公共服務觀點:** Museums preserve collections, support learning, and open specialist knowledge to the public. Their public mission has practical value even when exhibitions are selective.
 
----
+**治理與權力觀點:** Bennett (1995) argues that museums and exhibitions organize collections and visitors within modern relations of culture and government. Architecture, classification, and expected conduct can shape public behavior as well as teach.
 
+**裁決方法 / How to assess:** Do not choose by slogan. Examine entry rules, classification systems, visitor routes, label language, funding, and evidence of actual learning. Ask whether governance explains a feature better than conservation, accessibility, or available space.
 
+**公共教育觀點：**博物館保存藏品、支持學習，並向公眾開放專業知識。即使展覽有所選擇，公共教育使命仍有實際價值。
 
-### Key equations (S.I. units where applicable)
+**治理與權力觀點：**Bennett（1995）認為博物館和展覽位於文化與政府的現代關係之中。建築、分類和預期參觀行為可以塑造公眾行為，也可以傳授知識。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**判斷方法：**不以口號定輸贏。檢查入場規則、分類系統、參觀動線、標籤措辭、資金來源和學習成效證據。再問治理解釋是否比保存、無障礙或空間限制更有說服力。
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 2. 遺產保存應優先保留物件，還是容許城市轉型？ / Preserve fabric first, or permit urban change?
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**保存優先:** Buildings and sites carry material evidence that replacement cannot reproduce. Consultation and adaptive reuse may protect both fabric and public memory.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**發展與再配置:** Cities also face transport, housing, reclamation, and public-space demands. A documented decision may weigh alternatives and mitigation rather than simply choosing “history” or “development.” The government’s 12 December 2006 account records the 2002 AAB discussion of Central Reclamation Phase III and the pier relocation proposal; it records no objection to the re-provisioning proposal at that meeting. [7]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**裁決方法：**比較當時可行方案、決策程序、不可逆損失、緩解方案和誰承擔成本。把政府記錄當作一份立場明確的同時代文件，並與議會文件、團體意見和現場記錄互證。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**保存優先：**建築和場址承載無法由複製品取代的物質證據。諮詢和適應性再利用或可同時保存建築與公共記憶。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**發展與重新配置：**城市亦須處理交通、住屋、填海和公共空間需求。有文件記錄的決策可能是在評估方案和緩解措施，不只是「歷史」與「發展」二選一。政府於2006年12月12日發布的記錄回顧了古諮會在2002年討論中環填海第三期及碼頭遷置方案，並稱當次會議對重新提供碼頭的方案沒有異議。[7]
 
-## 問題 2：3 個根本分歧
+**判斷方法：**比較當時可行方案、程序、不可逆損失、緩解措施及成本承擔者。政府新聞稿是有明確立場的同時代文件，應與立法會文件、團體意見和現場記錄互證。
 
-### 分歧 1：博物館——保存者 vs 操控者？
-**核心問題**: 博物館是歷史記憶的「保存者」，還是當權者操控歷史敘事的工具？
+### 3. 城市博物館應以地方經驗為主，還是嵌入國家歷史？ / Local experience or national framing?
 
-- **A 方（保存者）**: 博物館的職責是保存物質文化遺產，讓公眾接觸歷史——博物館是教育機構，不是政治工具
-- **B 方（操控者）**: 所有博物館都服務於某種政治話語——沒有「中性」的博物館話語。國家博物館服務國家認同，地方博物館服務地方身份，企業博物館服務商業話語
-- **學者**: Tony Bennett 的「博物館作為治理技術」理論 vs 博物館從業者的「教育使命」話語
+The current official “Hong Kong Story” page describes a six-millennia journey in four chapters: ancient civilization from the Chinese Mainland; East–West convergence; wartime solidarity with the motherland; and Hong Kong’s development into an international metropolis, ending with its return to the motherland. This is a verifiable account of the institution’s published framing from 1 April 2026, not proof of how every visitor interprets it. [6]
 
-### 分歧 2：香港博物館——殖民記憶 vs 中國記憶？
-**核心問題**: 香港的博物館如何處理殖民歷史和中國歷史之間的張力？
+**地方史取向:** Begin from the city’s social worlds, migration, labor, neighborhoods, and varied experiences; connect these to regional and global histories.
 
-- **A 方（殖民記憶）**: 香港的博物館應該保留殖民時期的歷史記憶——殖民制度雖然壓迫，但它也是香港「特殊性」的來源
-- **B 方（中國記憶）**: 香港的博物館應該服務於「中國歷史」的大敘事——殖民時期是帝國主義侵略的歷史
-- **C 方（香港主體）**: 香港的博物館應該從香港人的視角講香港故事——既不美化殖民，也不簡單歸入中國歷史
+**國家史取向:** Situate local events within national chronology, political change, and shared heritage; ask how the connection is made and which evidence supports it.
 
-### 分歧 3：戰爭紀念館——教育 vs 宣傳的界線？
-**核心問題**: 戰爭紀念館應該是教育性的還是政治宣傳性的？這個界線在哪裡？
+**裁決方法：**逐章比較主題、物件、能動者和時間尺度。檢查地方經驗是否被呈現為有自身因果脈絡，或只被用作更大敘事的例證。Carroll（2005）提供分析香港博物館如何呈現歷史與當下關係的本地研究起點。[1]
 
-- **A 方（教育性）**: 戰爭紀念館的目的是讓後人了解戰爭的真相，從戰爭中學習——即使這個真相是令人不舒服的
-- **B 方（政治宣傳）**: 戰爭紀念館從來都是政治宣傳工具——「為什麼紀念？」和「誰在紀念？」揭示了話語背後的政治目的
+香港歷史博物館現行官方「香港故事」頁面把六千年歷史分成四章：源自中國內地的古代文明；中西交匯；戰時與祖國團結；以及香港由歷史門戶發展為國際都會，並以回歸祖國作結。這是該館自2026年4月1日起公布的框架，不是所有觀眾實際解讀的證據。[6]
 
----
+**地方史取向：**從城市社會、移民、勞動、街區和多樣生活經驗出發，再連結區域與全球歷史。
 
-## 問題 3：10 個深度問題
+**國家史取向：**把地方事件放入國家年代、政治變遷和共同遺產之中；追問連結如何建立，以及哪些證據支撐它。
 
-1. **香港歷史博物館的話語分析**: 以香港歷史博物館的「香港故事」展覽為例，運用策展話語分析方法，識別展覽中的「官方敘事」和「隠藏敘事」。什麼被展示？什麼被隠藏？什麼語言被使用？觀眾被引導到什麼結論？
+**判斷方法：**逐章比較主題、物件、行動者和時間尺度。檢查地方經驗是否有自己的因果脈絡，還是只作更大敘事的例子。Carroll（2005）可作為分析香港博物館如何連結歷史與當下的本地研究起點。[1]
 
-2. **殖民建築保護 vs 華人社區拆遷**: 為什麼殖民時期的香港建築（如舊最高法院大樓，現在終審法院，1912 年建成）被列為「法定古蹟」，而很多華人社區（如灣仔、筲箕灣的戰前建築）被拆除？這種選擇背後反映了什麼樣的歷史記憶政治？
+## 10Q：十個深度問題 / Ten deep questions
 
-3. **戰爭紀念館的跨代記憶傳遞**: 香港的抗日戰爭紀念設施（如西貢抗日英烈紀念碑）如何在沒有正式歷史教育的情況下，向年輕一代傳遞戰爭記憶？這種「非正式記憶傳遞」的有效性和局限性是什麼？
+1. Which parts of ICOM’s 2022 definition can be tested through observation of a gallery, and which require institutional records or interviews? / ICOM 2022 年定義中，哪些要求可由展廳觀察檢驗？哪些須查閱機構檔案或訪談？
+2. How does one object’s provenance alter the meaning assigned to it by a museum label? / 一件物品的來源紀錄如何改變博物館標籤賦予它的意義？
+3. In Bennett’s account (1995), what evidence would distinguish visitor instruction from visitor regulation? / 依 Bennett（1995）的論述，哪些證據能區分參觀教育與參觀規訓？
+4. What are the narrative effects of the four chapters on the current “Hong Kong Story” page, and what historical links do they make explicit or leave implicit? / 現行「香港故事」四章如何建構敘事？它明言或未明言哪些歷史連結？
+5. What can the 12 December 2006 government press release establish about the AAB discussion, and what must be checked in its cited meeting minutes or EIA records? / 2006年12月12日政府新聞稿能證明古諮會討論的哪些內容？哪些須回查會議紀錄或環評文件？
+6. How did the Antiquities and Monuments Ordinance (Cap. 53) shape the available forms of protection after 1976? / 《古物及古蹟條例》（第53章）自1976年實施後，如何規定可用的保存方式？
+7. How can a museum label distinguish documented fact, scholarly interpretation, and curatorial choice? / 博物館標籤如何區分有文件支持的事實、學術詮釋與策展選擇？
+8. How would you test whether visitors from different backgrounds actually read an exhibit differently, without stereotyping them? / 如何檢驗不同背景觀眾是否以不同方式閱讀展覽，同時避免刻板分類？
+9. What kinds of evidence make adaptive reuse a conservation strategy rather than merely a new commercial use? / 哪類證據可證明適應性再利用是保存策略，而不只是新的商業用途？
+10. Does the current exhibition’s national frame coexist with distinctive Hong Kong histories, or does it subordinate them? Design an object-based test. / 現行展覽的國家框架能否與香港自身歷史並存，還是使其從屬？設計一項以展品為基礎的檢驗。
 
-4. **香港 vs 北京博物館的策展話語比較**: 比較香港歷史博物館和北京中國國家博物館的策展話語。這兩個博物館對「中國歷史」的敘事框架有什麼根本差異？
+## 5DD：五個深度研讀 / Five deep dives
 
-5. **企業博物館的意識形態**: 香港的中資企業（如中銀香港、招商局）和英資企業（如匯豐）的企業博物館如何呈現自己的歷史？這些歷史敘事與公司現在的政治立場有什麼關係？
+### DD1. From collection to public narrative / 從收藏到公共敘事
 
-6. **香港故宮文化博物館（2022 年）**: 對北京故宮文物和香港本地文化遺產的展覽話語有什麼特點？這種「故宮文物」在香港的展示，如何服務於香港作為「中外文化交流中心」的國家定位？
+**English.** Follow the chain from collection policy to object selection, display order, label, and visitor route. Bennett (1995) is useful because he studies how museums and exhibitions organize both collections and visitors. The chain gives a testable method: document each link, then ask which choices are constrained by conservation, space, funding, or institutional priorities. Do not infer an intention solely from an omission.
 
-7. **數位博物館的認識論**: 當博物館展品從實物變成數位圖像，觀眾的博物館體驗發生了什麼變化？香港博物館的數位化程度落後於哪些國家？
+**中文。**沿着收藏政策、選件、陳列次序、標籤和參觀動線追蹤敘事形成過程。Bennett（1995）研究博物館和展覽如何安排藏品與觀眾，適合作為方法起點。逐項記錄上述環節，再問哪些選擇受保存、空間、資金或機構優先事項限制。不能只憑某項缺席就推定策展意圖。
 
-8. **博物館觀眾的多元性**: 從「博物館疲勞」（museum fatigue）的角度，分析香港博物館如何設計觀眾的動線和停留時間？如何讓不同背景的觀眾都深度參與？
+### DD2. Reading objects with provenance / 以來源紀錄閱讀物件
 
-9. **口述歷史與博物館**: 博物館如何將口述歷史融入展覽？這種方法在處理「爭議歷史」（如六七暴動）時有什麼倫理和敘事挑戰？
+**English.** An object is evidence of a past use only when its material, provenance, and context support that claim. Hooper-Greenhill (2000) directs attention to visual interpretation and meaning-making. For a field note, record maker or user if known, date and place, acquisition history, material condition, display height, neighboring objects, and label wording. Mark gaps as research questions rather than filling them with a plausible story.
 
-10. **殖民記憶 vs 本土記憶**: 從 David Lowenthal 的「過去是外國」框架，分析香港年輕一代（1997 年後出生）如何理解「殖民記憶」——對他們來說，殖民時期是「外國的過去」還是「我們的歷史」？
+**中文。**只有物質特徵、來源和脈絡支持時，物件才可作為某種過去用途的證據。Hooper-Greenhill（2000）引導讀者注意視覺詮釋和意義建構。田野筆記應記下製作者或使用者（如已知）、日期地點、入藏經過、物質狀況、陳列高度、相鄰展品和標籤文字。資料空缺應列作研究問題，不要用「合理故事」填補。
 
----
+### DD3. Contested heritage and official records / 爭議遺產與官方紀錄
 
-# 核心心智模型深化（中英對照）
+**English.** The 2006 government press release is a primary source for the administration’s public account of the Star Ferry Pier decision history. It reports that the AAB’s 13 March 2002 meeting had no objection to a re-provisioning proposal and that the Board revisited the record on 12 December 2006. It also describes a 2001 EIA and a heritage survey. The release does not stand in for the minutes, EIA appendix, or opponents’ submissions. Read it against the Legislative Council paper and the underlying public records. [7] [10]
 
-## 1. 博物館作為政治工具
+**中文。**2006年政府新聞稿是研究政府如何公開敘述天星碼頭決策過程的第一手史料。它記載古諮會在2002年3月13日會議對重新提供碼頭方案沒有異議，並於2006年12月12日重看紀錄；新聞稿亦提及2001年環評和歷史建築調查。它不能代替會議紀錄、環評附錄或反對者文件。應與立法會文件及原始公開紀錄互證。[7] [10]
 
-### 1.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 | 香港案例 |
-|---|---|---|---|
-| Nation-building museum | 民族建構博物館 | 展示國家統一話語 | 中國國家博物館 |
-| Colonial museum | 殖民博物館 | 展示帝國文明話語 | 香港歷史博物館 |
-| Heritage politics | 遺產政治 | 選擇性保存的權力 | 天星碼頭保育 |
-| Museum effect | 博物館效應 | 博物館對觀眾的影響 | 參觀後態度改變 |
+### DD4. Reading an exhibition’s own words / 細讀展覽自述
 
-### 1.2 Tony Bennett 的博物館治理理論
-**核心論點**: 博物館不僅是「展示東西」的地方——它們是資產階級國家用來「治理」大眾的技術。19 世紀博物館的創建，與學校、監獄和精神病院一樣，都是現代國家「規训」大眾的工具。
+**English.** The museum’s present online description calls the exhibition a six-millennia journey and lays out four chapters. Treat these phrases as institutional self-description. Annotate its verbs, chronological transitions, named communities, and endpoints. Then compare them with gallery objects and labels. The page is dated “From 1.4.2026”; cite that version rather than applying it retrospectively to earlier versions. [6]
 
-**驗證**: 
-- **19 世紀歐洲博物館**: 對工人階級和殖民地人民開放博物館的條件，是要求他們「文明參觀」——博物館教育他們什麼是「文明」行為
-- **當代中國博物館**: 博物館的愛國主義教育功能——中小學生集體參觀革命博物館
+**中文。**博物館現行網頁把展覽稱為跨越六千年的旅程，並列出四章。把這些措辭視為機構自述，標註動詞、年代轉折、被點名的群體和敘事終點，再與展廳物件及標籤比對。該頁標明「From 1.4.2026」，引用時須註明版本日期，不能倒套到舊展覽。[6]
 
-### 1.3 圖解：博物館話語分析框架
+### DD5. Visitor interpretation and research ethics / 觀眾解讀與研究倫理
+
+**English.** Visitor agency is an empirical question. Falk and Dierking (1992) help frame experience around personal, social, and physical contexts. In a small study, record the question, sampling method, consent procedure, and limits of inference. Do not turn one interview into a claim about a whole age, ethnic, or national group. Compare spoken responses with observed pauses, routes, and interactions only under an ethical protocol.
+
+**中文。**觀眾能動性須以實證研究。Falk 與 Dierking（1992）可協助從個人、社會和物理環境理解參觀經驗。小型研究須記錄問題、抽樣方式、同意程序和推論範圍。不可把一次訪談推成整個年齡、族裔或國籍群體的看法。只有在遵守研究倫理時，才把口頭回應與停留、動線和互動一併比較。
+
+## 10SL：十項史料／展場練習及解答 / Ten source-lab exercises with model answers
+
+**方法 / Method:** For each exercise, cite the named source and separate quotation or observation from inference. The answers are models of reasoning, not claims that these exhaust the evidence.
+
+1. **ICOM definition (primary institutional text).** Source: the definition adopted 24 August 2022. Identify three duties and one criterion related to public participation. **Model answer:** research, conserve, and interpret are duties; community participation is an explicit criterion. The definition is a normative statement, not evidence of performance at a particular museum. [3] / **ICOM 定義（機構第一手文本）。**指出三項工作和一項公共參與準則。**示範答案：**研究、保存、詮釋是工作；社群參與是明文準則。定義屬規範文本，不能證明某館實際達標。[3]
+2. **HKU course record.** Source: HKU History’s John Carroll profile. Verify the course code and one relevant publication. **Model answer:** the profile lists HIST4033, *Museums and History*, and Carroll’s 2005 article on museums and heritage preservation in post-colonial Hong Kong. The profile verifies course association and bibliography, not the current term’s schedule. [1] / **HKU 課程紀錄。**核實課號和一項相關著作。**示範答案：**頁面列出 HIST4033 及 Carroll 2005 年研究香港博物館與遺產保存的文章。它能核實課程關聯和書目，不能證明本學期安排。[1]
+3. **Current exhibition page.** Source: “Hong Kong Story” official page, from 1 April 2026. List the four narrative chapters. **Model answer:** ancient civilization from the Chinese Mainland; East–West convergence; wartime solidarity with the motherland; development into an international metropolis ending with return to the motherland. This records the institution’s published frame, not visitor reception. [6] / **現行展覽網頁。**列出四章。**示範答案：**源自中國內地的古代文明；中西交匯；戰時與祖國團結；發展為國際都會並以回歸祖國作結。這是機構公布的框架，不是觀眾反應。[6]
+4. **Government press release, 12 December 2006.** What did the release say about the AAB’s 13 March 2002 discussion? **Model answer:** it stated members raised no objection to the re-provisioning proposal after being told the pier had to be demolished and relocated for Central Reclamation Phase III. Quote the government’s account accurately and seek the minutes for fuller context. [7] / **政府新聞稿，2006年12月12日。**新聞稿如何描述2002年3月13日討論？**示範答案：**新聞稿稱委員獲告知碼頭須因中環填海第三期拆卸和遷移後，對重新提供方案沒有異議。準確引用政府說法，並查閱會議紀錄補足脈絡。[7]
+5. **Environmental assessment record.** The release says an EIA study was conducted in 2001 and identifies Appendix W as the Built Heritage Impact Assessment. Formulate the next archival check. **Model answer:** locate the EIA report and Appendix W in the EIA Register, then extract alternatives, impact rating, and mitigation proposals; the press release alone does not supply those details. [7] / **環評紀錄。**新聞稿提及2001年環評及附錄W「建築遺產影響評估」。提出下一步檔案查核。**示範答案：**到環評登記處查報告和附錄W，摘錄方案、影響評級和緩解建議；新聞稿本身沒有提供細節。[7]
+6. **Legislative Council paper.** Read the 18 December 2006 paper CB(1)554/06-07(03), submitted by the Conservancy Association. Name one contrast to check against the government account. **Model answer:** compare how each document describes whether there was public or institutional objection, and distinguish objection to demolition from objection to the later re-provisioning design. Do not treat these as identical questions. [10] / **立法會文件。**閱讀保育團體提交的 CB(1)554/06-07(03)，找出一項須與政府說法對照之處。**示範答案：**比較兩份文件如何描述公眾或機構反對，並區分反對拆卸和反對後續重新提供設計；兩者不是同一問題。[10]
+7. **Statutory source.** Source: AMO’s Ordinance page and Cap. 53 legislation. State enactment year and identify what must be checked before calling a site a declared monument. **Model answer:** the Ordinance was enforced in 1976; check the legal declaration and current statutory record, not merely an advisory grade or press description. [8] / **法例來源。**列出條例實施年份，並說明稱某處為法定古蹟前須查甚麼。**示範答案：**條例於1976年實施；須查法定公告和現行法例紀錄，不能只依諮詢評級或新聞稱呼。[8]
+8. **Object-label field note.** Choose one object in a gallery. Record label text, object material, visible condition, neighboring objects, and one question for the catalogue. **Model answer:** a valid answer includes exact gallery location and a question that can be checked in a collection record; “the object symbolizes identity” is interpretation and needs supporting evidence. / **展品標籤田野筆記。**選一件展品，記錄標籤、材質、可見狀況、相鄰展品和一項藏品目錄問題。**示範答案：**合格答案須有確切展區位置及可由藏品紀錄核查的問題；「展品象徵身份」屬詮釋，須有證據支持。
+9. **Visitor study design.** Draft one open question and one observation measure for visitors; explain how you will avoid demographic stereotyping. **Model answer:** ask “Which part of this display raised a question for you, and why?” Record dwell time at a defined station with consent and a consistent protocol. Compare individuals; do not infer group beliefs from identity labels. / **觀眾研究設計。**寫一條開放問題和一項觀察指標，並說明如何避免人口群體刻板印象。**示範答案：**詢問「展覽哪部分令你產生疑問？為甚麼？」在取得同意後，以一致方式記錄某展點停留時間。比較個別回應，不從身份標籤推論群體信念。
+10. **Synthesis.** Write a 250-word claim about how an exhibit constructs a Hong Kong past, citing one object, one label, one institutional statement, and one independent source. **Model answer rubric:** claim is bounded to evidence; primary sources are dated; one alternative reading is considered; citations distinguish source voice from student inference. / **綜合分析。**以250字論述一個展覽如何建構香港過去，引用一件展品、一段標籤、一項機構自述和一項獨立來源。**示範評分準則：**主張限於證據；第一手來源標明日期；考慮一種替代解讀；引文清楚區分來源聲音與作者推論。
+
+## 5MR：五幅課程專屬圖 / Five course-specific diagrams
+
+### 1. Museum narrative analysis / 博物館敘事分析
+
+```mermaid
+flowchart LR
+    A[Collection policy / 收藏政策] --> B[Object selection / 選件]
+    B --> C[Order and labels / 次序與標籤]
+    C --> D[Visitor route / 參觀動線]
+    D --> E[Possible readings / 可能解讀]
+    F[Provenance and archives / 來源與檔案] --> B
+    F --> C
+    G[Space, funding, conservation / 空間、資金、保存] --> B
+    G --> D
+```
+
+### 2. Evidence ladder for an object / 展品證據階梯
+
 ```mermaid
 flowchart TD
-    A[Curatorial discourse analysis<br/>策展話語分析] --> B[What's shown?<br/>展示了什麼?]
-    A --> C[What's hidden?<br/>隠藏了什麼?]
-    A --> D[In what order?<br/>什麼順序?]
-    A --> E[What language?<br/>什麼語言?]
-    A --> F[What conclusion?<br/>引導什麼結論?]
-    
-    B --> G[Whose perspective?<br/>誰的視角?]
-    C --> H[Whose silence?<br/>誰的沉默?]
-    D --> I[What's the narrative arc?<br/>敘事弧線是什麼?]
-    
-    G --> J[Power analysis<br/>權力分析]
-    H --> J
-    I --> J
-    J --> K[Museum as political tool<br/>博物館作為政治工具]
-    
-    style A fill:#f96
-    style K fill:#f66
-    style H fill:#f66
+    A[Observe material and label / 觀察材質與標籤] --> B[Identify catalogue record / 尋找藏品紀錄]
+    B --> C[Check provenance and date / 核對來源與年代]
+    C --> D[Compare archival or oral evidence / 比對檔案或口述證據]
+    D --> E[State supported interpretation / 提出有據詮釋]
+    E --> F[Mark remaining questions / 列出尚待查證問題]
 ```
 
----
+### 3. Hong Kong heritage decision chain / 香港遺產決策鏈
 
-## 2. 遺產保存的選擇性
-
-### 2.1 香港保育事件時間線
-| 年份 | 事件 | 結果 |
-|---|---|---|
-| 2006 | 天星碼頭拆卸 | 保育運動失敗，約 2,000 人簽名反對拆卸 |
-| 2007 | 皇后碼頭拆卸 | 保育人士露宿抗爭，最終拆卸 |
-| 2006-2008 | 灣仔拆卸事件 | 唐樓拆卸引發社區保育運動 |
-| 2010 | 舊中環街市 | 成功保育，活化為商場 |
-| 2018 | 大館 Tai Kwun | 前域多利監獄活化，開放為文化藝術中心 |
-| 2022 | 故宮文化博物館 | 新建，服務「中外文化交流」話語 |
-
-### 2.2 圖解：香港殖民建築 vs 華人社區保存
 ```mermaid
-graph TD
-    A[Heritage preservation in Hong Kong<br/>香港遺產保護] --> B[Saved: Colonial heritage<br/>被保存：殖民遺產]
-    A --> C[Destroyed: Chinese community<br/>被拆除：華人社區]
-    A --> D[Contested<br/>爭議中]
-    
-    B --> B1[Old Supreme Court 1912<br/>舊最高法院大樓<br/>Now Court of Final Appeal]
-    B --> B2[Former Central Police Station<br/>前中区警署<br/>Now Tai Kwun]
-    B --> B3[Dr. Sun Yat-sen Museum<br/>孫中山博物館]
-    B --> B4[Former Governor's House<br/>港督府<br/>Now Office of Chief Executive]
-    
-    C --> C1[Star Ferry Pier 1912<br/>天星碼頭2006拆]
-    C --> C2[Queen's Pier 1875<br/>皇后碼頭2007拆]
-    C --> C3[Wan Chai pre-war buildings<br/>灣仔戰前建築群 2006-2008]
-    C --> C4[Sai Ying Pun market<br/>西營盤街市]
-    
-    D --> D1[Former Kai Tak runway<br/>舊啟德機場跑道]
-    D --> D2[Kowloon Walled City<br/>九龍寨城公園爭議]
-    
-    B1 -.->|Why?| E1[Colonial identity tourism<br/>殖民身份旅遊]
-    C1 -.->|Why?| E2[Development priority<br/>發展優先於保育]
-    
-    style A fill:#f96
-    style C1 fill:#c00,color:#fff
-    style B1 fill:#9f6
-    style D fill:#f90
+flowchart LR
+    A[Site and public use / 場址與公共用途] --> B[Survey and assessment / 調查與評估]
+    B --> C[Legal and planning framework / 法例與規劃架構]
+    C --> D[Alternatives and consultation / 方案與諮詢]
+    D --> E[Decision and mitigation / 決定與緩解措施]
+    E --> F[Material outcome / 實際結果]
+    G[Community claims / 社群主張] --> D
+    H[Contemporary records / 同時代紀錄] --> B
+    H --> D
 ```
 
----
+### 4. Dated Star Ferry Pier source trail / 天星碼頭史料日期鏈
 
-## 3. 觀眾的能動性
-
-### 3.1 同一展覽的多重解讀
-| 觀眾 | 背景 | 對「香港抗戰展」的解讀 |
-|---|---|---|
-| 內地遊客 | 中國大陸背景 | 抗日民族統一戰線的勝利，香港是中國不可分割的一部分 |
-| 香港本地人 | 香港成長背景 | 英帝國殖民失敗，香港人的抗戰故事被忽略 |
-| 外國遊客 | 西方背景 | 二戰亞洲戰場的一部分，香港的戰略重要性 |
-| 年輕香港人 | 1997 後出生 | 殖民歷史 vs 本土記憶的矛盾 |
-| 南亞裔香港人 | 少數族裔背景 | 這個展覽對少數族裔有什麼意義？ |
-
-### 3.2 圖解：觀眾解讀差異
 ```mermaid
-graph LR
-    A[Same museum exhibit<br/>同一博物館展覽] --> B[Mainland visitor<br/>內地遊客]
-    A --> C[Hong Kong local<br/>香港本地人]
-    A --> D[Foreign tourist<br/>外國遊客]
-    A --> E[Young Hong Konger<br/>年輕香港人]
-    
-    B --> B1["This is Chinese history"<br/>這是中國歷史]
-    C --> C1["This is OUR history"<br/>這是我們的歷史]
-    D --> D1["Interesting colonial encounter"<br/>有趣的殖民接觸]
-    E --> E1["Why is this relevant to me?"<br/>這與我有什麼關係？]
-    
-    style A fill:#f96
-    style B1 fill:#f66
-    style C1 fill:#9f6
-    style D1 fill:#f90
-    style E1 fill:#666,color:#fff
+timeline
+    title Star Ferry Pier: documentary trail / 天星碼頭文件脈絡
+    2001 : Government states EIA study examined heritage impacts
+    2002-03-13 : AAB discussion of CRIII and re-provisioning proposal
+    2006-12-12 : Government press release reviews 2002 minutes
+    2006-12-18 : LegCo paper CB(1)554/06-07(03) submitted
 ```
 
----
+### 5. Current “Hong Kong Story” official sequence / 現行「香港故事」官方章節
 
-## 4. 博物館類型學
-
-### 4.1 香港主要博物館分類
-| 類型 | 博物館 | 話語 | 主導視角 |
-|---|---|---|---|
-| 歷史 | 香港歷史博物館 | 中西交匯的國際都會 | 殖民/華人 |
-| 故宮 | 故宮文化博物館 2022 | 中華文明 | 中國官方 |
-| 軍事 | 香港海防博物館 | 英帝國軍事 | 英帝國 |
-| 藝術 | 香港藝術館 | 中西藝術比較 | 藝術史 |
-| 科學 | 香港太空館 | 科技進步 | 科技史 |
-| 文化 | 香港文化博物館 | 流行文化 | 本土記憶 |
-| 遺產 | 大館 Tai Kwun | 殖民記憶活化 | 多元話語 |
-
-### 4.2 圖解：香港主要博物館分類
 ```mermaid
-graph TD
-    A[Hong Kong museums<br/>香港主要博物館] --> B[History museum<br/>歷史博物館<br/>香港故事展覽]
-    A --> C[Art museum<br/>藝術博物館<br/>香港藝術館]
-    A --> D[Science museum<br/>科學博物館<br/>太空館]
-    A --> E[Military museum<br/>軍事博物館<br/>香港海防博物館]
-    A --> F[New Palace Museum<br/>故宮博物館<br/>2022 西九文化區]
-    A --> G[Cultural museum<br/>文化博物館<br/>沙田文化博物館]
-    A --> H[Heritage complex<br/>遺產綜合體<br/>大館 Tai Kwun]
-    
-    B --> H1[Official narrative:<br/>中西交匯的國際都會]
-    C --> H2[Focus: Chinese art vs Western art<br/>中國藝術 vs 西方藝術]
-    E --> H3[Focus: WWII Hong Kong defense<br/>二戰香港保衛戰]
-    F --> H4[Focus: Chinese civilization<br/>中華文明]
-    H --> H5[Focus: Colonial power<br/>殖民權力與記憶]
-    
-    style A fill:#f96
-    style F fill:#c00,color:#fff
-    style H fill:#9f6
+flowchart LR
+    A[Ancient civilization / 古代文明] --> B[East-West convergence / 中西交匯]
+    B --> C[Wartime solidarity / 戰時團結]
+    C --> D[International metropolis / 國際都會]
+    D --> E[Return to the motherland / 回歸祖國]
+    F[Official page effective 2026-04-01 / 官方頁面自2026-04-01起] -. frames .-> A
 ```
 
----
-
-## 5. 策展話語分析
-
-### 5.1 策展話語分析的步驟
-| 步驟 | 問題 | 分析方法 |
-|---|---|---|
-| 1. 選擇 | 什麼被展示？ | 清單分析 |
-| 2. 排除 | 什麼被隠藏？ | 對比分析 |
-| 3. 順序 | 什麼邏輯組織？ | 敘事分析 |
-| 4. 語言 | 什麼話語風格？ | 話語分析 |
-| 5. 結論 | 觀眾被引導到什麼結論？ | 意識形態分析 |
-
-### 5.2 圖解：博物館敘事建構
-```mermaid
-flowchart TD
-    A[Exhibition design<br/>展覽設計] --> B[Select objects<br/>選擇展品]
-    A --> C[Write labels<br/>撰寫說明牌]
-    A --> D[Design layout<br/>設計動線]
-    A --> E[Curate narrative<br/>策劃敘事]
-    
-    B --> B1[Inclusion = validation<br/>入選=肯定]
-    B --> B2[Exclusion = erasure<br/>排除=抹除]
-    
-    C --> C1[Academic language<br/>學術語言]
-    C --> C2[Popular language<br/>大眾語言]
-    C --> C3[Political language<br/>政治語言]
-    
-    D --> D1[Chronological<br/>按時間順序]
-    D --> D2[Thematic<br/>按主題]
-    D --> D3[Emotional arc<br/>情感弧線設計]
-    
-    E --> E1[National narrative<br/>國家敘事]
-    E --> E2[Local narrative<br/>地方敘事]
-    E --> E3[Contested narrative<br/>爭議敘事]
-    
-    style A fill:#f96
-    style E1 fill:#f66
-    style E3 fill:#c00,color:#fff
-```
-
----
-
-# 總結
-
-1. **博物館是權力的空間化**: 每一個博物館展覽的設計——什麼被展示、什麼被隠藏、什麼語言被使用——都是政治選擇，不是中性的知識傳播。Tony Bennett 的分析揭示了博物館作為資產階級國家「治理技術」的本質。
-
-2. **香港的博物館話語正在經歷根本轉變**: 從殖民時期的「帝國文明展示」到回歸後的「中華文化弘揚」，博物館敘事的政治功能在持續調整。John Carroll 的研究追蹤了這種轉變——從「香港故事」到「故宮文物」。
-
-3. **天星碼頭和皇后碼頭的保育爭議，揭示了香港遺產政治的核心矛盾**: 誰的記憶被優先保護？殖民時期的「現代化成就」vs 華人社區的「傳統生活」——這種矛盾至今仍在持續。
-
-4. **觀眾不是被動接收者**: 同一個博物館展覽，內地遊客、香港本地人和外國遊客會看到完全不同的歷史。博物館話語分析需要考慮觀眾的多元性。
-
-5. **博物館的數位化既是機遇也是挑戰**: 數位博物館可以觸及更廣泛的觀眾，但也可能削弱博物館作為「物質體驗空間」的獨特價值。
-
-**自學建議**: 配合 Tony Bennett 的 *The Birth of the Museum* (1995) + Sharon Macdonald 的 *The Politics of Display* (1998) + John Carroll 的 Hong Kong history research，輸出博物館分析報告到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 交付物 / Research output
+
+Submit one 1,500–2,000 word bilingual research essay in `06_Reading_Notes/` or, if developed as a portfolio piece, `07_Outputs_MPhil_Portfolio/`. Title it as a question, identify one exhibition or heritage site, and make one evidence-bounded argument. Include: an object record; a dated primary-source extract; a short historiography paragraph engaging Bennett (1995), Hooper-Greenhill (2000), or Carroll (2005); one counter-interpretation; and a source list. Add a one-page field log recording date, gallery or site, observation method, and permissions. The essay must distinguish the museum’s own published account, contemporary administrative records, and the researcher’s interpretation.
+
+提交一篇1,500–2,000字中英雙語研究論文，存入 `06_Reading_Notes/`；若作為作品集則存入 `07_Outputs_MPhil_Portfolio/`。題目以問題形式寫明，選定一個展覽或遺產場址，提出一項受證據界定的論點。內容包括展品紀錄、附日期的第一手史料摘錄、與 Bennett（1995）、Hooper-Greenhill（2000）或 Carroll（2005）對話的短篇史學回顧、一種相反解讀和來源清單。另附一頁田野紀錄，寫明日期、展區或場址、觀察方法和所需許可。論文須分清博物館自述、同時代行政紀錄與研究者詮釋。
+
+## 參考資料 / References
+
+[1]: https://www.history.hku.hk/people/john-carroll "John Carroll, HKU Department of History"
+[2]: https://history.hku.hk/ug_cd/ "HKU History Undergraduate Course Descriptions"
+[3]: https://icom.museum/en/resources/standards-guidelines/museum-definition/ "ICOM Museum Definition"
+[4]: https://www.routledge.com/The-Birth-of-the-Museum-History-Theory-Politics/Bennett/p/book/9780415053884 "Tony Bennett, The Birth of the Museum"
+[5]: https://www.routledge.com/Museums-and-the-Interpretation-of-Visual-Culture/Hooper-Greenhill/p/book/9780415086332 "Eilean Hooper-Greenhill, Museums and the Interpretation of Visual Culture"
+[6]: https://hk.history.museum/en/web/mh/exhibition/Hong-Kong-Story-main.html "Hong Kong Museum of History, Hong Kong Story Permanent Exhibition"
+[7]: https://www.info.gov.hk/gia/general/200612/12/P200612120263.htm "Government of Hong Kong, AAB Reaffirms No Objection Raised to Star Ferry Pier Demolition Plan in 2002"
+[8]: https://www.amo.gov.hk/en/about-us/ordinance/index.html "Antiquities and Monuments Office, Antiquities and Monuments Ordinance"
+[9]: https://www.taylorfrancis.com/books/mono/10.4324/9781315417899/museum-experience-john-falk-lynn-dierking "John H. Falk and Lynn D. Dierking, The Museum Experience"
+[10]: https://www.legco.gov.hk/yr06-07/english/panels/plw/papers/plw1218cb1-554-3-e.pdf "Legislative Council paper CB(1)554/06-07(03), 18 December 2006"

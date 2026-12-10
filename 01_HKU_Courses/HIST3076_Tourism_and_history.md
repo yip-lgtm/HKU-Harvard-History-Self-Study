@@ -1,692 +1,224 @@
 # HIST3076 旅遊與歷史 / Tourism and History (6 credits)
 
-**Instructor**: John M. Carroll (PhD Harvard)
-**Department**: History, HKU
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利、聚焦旅遊點解唔只係睇風景，而係權力鬥爭
+**類別 / Category:** History  
+**院系 / Department:** HKU Department of History  
+**課程教師 / Instructor:** John M. Carroll（HKU 系方頁列為曾教授 HIST3076 的講師；其研究包括香港史、殖民主義、旅遊與博物館）[1]  
+**課程定位 / Course frame:** 以旅遊作為歷史現象，分析移動、觀看、商品化、殖民知識與遺產建構。HKU 歷史系把旅遊列入本科歷史課題，並強調評估證據、建立論證及清晰表達；HKU 課程頁亦列出 HIST3076 名稱。[2]  
+**官方課程資料 / Official course information:** [HKU History 本科課程目錄](https://www.history.hku.hk/undergraduate/course-catalogue)；[John Carroll 教師頁](https://www.history.hku.hk/people/john-carroll)。課程頁未提供固定週次大綱；以下是自學指南，不冒充校方 syllabus。
 
----
+## 課程主問題 / Guiding question
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型
+**中文：** 旅遊如何把某些地方、人物和過去製造成「值得觀看」的對象？誰從這種觀看獲利，誰的勞動、記憶或居住權被排除？研究者如何用宣傳品、旅行文本、統計與制度檔案，重建旅遊業與歷史變化的關係？
 
-### 心智模型 1：旅遊作爲「最大規模和平人口移動」
-學者 **Dean MacCannell** (*The Tourist: A New Theory of the Leisure Class*, 1976) 研究：「旅遊」唔係簡單睇風景，而係現代人尋求「真實性」(authenticity) 嘅集體行為。
+**English:** How does tourism make particular places, people, and pasts into objects “worth seeing”? Who profits from that act of looking, and whose labour, memory, or claims to place are excluded? How can historians use promotional ephemera, travel writing, statistics, and institutional records to reconstruct tourism’s relation to historical change?
 
-學者 **John Urry** (*The Tourist Gaze*, 1990/2002) 分析：旅遊者嘅目光 (gaze) 係社會建構——邊個景點被看見、邊個被忽視，都係權力問題。
+## 5MM｜五個核心心智模型 / Five mental models
 
-- 1850s 歐洲鐵路旅遊興起
-- 1950s 大眾旅遊時代開始
-- 2023 年全球國際旅客 13 億人次
-- 旅遊業佔全球GDP 10%
+### 1. 旅遊凝視是被安排的觀看 / The tourist gaze is organised looking
 
-### 心智模型 2：「舞臺化真實性」(Staged Authenticity)
-學者 **Dean MacCannell** 分析：現代旅遊者追求嘅「真實」往往係被表演出嚟嘅——旅遊業專門製造「真實體驗」。
+**中文：** John Urry 在 *The Tourist Gaze*（1990）提出，旅遊觀看不是自然反應，而由社會差異、媒體形象、交通方式及景點制度共同塑造。研究者要問：誰設計觀看位置？宣傳圖像邀請觀眾看什麼？畫面外有哪些居民與勞動？香港旅遊海報可顯示殖民宣傳如何把港口、山頂、船艇及「東方」風情組合成可消費的景觀。[3] [4]
 
-學者 **Erik Cohen** 研究：旅遊者類型——從「有組織大眾旅遊」到「另類旅遊」。
+**English:** John Urry’s *The Tourist Gaze* (1990) treats tourist looking as socially organised rather than spontaneous. Social distinctions, media, transport, and institutions shape what becomes visible. Ask who frames the view, what promotional images invite viewers to see, and which residents or workers remain outside the frame. Hong Kong posters make it possible to study how colonial promotion packaged the harbour, the Peak, boats, and “Oriental” motifs as consumable scenery.[3] [4]
 
-- 1976 MacCannell 首次提出「舞臺化真實性」概念
-- 少數民族村莊被改造為「旅遊景點」
-- 香港雞蛋仔、絲襪奶茶被包裝為「地道體驗」
+### 2. 「真實」是可爭論的歷史關係 / Authenticity is a contested historical relation
 
-### 心智模型 3：旅遊與民族主義 / 身份認同
-學者 **John Carroll** (*Edge of Empires*, 2005) 研究：旅遊展示「地方身份」——呢個地方想向外展示乜嘢、內部人點解接受。
+**中文：** Dean MacCannell 的 *The Tourist*（1976）以「舞台化真實性」（staged authenticity）說明旅遊者如何尋找日常生活的「幕後」；但此概念不等於所有文化表演都是造假。表演可以是社區延續、工作或自我表述，也可能按外來需求重新編排。分析時要區分旅客期待、居民實踐、業者包裝及研究者使用的「真實」標準。[5]
 
-學者 **Mike Crang** 分析：旅遊紀念品點解往往係「簡化版」文化符號。
+**English:** Dean MacCannell’s *The Tourist* (1976) uses “staged authenticity” to explain tourists’ search for an imagined backstage of ordinary life. The concept does not mean that every cultural performance is fraudulent. Performance may sustain community practice, provide work, or enable self-representation; it may also be reorganised for outside demand. Distinguish tourist expectations, residents’ practices, commercial framing, and the historian’s own criteria for “authenticity.”[5]
 
-- 旅遊局塑造國家形象
-- 「國泰民安」旅遊宣傳
-- 香港維多利亞港天際線作為品牌
+### 3. 旅遊宣傳是目的地的歷史製作 / Promotion historically makes destinations
 
-### 心智模型 4：旅遊作爲殖民遺產
-學者 **John Carroll** 研究：香港旅遊史揭示殖民城市點樣由港口轉型為旅遊目的地。
+**中文：** 宣傳冊、地圖、海報與指南不是透明的城市肖像，而是有選擇的歷史證據。它們把地點安排成易懂、易行、可購買的路線，也會以文字和圖像分類人物、文化及風景。香港大學圖書館的 Hong Kong Tourism Board Collection 收錄自 1960 年代起由香港旅遊協會及其後旅發局出版的逾 6,000 種材料，包括宣傳冊、統計報告、地圖和海報；這些原件可用來追蹤目的地形象變化。[4]
 
-學者 **Dean MacCannell** 分析：殖民地旅遊往往服務宗主國審美。
+**English:** Brochures, maps, posters, and guidebooks are not transparent portraits of a city; they are selective historical evidence. They organise places into legible, navigable, purchasable routes and classify people, cultures, and scenery through words and images. HKU Libraries’ Hong Kong Tourism Board Collection holds more than 6,000 publications issued by the Hong Kong Tourist Association from the early 1960s and by the Tourism Board thereafter, including brochures, statistical reports, maps, and posters. The collection enables research into changing destination images.[4]
 
-- 1842 香港開埠——英國人建立太平山旅遊路線
-- 1900s 香港酒店的「東方情調」服務外國旅客
-- 1980s-1990s 香港旅遊業因回歸恐懼下滑
-- 2003 年自由行——131 萬內地旅客春節訪港
+### 4. 殖民旅遊同時生產差異與親近感 / Colonial tourism produced difference and familiarity together
 
-### 心智模型 5：遺產旅遊 (Heritage Tourism) 争議
-學者 **David Lowenthal** (*The Heritage Crusade*, 1998) 研究：遺產旅遊往往選擇性保存——邊個歷史被展示、邊個被抹除。
+**中文：** 殖民宣傳常把目的地描述成異國風景，同時承諾交通、住宿與服務足以令外來旅客感到安全舒適。香港旅遊宣傳的「東方」與「現代」並置，不能只讀成審美選擇；要連同階級、種族、性別、服務勞動及都市空間一起讀。Lok Yin Login Law（2024）以香港旅遊協會戰後宣傳研究「異國東方」形象如何逐漸轉向文化遺產目的地，並指出旅遊發展與遺產化互相影響。[6]
 
-學者 **Graham Day** 分析：旅遊遺產係「當代建構」多過歷史真相。
+**English:** Colonial promotion often presented a destination as exotic while promising transport, accommodation, and service that made it safe and comfortable for outside visitors. The pairing of “Oriental” and “modern” imagery in Hong Kong should be read alongside class, race, gender, service work, and urban space—not as a purely aesthetic choice. Lok Yin Login Law (2024) traces the Hong Kong Tourist Association’s postwar shift from an “exotic Orient” image toward heritage tourism and argues that tourism development and heritagisation influenced one another.[6]
 
-- 2003 年《文旅條例》與香港遺產旅遊
-- 南丫島、深水埗保育爭議
-- 故宮文化博物館成立 (2017)
+### 5. 遺產是當代選擇，不是過去的自然清單 / Heritage is a present selection, not a natural inventory of the past
 
----
+**中文：** David Lowenthal 在 *The Past Is a Foreign Country*（1985；修訂版 2015）分析人們如何選擇性使用過去；Barbara Kirshenblatt-Gimblett 在 *Destination Culture*（1998）把遺產視為對既有文化資源的再展示。旅遊史因此要追問：誰有權命名「值得保存」的建築、習俗或社區？選擇如何改變地方的用途與收益分配？遺產旅遊既可能支持保存，也可能把複雜歷史縮成可銷售的故事。[7] [8]
 
+**English:** David Lowenthal’s *The Past Is a Foreign Country* (1985; revised edition 2015) examines selective uses of the past. Barbara Kirshenblatt-Gimblett’s *Destination Culture* (1998) treats heritage as a renewed exhibition of cultural resources. Tourism historians therefore ask who can designate buildings, practices, or communities as “worth preserving,” and how that choice changes use and the distribution of benefits. Heritage tourism can support preservation while compressing complex histories into saleable narratives.[7] [8]
 
+## 3DG｜三個根本分歧 / Three historiographical disputes
 
-### Key equations (S.I. units where applicable)
+### 1. 旅遊是保存力量，還是改造力量？ / Does tourism preserve or transform?
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**保存論 / Preservation argument:** 旅遊收入、知名度和機構支持能促成建築修復、檔案整理及文化實踐延續；Law（2024）顯示旅遊推廣與香港遺產化有歷史關聯。[6]  
+**改造論 / Transformation argument:** 為服務遊客而重整空間、改寫解說或選擇性保存，也會改變原有用途及誰能發聲。Kirshenblatt-Gimblett（1998）提醒，遺產呈現本身會創造新的文化價值，而非單純保存原狀。[8]  
+**裁決方法 / How to adjudicate:** 比較修復前後的用途、決策文件、居民證詞、預算來源及宣傳文本；不要只以遊客人次或建築外觀評估「保存成功」。
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 2. 旅遊的「真實性」由誰定義？ / Who defines authenticity?
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**遊客需求觀 / Demand-centred view:** MacCannell（1976）解釋旅遊者為何追求不在表層展示中的「真實生活」。[5]  
+**社區實踐觀 / Community-practice view:** 文化表演即使面向旅客，也可能由當地人維持、調整或重新賦義；表演不是天然與日常生活對立。Barbara Kirshenblatt-Gimblett（1998）對遺產展示的分析可幫助理解「展示」如何形成新的文化情境。[8]  
+**裁決方法 / How to adjudicate:** 追查表演者、資助者、觀眾與收益流向，並比較活動不同時期的版本；不要由旅客的感受代替社區成員的判斷。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### 3. 目的地形象是市場工具，還是政治歷史？ / Is destination branding commercial or political?
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**市場取向 / Market-centred view:** 旅遊機構以宣傳材料吸引旅客、延長停留及區隔競爭目的地。Law（2024）分析香港旅遊協會如何調整戰後宣傳策略。[6]  
+**政治文化取向 / Political-cultural view:** 目的地形象也重組殖民記憶、文化歸屬及可見性；海報對「東方」「現代」「傳統」的呈現，可能同時迎合不同觀眾並建立不平等觀看關係。[6] [9]  
+**裁決方法 / How to adjudicate:** 把宣傳圖像、機構年報、旅遊者市場資料和城市政策互相比對；單一海報不足以證明整個社會接受其訊息。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+## 10Q｜十個深度問題 / Ten questions
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+1. 旅行指南如何區別「觀光客」與「居民」？這種分類如何影響路線與時間安排？ / How does a guidebook distinguish visitor from resident, and how does that distinction shape routes and time?
+2. 1935 年香港旅遊宣傳海報所展示的「東方里維埃拉」由哪些視覺符號構成？畫面中哪些人服務旅客、哪些人被當作景觀？ / Which visual signs construct the “Riviera of the Orient” in a 1935 Hong Kong tourism poster? Who serves visitors, and who becomes scenery?
+3. 宣傳材料如何把一座城市壓縮成可識別的目的地？哪些矛盾或日常生活被省略？ / How do promotional materials compress a city into a recognisable destination, and what conflicts or everyday life disappear?
+4. MacCannell 的 staged authenticity 能否解釋一場由社區主辦、同時歡迎遊客參與的文化活動？需要哪些其他證據？ / Can MacCannell’s staged authenticity explain a community-run event that also welcomes tourists? What other evidence is needed?
+5. Urry 的 tourist gaze 如何幫助分析海報、相片與旅客敘述？它的解釋盲點是什麼？ / How does Urry’s tourist gaze help analyse posters, photographs, and visitor accounts? What does it leave unexplained?
+6. 香港旅遊協會在戰後不同年代如何調整「中國文化」「現代城市」及「安全舒適」等訊息？ / How did postwar Hong Kong Tourist Association publicity adjust messages about Chinese culture, modernity, and visitor comfort?
+7. 遺產導賞把一段複雜歷史變成有限路線時，如何決定先後、停留點與沉默？ / When a heritage tour condenses a complex past into a limited route, how are sequence, stops, and silences chosen?
+8. 若旅遊帶來修復資金，但居民失去原有空間使用權，應如何評估保存成效？ / How should preservation be evaluated when tourism funds restoration but residents lose access to former uses of space?
+9. 旅遊統計可以告訴我們什麼？它不能單獨回答哪些關於動機、經驗與權力的問題？ / What can tourism statistics tell us, and which questions about motive, experience, and power can they not answer alone?
+10. 如何寫一段不把當地人降格為風景、也不把旅客簡化為單一群體的香港旅遊史？ / How can one write Hong Kong tourism history without reducing residents to scenery or visitors to a single group?
 
-## 問題 2：3 個根本分歧
+## 5DD｜五個概念深讀 / Five deep dives
 
-### 分歧 1：旅遊——文化保存定破壞？
-- **A 方**：保存論
-  - 旅遊收入資助文物保育
-  - 香港中環街市保育翻新
-- **B 方**：破壞論
-  - 旅遊發展摧毁原住民社區
-  - 士紳化 (gentrification) 逼走居民
+### A. 凝視、路線與權力 / Gaze, route, and power
 
-### 分歧 2：「真實性」——存在定被製造？
-- **A 方**：真實存在
-  - 旅客可以接觸到地道文化
-- **B 方**：舞臺化
-  - 所有旅遊體驗都被設計
-  - 大澳棚屋、長洲太平清醮皆被旅遊化
+**中文：** Urry（1990）讓研究者由「旅客看見什麼」轉向「何種制度安排使某些事物可見」。旅行社路線、交通時間、觀景點設施與攝影慣例會共同組織觀看。分析香港宣傳照時，將構圖中的觀景者、被觀看者、服務者及未入鏡的工作空間分開記錄，再與地圖、導覽文字和居民材料互證。[3]
 
-### 分歧 3：旅遊話語權——遊客定當地人？
-- **A 方**：遊客話語
-  - 旅遊局塑造目的地形象
-- **B 方**：當地人話語
-  - 社區主導旅遊發展
-  - 反遊客運動 (Venice、Barcelona)
+**English:** Urry (1990) shifts the question from what tourists see to the arrangements that make some things visible. Routes, transport schedules, viewing infrastructure, and photographic conventions organise looking together. When reading a Hong Kong promotional image, separately record the viewer, the viewed, service workers, and workspaces outside the frame, then compare the image with maps, guide text, and resident accounts.[3]
 
----
-
-## 問題 3：10 個深度問題
-
-1. 如果你去 1960 年香港，旅遊會係乜嘢體驗？點解同今日咁唔同？
-2. 點解香港旅遊業喺 1997 後經歷大轉型？
-3. 如果你去大澳，你點區分「真實棚屋」定「旅遊表演」？
-4. 點解內地自由行係香港旅遊史最大轉折點？對社會有乜嘢深遠影響？
-5. 如果你去昂坪纜車，你係旅遊者定消費者？
-6. 旅遊景點——點解往往係「簡化版」歷史？背後乜嘢邏輯？
-7. 如果你是香港旅遊發展局，你會點平衡經濟收益同文化保育？
-8. 點解疫情後香港旅遊業复苏咁艱難？
-9. 「旅遊」同「歷史」之間——乜嘢係真正值得被睇嘅？
-10. 如果你去 2050 年，旅遊會係點嘅？AI 導賞？
-
----
-
-## 核心心智模型深化（中英對照）
-
-## 1. 旅遊凝視 (Tourist Gaze)
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 旅遊應用 |
-|---|---|---|---|
-| Tourist Gaze | 旅遊凝視 | 遊客睇世界嘅方式 | 邊個被看見 |
-| Staged Authenticity | 舞臺化真實性 | 被表演嘅「真實」 | 少數民族文化村 |
-| Heritage Tourism | 遺產旅遊 | 以歷史為賣點 | 故宮博物院 |
-| Overtourism | 過度旅遊 | 旅客過多引發反感 | 威尼斯、巴塞羅那 |
-| Host-Guest Relations | 主客關係 | 當地人同旅客互動 | 社區衝突 |
-
-### 1.2 史料與考據
-- 主要史料：旅遊局的推廣材料、旅客日誌、旅行社宣傳冊、酒店記錄
-- 核心檔案：香港旅遊協會 (HKGTA) 檔案
-- 後世研究：MacCannell, Urry, Cohen, Carroll
-
-### 1.3 袁騰飛式犀利觀察
-講旅遊唔係去旅行，係去理解「邊個想被看見、邊個被迫隱形」。
-香港旅遊史就係一部身份政治史——從殖民者眼中嘅「落後中國」到今日「購物天堂」再到「美食之都」，每一個標籤都係權力話語。
-自由行唔係純經濟問題，係文化碰撞、身份認同、社會承載力問題。
-
-### 1.4 Deep test question
-- 點解太平山山頂纜車成為香港icon？邊個製造咗呢個形象？
-- 如果完全無旅遊業，香港身份會點樣？
-
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A[遊客凝視 Tourist Gaze] --> B[景點被看見]
-    A --> C[當地人被忽視]
-    B --> D[遺產旅遊 Heritage Tourism]
-    C --> E[社區排斥]
-    D --> F[經濟收益]
-    E --> G[士紳化]
-    F --> H[旅遊發達]
-    G --> H
-```
-
----
-
-## 2. 舞臺化真實性 (Staged Authenticity)
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 案例 |
-|---|---|---|---|
-| Staged Authenticity | 舞臺化真實性 | 被製造嘅「真實」 | 少數民族村 |
-| Back Region | 幕後區域 | 旅客接觸唔到嘅真實 | 居民屋企 |
-| Front Region | 舞臺區域 | 旅客睇到嘅表演 | 旅遊景點 |
-| Authenticity | 真實性 | 旅遊者追求嘅體驗 | 大澳棚屋 |
-
-### 1.2 史料與考據
-- Dean MacCannell田野調查：1970s 舊金山旅遊景點
-- 香港案例：長洲太平清醮被旅遊化過程
-
-### 1.3 袁騰飛式犀利觀察
-長洲太平清醮本來係飄色巡遊送瘟神，但今日變成「香港傳統文化體驗」——旅客打卡聖地。
-真正嘅歷史被旅遊業改造為「舞臺道具」。
-問題唔係長洲醮唔存在，而係旅客睇到嘅「長洲」係經過旅遊話語篩選嘅。
-
-### 1.4 Deep test question
-- 如果你去長洲，你點區分「真實體驗」定「表演」？
-- 舞臺化真實性——係欺騙定係必要嘅簡化？
-
-### 1.5 圖解
-```mermaid
-flowchart LR
-    A[幕後 Back Region] --> B[當地人真實生活]
-    B --> C[舞臺 Front Region]
-    C --> D[旅客看見]
-    D --> E[被拍照/打卡]
-    A -.->|唔開放| F[被忽視]
-```
-
----
-
-## 3. 旅遊與身份政治 (Tourism & Identity)
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 香港案例 |
-|---|---|---|---|
-| Destination Image | 目的地形象 | 旅遊局塑造嘅形象 | 購物天堂 |
-| Place Branding | 地方品牌化 | 城市作為商品 | 香港品牌 |
-| Orientalism | 東方主義 | 西方睇東方式凝視 | 殖民旅遊 |
-| Nationalism | 民族主義 | 旅遊作為愛國教育 | 國民教育 |
-
-### 1.2 史料與考據
-- John Carroll: Edge of Empires (2005), A Concise History of Hong Kong (2007)
-- 香港旅遊發展局 (TD) 年度報告
-
-### 1.3 袁騰飛式犀利觀察
-香港旅遊形象經歷三次大轉型：1970s「殖民地旅遊」→ 1990s「購物天堂」→ 2010s「美食文化」→ 2020s 全面政治化。
-每一個形象轉型都反映身份政治嘅深層變化。
-你以為自己去旅行，其實你去嘅地方係被權力話語預先包裝好咗。
-
-### 1.4 Deep test question
-- 香港旅遊局 (TD) 點解選擇「購物天堂」而非「歷史名城」作為主打形象？
-
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A[旅遊目的地形象] --> B[1970s 殖民地旅遊]
-    A --> C[1990s 購物天堂]
-    A --> D[2010s 美食之都]
-    A --> E[2020s 國安城市？]
-    B --> F[服務英國遊客]
-    C --> G[服務內地旅客]
-    G --> H[引發矛盾]
-```
-
----
-
-## 4. 旅遊作爲殖民遺產 (Tourism as Colonial Legacy)
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 香港案例 |
-|---|---|---|---|
-| Colonial Tourism | 殖民旅遊 | 帝國主義者旅遊行為 | 1842-1997 |
-| Post-colonial Tourism | 後殖民旅遊 | 回歸後旅遊話語 | 1997- |
-| Decolonising Tourism | 去殖民化旅遊 | 反思旅遊話語 | 最新趨勢 |
-| Dark Tourism | 黑暗旅遊 | 以苦難歷史為賣點 | 南京大屠殺紀念館 |
-
-### 1.2 史料與考據
-- John Carroll正在撰寫關於1940s-1997香港旅遊史嘅新書
-- 香港殖民地檔案：CO 129 series, Public Records Office
-
-### 1.3 袁騰飛式犀利觀察
-香港旅遊史就係一部殖民史——1842年英國人黎到香港，建立咗一套以歐洲遊客為中心嘅旅遊美學。
-呢個美學嘅殘餘今日仍然存在，只係旅客變成內地同胞。
-去殖民化旅遊——香港應唔應該重新審視所有旅遊景點？
-
-### 1.4 Deep test question
-- 如果你去香港大學，你會點評價何弢博士雕像、孫中山故居？
-
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A[1842 殖民旅遊] --> B[服務英國商人]
-    B --> C[1997 後殖民旅遊]
-    C --> D[服務內地旅客]
-    D --> E{矛盾爆發}
-    E -->|2010s 水貨客| F[反內地情緒]
-    E -->|2020s| G[旅遊冰封]
-```
-
----
-
-## 5. 過度旅遊與可持續旅遊 (Overtourism & Sustainable Tourism)
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 案例 |
-|---|---|---|---|
-| Overtourism | 過度旅遊 | 旅客過多超出承載力 | 澳門大三巴 |
-| Carrying Capacity | 環境承載力 | 社區可承受旅客上限 | 海洋公園 |
-| Sustainable Tourism | 可持續旅遊 | 平衡經濟同環境 | 最新政策 |
-| Community-based Tourism | 社區旅遊 | 居民主導旅遊發展 | 生態旅遊 |
-
-### 1.2 史料與考據
-- UNWTO (世界旅遊組織) 數據
-- 香港立法會旅遊相關報告
-
-### 1.3 袁騰飛式犀利觀察
-過度旅遊嘅本質係「外部性」問題——旅客享受、當地人承受成本。
-香港面對緊嘅唔係單純旅遊業問題，係城市規劃、房屋政策、人口結構問題交叉。
-自由行係2003年CEPA框架下嘅產物，背後係中港經濟融合嘅政治決定。
-
-### 1.4 Deep test question
-- 如果你是香港特首，你點平衡旅遊收益同居民生活質素？
-
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A[過度旅遊 Overtourism] --> B[旅客數量暴增]
-    B --> C[士紳化]
-    C --> D[租金上升]
-    D --> E[原住民被迫搬走]
-    E --> F[文化消失]
-    F --> G[旅遊吸引力下降]
-    G --> H[旅遊業衰退]
-```
-
----
-
-## 深度自測問題詳解
-
-### 詳解 1: 點解旅遊史研究重要？
-旅遊揭示身份認同、殖民遺產、全球化權力關係。John Carroll指出：「旅遊唔係睇風景，係睇權力。」
-
-### 詳解 2: MacCannell 舞臺化真實性點解重要？
-所有旅遊體驗都係被構建嘅——旅客睇到嘅「真實」係經過篩選、簡化、甚至造假。呢個顛覆咗我哋對旅遊嘅天真理解。
-
-### 詳解 3: 香港旅遊史最大轉折點？
-2003年自由行——131萬內地旅客春節訪港，之後CEPA協議全面開放。呢個唔係市場行為，而係政治決定。
-
-### 詳解 4: 旅遊與當代香港矛盾？
-水貨客問題引爆中港矛盾——每日50,000水貨客喺上水來回深圳，影響當地居民生活。呢個係微觀版中港關係。
-
-### 詳解 5: 黑暗旅遊——苦難可以係賣點？
-南京大屠殺紀念館、奧斯維辛集中營——點解人類會去參觀苦難發生嘅地方？呢個涉及到記憶政治。
-
-### 詳解 6: 旅遊局話語分析
-香港旅遊發展局選擇宣傳「美食天堂」而非「歷史名城」——呢個係文化政策選擇，反映身份政治。
-
-### 詳解 7: 舞臺化真實性——學者爭論
-Dean MacCannell認為所有旅遊都係舞臺化；Erik Cohen認為「另類旅遊」可以接觸到真實。呢個係方法論之爭。
-
-### 詳解 8: 旅遊景點選擇性記憶
-孫中山故居被保存——因為佢係「革命先驅」，符合愛國教育。但係孫中山同香港嘅其他關係就被淡化。
-
-### 詳解 9: 可持續旅遊點解咁難實現？
-經濟利益同居民利益永遠衝突——旅客數量係KPI，環境破壞唔係KPI。呢個係制度問題。
-
-### 詳解 10: AI時代旅遊會點？
-虛擬旅遊、VR導賞——旅客可以唔使親身去到就被「複製」體驗。咁樣旅遊仲有存在意義嗎？
-
----
-
-## 5 個 Mermaid 圖解
-
-### 📊 Diagram 1: 旅遊凝視類型
-```mermaid
-flowchart TD
-    A[旅客 Tourist] --> B[浪漫凝視 Romantic Gaze]
-    A --> C[集體凝視 Collective Gaze]
-    A --> D[博物館凝視 Museum Gaze]
-    B --> E[風景如畫 Landscape]
-    C --> F[群眾活動]
-    D --> G[歷史文物]
-    E --> H[山頂纜車]
-    G --> I[香港歷史博物館]
-```
-
-### 📊 Diagram 2: 旅遊與身份建構
-```mermaid
-flowchart LR
-    A[1842 殖民地身份] --> B[1997 回歸身份]
-    B --> C[2003 後自由行]
-    C --> D{矛盾爆發}
-    D --> E[水貨客問題]
-    D --> F[反內地情緒]
-    E --> G[2019 逃犯條例]
-```
-
-### 📊 Diagram 3: 舞臺化真實性層次
-```mermaid
-flowchart TD
-    A[舞台區域 Front Region] --> B[旅客看見]
-    A --> C[表演區域 Staged]
-    C --> D[少數民族文化村]
-    C --> E[旅遊纪念品]
-    F[幕後區域 Back Region] --> G[當地人真實生活]
-    F -.->|旅客進唔到| H[居民私人空間]
-```
-
-### 📊 Diagram 4: 過度旅遊因果鏈
-```mermaid
-flowchart TD
-    A[旅客數量暴增] --> B[酒店租金上升]
-    B --> C[社區士紳化]
-    C --> D[原住民被迫搬走]
-    D --> E[傳統店舖結業]
-    E --> F[旅遊景點失去特色]
-    F --> G[旅客體驗下降]
-    G --> H[旅遊業衰退]
-```
-
-### 📊 Diagram 5: 香港旅遊史分期
+### B. 旅遊凝視不等於旅客全能 / The tourist gaze does not make tourists omnipotent
+
+**中文：** 凝視框架能揭示觀光如何帶有社會權力，但若只談觀看，容易忽略旅客與居民如何協商、抵抗或重新使用景點。研究須讓圖像分析與口述史、工資紀錄、規管文件或商業檔案對話。觀眾可以誤讀宣傳，居民也可以主動運用旅遊市場；這些行動需要具體史料，而非預設結論。
+
+**English:** The gaze framework reveals the social power embedded in sightseeing, but a focus on looking alone can obscure negotiation, resistance, and local reuse. Put visual analysis in dialogue with oral histories, wage records, regulation, or business archives. Visitors may read publicity against its intended meaning, and residents may actively use tourism markets; both claims require evidence rather than assumption.
+
+### C. 舞台前後區是分析工具，不是固定地圖 / Front and back regions are analytical tools, not fixed geography
+
+**中文：** MacCannell（1976）借用 Erving Goffman（1959）的前台／後台概念，分析旅遊者如何追尋被認為更真實的區域。前台與後台不是永遠固定的地點：同一空間可以在不同時段服務旅客、居民或工作者。以此概念研究香港時，需具體指出誰在何時控制空間、誰能進入、誰的敘述被導覽採納。[5] [10]
+
+**English:** MacCannell (1976) adapts Erving Goffman’s (1959) frontstage/backstage distinction to explain tourists’ search for spaces imagined as more real. Front and back are not permanently fixed locations; the same space may serve visitors, residents, or workers at different times. In a Hong Kong case, specify who controls the space, who can enter, and whose account appears in interpretation.[5] [10]
+
+### D. 宣傳圖像的史料讀法 / Reading promotional images as historical evidence
+
+**中文：** 海報既是旅遊宣傳，也是生產者對目標市場的表述。先記錄製作者、出版機構、日期、語言、標語、圖像人物和使用情境；再問它要說服誰、如何把香港和其他地方區分、哪些社會關係被自然化。HKU 的旅遊典藏可供檢索不同年代的原始宣傳材料；JSTOR Daily 對香港旅遊海報館藏的文章亦展示 1935 年海報及其構圖細節，但研究者應回到藏品本身核對物件資訊。[4] [9]
+
+**English:** A poster is both tourism publicity and evidence of how its producer imagined a target market. Record creator, issuing body, date, language, slogan, depicted people, and context of use. Then ask whom it addresses, how it differentiates Hong Kong, and which social relations it naturalises. HKU’s tourism collection enables comparison across decades. A JSTOR Daily discussion of a Hong Kong poster collection analyses a 1935 poster, but researchers should verify object details against the collection itself.[4] [9]
+
+### E. 遺產化的時間政治 / The temporal politics of heritagisation
+
+**中文：** Law（2024）指出，香港旅遊協會戰後宣傳先後強調「異國東方」及中國文化，1980 年代起更推動遺產路線，將文化保存與延長旅客停留連結。這不是單向宣傳史：旅遊市場改變遺產選擇，保存工程也重新定義目的地。讀者應比較機構宣傳與實際保育政策，辨認「過去」何時成為旅遊資源。[6]
+
+**English:** Law (2024) shows how the Hong Kong Tourist Association’s postwar publicity moved between an “exotic Orient” and Chinese culture, while heritage tours from the 1980s linked preservation with longer visitor stays. This is not a one-way history of marketing: tourism markets shaped heritage selection, and preservation in turn redefined the destination. Compare institutional publicity with conservation policy to identify when the past became a tourism resource.[6]
+
+## 10SL｜十項史料實作與參考答案 / Ten source labs with model answers
+
+> **共同史料規則 / Shared source rule:** HKU Libraries 說明其 Hong Kong Tourism Board Collection 收有逾 6,000 種、由香港旅遊協會自 1960 年代初及旅發局自 2001 年重組後出版的材料。[4] 查閱時記錄藏品標題、出版者、日期及媒介。每項練習都應引用實際檢視的物件，不能只引用本指南。
+
+1. **宣傳海報的觀看位置 / The poster’s viewing position.** 一手材料：HKTA 或航空公司海報。找出畫面中的觀者、被觀看者及服務者。**參考答案：** 海報將觀看位置安排給潛在外來旅客；人物、交通工具與地標共同形塑目的地。仍須檢查原件說明、出版日期和發行者，不能僅憑圖像猜測受眾。[4] [9]
+2. **標語與市場 / Slogan and market.** 一手材料：同年代雙語宣傳冊。比較中文與英文標題及景點次序。**參考答案：** 語言版本若突出不同內容，可能反映受眾區隔；須以同一出版物的完整頁面及發行脈絡證明，單一標語不足以證明全體旅客偏好。
+3. **路線如何造出城市 / How an itinerary makes a city.** 一手材料：HKTA 地圖或一日遊指南。把停留點、交通與缺席地區標記在地圖。**參考答案：** 路線把城市轉成可管理的參觀序列；缺席可能由時間、交通、商業或政治考慮造成，需與指南文字及其他版本交叉檢查。[4]
+4. **從「東方」到「遺產」 / From “Orient” to “heritage.”** 一手材料：分別選取戰後早期及 1980–1990 年代 HKTA 宣傳物。**參考答案：** Law（2024）指出戰後宣傳先以異國東方及中國文化為重點，1980 年代起推廣遺產遊覽。比較實物時須標明具體物件，並檢視形象變化如何與機構目標相連。[6]
+5. **統計報告的分類 / Categories in a statistical report.** 一手材料：HKTA／旅發局統計出版物。記下指標定義、期間、地理範圍與分類。**參考答案：** 人次、到訪者或住宿旅客等指標不是同一概念；先抄錄原報告定義，再比較，不可把單一總量直接解讀為旅遊體驗或社區影響。[4]
+6. **旅遊者與工作者 / Visitors and workers.** 一手材料：宣傳冊配合酒店、交通或服務業檔案。**參考答案：** 宣傳可將舒適服務呈現為目的地特性，卻淡化服務勞動。要主張勞動條件，須有工資、規例、僱傭紀錄或口述證據，不能由畫面缺席推斷工作者處境。
+7. **海報與城市空間 / Posters and urban space.** 一手材料：旅遊海報或觀光地圖，配合同期城市地圖。**參考答案：** 對照可揭示宣傳景點與實際城市空間的落差，並提出誰能進入、居住或工作等問題。地圖只顯示空間，不足以證明社會准入；需另查法規及居住紀錄。
+8. **「真實」的證據 / Evidence for authenticity.** 一手材料：節慶導覽冊、表演節目或景點說明。**參考答案：** 文宣顯示機構如何描述活動，不等於活動參與者的認同。要研究表演者看法，可查訪談、社團紀錄、活動檔案或參與者文字，再與 MacCannell 的概念對讀。[5]
+9. **旅遊與保存決策 / Tourism and conservation decisions.** 一手材料：旅遊推廣物與相關保育政策／會議記錄。**參考答案：** 若宣傳把保存連結於旅遊，這顯示機構如何論證保育價值；不能僅據此斷言旅遊收入實際支付工程，須追查預算與執行文件。[6]
+10. **建立可反駁的微型論證 / Build a falsifiable mini-argument.** 一手材料：選三件不同年代的 HKTA／旅發局物件，逐項引註。**參考答案：** 可提出「宣傳逐漸以文化遺產補充現代都市形象」作待檢驗命題；對照文字、圖像、出版者及日期，尋找反例。若樣本只限三件物件，結論應限於樣本，不可推廣成全期香港旅遊史。[4] [6]
+
+## 5MR｜五幅歷史專屬圖 / Five history-specific diagrams
+
+### 1. 香港旅遊形象的史料研究時間線 / A source-led timeline of Hong Kong tourism imagery
+
 ```mermaid
 timeline
-    title 香港旅遊史
-    1842 : 殖民旅遊<br/>服務英國商人
-    1950s : 出口加工旅遊
-    1970s : 工業起飛旅遊
-    1990s : 回歸恐懼旅遊下降
-    2003 : 自由行開放
-    2019 : 反修例旅遊冰封
-    2023 : 復蘇但結構性轉變
+    title 香港旅遊宣傳與遺產化 / Hong Kong tourism publicity and heritagisation
+    1935 : 香港旅遊協會成立年份；JSTOR Daily 指出一張海報標記該年
+    1957 : 香港旅遊協會成立；Law 2024 討論其戰後策略
+    1960s : HKU 典藏所收旅遊協會出版品時段開始
+    1980s : Law 2024 指出 HKTA 推廣遺產遊覽
+    2001 : 香港旅遊協會重組為香港旅遊發展局
+    2024 : Law 發表香港旅遊史研究
 ```
 
----
-
-## 總結
-
-1. **旅遊係權力話語**：你以為自己去旅行，實際你去嘅地方係被預先包裝好咗嘅權力敘事。
-2. **舞臺化真實性係常態**：所有旅遊體驗都係被篩選簡化過，問題係我哋點樣意識到呢個過程。
-3. **香港旅遊史揭示殖民遺產**：從英國旅客到內地旅客，旅遊話語主導者更替，但殖民美學殘留。
-4. **自由行係政治決定**：131萬春節旅客唔係市場奇蹟，係CEPA政策產物。
-5. **過度旅遊係制度問題**：利潤導向嘅旅遊發展模式必然導致環境破壞、社區士紳化。
-
-**最後問題**: 如果你去香港旅遊，你點睇維多利亞港夜景——係風景、係商品、係政治符號？
-
----
-**版權所有 © HKU History Self-Study**
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+**讀圖 / Reading the chart:** 1935 的香港旅遊協會與 1957 的香港旅遊協會並非同一機構名稱的簡單同義替換；辨認來源中「Hong Kong Travel Association」和「Hong Kong Tourist Association」的不同用法，再查證組織沿革。[4] [6] [9]
+
+### 2. 旅遊宣傳如何變成可分析史料 / How promotion becomes historical evidence
+
+```mermaid
+flowchart LR
+    A[出版者與目標受眾 / Producer and audience] --> B[文字、圖像、語言 / Text, image, language]
+    B --> C[安排觀看與路線 / Organise gaze and route]
+    C --> D[呈現目的地形象 / Represent destination]
+    D --> E[研究者辨識缺席 / Historian identifies absences]
+    E --> F[與其他檔案互證 / Cross-check other records]
+    F --> G[有範圍的歷史論證 / Bounded historical claim]
+```
+
+### 3. 旅遊「真實性」的行動者關係 / Actors in tourism authenticity
+
+```mermaid
+flowchart TD
+    T[旅客期待 / Visitor expectation] --> P[業者與機構包裝 / Commercial and institutional framing]
+    C[社區實踐 / Community practice] --> S[活動或空間呈現 / Event or place presented]
+    P --> S
+    S --> R[遊客解讀 / Visitor interpretation]
+    S --> M[居民協商、接受或改變 / Resident negotiation, acceptance, or change]
+    M --> C
+    Q[史料：節目、指南、訪談、帳目 / Sources: programmes, guides, interviews, accounts] --> H[歷史分析 / Historical analysis]
+    R --> H
+    M --> H
+```
+
+### 4. 旅遊與遺產化的雙向因果 / Two-way relation between tourism and heritagisation
+
+```mermaid
+flowchart TD
+    A[旅遊機構選擇過去 / Tourism bodies select the past] --> B[遺產路線與宣傳 / Heritage routes and publicity]
+    B --> C[資金、客流與關注 / Funding, visitors, attention]
+    C --> D[保存決策與地方用途改變 / Conservation decisions and changed local uses]
+    D --> E[新的目的地形象 / New destination image]
+    E --> A
+    F[居民、業者、政府與研究者 / Residents, businesses, government, researchers] -.參與或爭議 / participation or contestation.-> D
+```
+
+### 5. 旅遊史論證的證據鏈 / Evidence chain for tourism history
+
+```mermaid
+flowchart TD
+    A[提出可檢驗問題 / Ask a testable question] --> B[界定時段與地點 / Define period and place]
+    B --> C[定位一手材料 / Locate primary sources]
+    C --> D[記錄作者、日期、受眾與媒介 / Record maker, date, audience, medium]
+    D --> E[讀取明示內容與缺席 / Analyse claims and absences]
+    E --> F[以不同類型材料互證 / Triangulate source types]
+    F --> G[限定結論範圍 / Bound the conclusion]
+    G --> H[提出反例與替代解釋 / Test counterexamples and alternatives]
+```
+
+## 自學次序 / Suggested study sequence
+
+1. 先讀 Urry（1990）與 MacCannell（1976），用各自概念分析同一張旅遊海報。[3] [5]
+2. 從 HKU 旅遊典藏挑選不同年代的宣傳物；保存館藏標題、出版者、日期及永久連結。[4]
+3. 讀 Law（2024），把其香港戰後旅遊史論點與原始宣傳材料逐項對照。[6]
+4. 完成 10SL 中一項微型史料分析，提出一個可被反例推翻的主張，並附至少兩種不同類型史料。
+5. 以 5MR 的證據鏈修訂論證，清楚區分原件直接說明、自己的推論與二手研究觀點。
+
+## 核心閱讀 / Core reading
+
+- **John Urry**, *The Tourist Gaze: Leisure and Travel in Contemporary Societies* (1990). 旅遊觀看、社會區隔與景點建構。[3]
+- **Dean MacCannell**, *The Tourist: A New Theory of the Leisure Class* (1976). 旅遊、現代性與舞台化真實性。[5]
+- **Erving Goffman**, *The Presentation of Self in Everyday Life* (1959). 前台／後台概念的社會學背景。[10]
+- **David Lowenthal**, *The Past Is a Foreign Country* (1985; revised edition 2015). 社會如何使用及重塑過去。[7]
+- **Barbara Kirshenblatt-Gimblett**, *Destination Culture: Tourism, Museums, and Heritage* (1998). 遺產展示、旅遊與文化再呈現。[8]
+- **Lok Yin Login Law**, “From exotic Orient to city with heritage: Heritagisation in the tourism history of Hong Kong,” *Journal of Tourism History* 16, no. 3 (2024): 314–336. 香港旅遊協會戰後宣傳與遺產化。[6]
+
+## References
+
+[1]: https://www.history.hku.hk/people/john-carroll "John Carroll, HKU Department of History"
+[2]: https://www.history.hku.hk/undergraduate "HKU History Undergraduate Programme"
+[3]: https://books.google.com/books/about/The_Tourist_Gaze.html?hl=en&id=bhhtg1sz0YAC "The Tourist Gaze, John Urry"
+[4]: https://digitalrepository.lib.hku.hk/hktbc "Hong Kong Tourism Board Collection, HKU Libraries"
+[5]: https://sk.sagepub.com/dict/mono/key-concepts-in-tourist-studies/chpt/authenticity "Authenticity, Key Concepts in Tourist Studies"
+[6]: https://repository.eduhk.hk/en/publications/from-exotic-orient-to-city-with-heritage-heritagisation-in-the-to "From exotic Orient to city with heritage, Lok Yin Login Law"
+[7]: https://www.cambridge.org/core/books/past-is-a-foreign-country-revisited/B6FA38F2EB08FB3E35183EE6DEBB81F4 "The Past Is a Foreign Country Revisited, David Lowenthal"
+[8]: https://www.ucpress.edu/books/destination-culture/paper "Destination Culture, Barbara Kirshenblatt-Gimblett"
+[9]: https://daily.jstor.org/from-oriental-riviera-to-global-asia-hong-kong-in-travel-posters/ "From Oriental Riviera to Global Asia, JSTOR Daily"
+[10]: https://www.simonandschuster.com/books/The-Presentation-of-Self-in-Everyday-Life/Erving-Goffman/9780385094023 "The Presentation of Self in Everyday Life, Erving Goffman"

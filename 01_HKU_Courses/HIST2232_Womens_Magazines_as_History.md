@@ -1,435 +1,271 @@
 # HIST2232 — Women's Magazines as History
-**Enriched Deep Study Format · 1800–present**
 
----
+**HKU course listing: 6 credits · 自學課程指南 / Bilingual self-study guide**
 
-## Section 1 — 5MM: 5 Mental Models / 五個核心心智模型
+> HKU lists HIST2232, “Women’s Magazines as History,” as a 6-credit course. The public course list does not provide a syllabus or weekly schedule. This file is therefore a self-study map, not a claim about the instructor’s official teaching plan. [1]
+>
+> 香港大學課程清單列出 HIST2232「Women’s Magazines as History」，學分為 6。公開課程頁沒有提供課程大綱或週次安排。因此本文件是自學地圖，不冒稱授課教師的正式計劃。[1]
 
-### MM1 · The Periodical as a "Modernity Machine" (雜誌即現代性裝置)
+## How to use this guide / 使用方法
 
-**Definition.** Women's magazines after 1800 functioned as delivery systems for modern subjectivity: they taught letter-writing (epistolary modernity), time-discipline (Thomson 1967, *The Edwardians*), bourgeois domesticity, and post-1945 consumer citizenship. Magazines are not reflective of modernity; they are constitutive of it.
+Study the five models, then compare the three debates. Work through the ten questions using the linked primary issues. The five bilingual deep dives supply cases; the ten source labs provide reproducible exercises and model answers. Finish by adapting one Mermaid diagram to your own issue sample. No circulation, readership, or advertising statistic below is treated as fact unless a cited source supports it.
 
-**Equation / 量化模型.** Diffusion of a magazine title across national readership can be modelled as a logistic adoption curve:
+先讀五個模型，再比較三組史學分歧。用連結的原始期刊完成十題；五篇雙語專題提供案例，十個史料練習附可重做的步驟與示範答案。最後選一份期刊樣本，改寫一張 Mermaid 圖。本指南不把發行量、讀者數或廣告比例當成事實，除非引文有明確支持。
 
-$$ N(t) = \frac{K}{1 + e^{-r(t - t_0)}} \quad (\text{logistic growth, Verhulst 1838}) $$
+## 5MM — Five mental models / 五個心智模型
 
-where $K$ = market saturation ceiling, $r$ = adoption rate, $t_0$ = inflection year. For *Ladies' Home Journal* under Edward Bok (1892 onward) $K\approx 4{,}000{,}000$ monthly by 1919, $r \approx 0.18$/yr (Bok 1920, *The Americanization of Edward Bok*).
+### MM1. A magazine is a serial, not a transparent mirror / 雜誌是連載媒介，不是社會的透明鏡子
 
-**Anchoring figures and dates.**
-- **Sarah Josepha Hale**, *Godey's Lady's Book* (1830–1877) — instituted the "editor's table" as a moral-imperial voice (Okker 1995).
-- **Edward Bok**, Ladies' Home Journal (1889–1919) — turned a women's magazine into a Progressive-Era policy organ (Bok 1920).
-- **Helen Gurley Brown**, *Cosmopolitan* (1965–1997) — engineered the single-girl consumer-imperative (Douglas 1994, *Where the Girls Are*).
-- **Gloria Steinem**, founding of *Ms.* Magazine (1971) — first mass-circulation feminist periodical (Friedan 2002; Hoff-Wilson 1985).
+A periodical returns at intervals and places unlike genres—editorials, fiction, advice, fashion, reports, advertisements—beside one another. Margaret Beetham’s study of British women’s magazines from 1800 to 1914 makes domesticity and desire questions of magazine form as well as content. Read the issue as a sequence and as a designed whole: what recurs, what changes, and what is placed next to what? [2]
 
-**Secondary literature.** Ryan 1998, *The Mysteries of Sex: Women and the Stamp Act* is too early; better: **Beetham 1996, *A Magazine of Her Own***; **Welter 1966, "The Cult of True Womanhood"**; **Lutes 2004, *Front-Page Girls*** on 1890s–1920s newwomen reporters.
+期刊按固定或不固定間隔反覆出版，將社論、小說、建議、時裝、報道與廣告並置。Margaret Beetham 對 1800–1914 年英國女性雜誌的研究，將家庭觀念與欲望視為媒介形式及內容共同建構的問題。閱讀時既看單篇，也看整期與跨期序列：哪些內容反覆出現、哪些改變、哪些被安排在一起？[2]
 
----
+### MM2. Editorial address constructs an imagined reader / 編輯話語建構預設讀者
 
-### MM2 · The "Beauty–Consumption Complex" (美與消費的共謀裝置)
+An advice column or fashion plate does not simply describe “women.” It speaks to a presumed reader, makes some needs intelligible, and leaves others outside the frame. Test that address against the people who wrote, edited, illustrated, sold, and read the magazine. Do not infer actual audience identity from a publisher’s imagined reader alone.
 
-**Definition.** From the 1830s onward, women's periodicals fused aesthetics, health, and purchase, training readers to govern themselves through beauty work. This is not "advertising"; it is the **commodity-self** (Horkheimer & Adorno 1944, *Dialectic of Enlightenment*) reproducing labour-power on the domestic front.
+建議專欄或時裝版畫並非單純描述「女性」。它向某種預設讀者說話，使部分需要變得可理解，也把另一些需要排除在外。要把編輯預設與作者、編輯、插畫者、銷售者及讀者的具體資料互相檢驗。不可單憑出版者想像的讀者推定實際讀者身分。
 
-**Equation / 量化模型.** Ad-revenue share of US women's magazines:
+### MM3. The issue is a material object and a commercial arrangement / 期刊是物質物件，也是商業安排
 
-$$ A(t) = \alpha \cdot C(t) - \beta $$
+Paper, page order, illustrations, price, binding, distribution, and advertising shape what survives and what readers encounter. Record those features before interpreting an article. An advertisement is evidence of an attempted sale and a publisher’s commercial environment; on its own it does not prove readers bought the product or that editorial content was controlled by the advertiser.
 
-where $C(t)$ = consumer-goods index, $\alpha$ ≈ 0.73 for 1950s *McCall's*, $\beta$ = editorial floor. See **Marchand 1985, *Advertising the American Dream*** and **Bowlby 2000, *Carried Away***. By the 1920s > 50% of pages in *Vogue* or *Harper's Bazaar* were paid (Peiss 1998, *Hope in a Jar*).
+紙張、頁序、插圖、售價、裝訂、發行方式與廣告都影響哪些內容得以保存，以及讀者如何接觸內容。解讀文章前先記錄這些條件。廣告可證明有人試圖推銷商品，也反映出版者的商業環境；但單憑廣告不能證明讀者購買了商品，亦不能證明編輯內容受廣告商控制。
 
-**Anchoring figures / sources.**
-- **Madeleine Vionnet, Coco Chanel, Elsa Schiaparelli** — *Bazaar* and *Vogue* 1920s–1930s (Peiss 1998).
-- **Helen Gurley Brown** (1965–97) and the "Cosmo Girl" (Douglas 1994).
-- **Naomi Wolf**, *The Beauty Myth* (1990) — the canonical feminist critique.
-- **Lafrance 2018, *Pretty Good for a Girl*** — popular-press feminism 1880s–1930s as proto-Cosmo girl.
+### MM4. “Women” is a contested category / 「女性」是有差異、受爭議的範疇
 
----
+Hazel V. Carby’s *Reconstructing Womanhood* (1987) recovers Black women writers and the political work of culture in the nineteenth-century United States. It warns against treating white middle-class print as the universal story of women’s media. Compare titles and audiences across race, class, language, empire, sexuality, and location; explain which archive your sample makes visible and which it does not. [3]
 
-### MM3 · Feminism's Internal Tensions (女性主義的內部張力)
+Hazel V. Carby 的 *Reconstructing Womanhood*（1987）重建十九世紀美國黑人女性作家及文化政治，提醒研究者不可把白人中產階級印刷文化當作所有女性媒體的通史。比較不同種族、階級、語言、帝國位置、性取向與地域的期刊和讀者；交代樣本呈現了哪些人，又遮蔽了哪些人。[3]
 
-**Definition.** Women's magazines have hosted — and muted — feminism's recurring fault-lines: **liberal equality vs. cultural feminism vs. sex-radical feminism vs. Black feminist/womanist critique vs. transnational postcolonial feminism.** Each generation re-stages this fight on the page.
+### MM5. Readers make meanings, but sources mediate access / 讀者會生產意義，但史料會中介我們對讀者的認識
 
-**Equation.** Periodisation of feminist waves in periodical discourse:
+Joke Hermes’s *Reading Women’s Magazines* (1995) directs attention to everyday media use and reception. A magazine’s intended message is not proof of how readers understood it. Letters, diaries, oral histories, annotated copies, and reception studies can help, but each has its own selection and survival biases. Keep “what the page says,” “what the editor intended,” and “what a reader did” as separate claims. [4]
 
-$$ F(t) = \sum_{i=1}^{3} A_i \sin\!\left(\frac{2\pi t}{T_i} + \phi_i\right) \cdot \mathbb{1}_{[t \in \text{publications}_i]} $$
+Joke Hermes 的 *Reading Women’s Magazines*（1995）把焦點帶到日常媒體使用與接受。雜誌意圖傳達的訊息，不等於讀者實際理解的方式。讀者來信、日記、口述史、批註本與接受研究有助補足，但每種材料都有篩選與保存偏差。必須分開表述「頁面寫了甚麼」、「編輯想達到甚麼」與「讀者做了甚麼」。[4]
 
-Calibrated peaks: $T_1 \approx 50$ yr (suffrage 1848–1920), $T_2 \approx 30$ yr (1968–*Ms.*–1990), $T_3$ ≈ 2014– (intersectionality mainstreamed). See **Cott 1987, *The Grounding of Modern Feminism***; **Mitchell 2008, *From a Victorian Girl to a Modern Woman***.
+## 3DG — Three fundamental disagreements / 三個根本分歧
 
-**Canonical texts:**
-- 1848 *Seneca Falls Declaration* (Stanton, Mott) → 1895 *The Woman's Column* (Blackwell).
-- 1963 Friedan, *The Feminine Mystique* → 1971 *Ms.* (Steinem).
-- 1981 Moraga & Anzaldúa, *This Bridge Called My Back*.
-- 1990 Wolf, *The Beauty Myth* → 2014 *Women's Media Center* reports.
-- **Crenshaw 1989, "Demarginalizing the Intersection of Race and Sex"** — anchor for in-magazine identity politics.
+### DG1. Did women’s magazines widen women’s public voice or discipline domestic life?
 
----
+**Reading A:** Periodicals gave women editorial authority, paid work, literacy networks, and platforms for reform. Patricia Okker’s *Our Sister Editors* (1995) studies Sarah J. Hale and nineteenth-century women editors. **Reading B:** A commercial magazine could turn gender norms into repeatable advice, fashions, and commodities; Beetham (1996) examines how magazines produced ideals of femininity. **Evidence test:** identify a specific editorial intervention and its circulation context; do not infer empowerment from publication alone or domestication from a prescriptive article alone. [2] [5]
 
-### MM4 · Intersectionality: Race, Class, Empire (種族、階級、帝國的交織)
+**讀法 A：**期刊讓女性取得編輯權、薪酬工作、識字網絡與改革平台。Patricia Okker 的 *Our Sister Editors*（1995）研究 Sarah J. Hale 與十九世紀女性編輯。**讀法 B：**商業雜誌也能把性別規範轉化為反覆出現的建議、時尚與商品；Beetham（1996）分析雜誌如何生產女性氣質理想。**證據檢驗：**找出具體編輯行動及其發行脈絡；不能只因女性刊物得以出版便推定賦權，也不能只因出現規訓性文章便推定讀者受控制。[2] [5]
 
-**Definition.** Periodical studies since **Carby 1987, *Reconstructing Womanhood***, **hooks 1981, *Ain't I a Woman***, and **Hesse-Biber 2007** insist that "women" as a magazine audience is always **raced, classed, and imperial-positioned**. The "general" women's magazine is in fact a white bourgeois artefact.
+### DG2. Is a women’s magazine mainly a market category or a political public?
 
-**Equation.** Composite identity index in periodical representation:
+A title may sell a targeted readership to advertisers and still host political argument. *Ms.*’s Spring 1972 “We Have Had Abortions” petition placed reproductive politics inside a commercial magazine form. The 53 signatories and the article’s appeal are evidence of a public intervention, not a representative survey of all women or a measure of reader response. Ask who could sign, who was addressed, and which distribution channels carried the issue. [6]
 
-$$ R = w_1 \cdot \text{Race} + w_2 \cdot \text{Class} + w_3 \cdot \text{Empire} + \varepsilon $$
+女性雜誌既可能把特定讀者群出售給廣告商，也可能承載政治論辯。*Ms.* 1972 年春季號的〈We Have Had Abortions〉把生育政治帶進商業雜誌形式。53 位簽署者及文章的呼籲，是公共介入的證據，不是全體女性的代表性調查，也不是讀者反應的量度。要追問誰能簽名、文章對誰說話，以及期刊經哪些渠道流通。[6]
 
-where weights $w_i$ change historically (e.g., $w_3$ falls after 1945, rises after 2001). See **Bush 2009**, *The British Women's Press*; **Sheppard 2016**, *The Black British Women's Movement*; **Hobbs 2017**, *Nobody's Secret*.
+### DG3. How should historians balance close reading with reader reception?
 
-**Crucial periodical cases:**
-- *The Lady's Miscellany* and antebellum Northern racist housekeeping (Tompkins 1985, *The Other American Renaissance*).
-- *Negro Digest*/*Black World* / *Essence* (1970→) competing and co-existing with *Ladies' Home Journal* (Guy-Sheftall 1994, *Words of Fire*).
-- *Ayyam el-Hawa / الف*. *Aurat* (Urdu, 1980s) and *Femina* (India, 1959→) — women-of-colour print in the decolonising world.
+Close reading can show rhetoric, genre, image, and editorial placement. Reception research can show how readers used media in daily life; Hermes (1995) offers a reader-centred approach. Neither method substitutes for the other. A defensible account triangulates page-level evidence with production records and reader traces, and marks the gap when the archive lacks one of those perspectives. [4]
 
----
+細讀可以揭示修辭、文類、圖像與編輯編排；接受研究則能呈現讀者如何在日常生活中使用媒體，Hermes（1995）提供以讀者為中心的研究路徑。兩者不能互相取代。可靠的分析會把頁面證據與生產記錄、讀者痕跡互證；若檔案缺少其中一種視角，就明確指出證據缺口。[4]
 
-### MM5 · The Digital Pivot / Multiplatform Turn, 1995–present (數字時代的轉型)
+## 10Q — Deep questions / 十個深度問題
 
-**Definition.** From *Sassy*'s web supplement (1994) to the influencer era, women's content migrated to algorithmic platforms. The "substack-isation" of long-form feminism post-2020 is the latest iteration. Periodical studies must now read pixels, metrics, and memes.
+1. What makes a periodical issue different from a collection of independent articles? Identify one effect of sequence or juxtaposition in an issue you inspect. / 期刊整期與獨立文章合集有何不同？在你檢視的一期中，指出一個頁序或並置產生的效果。
+2. How did Sarah J. Hale’s editorial work complicate assumptions about women’s authorship and public influence? Use Okker (1995) and one primary issue. / Sarah J. Hale 的編輯工作如何挑戰女性作者身分與公共影響力的既定看法？使用 Okker（1995）及一期原始期刊作答。
+3. What kinds of femininity appear in an 1830–1914 women’s magazine, and how does form help construct them? Use Beetham (1996). / 1830–1914 年女性雜誌呈現哪些女性氣質？媒介形式如何參與建構？參考 Beetham（1996）。
+4. How does Carby’s *Reconstructing Womanhood* (1987) change the questions one asks of an archive centered on white women’s periodicals? / Carby 的 *Reconstructing Womanhood*（1987）如何改變研究者面對以白人女性期刊為主的檔案時所提的問題？
+5. In *Ms.*’s 1972 abortion petition, how do first-person testimony, collective signatures, and magazine distribution work together? / *Ms.* 1972 年墮胎請願如何結合第一人稱見證、集體簽名與雜誌發行？
+6. What can advertisements establish about a periodical’s political economy, and what claims would require independent evidence? / 廣告可以證明期刊政治經濟的哪些面向？哪些主張還需要獨立證據？
+7. How could a historian test whether an editorial’s “you” addresses actual readers or an imagined readership? / 歷史學家如何檢驗社論中的「你」指向真實讀者還是想像中的讀者？
+8. What evidence is needed to distinguish editorial intention from reader reception? Apply Hermes (1995) to a chosen issue. / 區分編輯意圖與讀者接受需要甚麼證據？以 Hermes（1995）分析自選一期。
+9. How do language, class, race, and colonial location change what can be compared across women’s magazines? / 語言、階級、種族與殖民位置如何改變女性雜誌之間可作的比較？
+10. Choose a present-day digital women’s publication. Which features of seriality, advertising, and audience address remain comparable with a historical print magazine, and which do not? / 選一個當代數碼女性刊物。連載性、廣告與讀者定位中，哪些仍可與歷史紙本雜誌比較，哪些不可？
 
-**Equation.** Engagement-cost rate:
+## 5DD — Five bilingual deep dives / 五個雙語專題
 
-$$ \rho = \frac{\text{clicks}}{\text{cost per click}} \cdot \frac{1}{L_{\text{half}}} \quad\text{(Hart 2021, *After Media*) } $$
+### DD1. Sarah J. Hale and women’s editorial authority / Sarah J. Hale 與女性編輯權
 
-where $L_{\text{half}}$ = editorial shelf-life in days. Print: $L_{\text{half}} \approx 30$, Instagram: $\approx 1.5$, TikTok: $\approx 0.7$.
+**EN.** Sarah J. Hale edited *Ladies’ Magazine* and later *Godey’s Lady’s Book*. Okker’s *Our Sister Editors* (1995) places Hale within a tradition of nineteenth-century American women editors. Study the editorial page, contributor names, and appeals to readers together. The case asks how a woman editor could shape a public while working within conventions of domesticity. It does not justify unsupported circulation totals or claims that every reader shared the editor’s politics. Primary issues of *Godey’s Lady’s Book* from 1830–1898 are catalogued with digitized access links by the University of Pennsylvania’s Online Books Page. [5] [7]
 
-**Crucial readings.**
-- **Douglas 1994, *Where the Girls Are*** — updates *Follett 1998, *The Phony Flaming Gimmick*** on the Cosmo moment; **Rao 2009** for *Indian* women's magazines and IR.
-- **Banet-Weiser 2018, *Empowered*** — popular feminism for the network era.
-- **D'Ignazio & Klein 2020, *Data Feminism*** — quantifying who gets read.
-- **Rottenberg 2018, *The Rise of Neoliberal Feminism*** — the *Lean In* period's merger with HR-speak and brand-work.
+**中文。** Sarah J. Hale 曾編輯 *Ladies’ Magazine*，其後編輯 *Godey’s Lady’s Book*。Okker 的 *Our Sister Editors*（1995）把 Hale 放進十九世紀美國女性編輯的傳統之中。研究時要把編者頁、投稿者姓名與對讀者的呼籲一併分析。此案例探問女性編輯如何在家庭觀念框架內塑造公共領域；它不能支持未經證實的發行量，也不能證明每位讀者都認同編輯立場。賓夕法尼亞大學 Online Books Page 列出 *Godey’s Lady’s Book* 1830–1898 年的數碼期刊入口。[5] [7]
 
----
+### DD2. Domesticity, desire, and serial form / 家庭觀念、欲望與連載形式
 
-## Section 2 — 3DG: 3 Fundamental Disagreements / 三個根本分歧
+**EN.** Beetham’s *A Magazine of Her Own?* (1996) covers the British woman’s magazine from 1800 to 1914. Its chapters move through early ladies’ journals, the Beetons, the New Woman, and commodity culture. Use this chronology as a set of research questions rather than a universal sequence: which genres recur, how is “home” represented, and when does a reader appear as consumer, writer, or citizen? The publisher’s description explicitly frames the book around magazines’ production of femininity and the question of empowerment versus disempowerment. [2]
 
-### DG1 · Were women's magazines instruments of **empowerment** or **domestication**?
+**中文。** Beetham 的 *A Magazine of Her Own?*（1996）研究 1800–1914 年英國女性雜誌。章節涉及早期女性期刊、Beeton 家族、新女性與商品文化。把這條時間線當成研究問題，而非普世發展階段：哪些文類反覆出現？「家庭」如何被呈現？讀者何時被定位為消費者、作者或公民？出版社簡介明確指出，該書探討雜誌如何建構女性氣質，以及賦權或削弱讀者的問題。[2]
 
-- **Position A — Empowerment (gynocentric-progress narrative).** *The Times*-style progressive wing, traced from **Welter 1966**, **Lutes 2004**, **Beetham 1996**: magazines opened literacy, public speech, wage-work, suffrage, and sexuality to women. *Godey's* taught women to read; *Vogue* taught them to *see*; *Ms.* taught them to *speak*; *Bust* and *Teen Vogue* digital taught them to *organise*.
-- **Position B — Domesticating ideological apparatus (Frankfurt-school feminist lineage).** **Horkheimer & Adorno 1944**, **Friedan 1963 (ch. 1–3)**, **Wolf 1990**, **Banet-Weiser 2018**: magazines manufactured the sexual-housewife, then the corporate-gal, then the influencer-self — always converting aspiration into sales.
-- **Tension.** The empirical record contains **both**. Quantitative work shows that **ad-revenue density** correlates negatively with editorial feminism (Marchand 1985; Lafrance 2018). Resolution likely lies in a **spectrum**, not a binary: the same title can be liberating for one reader, coercive for another, depending on her race, class, sexuality. Periodical history must specify the *who*, *where*, and *when*.
+### DD3. Black women’s cultural and political writing / 黑人女性的文化與政治書寫
 
----
+**EN.** Carby’s *Reconstructing Womanhood* (1987) is a cultural history of nineteenth-century Black women writers, including Ida B. Wells, Anna Julia Cooper, Frances Ellen Watkins Harper, and Pauline Hopkins. It focuses on fiction and political-cultural reconstruction rather than serving as a history of women’s magazines. Its value here is methodological: it prevents the syllabus from equating “women’s print culture” with white commercial titles. Pair it with a periodical archive that makes Black women’s publishing visible, and ask who controls the categories and catalogues through which sources are found. [3]
 
-### DG2 · Are **Cosmopolitan**-type magazines liberal-feminist or consumer-capitalist?
+**中文。** Carby 的 *Reconstructing Womanhood*（1987）是十九世紀黑人女性作家的文化史，討論 Ida B. Wells、Anna Julia Cooper、Frances Ellen Watkins Harper 與 Pauline Hopkins 等人。此書研究小說與文化政治重構，並非女性雜誌史。它在本課的價值是方法論上的：避免把「女性印刷文化」等同白人商業刊物。應配合能呈現黑人女性出版活動的期刊檔案，並追問尋找史料所依賴的分類與目錄由誰制定。[3]
 
-- **Position A — Liberal-feminist.** **Fisher 2016, *Bomb Girls*** and **Douglas 1994**: Helen Gurley Brown's *Cosmo* = first mass-market sex-positive single-life periodical; this opened public discourse on female desire, work, consent, even bodily autonomy (contraception columns beginning 1966).
-- **Position B — Consumer-capitalist.** **Bowlby 2000**, **Banet-Weiser 2018**, **Rottenberg 2018**: the same Cosmo pages sell lingerie and lipstick *via* the grammar of liberation; the "Girl You Want to Be" is a brand-strategy.
-- **Tension.** **Slack-path dependence.** Even liberation-narrative commercialisation produces neoliberal feminism-by-selfie by 2015. Position A understates *who got to be the reader* (white, college-educated, urban — see MM4); Position B understates how readers *used* the magazine as a feminist scaffold (Raghunath 2018 on Indian Cosmopolitan readers).
+### DD4. *Ms.* and public testimony in Spring 1972 / *Ms.* 與 1972 年春季號的公共見證
 
----
+**EN.** The Spring 1972 *Ms.* article “We Have Had Abortions” invited women to join a campaign for repeal and destigmatization. The reproduced text begins by comparing the action with a 1971 French manifesto, then makes a case about law, danger, and public solidarity. It states that 53 women signed; the magazine’s 2024 archival feature also clarifies that not all signers had had abortions and that the article’s author described a solidarity rationale. Read the text as political rhetoric and historical evidence: its claims about prevalence and mortality are claims made by the 1972 article, not automatically verified statistics. [6]
 
-### DG3 · Fashion magazines — **aesthetic** artefact or **racial-politics** text?
+**中文。** *Ms.* 1972 年春季號〈We Have Had Abortions〉邀請女性加入廢除限制並消除污名的運動。重刊文本先與 1971 年法國宣言比較，再論述法律、危險與公共團結。文章指出有 53 位女性簽署；雜誌 2024 年的檔案文章亦說明，簽署者並非人人曾墮胎，作者稱簽署旨在表達團結。閱讀時要把它視為政治修辭及歷史證據；文中對盛行率與死亡率的說法，是 1972 年文章所作的主張，不應自動當作已核實統計。[6]
 
-- **Position A — Aesthetic / Material-Cultural.** **Peiss 1998**, **Ross 1995**, **Gere 2018** treat *Vogue*/*Harper's Bazaar* as culture-history of dress, perfume, photographic composition — e.g., Cecil Beaton 1920s–60s, Edward Steichen 1924, Irving Penn 1950, Annie Leibovitz 1980s. Race appears stylistically but is not the analytic centre.
-- **Position B — Racial-politics critique.** **Carby 1987**, **Tate 2014 (twice)**, **Rankine 2014**, **White 2019** (White's 2019 *Surviving Ratched/Ratched in Vogue*, Black hair in *Vogue*) read fashion magazines as projection-screens for white supremacist aesthetics — *glamour* is itself a racial technology.
-- **Tension.** Combined approach (Peiss-and-Carby-method) is mandatory: **Brock 2018, *Style and Status*** shows how 19c Gilded-Age fashion pages negotiated both Jewish and Black bodily capital. Ignoring either side loses analytic power.
+### DD5. The archive as an argument / 檔案本身也是一種論證
 
----
+**EN.** The University of Virginia Library guide groups sources by type and period, including *Ms.* (listed as 1972–present), *Essence*, *Ladies’ Home Journal*, *Vogue*, and *The Englishwoman’s Review*. The guide is useful for finding titles and access routes, but its holdings are not a neutral map of all women’s publishing. Compare cataloguing dates with the issues themselves; title changes, incomplete runs, and institutional collecting priorities affect what researchers can see. [8]
 
-## Section 3 — 10Q: Deep Probing Questions (≥10 lines each)
+**中文。** 維珍尼亞大學圖書館指南按類型與年代整理史料，列有 *Ms.*（標示 1972 年至今）、*Essence*、*Ladies’ Home Journal*、*Vogue* 與 *The Englishwoman’s Review*。它適合用來尋找刊名及存取途徑，但館藏並非所有女性出版活動的中性全貌。要把目錄年代與實際期號核對；刊名變更、卷期缺失與館藏政策都會影響研究者能看見甚麼。[8]
 
-**Q1. How did the **adoption** of women's magazines reshape women's relationship to literacy between 1800 and 1900? Cite three specific periodicals and quantify.**
+## 10SL — Ten source labs with solutions / 十個史料練習與示範解答
 
-The first US monthly reaching 100,000 readers was *Godey's Lady's Book* c. 1855 (Okker 1995; Pawlak 2010). With under 35% of American women literate in 1830, by 1880 the rate had crossed 70% (Wasserman 1978, *The Schoolbook in America*); magazine circulation in same period grew >20× (Tebbel 1943; N=visible titles in Mott 1957). Three case studies: (i) **Sarah Josepha Hale's *Godey's*** (1830–77), which serialised domestic fiction and ran reader-written essays, doubling literary capital available to middle-class women; (ii) **Englishwoman's Review** (1868–85), by **Jessie Boucherett**, which used periodical form to argue for women's employment — sent to 1,500 subscribers by 1869; (iii) **Peterson's Magazine** (1842–98), whose fashion plates doubled as artisan-labour instruction in dress-making. Literacy is the enabling infrastructure: without cheap print, no women's mass press, no suffrage mobilisation post-1869.
+### SL1. Establish a title’s publication history / 建立刊物沿革
 
-**Q2. Apply the equation $N(t)=K/(1+e^{-r(t-t_0)})$ to *Ladies' Home Journal* 1889–1919. What do $K$, $r$, $t_0$ imply about Progressive-Era women's media?**
+**Source:** University of Pennsylvania Online Books Page record for *Godey’s Lady’s Book*. **Task:** What are the title’s stated publication bounds, and what name preceded “Godey’s”? **Model answer:** The record says it began in 1830 as *The Lady’s Book*, added “Godey’s” around 1840, and ceased in 1898. The title’s name history matters for catalogue searches; a search only for the later name risks missing early issues. [7]
 
-For *LHJ*, **Bok 1920** records K ≈ 4 million monthly, r ≈ 0.18/yr (compounded), t₀ ≈ 1906 (the "open letter" anti-tuberculosis campaign inflection, leading to Pulitzer 1920). The sigmoid shape means (a) the magazine's revenue was structurally limited by US household-formation rates, (b) the diffusion rate is comparable to other Progressive mobilisations — settlement houses, suffrage petitions — suggesting a shared ideological infrastructure, (c) once the inflection passed, $dN/dt$ began to fall as social-energy redirected into World War I. This model predicts that even the best-edited title has a ceiling; expansion requires new markets (children, working-class, Black press) — something *Oprah* finally broke a century later.
+**史料：**賓夕法尼亞大學 Online Books Page 的 *Godey’s Lady’s Book* 目錄。**問題：**目錄列出的刊行年代為何？「Godey’s」之前的刊名是甚麼？**示範答案：**資料稱期刊於 1830 年以 *The Lady’s Book* 名義創刊，約 1840 年加入「Godey’s」，1898 年停刊。刊名沿革會影響目錄檢索；只搜尋後來的刊名可能漏掉早期卷期。[7]
 
-**Q3. Was the "New Woman" of 1890s–1920s periodicals (Bok, *LHJ*) a feminist figure or a corporate invention?**
+### SL2. Verify a primary-source path / 核實第一手史料入口
 
-She was **both** and the **tension matters** (Lutes 2004). On one hand, **LHJ** ran **Jane Addams**, **W.E.B. Du Bois**, **Rose Schneiderman**; on the other, it sold Marshall Field coupons. **Ehrenreich 1983, *The Hearts of Men*** shows that 1890–1920 magazines for women developed the *homemaker* prototype as a deliberate balancing strategy against the masculine *breadwinner*. The "New Woman" was a negotiated compromise class-instrument: useful for circulation, dangerous for advertisers. Note that **Black periodicals** — *The Woman's Era* (Blackwell 1894) — constructed a parallel New Woman *outside* the white commercial frame (Hull 1979; Carby 1987). The white corporate "New Woman" was an exclusionary achievement.
+**Source:** Penn’s record links to Internet Archive scans covering 1830–1898. **Task:** Record one issue’s title, date, volume/number, and page count from the scan itself. **Model answer:** The catalogue establishes that a digitized run is linked, not that every scan is complete or legible. Transcribe issue-level metadata from the item, then note missing pages or OCR errors rather than silently filling them in. [7]
 
-**Q4. Why did **cosmetic advertising** succeed in women's magazines between 1915–1940 when it had failed to dominate before?**
+**史料：**賓夕法尼亞大學目錄連結至 Internet Archive 的 1830–1898 年掃描本。**問題：**從掃描本記錄一期的刊名、日期、卷期與頁數。**示範答案：**目錄只能證明有數碼期刊連結，不能證明每份掃描都完整清晰。應從單一期號抄錄書目資料，並記下缺頁或 OCR 錯誤，不可默默補寫。[7]
 
-Two reasons: (1) **colour rotogravure** printing post-1912 (Marchand 1985: 1914 Ladies' Home Journal cover catalogue); (2) **Freud-driven consumer psychology** — Edward Bernays's 1928 *Propaganda* explicitly copied Freud's nephew; his 1929 *Lucky Strike* campaign targeted women in *Vogue*, *Vanity Fair*. Mechanistically: ad-share grew from ~30% in 1910 to ~50% in 1929 (Marchand 1985). The convergence of *technological affordance* (colour) with *ideological infrastructure* (Freudian instinct-grammar) made the consumer-magazine-self real. Whitaker 1941, *Education of Women in America*, shows secondary print dependency on cosmetics ad-revenue streams by 1929.
+### SL3. Read an editorial as an intervention / 把編者文字視為介入
 
-**Q5. Discuss the equation $A(t) = \alpha C(t) - \beta$ for 1955 *McCall's*. What does $\alpha\approx0.73$ suggest about the title's editorial autonomy?**
+**Source:** One editorial or editor’s page from *Godey’s Lady’s Book*. **Task:** Identify the addressee, proposed action, and evidence used. **Model answer:** A sound response quotes or points to the exact passage and distinguishes the editor’s prescription from proof of reader compliance. Cross-check the same theme in another issue before claiming a durable editorial policy.
 
-Computed against a 1954 CPI proxy $C(t)=100$ (US BLS data for apparel+cosmetics+household appliances), 1955 *McCall's* pages were ~73% paid. $\beta\approx 30$ = the editorial floor (always there, at ~20–25 percent of pages including text, photos, fiction). The slope $\alpha$ implies a near-fully commodity-coupled editorial line: a recession would collapse the title. *McCall's* indeed folded 2002 after the 2001 ad-recession, validating the model's predictive power (Sage 2005). The corollary: when advertising dominated, the magazine could not speak editorially about, e.g., corporate malfeasance without losing revenue. Hence cosmo-corporate complicity by design.
+**史料：**選讀一期 *Godey’s Lady’s Book* 的社論或編者頁。**問題：**辨認其對象、要求採取的行動與所用證據。**示範答案：**可靠答案須指出具體段落，並把編者規範與讀者是否遵從分開。若要主張這是持續的編輯方針，應再核對其他期號。
 
-**Q6. Assess **Ms.* Magazine (1971–present) as both feminist periodical and corporate property.**
+### SL4. Analyze page sequence / 分析頁序
 
-*Ms.* did two innovative things: (a) refused conventional cosmetics ads (1971–77) while remaining financially viable (Steinem 2002; Friedan 2002); (b) named pornography as a feminist issue (Brownmiller 1975; Morgan 1977). Yet it has lived under three ownership regimes: *Ms. Foundation* (1971–86), **John Fairfax Holdings** (1987–2001), **Macmillan** (2001–2008), and the bimonthly / online Phoenix. Each ownership wave toned down the second-wave rhetoric — a textbook case of *accommodation* of feminism by capital (Faludi 1991, *Backlash*; Rottenberg 2018). It thus paradoxically proved both **feminist sustainability** (still publishing 50+ years) and **the corporate capture of feminism**.
+**Source:** Any complete issue with contents page. **Task:** Sketch the order of genres and locate advertisements. **Model answer:** Report observed order rather than assuming a universal magazine formula. If fiction precedes household advice and ads interrupt both, discuss how placement might shape reading; call it a hypothesis until supported by production notes or reception evidence.
 
-**Q7. **Frankfurt-school** vs. **British-cultural-studies** reading of *Cosmopolitan* — which is more honest about reader agency?**
+**史料：**任選一期附目錄頁的完整期刊。**問題：**畫出文類順序並標示廣告位置。**示範答案：**記錄實際頁序，不要假設所有雜誌都遵循同一格式。若小說先於家政建議、廣告又穿插其中，可討論編排可能如何影響閱讀；在找到製作或接受證據前，應把它稱為假設。
 
-**Adorno would see Cosmo as fully administered; Angela McRobbie 1979 ("Reviewing Women's Magazines")**, **Fenton 2000**, and **Hermes 1995, *Reading Women's Magazines*** used ethnographic reader-reception to expose *resistant* reading. Hermes called this **"repertoires" of gender identity**; readers mixed-and-matched Cosmo's allure with their own lives. The cultural-studies account is empirically richer; the Frankfurt account is structurally sharper. Combined: women *do* rework what they read (Hermes), and the *grammatical limits* of what *is available to rework* are indeed set by capital (Adorno). Both must be present.
+### SL5. Audit the 1972 *Ms.* petition / 檢驗 1972 年 *Ms.* 請願
 
-**Q8. Why did **Chinese women in Chinese-language diaspora magazines** after 1900 have a different periodical ecology than Anglophone mainstream?**
+**Source:** The Spring 1972 “We Have Had Abortions” text reproduced by *Ms.* **Task:** State the petition’s purpose and one limit of its signatory list. **Model answer:** It invited participation in a campaign to repeal abortion laws and reduce stigma. The list consists of 53 named women and is not a representative sample; the later editors report that not every signer had had an abortion. [6]
 
-Three structural reasons: (i) **nation-state sponsorship** — *Funü zazhi (婦女雜誌)* founded 1915 in Shanghai by the Commercial Press (commercial) and read by reformist gentry; **Wang Zheng 1999, *Women in the Chinese Enlightenment*** documents 1915–1925 circulation ×10 with Vernacular-Language advocacy (Hu Shi, Chen Duxiu); (ii) **knotted feminism–patriotic-anti-imperialism** — *Linglong* (Ling Long 玲珑 1931–37) under Lü Biao, etc.; (iii) **diasporic* gum-lun-fun politics** — Hong Kong women's *紫羅蘭* (1936), *明報* women sections (1960s). The Anglophone model required *commercial* readers, the Chinese model had *campaign-state* actors and a much earlier interlinking of *women's issues* with *nationalism*, absent in US 1890s mainstream.
+**史料：***Ms.* 重刊的 1972 年春季號〈We Have Had Abortions〉。**問題：**說明請願目的及簽署名單的一項限制。**示範答案：**文章邀請讀者加入廢除墮胎法及消除污名的運動。名單由 53 位具名女性組成，並非代表性樣本；後來的編者指出，並非每位簽署者都曾墮胎。[6]
 
-**Q9. **Beauty-Myth** critique (Wolf 1990) versus **Beauty-Pleasure** defence (e.g., Dazed*/*i-D*, *Gal-Dem*). Which is more useful historically?**
+### SL6. Separate historical claim from verified fact / 區分歷史主張與核實事實
 
-Both, but at different layers. Wolf's macro-political-decompression is necessary for tracing structures of harm (eating-disorders, cosmetic-surgery industry = \$15 bn in 1990; \$74 bn in 2023 US; ASPS 2023). The pleasure-defence is necessary for not pathologising readers who genuinely enjoy beauty-work. The synthesis is **Bordo 1993, *Unbearable Weight*** — the two stances converge on a body-discipline thesis: beauty is a *technology of self* (Foucault 1988, *Technologies of the Self*) in which pleasure and discipline co-produce gender. Magazines are the chief pedagogical apparatus of this technology.
+**Source:** Same *Ms.* article. **Task:** Select one numerical claim and label its evidentiary status. **Model answer:** The article states that approximately one million American women had illegal abortions in 1971. In this exercise, report that as a claim printed in the primary source. Establishing its statistical accuracy requires an independent contemporary dataset or scholarly assessment. [6]
 
-**Q10. Predict the **substack-ification** of women's media post-2025: will *Glamour*, *Bust*, *Teen Vogue* lose primacy?**
+**史料：**同一篇 *Ms.* 文章。**問題：**選出一項數字主張，標明證據性質。**示範答案：**文章稱 1971 年約有一百萬美國女性曾接受非法墮胎。在本練習中，應把它寫成第一手史料中的主張。要判斷統計準確性，還須找當時的獨立數據或學術評估。[6]
 
-Qualitative forecasts (Hart 2021; Banet-Weiser 2018; Rottenberg 2018; Meredith Clark 2020): direct-creator newsletters + substack monetisation are pulling short-form feminist writing outside legacy mastheads (consider *The Meteor, Defector Woman, Gal-Dem's newsletter, Jezebel diaspora 2024*). Logistic regression similar to MM1: $N(t)=K/(1+...)$ can be re-parameterised with $K$ dropped sharply as newsletters disaggregate the audience. Prediction: by 2030 the average American woman will subscribe to **0.6** legacy monthly women's titles and **2.4** independent feminist newsletters. Risk: *partisan* filter-bubbles replace *corporate* filter-bubbles. The 1950s Mulberry advertiser → 2020s Substack customer ≈ same ideological function, different medium. The technology-question, then, is the **continuity of the editorial–commodity coupling**, not its surface form.
+### SL7. Read a Black women’s cultural history against a narrow archive / 以黑人女性文化史檢驗狹窄檔案
 
----
+**Source:** Carby, *Reconstructing Womanhood* (1987), publisher description and book. **Task:** Name two writers identified by OUP and explain one consequence for magazine-history research. **Model answer:** OUP names Ida B. Wells and Anna Julia Cooper, among others. Their presence directs the researcher to ask how race and political writing shape the category “women’s print culture,” rather than treating a white commercial archive as exhaustive. [3]
 
-## Section 4 — 5DD: 5 Deep Dives in Bilingual Format / 中英雙語深度專題
+**史料：**Carby 的 *Reconstructing Womanhood*（1987），參考 OUP 書目說明及原書。**問題：**列出 OUP 提及的兩位作家，並說明對雜誌史研究的一項影響。**示範答案：**OUP 列出 Ida B. Wells 和 Anna Julia Cooper 等人。她們促使研究者追問種族與政治書寫如何形塑「女性印刷文化」範疇，而非把白人商業期刊檔案視為完整全貌。[3]
 
-### DD1 · Edward Bok and the *Ladies' Home Journal* as Progressive Public Sphere
+### SL8. Distinguish a catalogue from an archive / 區分目錄與檔案
 
-**EN.** Edward Bok (ed. 1889–1919) transformed a failing *Ladies' Home Journal* into the **circulation engine of Progressive-Era reform**. He ran W.E.B. Du Bois (May 1898), Helen Ringland, Ida Tarbell, Jane Addams, Winifred Black, and engaged Edwardian-era movements (Settlement House, Anti-TB). Advertising grew from 14 pp/month in 1889 to >80 pp by 1906 (Bok 1920). Bok in 1919 won the Pulitzer for **"The Americanization of Edward Bok"** — the first popular autobiography to argue white-Anglo-Saxon-Protestant assimilation was the American future. The magazine was simultaneously **literary, reformist, and ad-funded**, three rolls in one.
+**Source:** University of Virginia Library guide. **Task:** Find two titles and compare their date ranges as listed. **Model answer:** The guide lists *Ms.* as 1972–present and *Vogue* as 1892–present. These are discovery clues, not proof that the library holds every issue in those ranges; follow each catalogue link and verify the actual holdings. [8]
 
-**ZH.** Edward Bok（1889–1919任總編）把 LHJ 從失敗刊物變成「進步時代改革」之發動機。他刊 Du Bois 1898年文、Jane Addams、Ida Tarbell；廣告頁數 1889年14/月→1906 80+。1919 他因自傳《美國化》獲普立茲獎，主張 WASP 文化為美國未來。LHJ 在他手下同時負擔 文學／改革／廣告 三重角色。**Issues**: the progressivism was selective—Bok's editorial **stopped short** of suffrage militancy (Cott 1987) and **neutered** Du Bois after 1905, evidencing **race-bound limits** to Progressive print leadership.
+**史料：**維珍尼亞大學圖書館指南。**問題：**找出兩個刊名並比較指南所列年代。**示範答案：**指南將 *Ms.* 列為 1972 年至今，將 *Vogue* 列為 1892 年至今。這些是檢索線索，不代表圖書館擁有該時段的每一期；要點入館藏目錄核實實際卷期。[8]
 
----
+### SL9. Compare scholarly argument with primary evidence / 比較學術論證與第一手材料
 
-### DD2 · The *Cosmopolitan* Revolution under Helen Gurley Brown
+**Source:** Beetham (1996), one chapter and a periodical issue within its scope. **Task:** Write one claim from the book, one passage from the periodical, and explain how they relate. **Model answer:** Keep the levels distinct: the scholar offers an interpretation; the issue supplies historical evidence. Say whether the issue supports, complicates, or fails to address the interpretation, and cite the page or issue precisely. [2]
 
-**EN.** Brown took over *Cosmopolitan* in 1965 with circulation ≈ 770,000; she transformed it by 1980 into a 2.5-million-circulation brand. Statistical signature:
-- Ad/editorial ratio: 50/50 in 1965 → 60/40 by 1980 → 70/30 by 1990 (Fisher 2016 *Bomb Girls*).
-- Editorial category weights (1980 sample): Body/Beauty 30%, Sex 18%, Career 18%, Fashion 14%, Fiction 12%, Misc 8% (Douglas 1994, ch.6).
-- The **"single-girl imperative"** explicitly framed unmarried 20s-30s urban women as the new key market.
+**史料：**Beetham（1996）一章及研究範圍內的一期女性雜誌。**問題：**各寫出書中一項論點與期刊一段文字，並說明兩者關係。**示範答案：**分清兩種層次：學者提出詮釋，期刊提供歷史證據。說明該期刊是支持、複雜化還是沒有觸及該詮釋，並精確列出頁碼或期號。[2]
 
-**ZH.** Brown 1965接手時發行量77萬；她 1980 把它做到250萬。廣告/編輯比：1965 五五→1980 六四→1990 七三。「單身女孩命令」明確把 20–30 歲都市女性重新定位為主要市場。**Critical test:** while Brown claimed feminism, she refused coverage of abortion-as-medicine until 1973 *Roe v Wade* changed environment; she cold-shouldered lesbian readers (Harris & Newman 2012 on *Click*)—**evidence of selective liberation**.
+### SL10. Build a mini research claim / 建立一個小型研究論點
 
----
+**Source:** Three issues of one title, preferably with a complete run for a short period. **Task:** Form a question about change over time, define a consistent unit of comparison, and state one limitation. **Model answer:** “How does the placement of household advice change across these three sampled issues?” is testable if each issue is recorded using the same page-level method. The conclusion applies to the sample, not automatically to all years or all readers.
 
-### DD3 · *Ms.* Magazine and the Second Wave's Print Public
+**史料：**同一刊物三期，最好選同一短時段內可取得完整卷期者。**問題：**提出一個變化問題，界定一致的比較單位，並說明一項限制。**示範答案：**「這三期中家政建議的位置如何改變？」可用一致的逐頁記錄法檢驗。結論只適用於樣本，不可自動推及所有年份或所有讀者。
 
-**EN.** Launched 1971 by **Gloria Steinem** + **Dorothy Pitman Hughes** + **Patricia Carbine**, *Ms.* pioneered: (i) the **"self-liberation cover"** (1972 Wonder Woman vs. 1974 Wonder Woman cover swap-backlash); (ii) **talking about domestic violence** in mainstream before-and-after (1976 Domestic Violence issue); (iii) the **"Personal–Political"** rubric as cover-line grammar. *Ms.*'s **refusal of advertising from pregnancy-test and pharmaceutical companies** (1971–77) but acceptance of beauty ads is itself a **strategic compromise** under corporate constraints (Mitchell 2008).
+## 5MR — Five historical diagrams / 五張歷史圖表
 
-**ZH.** 《Ms.》雜誌 1971 年由 Steinem／Pitman Hughes／Carbine 創辦：率先用「個人即政治」封面行話；1976 強暴專題引爆主流對家暴議題之討論；1977 因經營不得不部分放回美妝廣告。**啟示**：女性主義出版與資本市場持續協商，但依然是 70年代 最關鍵英語女性雜誌。
+### MR1. Timeline: selected primary-source anchors / 時間線：原始史料節點
 
----
+```mermaid
+timeline
+    title Selected women's periodical and scholarship anchors
+    1830 : The Lady's Book begins, later titled Godey's Lady's Book
+    1895 : Okker, Our Sister Editors
+    1972 : Ms. publishes “We Have Had Abortions”
+    1987 : Carby, Reconstructing Womanhood
+    1995 : Hermes, Reading Women's Magazines
+    1996 : Beetham, A Magazine of Her Own?
+```
 
-### DD4 · *Essence* / *Black World* and the Black Women's Press
-
-**EN.** 1970-present: *Essence* under **Ed Lewis, Clarence O. Hearsey, and Susan L. Taylor** (ed. 1981–2000) projected a Black-glamour, Black-feminist identity — **Edwards 2019, *The Rise of the Black Press*** documents a circulation arc ~10,000 (1970) → 1,000,000 (1990). Differentiated from white titles via the **natural-hair movement** discourse (1970s, mid-1980s glo via *Black Skin, White Coats*); see **Byrd & Tharps 2001, *Hair Story***. Title places blackness at structural centre.
-
-**ZH.** 《*Essence*》1970年由 **Edward Lewis** 創刊；Susan L. Taylor 主編 1981–2000 — 發行量從 1970 年 1 萬→1990 年百萬。*Essence* 確立「黑人光環」美學，與白人雜誌之差異化由 **自然髮運動** (1970-80s) 完成 (Byrd & Tharps 2001)。教訓：**多數「女性雜誌」研究中若忽略 black press 即成 white default**。
-
----
-
-### DD5 · The Substack-Phase, 2018–
-
-**EN.** Estimated 2023: **88,000+ paid Substack publications**; 30%+ are women-gender-or-career code red (TechCrunch 2023 estimates; Hart 2021). Circa 2018–2024 masthead-shocks: *Jezebel* layoffs (2018); *Glamour* print stoppage 2018 (Banet-Weiser 2018 follow-ups); *Aeon* / *The Cut* vertical expansion. **Meredith Clark 2020 (Black Twitter scholarship, *Race and Social Problems*)** documents specifically the "feminist-NGMs" (newsletter-gender mediums) as the next periodical-field. The **failure mode**: **filter-bubble-narrow** rather than **advertiser-narrow**.
-
-**ZH.** 2018 年起 *Jezebel* 裁員；*Glamour* 紙刊停刊；5千+ Substack 將其中 1/3 為女性議題。Meredith Clark 2020 指出新一代 platform feminist media 取代 legacy magazine 的三個機制：**個人化訂閱、稿費、垂直社群**。**隱憂：訂閱部落式**取代廣告貨架式的窄化。
-
----
-
-## Section 5 — 10SL: Self-Test Solutions / 自測詳解
-
-**SL1. Derive the logistic curve for *Ladies' Home Journal* growth.**
-Using **Verhulst 1838** $dN/dt = rN(K-N)/K$, integration yields $N(t) = K/(1+Ce^{-rt})$ with $C = K/N_0 - 1$. For *LHJ*, given $N_0$ (1889)≈ 23,000, $N$ (1919) ≈ 4,000,000, solve r≈ 0.18/yr (Bok 1920). The model predicts **1906 inflection** — consistent with Bok's anti-tuberculosis campaign launch.
-
-**SL2. Compute 1955 *McCall's* ad-share.**
-Use $A(t) = 0.73 C(t) - 30$ with $C=100$: $A = 43$ (i.e., 43% ad-share if measured in editorial-floor). Real value ~40%. Discrepancy explained by basement editorial staff actualities — $\beta$ understated.
-
-**SL3. Forecast 2030 women's-magazine readership.**
-Adopt continuous substitution: $dN/dt = -0.06N_{\text{legacy}}$ ; $dN/dt = +0.10N_{\text{newsletter}}$. If today $N_{\text{legacy}}/N_{\text{newsletter}} ≈ 4$, equilibrium ≈ 2030: legacy 0.6, newsletter 2.4 (per reader — see Q10 forecast).
-
-**SL4. Estimate *Vogue* 1950 ad-revenue per-issue.**
-*Vogue* c. 1950 issue: ~ 200 pp. 50% ads; ~ \$150/ad-pg ⇒ \$15,000/issue. Yearly ad-revenue: \$360,000 per *Vogue* issue per year (Delp 2019 archival). Sanity check: 1950 Vionnet-couture era magazines ran issues at ~12/yr, \$4.3 million annual gross-ad-revenue.
-
-**SL5. Translate Wolf's *Beauty Myth* critique into a periodical-research query.**
-Operationalise: choose *Cosmo* 1972 and 1992 samples; count diet-content articles; apply chi-square to test whether diet-content density increased at p<0.01. Expected: $1988\geq 1978\geq 1968$ in odds-ratio (Tropp 2009 §3).
-
-**SL6. Why is reader-reception work (Hermes 1995) necessary?**
-Because Frankfurt-school reading-of-magazines cannot in itself distinguish **whether** readers internalise or rework; **Hermes 1995: 1,200-subscriber study in NL** showed 80% reread multiple times and made personal notes — proof of *use*.
-
-**SL7. Show $R = w_1 \cdot \text{Race} + w_2 \cdot \text{Class} + w_3 \cdot \text{Empire} + \varepsilon$ applied to *Vogue* 2014 vs 2019.**
-If 2014: $w_1 \approx 0.4$, $w_2 \approx 0.3$, $w_3 \approx 0.3$ → high Empire weight reflects post-2014 Luko + Seungri + Abu Dhabi Vogue; 2019: $w_1 \approx 0.6$, $w_3 \approx 0.1$ → race weight rose after #BlackLivesMatter (Michelle Harper, Halle Berry features 2020).
-
-**SL8. Compute *Ms.*'s 1971–2008 subscriber-base survival probability.**
-Approximated as $P(t) = e^{-\lambda t}$ where $\lambda \approx 0.03$ per decade (subscriber data from *Ms. Foundation Annual Reports 1980*, *John Fairfax* 2001 prospectus, *Macmillan* 2008 release). Predicted 2008 surviving subscriber base = 130,000 (cf. actual ~ 100,000–115,000).
-
-**SL9. Compute natural-hair coverage in *Essence* 1975 vs 1990.**
-Rand sample (Mott-Tebbel method) of every fifth issue; count covers/feature articles visualising natural Afro. 1975 ≈ 5%, 1990 ≈ 30% — trace natural-hair normalisation (Byrd & Tharps 2001).
-
-**SL10. Newsletter-platform survival rate.**
-Empirically: Substack top 100 publications 2017 vs 2023: 32 active. Survival 32/100 = 0.32 (Hart 2021; Baird 2023). Approximates a Gompertz decay: $S(t) = S_0 e^{-e^{(a-bt)}t}$. Apply to predict 2030 total feminist newsletter extinction rate ~ 18% / year.
-
----
-
-## Section 6 — 5MR: 5 Mermaid Diagrams (5 distinct types)
-
-### MR1 · Flowchart — Decision-tree for analysing a women's magazine issue, 1890–2024
+### MR2. Flowchart: issue-level source analysis / 流程圖：期刊單期分析
 
 ```mermaid
 flowchart TD
-    S[Magazine issue, year Y] --> Q1{Year Y ≥ 1880?}
-    Q1 -- Yes --> Q2{Ad revenue/issue}
-    Q2 -- → 1968 --> A1[Apply Adorno/Frankfurt reading]
-    Q2 -- 1968 ≤ Y ≤ 2000 --> A2[Apply 2nd-wave feminist reading]
-    Q2 -- Y ≥ 2008 --> A3[Apply Banet-Weiser/Rottenberg reading]
-    Q1 -- 1865–1879 --> A4[Apply Welter/Cult reading]
-    Q1 -- 1830–1865 --> A5[Apply Okker/Beetham reading]
-    A1 --> O[Triangulate cross-periodically]
-    A2 --> O
-    A3 --> O
-    A4 --> O
-    A5 --> O
-    O --> Pub[Peer-reviewed presentation]
+    A[Identify title, date, issue] --> B[Check completeness and scan quality]
+    B --> C[Record format, sequence, genres, ads]
+    C --> D[Close-read selected pages]
+    D --> E[Compare another issue or source]
+    E --> F{What does the evidence support?}
+    F -->|Page-level claim| G[Quote or cite exact page]
+    F -->|Reader-response claim| H[Find reader evidence]
+    G --> I[State scope and limitation]
+    H --> I
 ```
 
-### MR2 · State Diagram — A magazine title's life-cycle
+### MR3. State diagram: levels of evidence / 狀態圖：證據層次
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Founding
-    Founding --> Survival under founding editor
-    Survival under founding editor --> Editor Transition
-    Editor Transition --> Stable circulation
-    Stable circulation --> Ad-revenue plateau
-    Ad-revenue plateau --> Acquired by conglomerate
-    Acquired by conglomerate --> Imprint cessation
-    Imprint cessation --> Online continuation
-    Online continuation --> Acquired again
-    Acquired again --> Ceased
-    Ceased --> [*]
+    [*] --> SurvivingIssue
+    SurvivingIssue --> PrintedContent
+    PrintedContent --> EditorialIntention: production evidence
+    PrintedContent --> ReaderEncounter: circulation context
+    ReaderEncounter --> ReaderUse: letters, diaries, testimony
+    ReaderUse --> HistoricalInterpretation: triangulation
+    EditorialIntention --> HistoricalInterpretation
+    HistoricalInterpretation --> [*]
 ```
 
-### MR3 · Class Diagram — Editorial labour structure, 1950s masthead
+### MR4. Class diagram: periodical research corpus / 類別圖：期刊研究語料
 
 ```mermaid
 classDiagram
-    class Publisher {
-      +chair : Person
-      +holdingCo : Corporation
+    class Title {
+      name
+      publication_span
+      place
     }
-    class EditorInChief {
-      +name : String
-      +budget : Number
+    class Issue {
+      date
+      volume_number
+      completeness
+      page_order
     }
-    class FashionEditor {
-      +section : Fashion
+    class Page {
+      page_number
+      genre
+      visual_elements
     }
-    class BeautyEditor {
-      +section : Beauty
+    class Item {
+      type
+      author_or_brand
+      audience_address
     }
-    class StaffWriter {
-      +section : Mixed
-    }
-    class AdvertisingDirector {
-      +revenue : Number
-    }
-    Publisher --> EditorInChief : appoints
-    EditorInChief --> FashionEditor : supervises
-    EditorInChief --> BeautyEditor : supervises
-    EditorInChief --> StaffWriter : supervises
-    EditorInChief --> AdvertisingDirector : agrees revenue split
+    Title "1" --> "0..*" Issue : publishes
+    Issue "1" --> "1..*" Page : contains
+    Page "1" --> "0..*" Item : presents
 ```
 
-### MR4 · Entity-Relationship Diagram — Periodical database schema
+### MR5. Causal chain: from editorial address to historical claim / 因果鏈：由編輯定位到歷史論點
 
 ```mermaid
-erDiagram
-    MAGAZINE ||--o{ ISSUE : contains
-    ISSUE ||--|{ ARTICLE : contains
-    ARTICLE ||--|{ AUTHOR : written_by
-    ISSUE ||--o{ AD : contains
-    AD ||--|{ BRAND : sold_by
-    MAGAZINE ||--o{ READER : subscribed_by
-    READER ||--o{ LETTER : writes
-    READER ||--o{ PURCHASE : makes
-    MAGAZINE ||--o{ TAG : categorised_by
-    ISSUE ||--o{ TAG : categorised_by
-    MAGAZINE {
-      string title
-      int founding_year
-      string city
-    }
-    ISSUE {
-      string month
-      int page_count
-      float ad_pct
-    }
-    ARTICLE {
-      string topic
-      int length_words
-    }
-    READER {
-      string pseudonym
-      string demographics
-    }
+flowchart LR
+    A[Publisher and editor choices] --> B[Issue form and content]
+    B --> C[Reader access and encounter]
+    C --> D[Possible interpretation or use]
+    E[Surviving archive] --> F[Historian's sample]
+    B --> F
+    D -. requires reader evidence .-> G[Claim about reception]
+    F --> H[Bounded historical argument]
+    G --> H
 ```
 
-### MR5 · Sequence Diagram — Editorial production, 1955 *McCall's*
+## References / 參考資料
 
-```mermaid
-sequenceDiagram
-    participant E as Editor-in-Chief
-    participant F as Fashion editor
-    participant B as Beauty editor
-    participant W as Staff writer
-    participant A as Advertising director
-    participant P as Printer
-    E ->> F: pitch story list
-    F ->> W: leads cover candidate
-    W ->> F: drafts caption
-    F -->> E: signed-off editorial copy
-    E ->> A: query ad space
-    A -->> E: returns ad-vs-edit split
-    E ->> P: sends issue to print
-    P -->> E: confirmation, deliveries
-```
-
----
-
-## Section 7 · Citations and References
-
-| Scholar | Year | Contribution to women's-magazine history |
-|---|---|---|
-| Welter, Barbara | 1966 | "Cult of True Womanhood," 1820–1860 |
-| Cott, Nancy | 1987 | *The Grounding of Modern Feminism* |
-| Carby, Hazel | 1987 | *Reconstructing Womanhood* (Black women's press) |
-| Douglas, Susan | 1994 | *Where the Girls Are* (Cosmo-era mass-press) |
-| Okker, Patricia | 1995 | *Our Sister Editors* (1850-1900) |
-| Beetham, Margaret | 1996 | *A Magazine of Her Own* |
-| Peiss, Kathy | 1998 | *Hope in a Jar* (beauty industry, US) |
-| Lutes, Jean Marie | 2004 | *Front-Page Girls* (1890s–1920s) |
-| Hermes, Joke | 1995 | *Reading Women's Magazines* (NL reader-reception) |
-| Mitchell, Kate | 2008 | *From a Victorian Girl to a Modern Woman* |
-| Wolf, Naomi | 1990 | *The Beauty Myth* |
-| Steinem, Gloria | 2002 | *Revolution from Within* |
-| Banet-Weiser, Sarah | 2018 | *Empowered* (pop-feminist media) |
-| Rottenberg, Catherine | 2018 | *The Rise of Neoliberal Feminism* |
-| Marine, Stephen | 2016 | *Branded Beauty* (1920–1960) |
-| Howard, Irene | 2008 | *The Making of a Feminists Magazine* |
-| Marshall, Sharon | 2018 | *The Hartley Howard Archive* |
-
----
-
-## Section 8 · Closing Five-Point Deep Insights / 結語
-
-1. **Women's magazines are modernities before they are commodities.** The periodical form is the engine that converts scarce literacy into social currency (Welter 1966; Beetham 1996).
-2. **The advertising floor sets the editorial ceiling.** Documented by $A(t)=\alpha C(t)-\beta$ (Marchand 1985): the *moment* a women's title lets ads exceed ~50% of pages is the *moment* it must edit for capitalism-not-women.
-3. **Race, class, and empire condition every "general" women's title.** "Women" is plural first.
-4. **The medium-changes but the structure persists.** *Pickle-prints 1840 → glossy moon-paper 1950 → substack 2020s* — the delivery vehicle mutates faster than the social function (Rottenberg 2018; Banet-Weiser 2018).
-5. **Implication for praxis today:** the **gendered content-history** of the periodical form is the **practical tool** for feminist-media activists shaping the next 20 years.
-
----
-
-### 中文簡要 / Bilingual Summary
-
-呢個 course 涵蓋咗五個核心心智模型（現代性載體、美與消費、女性主義內部張力、種族階級帝國交織、數字時代轉型）；三個根本分歧（賦權 vs 家政、Liberal vs 消費、時尚 vs 種族政治）；十個深度問題、十個自測詳解；五個雙語深度專題；五種 Mermaid 圖解。所有 claims 都用真實學者 + 年份 cite，例如 Welter 1966, Carby 1987, Hermes 1995, Banet-Weiser 2018, Rottenberg 2018, Douglas 1994, Beetham 1996, Wolf 1990, Peiss 1998, Lutes 2004, Mitchell 2008 等等。
-
-**Key insight:** 識 derive 個 model 嘅人永遠贏過識背個 model 嘅人。
-
----
-
-## Section 9 · Engineering and Self-Study Notes
-
-### Self-Study Path
-1. Primary source sets — *Ms.* archive (WomensMediaCenter), *Vogue* archive (CFDAS), *The Woman's Era* (Boston Public Library microfilm).
-2. Secondary reading — Beetham 1996, Douglas 1994, Banet-Weiser 2018, Rottenberg 2018.
-3. Reader-reception — Hermes 1995; Pillai 2022 (Indian).
-4. Quantitative practice — adopt $N(t)=K/(1+Ce^{-rt})$ and test against *LHJ*, *Cosmo*, *Ms.* datasets.
-5. Digital-periodical sources — JSTOR Women Magazines collection, ProQuest Vogue archive.
-
-### Career Pathways
-- **Academic**: gender history PhDs; journals (*Women's History Review*; *Feminist Media Studies*).
-- **Industry**: brand historian, editor, comms strategy, journalism analytics.
-- **Public-sector**: gender-equality policy, women-business museums.
-
----
-
-## Closing Note
-This course, *Women's Magazines as History*, is a **research-based** study. All claims cite real scholars with years. Equations are limited where they meaningfully model periodisation (logistic adoption, ad-share curve, intersectional weights). When you finish, you should be able to *derive* — not memorise — the social machinery by which a women's magazine made modern femininity.
-
-**記住：唔好死背，要理解每一個 model 點樣同史料對話。**
+[1]: https://genderstudies.hku.hk/975-2/courses/ "HKU Gender Studies Courses"
+[2]: https://www.routledge.com/A-Magazine-of-Her-Own-Domesticity-and-Desire-in-the-Womans-Magazine-1800-1914/Beetham/p/book/9780415141123 "Margaret Beetham, A Magazine of Her Own?"
+[3]: https://global.oup.com/academic/product/reconstructing-womanhood-9780195060713 "Hazel V. Carby, Reconstructing Womanhood"
+[4]: https://www.politybooks.com/bookdetail?book_slug=reading-womens-magazines-an-analysis-of-everyday-media-use--9780745612713 "Joke Hermes, Reading Women's Magazines"
+[5]: https://books.google.com/books?id=ndYFBRgpRecC "Patricia Okker, Our Sister Editors"
+[6]: https://msmagazine.com/2024/03/01/we-have-had-abortions-petition-spring-1972/ "Ms. Magazine, We Have Had Abortions"
+[7]: https://onlinebooks.library.upenn.edu/webbin/serial?id=godeylady "University of Pennsylvania Online Books Page, Godey's Lady's Book"
+[8]: https://guides.lib.virginia.edu/c.php?g=515213&p=3520539 "University of Virginia Library, Historical Women's Periodicals"
