@@ -1,506 +1,281 @@
 # FYS 66K 笑的哲學 / The Philosophy of Laughter
 
-**Instructor**: Peter E. Gordon
-**Department**: History, Harvard
-**Official source**: firstyearseminarprogram.college.harvard.edu
-**Big Question**: 什麼讓我們覺得好笑？為什麼？
-**Style**: research-based
+**課程類型 / Course type:** Harvard First-Year Seminar（哈佛一年級研討課）  
+**教師 / Instructor:** Peter Gordon  
+**官方課程紀錄 / Official listing:** Harvard Department of History lists FYS 66K in Fall 2025, Wednesdays 12:45–2:45. The linked Canvas page requires Harvard login, so this guide does not infer a private syllabus. [1]  
+**核心問題 / Guiding question:** 笑是什麼？笑聲能揭露認知、身體、群體規範或權力關係嗎？ / What is laughter, and what can it disclose about cognition, embodiment, social norms, and power?
 
----
+> **閱讀方法 / How to use this guide:** 先讀 5MM 的理論，再用 3DG 比較可爭辯之處；讀 10Q 時回到原文；以 10SL 練習逐句分析史料；最後用 5MR 整理年代、論證與政治語境。理論是待檢驗的解釋，不是可互換的「五種答案」。
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+## 5MM — 五個核心心智模型 / Five mental models
 
-### 1. 笑的傳統理論 (Traditional Theories of Laughter)
-**真實學者**: Henri Bergson (法國哲學家) —《笑》(1900) 分析笑的社會功能。  
-**真實事件**: 17世紀霍布斯的「優越感理論」；18世紀康德的「不一致理論」；19世紀斯賓塞的「溢溢理論」。  
-**真實數字**: 西方哲學傳統中至少有5種主要的笑理論。
+### MM1. 笑的對象：優越感、比較與自我定位 / Laughter as superiority and self-positioning
 
-### 2.  Freud的笑理論 (Freud's Theory of Humor)
-**真實學者**: Sigmund Freud (維也納) —《玩笑及其與無意識的關係》(1905) 分析笑的心理機制。  
-**真實事件**: Freud的笑理論與他的精神分析理論緊密相連；笑的「釋放」功能；禁忌話題的笑話。  
-**真實數字**: Freud認為笑是釋放心理緊張的機制。
+Thomas Hobbes 將笑描述為「突然的榮耀」（sudden glory）：人突然察覺自己的優勢，或拿別人的缺陷作比較，因而自我喝采。《利維坦》第一部第六章（1651）同時批判嘲笑他人缺點的習慣，稱其顯示怯弱。這一理論把笑從純粹身體反應帶進人際關係：問「誰笑、笑誰、比較的標準由誰設定？」[2]  
 
-### 3. 不一致理論與認知科學 (Incongruity Theory and Cognitive Science)
-**真實學者**: John Morreall (威廉與瑪麗學院) — 分析笑認知科學基礎。  
-**真實事件**: 笑的認知機制研究；預期與現實的不一致觸發笑；笑的反射性本質。  
-**真實數字**: 嬰兒在約3-4個月大時開始笑。
+Hobbes’s “sudden glory” account treats laughter as a flash of self-approval, often triggered by comparison with another person’s defect. In *Leviathan*, Part I, chapter 6 (1651), Hobbes also condemns habitual laughter at others’ defects as a sign of weakness. The model directs attention to status: who laughs, who is laughed at, and who controls the standard of comparison? [2]
 
-### 4. 社會與文化維度 (Social and Cultural Dimensions of Laughter)
-**真實學者**: Mary Douglas (倫敦經濟學院) —《純潔與危險》(1966) 分析笑的社會功能。  
-**真實事件**: 笑的社會界限功能；笑話中的禁忌話題；黑色幽默的文化意義。  
-**真實數字**: 不同文化中約有60%的笑話涉及禁忌話題。
+**適用與限制 / Use and limit:** 它能解釋羞辱式笑聲，卻難以單獨說明自嘲、朋友共享的遊戲笑聲，或不含明確勝負的文字笑話。/ It explains ridicule well, but by itself struggles with self-deprecation, affiliative play, or wordplay without an obvious winner.
 
-### 5. 笑的道德與政治維度 (Moral and Political Dimensions of Laughter)
-**真實學者**: Simon Critchley (紐約大學) —《論幽默》(2002) 分析笑的政治性。  
-**真實事件**: 政治諷刺的歷史；納粹的笑話；種族主義笑話的道德問題。  
-**真實數字**: 納粹集中營中的笑話是研究笑話政治功能的重要歷史資料。
+### MM2. 笑的結構：期待落空 / Laughter as failed expectation
 
----
+Immanuel Kant 在《判斷力批判》第 54 節（1790）把笑描述為「緊繃期待突然化為虛無」(“the sudden transformation of a strained expectation into nothing”)。笑話先讓聽者形成推論，再用結尾使推論失效；理論焦點是期待如何被建立、改寫與終止，而非單純的「出乎意料」。[3]  
 
+In §54 of *Critique of the Power of Judgment* (1790), Kant describes laughter as the sudden transformation of a strained expectation into nothing. A joke guides an inference and then cancels it. The question is not merely whether an ending is surprising, but how the setup makes a particular expectation feel compelling before it collapses. [3]
 
+**適用與限制 / Use and limit:** 對 punchline 與誤解有效；若笑聲依賴羞辱、社群身分或長期文化知識，形式分析便不足以解釋其道德與歷史重量。/ Useful for punchlines and misdirection; insufficient when laughter depends on humiliation, identity, or historically specific knowledge.
 
-### Key equations (S.I. units where applicable)
+### MM3. 笑的社會規訓：活物上的機械性 / Laughter as social correction of rigidity
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+Henri Bergson 在《笑：論滑稽的意義》（1900）提出，當活人的身體或行為顯得僵硬、像機器一樣重複時，便可能令人發笑；笑也具有社會功能，提醒個人重新適應群體生活。他不是只說「跌倒很好笑」，而是追問社會如何藉笑懲戒不合時宜的自動化習慣。[4]  
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+In *Laughter: An Essay on the Meaning of the Comic* (1900), Henri Bergson argues that rigidity and mechanical repetition imposed on living behavior can appear comic. Laughter also performs social correction by pressuring people to adapt. His claim is not simply that falling is funny; it asks how a group disciplines habits it sees as inflexible. [4]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**適用與限制 / Use and limit:** 它可以解讀喜劇人物與群體規範，也能暴露「正常」標準的排斥性；但不應把社會制裁自然化，或假定被笑者確有可改正的缺點。/ It illuminates comic character and norms, including exclusionary norms, but should not naturalize punishment or presume that the target deserves correction.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### MM4. 笑話作為心理工作 / Jokes as psychic work
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+Sigmund Freud 的《笑話及其與無意識的關係》（德文初版 1905）分析雙關、凝縮、歧義和禁忌欲望如何讓被壓抑的內容以可接受的形式出現。此模型要求細讀笑話的措辭與聽者反應，而不是將每個笑都簡化成「壓力釋放」。Freud 的說法是特定精神分析理論，不是已由單一笑話證明的普遍定律。[5]  
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+Sigmund Freud’s *Jokes and Their Relation to the Unconscious* (first published in German in 1905) analyzes condensation, ambiguity, and taboo desire as techniques through which jokes can make otherwise inhibited material speakable. The method is close reading of wording and response, not the blanket claim that every laugh releases tension. Freud’s account belongs to a psychoanalytic framework; one joke cannot establish it as a universal law. [5]
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**適用與限制 / Use and limit:** 它使語言形式和禁忌成為分析材料；但解讀者須證明推論如何從文本而來，不能把任意聯想當成作者或聽者的潛意識事實。/ It makes linguistic form and taboo analytically visible, but interpretation must be textually argued rather than presented as proof of a speaker’s unconscious.
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+### MM5. 笑聲的政治效力：批評、連帶與風險 / Laughter’s politics: critique, solidarity, and risk
 
-### 分歧一：笑是「理性的」還是「非理性的」
-**學者A**: 認知科學觀點  
-論點：笑是一種認知反應，有其理性基礎。
+笑話可以嘲諷權威，也可能只提供短暫宣洩，甚至重申群體偏見。German History in Documents and Images 所收第三帝國「耳語笑話」同時附上史料問題：講反政權笑話是否就是抵抗？來源包括後來出版的笑話集，不能自動視作逐字、具代表性的民意調查。[6]  
 
-**學者B**: 存在主義觀點  
-論點：笑揭示了人類存在的荒謬性，是非理性的。
+Humor can ridicule authority, offer temporary relief, or reproduce prejudice. The German History in Documents and Images collection of Third Reich “whisper jokes” explicitly asks whether telling an anti-regime joke amounts to resistance. Its jokes are drawn from later published collections, not a verbatim, representative poll of German opinion. [6]
 
-### 分歧二：笑話的道德地位
-**學者A**: 自由派觀點  
-論點：笑話不應被審查，言論自由優先。
+**分析步驟 / Analytic sequence:** 先辨認講述者、聽者、目標與傳播場所；再查笑話何時記錄、由誰保存；最後分開「嘲弄」、「風險承擔」、「組織化行動」三個判斷。/ Identify teller, audience, target, and venue; establish when and by whom the joke was recorded; then distinguish ridicule, risk-taking, and organized action.
 
-**學者B**: 批評者  
-論點：某些笑話強化了有害的刻板印象，應被抵制。
+## 3DG — 三個根本分歧 / Three deep disagreements
 
-### 分歧三：幽默的普遍性
-**學者A**: 普遍論觀點  
-論點：笑的生理機制是普遍的。
+### DG1. 笑是個人情緒，還是社會裁決？ / Is laughter an individual response or a social judgment?
 
-**學者B**: 文化論觀點  
-論點：什麼是可笑的取決於文化。
+**Hobbes（1651）**把笑連結到個人比較與突然自我肯定；**Bergson（1900）**則把笑視為群體對僵化行為的社會制裁。[2] [4] 前者預測笑者的地位感很重要；後者預測群體規範和被笑者的適應性很重要。用同一段笑聲檢驗：若無比較卻有群體矯正，Hobbes 需要補充；若笑聲私下發生且無規訓效果，Bergson 需要補充。  
 
----
+**Hobbes (1651)** links laughter to individual comparison and sudden self-approval; **Bergson (1900)** treats it as social correction of rigidity. [2] [4] The former predicts that the laugher’s sense of rank matters; the latter predicts that group norms and the target’s adaptability matter. Test both against one episode: laughter without comparison but with group correction challenges Hobbes; private laughter without a disciplinary effect challenges Bergson.
 
-## 問題 3：10 個 PROBING 深度問題
+### DG2. 笑話是否有可分析的形式，或必須放回聽者心理？ / Does a joke have an analyzable form, or must it be explained through the hearer’s psyche?
 
-1. 比較康德、霍布斯和Bergson的笑理論：這三個理論哪一個最準確地解釋了為什麼我們會笑？
+**Kant（1790）**強調期待的建立與突然崩解；**Freud（1905）**把雙關等技術連到心理禁制與無意識。[3] [5] Kant 可解釋笑點何以「轉折」；Freud 追問某些轉折為何令人愉悅、能說出什麼被壓住的內容。爭點在於：形式足以解釋笑聲嗎？若採心理解釋，何種文本證據足以支持欲望或壓抑的推論？  
 
-2. Freud的笑話理論如何與他的精神分析理論相連？笑話如何成為研究人類心理的窗口？
+**Kant (1790)** emphasizes the construction and collapse of expectation; **Freud (1905)** connects techniques such as wordplay to psychic inhibition and the unconscious. [3] [5] Kant explains the turn; Freud asks why some turns are pleasurable and what inhibited material they permit. The dispute is whether form alone explains laughter, and what textual evidence warrants a psychoanalytic claim about desire or repression.
 
-3. 為什麼有些笑話「不好笑」？什麼決定了一個笑話是否成功？
+### DG3. 嘲諷是否等於抵抗？ / Does satire amount to resistance?
 
-4. 分析政治諷刺（如《查理周刊》）的功能：笑話如何成為批評權力的工具？這種功能有什麼限制？
+**政治批判讀法**指出反政權笑話削弱領袖威嚴，並在高壓下傳遞不滿；**史料懷疑讀法**指出笑話的流傳、記錄與再版未必代表行動、廣泛共識或安全的政治立場。GHDI 對第三帝國笑話明確提出此問題；Kitty Fehr 的日記和 1939 年流亡者 Alfred Hessenstein 出版物提供保存脈絡，但日記、出版物和群體意見不可混為一談。[6] [7]  
 
-5. 為什麼有些笑話涉及禁忌話題（如死亡、種族、性）？這些笑話是對禁忌的「打破」還是「強化」？
+**The resistance reading** holds that anti-regime jokes puncture authority and communicate discontent under repression. **The evidentiary reading** notes that circulation, recording, and later republication do not by themselves prove organized action, majority opinion, or safety. GHDI poses this problem directly; Kitty Fehr’s diary and Alfred Hessenstein’s 1939 exile publication help establish preservation contexts, but a diary, a published collection, and public opinion are different kinds of evidence. [6] [7]
 
-6. 笑的傳染性（如在一群人中笑容易傳播）是否有進化論的解釋？為什麼笑是一種「社會」活動？
+## 10Q — 深度問題 / Ten probing questions
 
-7. 比較不同文化中的笑話：某些笑話是否「不可翻譯」？這是否意味著幽默是完全相對的？
+1. Hobbes 的「突然榮耀」究竟解釋笑聲本身，還是只解釋嘲笑他人的一類笑？請以自嘲或共同遊戲作反例。 / Does Hobbes’s “sudden glory” explain laughter generally or mainly ridicule? Test it against self-deprecation or shared play.
+2. Kant 說期待「化為虛無」；笑話結尾是沒有意義，還是讓聽者重組前文？逐句分析一則無害笑話。 / When Kant’s expectation becomes “nothing,” is the punchline meaningless, or does it reorganize the setup? Analyze a harmless joke sentence by sentence.
+3. Bergson 認為笑矯正僵化；誰有權界定僵化？嘲笑口音、身心差異或階級習慣時，理論會忽略什麼？ / If laughter corrects rigidity, who defines rigidity? What does the theory miss when it targets accent, disability, or class habit?
+4. Freud 如何由字詞技術推論心理作用？挑一個雙關，分別寫出可觀察的語言證據與不可直接觀察的心理假說。 / How does Freud move from verbal technique to psychic process? Separate observable linguistic evidence from a psychological hypothesis in one pun.
+5. 對納粹領袖的笑話，笑聲的受眾是誰？講述地點和傳播風險如何改變笑話的政治含義？ / Who is the audience for a joke about Nazi leaders? How do venue and risk change its political meaning?
+6. 一則笑話若能讓群體團結，也同時貶抑外群體，應如何評估其社會功能？ / How should we assess a joke that bonds one group by degrading an out-group?
+7. 笑話在 1939 年由流亡者出版，與在德國私下口述，是同一種史料嗎？來源、受眾和編輯如何改變證據價值？ / Is a joke published by an exile in 1939 the same kind of source as one told privately in Germany? How do source, audience, and editing affect its evidentiary value?
+8. 笑話「有政治內容」和「構成政治抵抗」之間需要哪些證據？請提出可反駁的判準。 / What evidence distinguishes a politically themed joke from political resistance? Propose a falsifiable test.
+9. 翻譯會改變雙關、語氣和危險感。如何並列原文、譯文與史家註釋，避免把譯者創作誤當原始笑話？ / Translation changes pun, tone, and risk. How should original wording, translation, and editorial notes be presented to avoid mistaking a translator’s effect for the source?
+10. 用同一個笑話比較 Hobbes、Kant、Bergson、Freud；哪個理論解釋文本，哪個解釋社會處境？可否有互補但不能混同的答案？ / Apply Hobbes, Kant, Bergson, and Freud to one joke. Which explains its wording and which its social setting? Can the accounts complement one another without collapsing into one?
 
-8. 納粹集中營中的笑話——這種笑話是對創傷的「合理」反應還是對道德的「背叛」？
+## 5DD — 五個深度研讀 / Five deep dives
 
-9. 人工智能能否理解笑話？讓一台電腦笑和讓一個人笑有什麼本質區別？
+### DD1. 從「笑誰」開始：Hobbes 的比較政治 / Begin with the target: Hobbes on comparison
 
-10. 如果笑是「對不一致的認知反應」——那麼什麼是「存在主義的笑」？這種笑與「社會性的笑」有什麼不同？
+**中文：** Hobbes 的說法不是中性的生理描述。突然感到「榮耀」代表自我評價在比較中上升；笑聲因而暴露誰被當作衡量尺度。讀《利維坦》第一部第六章時，將「自己的行為使自己愉悅」與「看見他人缺陷而自我喝采」分開。Hobbes 對嘲笑弱點的批評也阻止讀者把理論簡化為「笑者永遠優越」。可檢驗的問題是：一段笑聲是否必須有可辨識的地位比較？[2]  
 
----
+**English:** Hobbes offers more than a physiological description. “Sudden glory” is a rise in self-estimation through comparison, so laughter can reveal who serves as the standard of value. In *Leviathan*, I.6, distinguish pleasure in one’s own act from self-applause at another’s defect. Hobbes’s criticism of habitual ridicule prevents reducing the theory to “the laugher is always superior.” Ask whether a specific laugh requires an identifiable status comparison. [2]
 
-## 5 個 Mermaid 圖解
+### DD2. 期待的崩解不是單純驚訝 / A collapsed expectation is more than surprise
 
-### 圖1：笑的理論光譜
+**中文：** 康德把笑放在身體反應與認知期待的交界。逐字稿式分析可列出：鋪陳使聽者預期什麼、哪個詞令期待中斷、結尾如何使原推論失效。若聽者根本未形成該期待，笑點便不會以同一方式運作。這也說明翻譯問題：譯文保留事件，卻可能失去建立期待的語序或雙關。[3]  
+
+**English:** Kant locates laughter at the boundary between bodily response and cognitive expectation. A close reading records what the setup leads the hearer to expect, which word interrupts it, and how the ending defeats the inference. If the hearer never formed that expectation, the joke cannot work in the same way. Translation may preserve the event while losing the word order or pun that built the expectation. [3]
+
+### DD3. Bergson 的笑聲：校正還是排除？ / Bergson’s laughter: correction or exclusion?
+
+**中文：** Bergson 把笑理解為社會對「僵硬」的提醒。它有兩面：群體笑聲可能促使一個人察覺習慣，亦可能把少數人的身體、口音或生活方式標成偏差。讀者應追問笑的制裁由誰發動、規範是否可改變、被笑者有沒有回應空間。如此才把 Bergson 的社會功能說法轉成可批判的歷史問題。[4]  
+
+**English:** Bergson treats laughter as a social reminder directed at rigidity. It can prompt reflection on habit, but it can also mark minority bodies, accents, or ways of life as deviant. Ask who applies the sanction, whether the norm can change, and whether the target can answer. These questions turn Bergson’s social-function thesis into a historically testable and criticizable claim. [4]
+
+### DD4. Freud 的笑話技術與推論界線 / Freud’s joke techniques and inferential limits
+
+**中文：** Freud 將笑話當成精心製作的語言事件，而非透明的心理症狀。凝縮讓兩個意義共用形式；歧義讓同一表達走向不同解讀。分析時先指出字句如何容許多重讀法，再說明 Freud 會如何把技術連到心理禁制。最後標明證據等級：文字技術可直接展示，說話者的無意識動機則是理論性推論。[5]  
+
+**English:** Freud treats jokes as crafted verbal events, not transparent symptoms. Condensation lets meanings share a form; ambiguity opens more than one reading. First show how the wording permits those readings. Then explain how Freud connects the technique to psychic inhibition. Mark the difference in evidence: verbal form is observable; an unconscious motive is an interpretive hypothesis. [5]
+
+### DD5. 「耳語笑話」作為歷史證據 / Whisper jokes as historical evidence
+
+**中文：** 納粹笑話的史料閱讀必須同時看內容和保存鏈。GHDI 收錄的笑話涵蓋領袖、集中營與戰時勞動，並明言歷史學家難以判斷講笑話是否等於抵抗。[6] Kitty Fehr 的日記被 Holocaust Explained 說明為一位 15 歲女孩在 1939 年移民英國時帶走的反納粹笑話記錄；Hessenstein 也在 1939 年於英國出版笑話集。[7] 這些材料能證明笑話曾被記錄、保存和傳播，卻不能單靠其存在推算民意比例或抵抗規模。把它們與制度、警察暴力和其他同時代文件並讀，才可討論風險與作用。  
+
+**English:** Historical reading of Nazi jokes must examine both content and the chain of preservation. GHDI includes jokes about leaders, concentration camps, and wartime labor, while stating that historians must ask whether joke-telling constituted resistance. [6] Holocaust Explained identifies Kitty Fehr’s diary as a record of anti-Nazi jokes carried to Britain by the 15-year-old emigrant in 1939; Hessenstein also published a joke collection in Britain that year. [7] These sources establish recording, preservation, and circulation, but cannot alone measure public opinion or the scale of resistance. Read them alongside institutions, police violence, and other contemporary records to assess risk and effect.
+
+## 10SL — 史料分析與解答 / Ten source labs with worked analysis
+
+### SL1. Hobbes, *Leviathan* I.6（1651） / Hobbes, *Leviathan* I.6 (1651)
+
+**史料 / Source:** Hobbes 寫道：「Sudden glory is the passion which maketh those grimaces called laughter」，並把它連到自我愉悅或比較他人缺陷。[2]  
+**任務 / Task:** 說明這句話的論證，再指出原文是否把所有笑聲都歸於優越感。  
+**解答 / Model answer:** Hobbes 將身體表情解釋為情感與比較的外顯。他提出兩條路徑：對自己行為的突然愉悅，或以他人缺陷作比較而自我喝采。因此他不只描述嘲笑，但文本仍以自我評價為中心；共同遊戲或純粹語音笑聲需要另行檢驗。/ Hobbes explains a bodily expression through passion and comparison. He gives two routes: sudden pleasure in one’s own act, or self-applause by comparison with another’s defect. The account is not limited to ridicule, but remains centered on self-estimation; shared play or laughter at sound alone requires further testing.
+
+### SL2. Kant, *Critique of the Power of Judgment* §54（1790） / Kant, §54 (1790)
+
+**史料 / Source:** 「緊繃期待突然化為虛無」是 Kant 對笑的知名表述。[3]  
+**任務 / Task:** 將「期待」變成可觀察的文本步驟。  
+**解答 / Model answer:** 標出鋪陳建立的推論、聽者預期的結局，以及結尾如何令該推論落空。若只說「結尾很意外」，尚未指出預期如何被緊繃地建立，也就未完整套用 Kant。/ Mark the inference established by the setup, the ending the hearer anticipates, and how the punchline defeats that inference. Calling an ending “surprising” does not yet show how the expectation was strained, so it is not a complete Kantian analysis.
+
+### SL3. Bergson, *Laughter*（1900） / Bergson, *Laughter* (1900)
+
+**史料 / Source:** Bergson 說，身體動作越使人想到機器，便越可能可笑；他也把笑連到社會對不適應的矯正。[4]  
+**任務 / Task:** 以一個日常例子區分「機械重複」與「僅僅不尋常」。  
+**解答 / Model answer:** 例子必須指出行為如何僵化重複，以及笑聲如何促成或企圖促成適應。若某人只是少見，尚未顯示機械重複或社會矯正，不能直接當作 Bergson 的充分例證。/ A valid example identifies rigid repetition and shows how laughter encourages or attempts correction. Rarity alone establishes neither mechanical repetition nor social correction and is not sufficient evidence for Bergson’s model.
+
+### SL4. Freud 的雙關分析（1905） / Freud on verbal wit (1905)
+
+**史料 / Source:** Freud 將語言技術和笑話的心理作用聯繫起來；《笑話及其與無意識的關係》初版於 1905 年。[5]  
+**任務 / Task:** 分開「句子證據」與「心理推論」。  
+**解答 / Model answer:** 先引用雙關的兩個可成立讀法，指出形式如何讓兩者同時可用；再說明 Freud 如何把這種技術解釋成受禁制內容的表達。前半可由字句檢驗，後半須以 Freud 的理論論證，不能冒充直接觀察。/ First identify the two readings supported by the wording and explain how its form permits both. Then state Freud’s interpretation of the technique as expression of inhibited material. The first claim is textually testable; the second requires psychoanalytic argument and is not direct observation.
+
+### SL5. GHDI「第三帝國笑話」（1933–1945） / GHDI, “Jokes in the Third Reich” (1933–1945)
+
+**史料 / Source:** GHDI 並列多則針對 Hitler、Goebbels、集中營與戰時工作的笑話，說明來源包括 Gamm 1990 和 Danimann 1983 所收材料。[6]  
+**任務 / Task:** 選一則笑話，判斷它是諷刺、反抗證據，還是兩者皆不能單獨證明。  
+**解答 / Model answer:** 笑話的目標和反轉可支持「帶有反政權諷刺」的判斷。若要進一步稱為抵抗，還需知道講述情境、受眾、懲罰風險及講述者後續行動。GHDI 的編者問題正好提示：笑話文本本身不等於抵抗運動證據。/ The target and reversal can support the classification “anti-regime satire.” Calling it resistance requires evidence about setting, audience, risk of punishment, and subsequent action. GHDI’s editorial question makes the distinction explicit: a joke text alone is not proof of a resistance movement.
+
+### SL6. Kitty Fehr 日記與保存脈絡（1939） / Kitty Fehr’s diary and preservation context (1939)
+
+**史料 / Source:** Holocaust Explained 說明 Kitty Fehr 是 15 歲女孩，1939 年移民英國時帶走記錄反納粹笑話的手寫日記。[7]  
+**任務 / Task:** 這本日記能支持哪些主張？不能支持哪些主張？  
+**解答 / Model answer:** 它支持至少有一位少女記錄並保存此類笑話，且該記錄隨她移民而離開德國。單一日記不能代表德國青少年整體，也不能證明每則笑話在德國境內的實際流傳頻率。/ It supports the claim that at least one adolescent recorded and preserved such jokes, and that the record left Germany with her emigration. One diary cannot represent German youth as a whole or establish how frequently each joke circulated inside Germany.
+
+### SL7. Alfred Hessenstein，*The Joke’s on Hitler*（1939） / Alfred Hessenstein, *The Joke’s on Hitler* (1939)
+
+**史料 / Source:** Holocaust Explained 指出 Hessenstein 於 1939 年在英國出版反納粹笑話集。[7]  
+**任務 / Task:** 分辨「當代出版」與「德國境內口述紀錄」的證據差異。  
+**解答 / Model answer:** 1939 年出版能證明流亡出版場域存在這類材料及其反納粹呈現方式。它不能自動證明編入笑話逐字來自德國境內某次口述，也不能推算聽眾接受度。編者、出版目的與翻譯都屬來源批判的一部分。/ The 1939 publication establishes that this material circulated in an exile publishing context and was framed as anti-Nazi. It does not automatically verify verbatim oral transmission inside Germany or audience reception. Editor, purpose, and translation are part of source criticism.
+
+### SL8. 笑話中的集中營意象 / Concentration-camp imagery in a joke
+
+**史料 / Source:** GHDI 收錄以集中營、司法恐怖和處決為笑點背景的笑話。[6]  
+**任務 / Task:** 如何避免把受害者經驗和講述者的諷刺混為一談？  
+**解答 / Model answer:** 先指出笑話把誰設為靶、誰控制結尾，再查其來源與講述位置。笑話嘲諷政權暴力，不等於集中營受害者講述，也不證明受害者將暴力視為可笑。分析需保留暴力史實與笑話的批評方向。/ Identify who is targeted and who controls the punchline, then establish provenance and venue. A joke mocking regime violence is not thereby a testimony by camp victims, nor proof that victims found violence funny. Analysis must retain the reality of persecution and the joke’s direction of critique.
+
+### SL9. 翻譯中的「Brown Herrings」 / “Brown Herrings” in translation
+
+**史料 / Source:** Holocaust Explained 引述 Hessenstein 集中的 “Brown Herrings” 笑話，以 Bismarck herring 與 Hitler herring 的頭作雙關。[7]  
+**任務 / Task:** 指出英語原文哪些字詞承載雙關，並說明中文譯文的風險。  
+**解答 / Model answer:** “Brown” 可指納粹制服色彩，也可聯想到政治稱呼；魚是否有頭則把政治嘲弄壓縮進一句話。中文若只直譯成「棕色鯡魚」，讀者可能失去背景聯想。應保留英文原文，提供簡短譯文和註釋，不把譯者補出的笑點當成原文。/ “Brown” evokes Nazi political color, while the herring’s missing head compresses ridicule into a short exchange. A literal Chinese rendering may lose the association. Preserve the English, give a concise translation and note, and do not mistake an effect supplied by the translator for the source’s wording.
+
+### SL10. Charlie Hebdo 與政治諷刺的界線（2015） / Charlie Hebdo and the limits of political satire (2015)
+
+**史料 / Source:** BBC 記錄 2015 年 1 月 7 日巴黎《查理周刊》辦公室遭襲，報導該刊為諷刺雜誌並列出後續事件。[8]  
+**任務 / Task:** 如何討論諷刺自由而不把暴力事件當成笑話或只談抽象原則？  
+**解答 / Model answer:** 先將可核實事件與規範問題分開：這是針對編輯部的致命襲擊；此事涉及諷刺、言論自由和宗教政治爭議，但暴力不能被當成支持或反對某種漫畫的論據。評估具體作品時需識別作者、對象、受眾與權力落差；談事件時以受害者和歷史細節為中心。/ Separate verifiable events from normative debate: this was a fatal attack on a magazine’s editorial office. It bears on satire, speech, and religion-politics, but violence is not an argument for or against a cartoon. Analyze a particular work by identifying creator, target, audience, and power asymmetry; discuss the attack through its victims and historical details.
+
+## 5MR — 五幅 Mermaid 圖 / Five Mermaid diagrams
+
+### MR1. 笑的哲學模型與分析焦點 / Models and their analytic focus
+
 ```mermaid
 graph LR
-    subgraph "笑的傳統理論"
-        A["霍布斯\n優越感理論\n笑是對他人的優越感"]
-        B["康德\n不一致理論\n笑是對不一致的認知"]
-        C["Bergson\n機械化理論\n笑是對僵化的釋放"]
-        D["Freud\n釋放理論\n笑是緊張的釋放"]
-        E["Morreall\n認知理論\n笑是對不一致的認知"]
-    end
-    
-    A --> B --> C --> D --> E
+  H[Hobbes 1651<br/>比較與自我評價] --> Q[笑者與對象<br/>Who laughs at whom?]
+  K[Kant 1790<br/>期待崩解] --> F[鋪陳與轉折<br/>Setup and reversal]
+  B[Bergson 1900<br/>僵硬與社會矯正] --> N[群體規範<br/>Norms and correction]
+  Fr[Freud 1905<br/>語言技術與禁制] --> W[雙關與心理推論<br/>Wordplay and inference]
+  Q --> T[同一笑話的多層分析<br/>Layered interpretation]
+  F --> T
+  N --> T
+  W --> T
 ```
 
-### 圖2：笑話的類型
+### MR2. 原典年代線 / Timeline of key texts
+
 ```mermaid
-graph TD
-    subgraph "笑話的主要類型"
-        A["文字笑話"]
-        A1["雙關語\n誤解\n語言遊戲"]
-        
-        B["情境笑話"]
-        B1["不協調\n意外\n反高潮"]
-        
-        C["人物笑話"]
-        C1["種族笑話\n性別笑話\n職業笑話"]
-        
-        D["禁忌笑話"]
-        D1["死亡笑話\n政治笑話\n宗教笑話"]
-    end
-    
-    A --> B --> C --> D
-    style D fill:#f88
+timeline
+  title 笑的哲學原典 / Foundational texts on laughter
+  1651 : Hobbes, Leviathan I.6 — sudden glory
+  1790 : Kant, Critique of the Power of Judgment §54
+  1819 : Schopenhauer, The World as Will and Representation
+  1900 : Bergson, Laughter
+  1905 : Freud, Jokes and Their Relation to the Unconscious
+  1933 : Nazi dictatorship begins, later jokes collected as historical sources
+  1939 : Kitty Fehr emigrates with diary, Hessenstein publishes joke collection
+  1965 : Bakhtin, Rabelais and His World
+  2002 : Critchley, On Humour
 ```
 
-### 圖3：笑的社會功能
+### MR3. 笑話史料的來源批判鏈 / Source-critical chain for a historical joke
+
 ```mermaid
-graph TD
-    subgraph "笑的社會功能"
-        A["團結功能"]
-        A1["共同的笑\n社區感"]
-        
-        B["界限功能"]
-        B1["內群vs外群\n我們vs他們"]
-        
-        C["權力功能"]
-        C1["嘲笑弱勢\n諷刺權力"]
-        
-        D["釋放功能"]
-        D1["緊張釋放\n壓力緩解"]
-    end
-    
-    A --> B --> C --> D
+flowchart TD
+  A[口述或書寫的笑話<br/>Told or written joke] --> B[講述情境與風險<br/>Setting and risk]
+  B --> C[記錄者與保存媒介<br/>Recorder and medium]
+  C --> D[編輯、翻譯、出版<br/>Editing, translation, publication]
+  D --> E[後來的歷史詮釋<br/>Later interpretation]
+  E --> F{能證明什麼？<br/>What does it establish?}
+  F --> G[笑話曾被記錄／流傳<br/>Recorded or circulated]
+  F --> H[需其他材料佐證政治行動<br/>Political action needs corroboration]
 ```
 
-### 圖4：笑的進化基礎
+### MR4. 理論比較：因果機制與盲點 / Comparing mechanisms and limits
+
 ```mermaid
-graph TD
-    subgraph "笑的進化理論"
-        A["社會契約理論"]
-        A1["笑是信號\n友誼和信任"]
-        
-        B["Play Theory"]
-        B1["笑起源於\n嬉戲打鬥"]
-        
-        C["情緒傳染理論"]
-        C1["笑的傳染性\n群體凝聚"]
-        
-        D["認知準備理論"]
-        D1["嬰兒3-4個月\n開始笑"]
-    end
-    
-    A --> B --> C --> D
+flowchart LR
+  J[笑話或滑稽事件<br/>Joke or comic event] --> HC[比較優勢<br/>Hobbes: comparison]
+  J --> KC[期待轉向<br/>Kant: expectation]
+  J --> BC[群體糾正<br/>Bergson: social correction]
+  J --> FC[語言與禁制<br/>Freud: technique and inhibition]
+  HC --> O[笑聲及其對象<br/>Laughter and its target]
+  KC --> O
+  BC --> O
+  FC --> O
+  O --> L[檢驗各說的解釋範圍<br/>Test scope and limits]
 ```
 
-### 圖5：幽默與禁忌
+### MR5. 從諷刺到抵抗：判斷層級 / From satire to resistance: levels of claim
+
 ```mermaid
-graph TD
-    subgraph "幽默與禁忌的關係"
-        A["禁忌話題"]
-        A1["死亡"]
-        A2["性"]
-        A3["種族"]
-        A4["宗教"]
-        
-        B["笑話的功能"]
-        B1["打破禁忌"]
-        B2["強化禁忌"]
-        B3["轉移焦慮"]
-        
-        C["道德問題"]
-        C1["誰在笑？"]
-        C2["誰在被笑？"]
-        C3["笑話的影響？"]
-    end
-    
-    A --> B --> C
-    style C fill:#f88
+stateDiagram-v2
+  [*] --> JokeText: Identify wording and target
+  JokeText --> Satire: Demonstrate ridicule or criticism
+  Satire --> Circulation: Establish audience and transmission
+  Circulation --> Risk: Establish danger or sanction
+  Risk --> PoliticalPractice: Corroborate action beyond telling
+  PoliticalPractice --> ResistanceClaim: Argue scale and significance
+  Satire --> [*]: Satire alone does not prove organized resistance
 ```
 
----
-
-## 總結
-
-**FYS 66K** 的核心洞察：笑是一個看似簡單但實際上極其複雜的現象。理解笑的哲學不僅是理解幽默的本質，更是理解人類認知、社會關係和道德判斷的窗口。
-
-**三個必須記住的數字**：
-- **約3-4個月**：嬰兒開始笑的年齡
-- **約60%**：涉及禁忌話題的笑話比例
-- **5種**：西方哲學傳統中主要的笑理論數量
-
-**必須記住的哲學家**：
-- **霍布斯**：優越感理論
-- **康德**：不一致理論
-- **Bergson**：機械化理論
-- **Freud**：釋放理論
-- **Critchley**：存在主義幽默
-
-**research-based金句**：「笑是人類最神秘的行為之一。為什麼會笑？因為別人摔倒？因為一個雙關語？因為死亡的荒謬？笑沒有單一的解釋——但每一個理論都告訴我們一些關於人類心理和社會的真相。」
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 自學交付物與評分規準 / Self-study deliverables and rubric
+
+完成一份 1,200–1,500 字雙語史料評論。選 GHDI 所收一則笑話，對讀其引述來源（Gamm 1990 或 Danimann 1983 的書目資訊見 GHDI 頁），再以 Hobbes、Kant、Bergson 三種模型各分析一遍。正文需包含原文短引、自己的中文譯文、保存鏈說明，以及「諷刺是否足以稱為抵抗」的判斷。避免重述笑話造成的傷害；引用僅取論證所需範圍。
+
+Write a 1,200–1,500-word bilingual source commentary on one joke in GHDI. Compare it with the cited collection (bibliographic details for Gamm 1990 or Danimann 1983 appear on the GHDI page), then analyze it through Hobbes, Kant, and Bergson. Include a short quotation, your Chinese translation, the chain of preservation, and a reasoned judgment on whether satire alone warrants the label resistance. Do not reproduce harmful material beyond what the argument requires.
+
+**評分規準 / Rubric:** 史料來源及保存鏈 30%；理論準確及比較 30%；對「抵抗」提出可檢驗判準 20%；雙語表達、引用與引註 20%。/ Provenance and preservation 30%; accurate comparative theory 30%; testable criterion for resistance 20%; bilingual writing and citation 20%.
+
+## 延伸閱讀 / Further reading
+
+- Thomas Hobbes, *Leviathan* (1651), Part I, chapter 6. [原文 / Text] [2]
+- Immanuel Kant, *Critique of the Power of Judgment* (1790), §54. [原文 / Text] [3]
+- Arthur Schopenhauer, *The World as Will and Representation* (1819; expanded 1844), on laughter and incongruity; see the Stanford Encyclopedia bibliography. [哲學百科 / SEP] [9]
+- Henri Bergson, *Laughter: An Essay on the Meaning of the Comic* (1900). [原文 / Text] [4]
+- Sigmund Freud, *Jokes and Their Relation to the Unconscious* (1905). [書目與線上版本 / Bibliography and text] [5]
+- Mikhail Bakhtin, *Rabelais and His World* (1965), on carnival and popular laughter; see the Stanford Encyclopedia bibliography. [哲學百科 / SEP] [9]
+- Simon Critchley, *On Humour* (2002), philosophical account of humor. [論文 / Essay] [9]
+- John Morreall, *Taking Laughter Seriously* (1983), philosophical theories of laughter. [書目綜述 / SEP bibliography] [9]
+
+## References
+
+[1]: https://history.fas.harvard.edu/fall-courses "Harvard Department of History Fall Courses"
+[2]: https://infidels.org/library/historical/thomas-hobbes-leviathan/ "Thomas Hobbes, Leviathan"
+[3]: https://www.gutenberg.org/files/48433/48433-h/48433-h.htm "Immanuel Kant, Critique of Judgment"
+[4]: https://www.gutenberg.org/files/4352/4352-h/4352-h.htm "Henri Bergson, Laughter"
+[5]: https://www.gutenberg.org/ebooks/75915 "Sigmund Freud, Wit and Its Relation to the Unconscious"
+[6]: https://germanhistorydocs.org/en/nazi-germany-1933-1945/jokes-in-the-third-reich-1933-1945 "Jokes in the Third Reich, German History in Documents and Images"
+[7]: https://www.theholocaustexplained.org/resistance-responses-collaboration/non-conformity/jokes/ "Holocaust Explained, Jokes"
+[8]: https://www.bbc.com/news/world-europe-30708237 "BBC, Charlie Hebdo attack: Three days of terror"
+[9]: https://plato.stanford.edu/archives/fall2016/entries/humor/ "Stanford Encyclopedia of Philosophy, Philosophy of Humor"

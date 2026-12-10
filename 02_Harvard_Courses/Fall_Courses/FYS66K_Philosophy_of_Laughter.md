@@ -1,739 +1,207 @@
-# FYS 66K
-**The Philosophy of Laughter**
+# FYS 66K — The Philosophy of Laughter
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+> **自學指南 / Self-study guide** · 索引名稱沿用 repo 標示。此代碼與標題未能在 Harvard 公開課程目錄核實；Harvard DCE 另列有 **ENGL E-185, Wit and Humor**，官方簡介涵蓋心理、社會與文學層面的笑與幽默。兩者不可逕行視為同一門課。[Harvard DCE, ENGL E-185](https://coursebrowser.dce.harvard.edu/course/wit-and-humor/)  
+> **Scope note:** The repository’s FYS 66K label is retained for navigation, but the code/title pairing could not be verified in Harvard’s public catalog. Harvard DCE separately lists **ENGL E-185, Wit and Humor**; do not assume the two are the same course.
 
-- （待填寫）
+## 課程問題與學習成果 / Guiding question and outcomes
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+**核心問題 / Guiding question:** 笑是對他人的攻擊、對緊張的釋放、對不協調的反應，還是群體暫時改寫秩序的方式？同一個笑聲可能同時包含幾種作用；解釋時要指出誰在笑、笑誰、在何種媒介與權力關係之下。
 
-- （待填寫）
+**Guiding question:** Is laughter an attack on another person, a release of tension, a response to incongruity, or a temporary rewriting of social order? One laugh may do several things at once. Analysis must identify who laughs, at whom, through which medium, and within what power relations.
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+完成本指南後，學習者應能：區分笑聲、幽默、喜劇、諷刺與嘲弄；比較優越、緩解、不協調與社會功能等理論；以原始文本分析歷史語境與受眾；辨認喜劇的排斥、規訓、結盟及抗議效果；寫出有證據、可反駁的解讀。
 
-1. （待填寫）
+By the end, learners should distinguish laughter, humor, comedy, satire, and ridicule; compare superiority, relief, incongruity, and social-function accounts; interpret primary texts in context; identify comedy’s work in exclusion, discipline, solidarity, and protest; and present an evidence-based, contestable reading.
 
-# FYS66K 笑的哲學 / Philosophy of Laughter
-**學期**：all periods
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+## 5MM｜五個核心心智模型 / Five mental models
 
----
+1. **笑不是單一現象 / Laughter is not one thing.** 生理笑聲、被認為好笑的事物、喜劇體裁與笑的社會行為彼此相關，卻不能互換。先界定研究對象，再套用理論。Morreall 指出，西方哲學傳統往往把笑集中理解為嘲弄；現代分析還要處理遊戲與其他功能。[Morreall 2012/2024](https://plato.stanford.edu/entries/humor/)。
+2. **笑的方向揭示位置 / The target and audience reveal position.** Hobbes 在《利維坦》第一部第六章把「突然的榮耀」連到自我比較，並批評常笑他人缺陷者；這讓我們追問笑聲如何標出地位，而不是把每個笑都化約成惡意。[Hobbes 1651, ch. 6](https://www.gutenberg.org/files/3207/3207-h/3207-h.htm)。
+3. **笑可作社會矯正，也可成為懲罰 / Laughter can correct or punish.** Bergson 將喜劇與活物身上僵硬、機械化的表現相連，視笑為社會對不靈活行為的反應；但誰有權定義「僵硬」與「正常」，本身就是權力問題。[Bergson 1900](https://www.gutenberg.org/files/4352/4352-h/4352-h.htm)。
+4. **笑的效力依賴語境與形式 / Humor depends on context and form.** 雙關、反諷、身體滑稽、諷刺漫畫與即興表演的線索不同。翻譯、觀眾知識、媒介和表演者身份會改變笑點能否被理解以及誰承受代價。Harvard 的課程介紹也並列口語機智與視覺幽默、表演、宗教與族裔幽默等題目。[Harvard DCE](https://coursebrowser.dce.harvard.edu/course/wit-and-humor/)。
+5. **笑能暫時翻轉秩序，但不必然推翻秩序 / Carnival may invert hierarchy without abolishing it.** Bakhtin 將拉伯雷作品中的民間節慶笑聲解讀為集體、身體性的反官方文化力量；要把此解讀當成有爭議的歷史詮釋，而非所有狂歡節或笑聲皆帶來解放的定律。[Bakhtin 1965; English trans. 1968](https://monoskop.org/images/7/70/Bakhtin_Mikhail_Rabelais_and_His_World_1984.pdf)。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+## 3DG｜三個根本分歧 / Three foundational disagreements
 
-1. **笑的哲學傳統**
-   **笑的哲學傳統**
+1. **優越與攻擊，還是遊戲與親和？ / Superiority and aggression, or play and affiliation?** Hobbes 1651 將一類笑聲描述為自我優越感的突然顯現；Morreall 的當代哲學綜述則指出，把幽默理解為遊戲可說明非敵意的笑與其認知價值。裁決個案時要檢查笑者與目標的關係、同意及後果，不能只憑笑聲判定動機。[Hobbes 1651](https://www.gutenberg.org/files/3207/3207-h/3207-h.htm); [Morreall 2012/2024](https://plato.stanford.edu/entries/humor/)。
+2. **釋放受壓內容，還是辨認不協調？ / Release of inhibition, or perception of incongruity?** Freud 1905 分析笑話技術與心理能量；Kant 1790《判斷力批判》§54 描述笑與期待突然化為虛無相連。兩者都提供解釋，但一個強調心理經濟，另一個強調認知期待；它們對文化差異與笑的對象解釋能力不同。[Freud 1905](https://archive.org/details/SigmundFreud/Sigmund%20Freud%20%5B1905%5D%20Jokes%20and%20their%20Relation%20to%20the%20Unconscious%20%28James%20Strachey%20translation%2C%201955%29.pdf); [Kant, *Critique of the Power of Judgment* §54](https://www.cambridge.org/core/books/cambridge-edition-of-the-works-of-immanuel-kant/critique-of-the-power-of-judgment/)。
+3. **笑是規訓工具，還是群眾的反秩序聲音？ / Discipline or popular counter-order?** Bergson 1900 強調群體笑聲糾正社會僵化；Bakhtin 1965 則凸顯狂歡笑聲對官方嚴肅性的暫時顛覆。兩者描述的制度、時間尺度與聲音位置不同；笑既可能把人拉回規範，也可能讓規範短暫顯得可笑。[Bergson](https://www.gutenberg.org/files/4352/4352-h/4352-h.htm); [Bakhtin](https://monoskop.org/images/7/70/Bakhtin_Mikhail_Rabelais_and_His_World_1984.pdf)。
 
-2. **笑的生理學**
-   **笑的生理學**
+## 10Q｜深度理解問題 / Ten deep questions
 
-3. **笑的社會功能**
-   **笑的社會功能**
+1. 「笑聲」作為可觀察反應，和「幽默」作為文化判斷有何不同？
+2. Hobbes 的「突然榮耀」適用於自嘲或朋友間共同笑話嗎？要增加哪些條件？
+3. Bergson 的「機械附著於生命」如何解釋鬧劇中的重複？它忽略哪些觀眾或表演者差異？
+4. Freud 的緩解說如何分析禁忌笑話？什麼證據能區分壓抑釋放與單純驚訝？
+5. Kant 的期待落空說能否解釋不需語言的視覺喜劇？請設計反例。
+6. Bakhtin 所說的狂歡笑聲，如何依賴特定節慶、身體意象和群體參與？它有何史料限制？
+7. 一個族裔笑話可以同時讓內群體建立親密感、讓外群體感到排斥嗎？如何以受眾證據作答？
+8. 諷刺權貴與嘲笑弱勢者在形式上可能相似，權力差異如何改變其倫理與政治效果？
+9. 當笑話被剪輯、翻譯或搬到社群平台後，語境改變會如何重分配責任？
+10. 你會如何解讀一段觀眾反應矛盾的喜劇表演？提出兩種互相競爭的解釋，並說明何種一手材料可區分它們。
 
-4. **幽默的權力**
-   **幽默的權力**
+## 5DD｜五個深度研讀 / Five deep dives
 
-5. **數字時代的笑**
-   **數字時代的笑**
+### DD1 — Hobbes：笑與自我比較 / Laughter and self-comparison
 
----
+**中文：**《利維坦》（1651）第一部第六章把笑描述為「突然的榮耀」（“sudden glory”），常由察覺他人缺陷並與自己比較而起。Hobbes 緊接著批評「常笑他人缺陷」是怯弱的表徵，並說有德者會幫助他人脫離嘲弄。這段文字同時提出心理解釋與道德批判，不能把他的理論簡化成「任何笑都是優越感」。閱讀時標記其量詞、例外與修辭目的，再用自嘲或共同歡笑作壓力測試。[原文](https://www.gutenberg.org/files/3207/3207-h/3207-h.htm)。
 
+**English:** In *Leviathan* (1651), Part I, chapter 6, Hobbes calls laughter “sudden glory,” often arising when a person notices another’s defect and compares it with himself. He immediately condemns habitual laughter at others’ defects as a sign of weakness and praises helping people escape scorn. The passage offers both a psychological account and a moral judgment; it does not establish that every laugh expresses superiority. Mark its qualifications and test the account against self-directed and shared laughter.
 
+### DD2 — Bergson：機械性與社會矯正 / The mechanical and social correction
 
-### Key equations (S.I. units where applicable)
+**中文：**Bergson 的《笑：論滑稽的意義》（法文初版 1900）以“something mechanical encrusted on the living”作核心意象：生命中的僵硬、重複和自動化可能引發笑聲。這有助於分析角色重複動作、誤認與刻板程序，但也帶出規範性問題：笑聲是否把不合群者矯正回主流？他的論證來自特定歐洲喜劇傳統，不宜直接當作跨文化普遍律。[全文](https://www.gutenberg.org/files/4352/4352-h/4352-h.htm)。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**English:** Bergson’s *Laughter: An Essay on the Meaning of the Comic* (first published in French in 1900) centers on “something mechanical encrusted on the living.” Rigidity, repetition, and automatism in living behavior can become comic. This helps analyze repeated gestures, misunderstandings, and routines, but raises a normative question: does laughter correct people who fail to conform? Bergson’s argument grows from a particular European comic tradition, not a proven universal law.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### DD3 — Freud：笑話技術、禁忌與權力 / Technique, taboo, and power
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**中文：**Freud《笑話及其與無意識的關係》（1905）不只問笑話「講了什麼」，也分析雙關、濃縮、暗示等技術如何使內容得以表達。他區分傾向性笑話與無傾向笑話，並討論攻擊、淫猥等目的。歷史閱讀可追問：禁忌由誰制定？誰能安全地說？聽眾是否分享同一禁忌？不要把精神分析術語當作可直接驗證的群體心理事實；以文本形式及傳播情境為主。[文本版本](https://archive.org/details/SigmundFreud/Sigmund%20Freud%20%5B1905%5D%20Jokes%20and%20their%20Relation%20to%20the%20Unconscious%20%28James%20Strachey%20translation%2C%201955%29.pdf)。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**English:** Freud’s *Jokes and Their Relation to the Unconscious* (1905) examines not only what jokes say but how condensation, wordplay, and allusion make expression possible. He distinguishes tendentious from non-tendentious jokes and discusses aggressive and obscene aims. Historical analysis asks who sets a taboo, who can speak safely, and whether listeners share the same taboo. Treat psychoanalytic terms as interpretive claims, not direct proof of a group’s mental state; prioritize textual form and circulation.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### DD4 — Bakhtin：狂歡、身體與暫時倒置 / Carnival, the body, and temporary inversion
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**中文：**Bakhtin 的《拉伯雷與他的世界》源自其 1940 年博士論文，俄文版 1965 年出版，英譯本 1968 年出版。他將拉伯雷作品與中世紀、文藝復興民間節慶笑聲相連，強調集體性、物質身體與高低秩序倒置。這是有影響力的詮釋框架，不等同於節慶參與者留下的直接證詞。將 Bakhtin 與拉伯雷文本、節慶規章或同時代記錄交叉閱讀，檢查「解放」究竟是參與者經驗還是後來理論化。[英譯本掃描](https://monoskop.org/images/7/70/Bakhtin_Mikhail_Rabelais_and_His_World_1984.pdf)。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**English:** Bakhtin’s *Rabelais and His World* grew out of a 1940 dissertation; the Russian book appeared in 1965 and the English translation in 1968. He connects Rabelais with medieval and Renaissance popular festivity, emphasizing collective laughter, the material body, and inversions of high and low. This influential interpretation is not direct testimony from festival participants. Read it alongside Rabelais, festival regulations, and contemporary records to ask whether “liberation” describes historical experience or later theory.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+### DD5 — 表演、媒介與受眾 / Performance, media, and audiences
 
-### 分歧 1：笑 — 優越感 vs 緩解 / Laughter — Superiority or Relief
-**核心問題 / Core question**: 笑的本質是優越感還是緊張緩解？
+**中文：**Harvard DCE 的 ENGL E-185 課程介紹把文學、心理、社會分析與電影、電視、單口喜劇、漫畫並置，也提出性別、宗教與族裔幽默等議題。[官方課程頁](https://coursebrowser.dce.harvard.edu/course/wit-and-humor/)。分析表演時，將笑點、表演者身份、場地規則、觀眾反應和傳播媒介分開記錄。笑聲不是民意的透明測量：掌聲、沉默、錄音剪輯和平台演算法都會改變可見的反應。
 
-- **一方觀點** / **Side A**: A: 優越感 — 霍布斯、柏格森
-- **另一方觀點** / **Side B**: B: 緩解 — 弗洛伊德、康德
+**English:** Harvard DCE’s ENGL E-185 description places literary, psychological, and sociological analysis alongside film, television, stand-up, and cartoons. It includes gender, religious, and ethnic humor.[Official course page](https://coursebrowser.dce.harvard.edu/course/wit-and-humor/). For a performance, record the joke, performer’s social position, venue rules, audience response, and medium separately. Laughter is not a transparent poll: applause, silence, editing, and platform algorithms shape which reactions become visible.
 
-### 分歧 2：幽默 — 普世 vs 文化 / Humor — Universal or Cultural
-**核心問題 / Core question**: 幽默是普世還是文化相對？
+## 10SL｜十份原始材料練習 / Ten primary-source labs
 
-- **一方觀點** / **Side A**: A: 普世 — 不協調的笑
-- **另一方觀點** / **Side B**: B: 文化 — 各文化禁忌不同
+每項交付 150–250 字中英短評：標明作者／製作者、日期或年代、預期受眾、媒介與一項可觀察細節；再以一個課程理論解釋，並提出一個限制。古典文本所載「笑」是作者塑造的場景，不是未經中介的群眾反應。
 
-### 分歧 3：審查 vs 笑 — 自由 / Censorship vs Laughter — Freedom
-**核心問題 / Core question**: 對幽默的審查是言論自由還是必要？
+For each lab, submit a 150–250-word bilingual commentary. Identify author/producer, date or period, intended audience, medium, and one observable detail. Apply one course theory and name one limitation. A literary representation of laughter is not unmediated evidence of how a crowd actually reacted.
 
-- **一方觀點** / **Side A**: A: 自由 — 笑是權利
-- **另一方觀點** / **Side B**: B: 必要 — 仇恨言論、種族笑話應限制
+1. **Plato, *Republic* 3.388e (c. 380 BCE).** 閱讀守護者不得沉溺猛烈笑聲的段落。解釋理想城邦如何把情緒管控連到政治教育；再指出此段是規範性哲學文本，不是城邦實際禁令。[希臘文／英譯文本定位](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Rep.+3.388)。
+2. **Aristophanes, *Clouds* (423 BCE; revised text survives).** 選讀蘇格拉底與「正義論證／不正義論證」場景。辨認喜劇如何借角色和舞台對話攻擊智識風尚；討論喜劇指控與歷史上的蘇格拉底之間的距離。[全文英譯](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0028)。
+3. **Hobbes, *Leviathan*, I.6 (1651).** 細讀「sudden glory」段落，標出定義、原因與道德評價三層。用一個自嘲例子測試理論；不要把原文改寫成笑必然羞辱受害者。[全文](https://www.gutenberg.org/files/3207/3207-h/3207-h.htm)。
+4. **Kant, *Critique of the Power of Judgment*, §54 (1790).** 分析「期待突然化為虛無」的笑論，找出它描述的是哪種笑話，並以視覺鬧劇或雙關作反例。標明所用譯本，避免把譯文當成 Kant 原文。[Cambridge scholarly edition information](https://www.cambridge.org/core/books/cambridge-edition-of-the-works-of-immanuel-kant/critique-of-the-power-of-judgment/)。
+5. **Bergson, *Laughter* (1900).** 從《笑》選取機械重複或僵硬動作的例子；分辨描述性主張（何者令人發笑）與規範性主張（笑如何糾正社會）。[全文](https://www.gutenberg.org/files/4352/4352-h/4352-h.htm)。
+6. **Freud, *Jokes and Their Relation to the Unconscious* (1905).** 選一個原書分析的笑話，重建其雙關或濃縮機制。說明翻譯後失去什麼，並區分 Freud 的解釋與可直接觀察的語言形式。[版本](https://archive.org/details/SigmundFreud/Sigmund%20Freud%20%5B1905%5D%20Jokes%20and%20their%20Relation%20to%20the%20Unconscious%20%28James%20Strachey%20translation%2C%201955%29.pdf)。
+7. **Rabelais, *Gargantua and Pantagruel* (1532–1564).** 選讀一段誇張的身體笑料。指出文本中的身體、食物或倒置如何支撐 Bakhtin 的狂歡讀法，再提出另一種可能解讀。[英譯文本集](https://www.gutenberg.org/ebooks/1200)。
+8. **Jonathan Swift, “A Modest Proposal” (1729).** 找出字面論證與諷刺立場的落差。分析殖民治理與貧困如何被包裝成冷酷的政策語言；說明諷刺的讀者需要具備哪些背景知識。[全文](https://www.gutenberg.org/files/1080/1080-h/1080-h.htm)。
+9. **18 世紀諷刺版畫 / Eighteenth-century satirical print.** 從 British Museum 或 Library of Congress 的館藏目錄選一幅可追溯日期、作者或出版者的圖像。記錄圖說、符號、目標與預期讀者；不得只憑現代標題推斷當時反應。[British Museum collection search](https://www.britishmuseum.org/collection)。
+10. **當代喜劇媒介檔案 / Contemporary comedy media archive.** 選一段有日期與原始上傳者的公開單口喜劇、電視片段或漫畫。保存逐字稿／截圖位置及可見受眾反應；對照平台或節目方的剪輯與標示，分析笑點被重新置入語境後的變化。引用該作品的原始發布頁，不以轉貼摘要代替。
 
----
+## 3DG 論證工作坊 / Debate workshop
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+選一個案例，兩人各寫一段 250 字短論：一段用理論 A 解釋，一段用理論 B 解釋。最後列出能區分兩種說法的材料，例如草稿、觀眾日記、評論、法規或完整錄影。不能只說「兩邊都有道理」；要交代何種證據會改變你的判斷。
 
-1. 為什麼 **笑的哲學傳統** 是理解 笑的哲學 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 笑的生理學 在多大程度上決定了 Philosophy of Laughter 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 笑的社會功能 與 幽默的權力 之間的張力如何形塑了 all periods 的關鍵轉折？
-4. 如果把 笑的哲學傳統 抽離出來，Philosophy of Laughter 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 all periods 中，哪個領導人、事件或文本最能代表 數字時代的笑 的極致展現？
-6. 學者之間關於 笑的生理學 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Philosophy of Laughter 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 笑的社會功能 與 幽默的權力 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Philosophy of Laughter 的哪些歷史經驗正在重演？哪些已經過時？
+Choose one case and write two 250-word readings, one through each theory. Name evidence that could discriminate between them—drafts, audience diaries, reviews, regulations, or an unedited recording. Do not settle for “both are valid”; say what evidence would change your judgment.
 
----
+## 5MR｜五張歷史專屬圖 / Five course-specific diagrams
 
-# 核心心智模型深化（中英對照）
-
-## 1. 笑的哲學傳統
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 笑的哲學傳統 | 笑的哲學傳統 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 笑的哲學傳統 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Philosophy of Laughter 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 笑的哲學傳統 的兩個極端案例，並分析其後果
-- 如果抽離 笑的哲學傳統，Philosophy of Laughter 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，笑的哲學傳統 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
+### 1. 理論與觀察層次 / Theories and levels of observation
 ```mermaid
-graph TD
-    A[笑的哲學傳統 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    L[Laughter event / 笑聲事件] --> P[Physiological response / 生理反應]
+    L --> J[Joke or comic form / 笑話或喜劇形式]
+    L --> S[Social relation / 社會關係]
+    P --> O[Observable: timing, sound / 可觀察：時序、聲音]
+    J --> O
+    S --> C[Context: target, audience, power / 語境：對象、受眾、權力]
+    O --> I[Interpretation / 解讀]
+    C --> I
+    I --> T[Theory test / 理論檢驗]
 ```
 
----
-
-## 2. 笑的生理學
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 笑的生理學 | 笑的生理學 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 笑的生理學 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Philosophy of Laughter 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 笑的生理學 的兩個極端案例，並分析其後果
-- 如果抽離 笑的生理學，Philosophy of Laughter 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，笑的生理學 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[笑的生理學 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 笑的社會功能
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 笑的社會功能 | 笑的社會功能 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 笑的社會功能 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Philosophy of Laughter 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 笑的社會功能 的兩個極端案例，並分析其後果
-- 如果抽離 笑的社會功能，Philosophy of Laughter 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，笑的社會功能 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[笑的社會功能 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 幽默的權力
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 幽默的權力 | 幽默的權力 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 幽默的權力 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Philosophy of Laughter 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 幽默的權力 的兩個極端案例，並分析其後果
-- 如果抽離 幽默的權力，Philosophy of Laughter 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，幽默的權力 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[幽默的權力 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 數字時代的笑
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 數字時代的笑 | 數字時代的笑 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 數字時代的笑 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Philosophy of Laughter 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 數字時代的笑 的兩個極端案例，並分析其後果
-- 如果抽離 數字時代的笑，Philosophy of Laughter 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，數字時代的笑 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[數字時代的笑 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Philosophy of Laughter 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Philosophy of Laughter 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 笑的哲學，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
+### 2. 四種解釋路徑 / Four explanatory routes
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[Comic event / 喜劇事件] --> B{What makes it funny? / 為何發笑？}
+    B --> H[Hobbes: comparison / 霍布斯：比較]
+    B --> F[Freud: released inhibition / 弗洛伊德：抑制釋放]
+    B --> K[Kant: frustrated expectation / 康德：期待落空]
+    B --> G[Bergson: rigidity / 柏格森：僵化]
+    B --> R[Bakhtin: collective inversion / 巴赫汀：集體倒置]
+    H --> E[Compare explanatory reach / 比較解釋範圍]
+    F --> E
+    K --> E
+    G --> E
+    R --> E
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Philosophy of Laughter 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### 3. 笑話流通與語境變化 / Circulation and context change
+```mermaid
+flowchart LR
+    A[Creator / 創作者] --> B[Original setting / 原始情境]
+    B --> C[First audience / 初始觀眾]
+    C --> D[Recording or print / 錄影或印刷]
+    D --> E[Editing and translation / 編輯與翻譯]
+    E --> F[New audience / 新受眾]
+    F --> G[Changed target or meaning / 目標或意義改變]
+    G --> H[Reassessment of harm and satire / 重新評估傷害與諷刺]
+```
+
+### 4. 史料判讀流程 / Primary-source analysis
+```mermaid
+flowchart TD
+    A[Locate source / 定位材料] --> B[Who made it, when? / 作者與日期？]
+    B --> C[Genre, medium, audience / 體裁、媒介、受眾]
+    C --> D[What is directly observable? / 可直接觀察什麼？]
+    D --> E[What is inferred? / 推論了什麼？]
+    E --> F[Compare independent evidence / 比較獨立材料]
+    F --> G[State interpretation and limit / 陳述解讀與限制]
+```
+
+### 5. 主要分歧的歷史譜系 / A genealogy of key debates
+```mermaid
+timeline
+    title Selected texts on laughter and comedy / 笑與喜劇選讀年表
+    423 BCE : Aristophanes, Clouds first performed / 阿里斯托芬《雲》首演
+    c. 380 BCE : Plato, Republic 3 / 柏拉圖《理想國》卷三
+    1651 : Hobbes, Leviathan / 霍布斯《利維坦》
+    1790 : Kant, Critique of Judgment / 康德《判斷力批判》
+    1900 : Bergson, Laughter / 柏格森《笑》
+    1905 : Freud, Jokes and Their Relation to the Unconscious / 弗洛伊德《笑話及其與無意識的關係》
+    1965 : Bakhtin, Rabelais and His World in Russian / 巴赫汀《拉伯雷與他的世界》俄文版
+```
+
+## 建議進度與交付 / Suggested sequence and deliverables
+
+**四週自學 / Four-week plan**
+
+- **第 1 週 / Week 1:** 完成 5MM 1–2；讀 Hobbes；做 SL 3。輸出一頁概念圖與 200 字短評。 / Complete MM 1–2; read Hobbes; do SL 3. Submit a one-page concept map and a 200-word commentary.
+- **第 2 週 / Week 2:** 讀 Kant、Bergson；比較不協調、僵化兩種解釋；做 SL 4–5。 / Read Kant and Bergson; compare incongruity and rigidity; do SL 4–5.
+- **第 3 週 / Week 3:** 讀 Freud、Bakhtin；做 SL 6–7；完成一次雙理論辯論。 / Read Freud and Bakhtin; do SL 6–7; complete the two-theory debate.
+- **第 4 週 / Week 4:** 做 SL 8–10；提交 1,200–1,500 字雙語個案分析，附原始材料、引用及一張自製因果圖。 / Do SL 8–10; submit a 1,200–1,500-word bilingual case analysis with a primary source, citations, and one original causal diagram.
+
+**評量標準 / Assessment criteria:** 主張清楚；直接引用或精確指認一手材料；交代語境與受眾；理論用法準確；呈現一項反證或限制；中英文論述彼此一致。 / Clear claim; precise primary-source reference; contextual and audience analysis; accurate theory use; one counterargument or limitation; consistent Chinese and English reasoning.
+
+## 重要日期與名稱核對 / Names and dates at a glance
+
+| 作者 / Author | 文本 / Work | 年份 / Date used here |
+|---|---|---:|
+| Aristophanes 阿里斯托芬 | *Clouds*《雲》初演 / first performed | 423 BCE |
+| Thomas Hobbes 霍布斯 | *Leviathan*《利維坦》 | 1651 |
+| Immanuel Kant 康德 | *Critique of the Power of Judgment*《判斷力批判》 | 1790 |
+| Henri Bergson 柏格森 | *Laughter*《笑》法文初版 / French first edition | 1900 |
+| Sigmund Freud 弗洛伊德 | *Jokes and Their Relation to the Unconscious*《笑話及其與無意識的關係》 | 1905 |
+| Mikhail Bakhtin 巴赫汀 | *Rabelais and His World* 俄文版 / Russian edition | 1965; English translation 1968 |
+| John Morreall 莫雷爾 | “Philosophy of Humor,” *Stanford Encyclopedia of Philosophy* | 2012; revised 2024 |
+
+## 參考資料 / References
+
+### 官方課程資料 / Official course material
+
+- Harvard Division of Continuing Education, [“Wit and Humor,” ENGL E-185](https://coursebrowser.dce.harvard.edu/course/wit-and-humor/), accessed 2026-12-10.
+- Harvard College Writing Program, [“Laughing Matters”](https://writingprogram.college.harvard.edu/directory/laughing-matters/), Fall 2026 & Spring 2027 course description.
+
+### 原始文本與學術參考 / Primary texts and scholarship
+
+- Aristophanes. [*Clouds*](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0028), first performed 423 BCE; revised text survives.
+- Bakhtin, Mikhail. *Rabelais and His World*. Russian edition, 1965; English trans. Hélène Iswolsky, 1968. [English text scan](https://monoskop.org/images/7/70/Bakhtin_Mikhail_Rabelais_and_His_World_1984.pdf).
+- Bergson, Henri. [*Laughter: An Essay on the Meaning of the Comic*](https://www.gutenberg.org/files/4352/4352-h/4352-h.htm), 1900.
+- Freud, Sigmund. [*Jokes and Their Relation to the Unconscious*](https://archive.org/details/SigmundFreud/Sigmund%20Freud%20%5B1905%5D%20Jokes%20and%20their%20Relation%20to%20the%20Unconscious%20%28James%20Strachey%20translation%2C%201955%29.pdf), 1905; cited online English translation.
+- Hobbes, Thomas. [*Leviathan*, Part I, chapter 6](https://www.gutenberg.org/files/3207/3207-h/3207-h.htm), 1651.
+- Kant, Immanuel. *Critique of the Power of Judgment*, §54 (1790). [Cambridge Edition of the Works of Immanuel Kant](https://www.cambridge.org/core/books/cambridge-edition-of-the-works-of-immanuel-kant/critique-of-the-power-of-judgment/).
+- Morreall, John. [“Philosophy of Humor,” *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/humor/), first published 2012; substantive revision 2024.
+- Plato. [*Republic*, Book III](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Rep.+3.388), c. 380 BCE.
+- Rabelais, François. [*Gargantua and Pantagruel*](https://www.gutenberg.org/ebooks/1200), 1532–1564.
+- Swift, Jonathan. [“A Modest Proposal”](https://www.gutenberg.org/files/1080/1080-h/1080-h.htm), 1729.

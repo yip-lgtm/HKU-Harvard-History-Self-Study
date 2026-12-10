@@ -1,739 +1,305 @@
-# FYS 71M
-**Global Capitalism: Past, Present, Future**
+# FYS 71M — Global Capitalism: Past, Present, Future
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**Harvard First-Year Seminar 71M｜2026 Fall**  
+**授課者：Sophus A. Reinert（Harvard Business School and History）**  
+**課程頁列出的時間：星期二 18:00–20:00；名額 12 人。** 課程以案例和蘇格拉底式討論探問資本主義的定義、全球差異、歷史與未來，並介紹宏觀經濟學、國際收支分析及國民經濟核算。[1] Harvard History 的 2025 年秋季課表另列同課代碼、星期三 18:00–20:00；時間可能按開課年度變動，選課應以當期課表為準。[2]
 
-- （待填寫）
+> **自學定位 / Study-guide purpose**：本文件是課程地圖與討論指南，不是 Harvard 官方課綱，也不聲稱掌握未公開的每週閱讀或作業。它把官方課程目標轉成可自學的歷史問題、原始材料、比較框架與練習。
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+## 課程問題與學習成果 / Guiding question and outcomes
 
-- （待填寫）
+「資本主義」不是跨時代不變的單一機器。自學時要追問：誰控制生產與信用，誰承擔風險，國家如何創造或限制市場，以及這些安排如何跨境移動。讀完本指南，應能：
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+1. 比較至少兩種資本主義定義，並用具體制度說明其適用範圍。
+2. 將市場、國家、帝國、勞動、金融與生態連成有證據支撐的因果解釋。
+3. 以一手史料辨析作者、受眾、目的、沉默與制度語境，不把規範性文本當成實際結果。
+4. 比較大分流、奴隸制與工業化的不同歷史解釋，辨認證據與尺度的分歧。
+5. 讀懂基本國民經濟核算與國際收支恒等關係，同時說明統計分類的盲點。
+6. 以案例討論提出可反駁的主張，並區分歷史類比與因果證明。
 
-1. （待填寫）
+## 5MM｜五個核心心智模型 / Five mental models
 
-# FYS71M 全球資本主義 / Global Capitalism
-**學期**：1500-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+### 1. 資本主義是制度組合，不是「有市場」的同義詞
 
----
+資本主義可操作地理解為一組以私人或可交易的資產、投資、競爭、僱傭勞動與再投資為核心的制度安排；不同社會的組合並不相同。市場交換早於現代資本主義，故不能單憑市場存在就把古代或中世紀社會稱為資本主義。Adam Smith 在《國富論》（1776）分析分工、價格與商業政策；Karl Polanyi 在《大轉型》（1944）則追問市場社會如何被國家法律和社會制度建構。兩人不是簡單的「市場對政府」二選一。[4] [8]
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+**English.** Treat capitalism as a historically variable bundle of institutions—property, investment, competition, wage labor, and reinvestment—not as a synonym for exchange. Markets existed before modern capitalism. Smith’s *Wealth of Nations* (1776) analyzes division of labor and commercial policy; Polanyi’s *The Great Transformation* (1944) asks how market society was politically and socially made. The contrast is not a timeless choice between markets and states.[4] [8]
 
-1. **資本主義的多重起源**
-   **資本主義的多重起源**
+### 2. 全球連結與國家強制共同塑造市場
 
-2. **帝國主義作為先驅**
-   **帝國主義作為先驅**
+跨境市場不是國家退場後自然長成。帝國征服、殖民地土地制度、奴隸制、海軍力量、契約執行與關稅都曾塑造誰能交易、以何種條件交易。Sven Beckert 在《棉花帝國》（2014）以棉花鏈說明奴隸勞動、帝國權力、工廠生產與全球商業如何相互連結。這個模型要求同時看資本流動與暴力、法律及抵抗，不把「全球化」寫成只有貨物流通的故事。[5]
 
-3. **布雷頓森林體系**
-   **布雷頓森林體系**
+**English.** Markets across borders did not emerge simply because states withdrew. Conquest, colonial land regimes, slavery, naval power, contract enforcement, and tariffs shaped access and bargaining power. Beckert’s *Empire of Cotton* (2014) follows cotton to connect enslaved labor, imperial power, factory production, and global commerce. Trace capital alongside coercion, law, and resistance.[5]
 
-4. **新自由主義轉向**
-   **新自由主義轉向**
+### 3. 比較尺度改變「大分流」的答案
 
-5. **當代跨國資本**
-   **當代跨國資本**
+工業化為何先在西北歐持續發展，取決於比較哪些地區、何種生活指標，以及觀察多長時間。Kenneth Pomeranz《大分流》（2000）比較歐洲與東亞的核心地區，強調煤炭位置和新大陸資源對歐洲突破的作用；其他解釋更著重國家、勞動制度、技術或市場。不要把歐洲後來的領先倒推成早已注定，也不要把單一因素說成充分原因。[6]
 
----
+**English.** The explanation of the Great Divergence depends on which regions, measures, and time spans are compared. Pomeranz’s *The Great Divergence* (2000) compares core regions of Europe and East Asia and stresses coal and access to New World resources. Other accounts emphasize states, labor regimes, technology, or markets. Do not infer inevitability from Europe’s later lead, or treat one factor as a sufficient cause.[6]
 
+### 4. 資本主義有多種時間尺度：商品鏈、制度與危機
 
+一條商品鏈可連起種植者、商人、工人、金融家、消費者與監管者；世界體系研究則把核心、半邊陲與邊陲視為歷史關係，而不是固定地理命運。Immanuel Wallerstein《現代世界體系 I》（1974）把分析尺度拉到跨區域分工。使用這類模型時，必須回到地方史料，檢查「核心／邊陲」分類是否遮蔽不同國家、階級與行動者。[7]
 
-### Key equations (S.I. units where applicable)
+**English.** A commodity chain links producers, merchants, workers, financiers, consumers, and regulators. World-systems analysis treats core, semi-periphery, and periphery as historical relations rather than fixed geographic destinies. Wallerstein’s *The Modern World-System I* (1974) works at a transregional scale. Return to local evidence to test whether those categories conceal variation among states, classes, and actors.[7]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### 5. 國民帳與國際收支是地圖，不是整個經濟
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+GDP 衡量特定期間、特定疆界內的生產價值；它不直接等於福祉，也不完整衡量無酬照護、分配、環境損耗或權力。支出法恒等式為 **GDP = C + I + G + (X − M)**，其中消費、投資、政府最終支出、出口與進口均以同一核算期間計價。國際收支採雙重記帳原則，把居民與非居民交易記入經常帳、資本帳及金融帳；不同版本的呈列符號規則需依所用統計手冊確認。使用數字前先問：誰被算作居民、價格如何調整、哪些活動沒有價格？[9]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**English.** GDP measures production within defined boundaries over a period; it is not a direct measure of welfare and does not fully capture unpaid care, distribution, environmental depletion, or power. The expenditure identity is **GDP = C + I + G + (X − M)**, with each component valued for the same accounting period. The balance of payments records resident–nonresident transactions under double-entry conventions across current, capital, and financial accounts; presentation signs depend on the statistical manual used. Ask who counts as a resident, how prices are adjusted, and which activities lack market prices.[9]
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+## 3DG｜三個根本分歧 / Three historiographical disagreements
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### 1. 資本主義何時、何地開始？ / When and where did capitalism begin?
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**論點 A：長時段與跨區域網絡。** Wallerstein（1974）把現代世界經濟的形成放在十六世紀歐洲擴張與分工之中；這凸顯跨境結構，卻可能把歐洲中心分類當成整個世界的尺度。[7]  
+**論點 B：比較區域與偶發條件。** Pomeranz（2000）主張約 1750 年歐洲與東亞若干核心地區仍有可比性，並強調煤炭與新大陸資源改變了限制條件；批評者會追問比較樣本與制度因素。[6]  
+**判準：** 分清「市場存在」、「資本主義制度形成」和「持續工業化」三個不同問題；提出起點前，先說明定義與比較區域。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**A.** Wallerstein (1974) locates the formation of a modern world-economy in sixteenth-century European expansion and division of labor. This foregrounds transregional structures but risks making Europe-centered categories do too much work.[7] **B.** Pomeranz (2000) argues that selected European and East Asian cores remained comparable around 1750 and stresses coal and New World resources; critics question the comparison and institutional explanations.[6] **Test:** Separate the existence of markets, the formation of capitalist institutions, and sustained industrialization.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+### 2. 工業化的動力是內生創新還是帝國與奴隸制？ / Was industrialization driven by internal innovation or empire and slavery?
 
-### 分歧 1：資本主義 — 普世 vs 西方 / Capitalism — Universal or Western
-**核心問題 / Core question**: 資本主義是普世模式還是西方產物？
+**論點 A：技術、能源與企業組織。** 機械化、煤炭與工廠制度解釋生產率變化；但若不解釋原料、土地、勞動與市場如何取得，容易把工業革命寫成孤立的發明史。  
+**論點 B：帝國、奴隸制與全球供應鏈。** Beckert（2014）指出棉業工業資本主義的擴張與奴隸勞動、殖民土地、國家權力相連；這有力修正「只靠自由市場」的敘事，但單一棉花案例不能代表所有產業。[5]  
+**判準：** 追蹤投入品、融資、勞動制度、強制與市場需求，再檢驗各因素的時間順序與反事實必要性。
 
-- **一方觀點** / **Side A**: A: 普世 — 韋伯現代化理論
-- **另一方觀點** / **Side B**: B: 西方 — 歐洲歷史偶然性
+**A.** Mechanization, coal, and factory organization explain productivity change, but an invention-centered account can leave raw materials, land, labor, and markets unexplained. **B.** Beckert (2014) links cotton’s industrial expansion to slavery, colonial land, and state power. This challenges a free-market-only story, though cotton cannot stand for every industry.[5] **Test:** Trace inputs, finance, labor regimes, coercion, and demand; then test sequence and counterfactual necessity.
 
-### 分歧 2：新自由主義 — 高效 vs 損害 / Neoliberalism — Efficient or Damaging
-**核心問題 / Core question**: 1970s 後新自由主義是高效還是損害？
+### 3. 全球市場帶來共同繁榮，還是把成本外部化？ / Do global markets create shared prosperity or shift costs?
 
-- **一方觀點** / **Side A**: A: 高效 — 市場效率、解除管制
-- **另一方觀點** / **Side B**: B: 損害 — 貧富、2008 危機、民粹反彈
+**論點 A：交換、專業化與生產率。** Smith（1776）分析分工受市場範圍限制，貿易可擴大交換與專業化；這不是說所有交易者都得到相同收益，也不是忽略壟斷和政治特權。[4]  
+**論點 B：社會保護、依賴與不平等。** Polanyi（1944）把土地、勞動與貨幣變成市場商品的過程視為政治工程，提醒我們市場擴張會引發社會反應；世界體系取徑則追問收益與風險如何跨區域分配。[7] [8]  
+**判準：** 不以總產值替代分配分析。逐項辨認得益者、承擔者、制度選擇及可替代方案。
 
-### 分歧 3：跨國公司 — 互利 vs 剝削 / Multinationals — Beneficial or Exploitative
-**核心問題 / Core question**: 跨國公司對發展中國家是互利還是剝削？
+**A.** Smith (1776) argues that the division of labor is limited by the extent of the market, allowing trade to expand specialization; he does not establish equal gains or dismiss monopoly and privilege.[4] **B.** Polanyi (1944) treats the commodification of land, labor, and money as a political project that provokes social responses; world-systems approaches ask how gains and risks are distributed across regions.[7] [8] **Test:** Do not substitute aggregate output for distribution. Identify beneficiaries, cost-bearers, institutions, and alternatives.
 
-- **一方觀點** / **Side A**: A: 互利 — 工作、技術轉移
-- **另一方觀點** / **Side B**: B: 剝削 — 避稅、血汗工廠、債務
+## 10Q｜深度理解問題 / Ten deep-understanding questions
 
----
+1. 若以「僱傭勞動」而非「跨境貿易」定義資本主義，對 1500 年前後的分期會有何改變？
+2. 棉花鏈中哪個節點最能說明市場由國家強制支撐？你需要何種檔案才能證明？
+3. 為何 Pomeranz 的比較單位和 Wallerstein 的世界體系尺度會導出不同答案？
+4. 棉紡機械化、奴隸種植園與工業市場的時間順序，如何限制「單因解釋」？
+5. 《國富論》既批評重商主義又討論殖民地制度；這如何修正「Smith 等於無限制自由放任」的簡化讀法？
+6. 對 1944 年 Bretton Woods 文件而言，「國際合作」的目標由誰定義？談判程序和投票權如何影響制度正當性？
+7. 若一國經常帳赤字，同時有資本流入，這兩項在國際收支帳上如何對應？統計失衡代表什麼？
+8. GDP 上升而工資份額下降時，何種資料可以判定生活水準與分配變化？
+9. 1970 年代後的市場改革應如何同時檢驗政策文本、宏觀數據與受影響群體的證詞？
+10. 從棉花鏈或 1944 年貨幣制度到當代供應鏈，哪些是可比較機制，哪些只是表面相似？
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+**English prompts.** 1. How would periodization change if capitalism were defined by wage labor rather than long-distance trade? 2. Which node in the cotton chain best shows state coercion supporting markets, and what archive could prove it? 3. Why do Pomeranz’s comparison units and Wallerstein’s world-system scale yield different answers? 4. How does the sequence of mechanization, slave plantations, and industrial markets constrain monocausal claims? 5. How does Smith’s critique of mercantilism coexist with his discussion of colonies, and what does this do to a laissez-faire caricature? 6. Who defined “cooperation” in the 1944 Bretton Woods documents, and how did procedure shape legitimacy? 7. How do a current-account deficit and capital inflow correspond in balance-of-payments accounting, and what does a statistical discrepancy mean? 8. What evidence can establish welfare and distribution when GDP rises but labor’s share falls? 9. How should post-1970s market reforms be tested against policy texts, macro data, and testimony? 10. Which mechanisms—not merely appearances—can be compared between cotton or Bretton Woods and current supply chains?
 
-1. 為什麼 **資本主義的多重起源** 是理解 全球資本主義 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 帝國主義作為先驅 在多大程度上決定了 Global Capitalism 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 布雷頓森林體系 與 新自由主義轉向 之間的張力如何形塑了 1500-present 的關鍵轉折？
-4. 如果把 資本主義的多重起源 抽離出來，Global Capitalism 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1500-present 中，哪個領導人、事件或文本最能代表 當代跨國資本 的極致展現？
-6. 學者之間關於 帝國主義作為先驅 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Global Capitalism 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 布雷頓森林體系 與 新自由主義轉向 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Global Capitalism 的哪些歷史經驗正在重演？哪些已經過時？
+## 5DD｜五個深度研讀 / Five deep dives
 
----
+### DD1｜定義資本主義 / Defining capitalism
 
-# 核心心智模型深化（中英對照）
+Smith 的分工論讓自學者先問生產率如何與市場規模相連；Polanyi 則反問市場制度如何由法律和政治建立。閱讀《國富論》第一卷第一至三章與《大轉型》對「自我調節市場」的論述時，分辨概念、規範主張與歷史描述。二者是分析工具，不是對所有年代都適用的固定標籤。[4] [8]
 
-## 1. 資本主義的多重起源
+Smith’s account of division of labor asks how productivity relates to market size; Polanyi asks how market institutions are made through law and politics. Read *Wealth of Nations*, Book I, chapters 1–3, alongside Polanyi’s account of the “self-regulating market.” Separate analytical concepts, normative claims, and historical descriptions. Neither is a timeless label for every society.[4] [8]
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 資本主義的多重起源 | 資本主義的多重起源 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+### DD2｜棉花、奴隸制與工廠 / Cotton, slavery, and factories
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+Beckert 的棉花史把亞洲既有紡織技藝、加勒比與美洲種植園、奴隸制、英國工廠及全球消費放進同一條供應鏈。讀者應追問勞動者如何被控制、棉花如何進入工廠、風險由誰承擔，以及奴隸抵抗如何改變產量與制度。棉花是追蹤機制的案例，不是對所有資本主義部門的代表性抽樣。[5]
 
-### 1.3 犀利觀察 / Sharp observation
-講 資本主義的多重起源 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Global Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
+Beckert links Asian textile skills, plantations in the Caribbean and Americas, slavery, British factories, and global consumption in one cotton chain. Ask how workers were controlled, how cotton reached factories, who bore risk, and how resistance changed production and institutions. Cotton is a mechanism-tracing case, not a representative sample of every capitalist sector.[5]
 
-### 1.4 Deep test question
-- 請舉出歷史上 資本主義的多重起源 的兩個極端案例，並分析其後果
-- 如果抽離 資本主義的多重起源，Global Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，資本主義的多重起源 怎樣決定了 1500-present 的地緣政治？
+### DD3｜大分流：煤炭、殖民地與比較方法 / The Great Divergence: coal, colonies, and comparison
 
-### 1.5 圖解 / Diagram
+Pomeranz 以區域比較挑戰歐洲長期必然領先的敘述，突出煤炭與新大陸資源如何放寬土地和能源約束。讀者需把「約 1750 年相似」理解為特定指標與區域的比較命題，並檢查市場、消費、工資與生態證據。這是可爭辯的比較史論證，不是說歐洲與東亞所有地方完全相同。[6]
+
+Pomeranz challenges an inevitable European lead through regional comparison and emphasizes how coal and New World resources eased land and energy constraints. Read “similar around 1750” as a claim about specified regions and measures, then examine markets, consumption, wages, and ecology. This is a contestable comparative argument, not a claim that every European and East Asian region was identical.[6]
+
+### DD4｜Bretton Woods：合作的架構與權力 / Bretton Woods: cooperation and power
+
+1944 年 7 月 1–22 日的聯合國貨幣金融會議產生 IMF 與國際復興開發銀行的協定文本。先讀會議序言、IMF 協定第一條與代表團程序，再問匯率穩定、國際流動性、重建和國家政策自主如何被平衡。IMF 協定於 1944 年 7 月 22 日通過；制度文本呈現正式目標，不能單獨證明各成員後來如何實際受益。[3] [10]
+
+The United Nations Monetary and Financial Conference met from July 1 to 22, 1944, producing agreements for the IMF and International Bank for Reconstruction and Development. Read the conference preface, Article I of the IMF Articles, and records of delegation procedure. Ask how exchange stability, liquidity, reconstruction, and policy autonomy were balanced. The IMF Articles were adopted on July 22, 1944; institutional text states formal aims but cannot alone establish how members later benefited.[3] [10]
+
+### DD5｜國民帳與國際收支：測量本身的政治 / National accounts and balance of payments
+
+GDP 和國際收支把龐大經濟活動轉成可比較類別，適合檢視生產、支出和跨境資金流；它們的邊界由統計定義決定。練習時將支出恒等式各項對應到具體活動，區分名目與實質數值，並說明無酬家務、非正式勞動、財富分配和環境損耗如何使產出數字不等於社會福祉。[9]
+
+GDP and balance-of-payments accounts translate economic activity into comparable categories for analyzing production, expenditure, and cross-border flows. Their boundaries follow statistical definitions. Map each expenditure identity component to an activity, distinguish nominal from real values, and explain why unpaid household work, informal labor, wealth distribution, and environmental depletion prevent output measures from being equivalent to social welfare.[9]
+
+## 10SL｜十個史料研讀與示範解答 / Ten source labs with model answers
+
+以下每題都先讀原文，再用「作者／機構—日期—受眾—目的—證據—沉默」六步作答。示範答案示範推理方向，不取代對原文逐句引用。
+
+### SL1｜Adam Smith，《國富論》第一卷第一章（1776）
+
+**原始文本：** [Book I, Chapter I](https://www.econlib.org/library/Smith/smWN.html?chapter_num=4)。標出分工的例子與作者提出的因果機制。  
+**示範解答：** Smith 用製造業流程說明專業化如何增加單位時間產量；這支持分工機制，卻不代表市場結果公平，也不能直接證明所有歷史工業化都沿同一路徑發生。  
+**English answer:** Smith uses a manufacturing process to explain how specialization can raise output per unit of time. This supports a mechanism, not a claim that market outcomes are fair or that all industrialization followed one path.
+
+### SL2｜Smith，《國富論》第四卷第七章「殖民地」
+
+**原始文本：** [Book IV, Chapter VII](https://www.econlib.org/library/Smith/smWN.html?chapter_num=32)。辨認 Smith 對帝國貿易制度的批評及其政策主張。  
+**示範解答：** 把本章與第一卷分工論並讀，可見 Smith 的市場論並非忽略法律和殖民制度；文本是十八世紀政治經濟論述，分析它時應區分對制度的批評與殖民者、殖民地居民實際經驗。  
+**English answer:** Read with Book I, this chapter shows that Smith’s market analysis did not ignore law and colonial institutions. It is an eighteenth-century political-economic argument; distinguish criticism of a system from the lived experience of colonizers and colonized people.
+
+### SL3｜Bretton Woods 會議紀錄序言（1948 年出版，記錄 1944 會議）
+
+**原始文本：** [FRASER, Proceedings and Documents, vol. I](https://fraser.stlouisfed.org/title/proceedings-documents-united-nations-monetary-financial-conference-bretton-woods-new-hampshire-july-1-22-1944-430/volume-i-7570/fulltext)。讀序言對 1930 年代貨幣混亂和協調必要性的描述。  
+**示範解答：** 序言把競爭性貶值、外匯限制與貿易萎縮連成問題診斷，並稱會議追求合作；這是會議官方編輯框架，不是中立的危機因果統計。對照各國提案和委員會文件，才能看到分歧如何被協商。  
+**English answer:** The preface connects competitive devaluation, exchange restrictions, and contracting trade, presenting cooperation as the response. This is the official editorial framing, not neutral causal statistics. Compare country proposals and committee records to recover disagreement and negotiation.
+
+### SL4｜IMF《協定條款》第一條（1944）
+
+**原始文本：** [IMF Articles of Agreement](https://www.imf.org/external/pubs/ft/aa/index.htm)。列出第一條目標，再把每項目標連到制度工具。  
+**示範解答：** 第一條列出國際貨幣合作、貿易擴張與匯率穩定等宗旨。這些是成員共同採納的章程語言；要評估執行效果，還需比較後續修訂、貸款條件、投票權和各國案例。  
+**English answer:** Article I states purposes including monetary cooperation, trade expansion, and exchange stability. These are charter commitments. Assess implementation by comparing later amendments, lending conditions, voting rules, and country cases.
+
+### SL5｜Pomeranz《大分流》（2000）引言與比較命題
+
+**學術文本：** [Princeton University Press book page](https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence)；以館藏或可取得版本讀引言。  
+**示範解答：** 先列出其比較的歐洲與東亞區域、時間點、指標，再重述煤炭與新大陸資源的因果主張。書籍出版社介紹可確認論旨，不能取代正文證據；檢查樣本選擇及作者如何處理反例。  
+**English answer:** List the regions, date, and measures in the comparison before restating the argument about coal and New World resources. A publisher description verifies the broad thesis, not the book’s evidence; inspect case selection and treatment of counterexamples.
+
+### SL6｜英國廢奴法案與大英帝國（1833）
+
+**原始文本：** [Slavery Abolition Act 1833, UK legislation](https://www.legislation.gov.uk/ukpga/Will4/3-4/73/contents)。讀法條的適用範圍、例外與生效安排。  
+**示範解答：** 法條可證明帝國立法如何定義解放與過渡安排，不能證明強迫勞動立即消失；需要配合殖民地執行紀錄、契約制度與被奴役者證詞，分析自由的法律形式與實際勞動條件之差距。  
+**English answer:** The statute shows how imperial law defined emancipation and transition. It does not prove coercive labor immediately ended. Pair it with colonial implementation records, contract regimes, and testimony to examine the gap between legal freedom and labor conditions.
+
+### SL7｜美國《解放宣言》（1863）
+
+**原始文本：** [U.S. National Archives, Emancipation Proclamation](https://www.archives.gov/milestone-documents/emancipation-proclamation)。辨認文件適用的叛亂地區、戰時背景及其限制。  
+**示範解答：** 宣言在內戰中以總統戰時權力宣布指定地區的奴隸解放，並非一次性廢除美國境內所有奴隸制；第十三修正案於 1865 年完成全國性憲法廢奴。把政策文本放回戰爭與勞動制度變化中讀，避免把宣布日期等同於實際自由。  
+**English answer:** Issued under wartime presidential authority, the proclamation declared enslaved people free in specified areas in rebellion; it did not abolish slavery everywhere in the United States. The Thirteenth Amendment abolished slavery nationally in 1865. Distinguish declaration from lived freedom.
+
+### SL8｜《大西洋憲章》（1941）
+
+**原始文本：** [U.S. National Archives, Atlantic Charter](https://www.archives.gov/milestone-documents/atlantic-charter)。分析自決、貿易與社會安全語言的受眾和戰時目的。  
+**示範解答：** 憲章列出戰後秩序原則，包括經濟合作與民族自決，但它是英美領導人戰時聯合聲明，並非各殖民地共同簽署的普遍條約。比較原則與殖民統治延續，能揭示普遍主張與權力安排的張力。  
+**English answer:** The Charter states postwar principles including economic cooperation and self-determination, but it was a wartime Anglo-American declaration, not a universal treaty signed by colonized peoples. Compare principle and continuing imperial rule to expose the tension between universal claims and power arrangements.
+
+### SL9｜GATT 1947（貿易規則文本）
+
+**原始文本：** [WTO, General Agreement on Tariffs and Trade 1947](https://www.wto.org/english/docs_e/legal_e/gatt47_e.htm)。讀最惠國待遇條款第一條並辨認其適用範圍。  
+**示範解答：** 條文規定成員對特定進口待遇不得任意歧視其他締約方，顯示戰後貿易秩序如何以規則協調市場。條文本身不證明各國產業受益相同；需查例外、爭端案例及各國產業數據。  
+**English answer:** Article I constrains discriminatory treatment among contracting parties for specified import measures, showing how postwar rules coordinated trade. The text does not prove equal gains; examine exceptions, disputes, and sectoral data.
+
+### SL10｜《世界人權宣言》（1948）第二十三條
+
+**原始文本：** [United Nations, Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights)。讀第二十三條有關工作、工資及工會的語句，與僱傭勞動史對讀。  
+**示範解答：** 條文把工作權、同工同酬與組織工會列為權利原則，可用來分析戰後國際規範如何回應勞動問題；宣言本身不是直接執行的國內勞動法。須比較國內法律、工會紀錄和工人證詞，才可評估權利落實程度。  
+**English answer:** Article 23 frames work, equal pay, and unionization as rights. It is useful for studying postwar labor norms, but it is not directly enforceable domestic labor law. Compare national legislation, union records, and workers’ testimony to assess implementation.
+
+## 5MR｜五張歷史圖 / Five history-specific Mermaid diagrams
+
+### MR1｜商品鏈與權力關係 / Commodity chain and power
+
 ```mermaid
-graph TD
-    A[資本主義的多重起源 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[Land and cotton cultivation] --> B[Labor regimes: enslaved, coerced, wage]
+    B --> C[Merchants, credit, shipping]
+    C --> D[Factories and machinery]
+    D --> E[Retail and consumers]
+    S[States, law, empire, naval force] --> A
+    S --> B
+    S --> C
+    R[Resistance and bargaining] --> B
+    R --> D
 ```
 
----
+讀圖要點：各節點都可能受國家法令及勞動者抵抗改變；箭頭是待檢驗的關係，不代表所有棉花鏈均相同。/ Each node can be reshaped by law and resistance; arrows are hypotheses, not a claim that every cotton chain was identical.
 
-## 2. 帝國主義作為先驅
+### MR2｜工業化因果圖：競爭性解釋 / Industrialization: competing causal claims
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 帝國主義作為先驅 | 帝國主義作為先驅 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 帝國主義作為先驅 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Global Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 帝國主義作為先驅 的兩個極端案例，並分析其後果
-- 如果抽離 帝國主義作為先驅，Global Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，帝國主義作為先驅 怎樣決定了 1500-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[帝國主義作為先驅 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 布雷頓森林體系
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 布雷頓森林體系 | 布雷頓森林體系 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 布雷頓森林體系 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Global Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 布雷頓森林體系 的兩個極端案例，並分析其後果
-- 如果抽離 布雷頓森林體系，Global Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，布雷頓森林體系 怎樣決定了 1500-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[布雷頓森林體系 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 新自由主義轉向
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 新自由主義轉向 | 新自由主義轉向 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 新自由主義轉向 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Global Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 新自由主義轉向 的兩個極端案例，並分析其後果
-- 如果抽離 新自由主義轉向，Global Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，新自由主義轉向 怎樣決定了 1500-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[新自由主義轉向 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代跨國資本
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代跨國資本 | 當代跨國資本 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代跨國資本 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Global Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代跨國資本 的兩個極端案例，並分析其後果
-- 如果抽離 當代跨國資本，Global Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代跨國資本 怎樣決定了 1500-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代跨國資本 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Global Capitalism 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Global Capitalism 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 全球資本主義，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    C[Coal and energy access] --> P[Lower energy constraint]
+    N[New World land and resources] --> R[Raw materials and markets]
+    I[Invention and factory organization] --> O[Industrial output]
+    P --> O
+    R --> O
+    L[Labor institutions and coercion] --> R
+    L --> O
+    M[Markets and state policy] --> I
+    M --> R
+    O --> Q[Comparative question: why this place and time?]
 ```
 
----
+讀圖要點：圖示把多種論點並列，不能由相關性推定單一原因；用年代、地區與投入品資料檢驗。/ The map places rival explanations together; it does not infer a single cause from correlation. Test with chronological, regional, and input evidence.
 
-# 總結 / Closing 5-Point Deep Insights
+### MR3｜國際貨幣秩序時間線 / Timeline of monetary order
 
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
+```mermaid
+timeline
+    title Selected milestones in global economic governance
+    1944 : Bretton Woods Conference adopts IMF Articles and IBRD agreement
+    1945 : IMF Articles enter into force
+    1947 : GATT signed
+    1971 : United States suspends dollar convertibility into gold
+    1973 : Major currencies move toward generalized floating
+```
 
-**自學建議 / Study tips**: 配合 Global Capitalism 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
+讀圖要點：年份只標示可查核的制度節點；「Bretton Woods 體系」的終結有多個政策節點，不能濃縮成單一瞬間。/ These are verifiable institutional milestones; the end of the Bretton Woods system involved multiple policy steps, not one instant.
 
+### MR4｜分歧的史學譜系 / Historiographical debate map
 
+```mermaid
+flowchart LR
+    Q[What is capitalism and when did it form?] --> W[Wallerstein 1974: world-economy and division of labor]
+    Q --> P[Pomeranz 2000: comparative regional divergence]
+    Q --> B[Beckert 2014: cotton, empire, slavery, industry]
+    W --> E[Scale: transregional structure]
+    P --> C[Comparison: Europe and East Asia]
+    B --> K[Commodity chain: labor and coercion]
+    E --> T[Check categories against local evidence]
+    C --> T
+    K --> T
+```
 
-## Key References (袁騰飛式 Research-Based)
+讀圖要點：這些作品不是同一問題的簡單正反方；比較尺度與材料不同，應先釐清研究問題。/ These books are not simple opposing answers to one question; clarify their different scales and evidence first.
 
-| Citation | Year | Contribution |
+### MR5｜一手史料判讀流程 / Primary-source reading protocol
+
+```mermaid
+flowchart TD
+    S[Document] --> A[Who created it and when?]
+    A --> G[Genre, audience, purpose]
+    G --> C[What does it explicitly claim?]
+    C --> X[Cross-check with another source type]
+    X --> H[What is omitted or contested?]
+    H --> I[Bounded historical inference]
+    I --> N[State limits and identify next evidence]
+```
+
+讀圖要點：官方法規可證明法律用語，不能自行證明執行；把法律、統計、商業紀錄與工人／消費者證詞交叉閱讀。/ A statute establishes legal language, not implementation; triangulate law with statistics, business records, and workers’ or consumers’ testimony.
+
+## 核算練習 / Accounting exercise
+
+某經濟體某年消費 **C = 700**、投資 **I = 180**、政府最終支出 **G = 220**、出口 **X = 160**、進口 **M = 260**，單位皆為該年度十億本國貨幣。依支出法計算 GDP，並解釋淨出口的符號。
+
+**解答：** GDP = 700 + 180 + 220 + (160 − 260) = **1,000 十億本國貨幣**。淨出口為 −100，表示進口額高於出口額；它是 GDP 支出恒等式的一項，不單獨代表經濟「衰退」或國際收支失衡。還需檢查數據是否為名目值、各項是否同一期間，以及統計上的存貨與誤差處理。
+
+**English solution.** GDP = 700 + 180 + 220 + (160 − 260) = **1,000 billion units of domestic currency**. Net exports are −100, meaning imports exceed exports. This term alone does not establish recession or a balance-of-payments crisis. Check whether values are nominal, use the same period, and how inventories and statistical discrepancies are handled.
+
+## 自學路徑與討論交付物 / Self-study sequence and outputs
+
+建議分五次完成，每次先讀一手材料，再以研究著作檢視解釋。這是本指南的自學編排，不是官方週次表。
+
+| 單元 | 核心問題與閱讀 | 討論交付物 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+| 1. 定義與市場社會 | Smith《國富論》第一卷；Polanyi《大轉型》 | 以 250 字定義資本主義，另列一項可反駁證據 |
+| 2. 帝國、奴隸制與棉花 | 英國 1833 法案；美國 1863 解放宣言；Beckert 2014 | 畫出棉花鏈，標明勞動制度及至少兩處強制權力 |
+| 3. 工業化與大分流 | Pomeranz 2000；比較煤炭、土地與能源證據 | 以「比較區域—指標—因果機制」三句陳述論點 |
+| 4. 戰後制度 | Bretton Woods 會議紀錄；IMF 協定；GATT 1947 | 以兩份文件比較制度宗旨與規則的執行範圍 |
+| 5. 衡量與當代問題 | GDP 支出恒等式；國際收支；《世界人權宣言》第二十三條 | 交一頁案例備忘錄：主張、兩份史料、反證、限制 |
+
+**討論規則：** 每個發言先提出可檢驗主張，再指出支持它的具體文本或數據；若史料與主張不合，修正主張。把反事實寫成條件問題，不把「如果沒有 X」當成證明因果的捷徑。
+
+## 參考資料 / References
+
+[1]: https://firstyearseminarprogram.college.harvard.edu/directory/global-capitalism-past-present-future-2/ "Harvard First-Year Seminar 71M: Global Capitalism: Past, Present, Future"
+[2]: https://history.fas.harvard.edu/fall-courses "Harvard Department of History Fall Courses"
+[3]: https://fraser.stlouisfed.org/title/proceedings-documents-united-nations-monetary-financial-conference-bretton-woods-new-hampshire-july-1-22-1944-430/volume-i-7570/fulltext "Proceedings and Documents of the United Nations Monetary and Financial Conference, Volume I"
+[4]: https://www.econlib.org/library/Smith/smWN.html "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations"
+[5]: https://www.hbs.edu/faculty/Pages/item.aspx?num=50165 "Sven Beckert, Empire of Cotton: A Global History"
+[6]: https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence "Kenneth Pomeranz, The Great Divergence"
+[7]: https://www.ucpress.edu/books/the-modern-world-system-i/paper "Immanuel Wallerstein, The Modern World-System I"
+[8]: https://books.google.com/books?id=YfpIs1Z6B2sC "Karl Polanyi, The Great Transformation"
+[9]: https://www.imf.org/external/pubs/ft/bop/2007/pdf/bpm6.pdf "International Monetary Fund, Balance of Payments and International Investment Position Manual, Sixth Edition"
+[10]: https://www.imf.org/external/pubs/ft/aa/index.htm "International Monetary Fund Articles of Agreement"

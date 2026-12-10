@@ -1,741 +1,289 @@
-# Hist 70
-**The History of Sub-Saharan Africa to 1860**
+# Hist 70 — The History of Sub-Saharan Africa to 1860
 
-優先級：★★
+**哈佛歷史系 Foundations 課程自學指南 / Harvard History Foundations self-study guide**  
+**範圍 / Scope:** 撒哈拉以南非洲至 1860 年；不是殖民時代通史。Harvard identifies Hist 70 as a Foundations course and describes its aim as introducing sub-Saharan African history to 1860 and the methods used to write it. [1]  
+**學習方法 / Method:** 以地區比較、史料批判和歷史論證為核心；不把「非洲」寫成單一國家或一條發展路徑。此指南按主題安排，並非 Harvard 官方週次或完整閱讀表。
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+## 課程問題 / Course question
 
-- （待填寫）
+**中文：** 不同社會如何在環境、貿易、信仰、政治權力與外來強制之間建立秩序，又如何留下可供今日研究的歷史證據？  
+**English:** How did diverse societies build political and social orders through environmental adaptation, trade, belief, and coercion, and what evidence lets historians reconstruct those histories?
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+**學習成果 / Learning outcomes:** 完成後，學習者應能比較不同區域的國家與非國家政治組織；說明跨撒哈拉、印度洋與大西洋網絡的作用；批判口述、書寫、考古及數量史料；分辨奴隸制、奴隸貿易和種族化大西洋奴隸制；以證據寫出有界限的因果論證。
 
-- （待填寫）
+## 5MM — 五個核心心智模型 / Five mental models
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+### 1. 多中心、區域比較 / A plural, comparative Africa
 
-1. （待填寫）
+非洲歷史不是一個「部落社會」從無國家走向國家的單線故事。尼日河曲流地帶、斯瓦希里海岸、剛果盆地與南部非洲面對的生態和貿易條件不同，政治規模也不同。比較時先說明地點、年代和政治共同體，再談共通性。Shillington 的 *History of Africa*（1989；後續版本修訂）提供廣域敘事框架；非洲史研究須將區域差異放在中心。
 
-# Hist70 撒哈拉以南非洲史 / History of Sub-Saharan Africa to 1860
-**學期**：pre-1860
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+**English:** African history is not a single progression from “tribe” to state. The Niger bend, Swahili coast, Congo basin, and southern Africa had different ecologies and commercial settings. Compare specified places and periods before generalizing. Shillington’s *History of Africa* (1989; later revised editions) offers a broad survey, but regional variation must remain visible.
 
----
+### 2. 連結帶來機會，也帶來不平等 / Connectivity creates opportunity and asymmetry
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+撒哈拉商路、印度洋航運和大西洋航線連結多個社會。黃金、鹽、象牙、布匹與人被運送；中介者、港口及統治者可從交換中獲利，遭擄者則承受強制遷徙。把「接觸」拆成誰控制運輸、誰設定條件、誰取得收益，才看得出網絡內的權力差異。John Thornton 的 *Africa and Africans in the Making of the Atlantic World, 1400–1800*（1992）強調非洲社會的政治能動性；其觀點不應被誤讀成奴隸貿易責任平均分配。
 
-1. **非洲文明的深度**
-   **非洲文明的深度**
+**English:** Trans-Saharan, Indian Ocean, and Atlantic routes connected societies through gold, salt, ivory, textiles, and the forced movement of people. Ask who controlled transport, terms, and gains. John Thornton’s *Africa and Africans in the Making of the Atlantic World, 1400–1800* (1992) foregrounds African agency; agency does not imply equal responsibility for the slave trade.
 
-2. **奴隸貿易的破壞**
-   **奴隸貿易的破壞**
+### 3. 國家能力是協商、資源與強制的組合 / State power combines negotiation, resources, and coercion
 
-3. **殖民前的複雜王國**
-   **殖民前的複雜王國**
+馬里統治者透過稅收、宮廷、軍事力量及跨撒哈拉商貿維繫權力；沿海城邦和內陸王國採取不同組合。國家不是抽象疆界，而是統治者能否徵收資源、維持忠誠、處理競爭並控制交通節點。Ibn Battuta 約於 1352–1353 年在馬里旅行，其記述呈現宮廷儀式與作者的文化判斷，不能當作透明的行政統計。
 
-4. **伊斯蘭在非洲的角色**
-   **伊斯蘭在非洲的角色**
+**English:** Mali’s rulers combined taxation, court politics, military power, and trans-Saharan commerce. Coastal city-states and inland kingdoms assembled power differently. A state is more than a bounded map: examine extraction, loyalty, competition, and control of routes. Ibn Battuta’s account of Mali around 1352–1353 records court ceremony and the traveler’s judgments, not neutral administrative data.
 
-5. **口述傳統的歷史**
-   **口述傳統的歷史**
+### 4. 史料的沉默也有歷史 / Archives are made, partial, and contested
 
----
+沒有大量本地書寫檔案，不等於沒有歷史。口述傳統、語言、考古、景觀、外來旅行記及殖民前書寫文本各自回答不同問題。Jan Vansina 的 *Oral Tradition as History*（1985）提出口述傳統的傳承與批判方法；研究者須追問講述者、傳述情境、版本差異與記憶用途，並盡量交叉比對。
 
+**English:** Sparse local written archives do not mean an absence of history. Oral traditions, linguistics, archaeology, landscapes, travel accounts, and locally produced texts answer different questions. Jan Vansina’s *Oral Tradition as History* (1985) models critical use of oral evidence. Ask who speaks, how transmission works, how versions differ, and what memory does; triangulate where possible.
 
+### 5. 奴隸制有多種歷史；大西洋貿易有其特定規模與制度 / Slavery had varied histories; the Atlantic trade had a distinctive scale and system
 
-### Key equations (S.I. units where applicable)
+不同非洲社會存在多種依附與奴役制度，但不能因此把它們等同於大西洋跨洋販奴。大西洋貿易將非洲捕獲與販售者、歐洲商業及航運、殖民地種植園和美洲市場連成強制勞動體系。David Eltis 在 SlaveVoyages 的概述（原文 2007，2025 年重刊）估計約 1,250 萬人自非洲被運出、約 1,070 萬人抵達美洲；這是歷史人口估算，不是精確人口普查。[3] Paul Lovejoy 的 *Transformations in Slavery*（1983；修訂版 2000）比較非洲奴隸制的長期轉變。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**English:** Diverse forms of dependency and enslavement existed in African societies, but they were not identical to the transoceanic Atlantic trade. That system joined African capture and sale, European commerce and shipping, colonial plantations, and American markets in coerced labor. David Eltis’s SlaveVoyages overview (originally 2007; republished 2025) estimates about 12.5 million people embarked from Africa and 10.7 million arrived in the Americas; these are historical estimates, not a census. [3] Paul Lovejoy’s *Transformations in Slavery* (1983; revised 2000) compares long-term changes in African slavery.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+## 3DG — 三個史學分歧 / Three historiographical debates
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 1. 口述傳統：可用史料還是需高度限定的記憶？ / Oral tradition: historical evidence or bounded memory?
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**一方：** Vansina（1985）論證口述傳統可經由來源、傳承鏈與版本比較成為歷史證據。  
+**另一方：** 對王朝起源或遠古年代的敘事，傳述者可能重組過去以回應當下政治；David Henige 在 *The Chronology of Oral Tradition*（1974）集中指出年代推算與傳承鏈的難題。  
+**裁決方式：** 不問「口述是否可靠」這個二分題，而問該敘事能支持何種主張、年代精度如何、是否有獨立證據。兩者都不是把口述全盤接受或全盤排除的理由。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**English:** Vansina (1985) treats oral traditions as evidence when their transmission and variants are critically analyzed. Henige’s *The Chronology of Oral Tradition* (1974) highlights the problems of dating and transmission, especially in origin narratives. Decide what claim a particular tradition can support, with what chronological precision, and whether independent evidence corroborates it.
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 2. 大西洋奴隸貿易：非洲能動性與歐洲責任如何並存？ / Atlantic slavery: how can African agency coexist with European responsibility?
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**能動性論：** Thornton（1992）指出非洲政治體並非被動背景；其內部戰爭、捕俘、政治交易及沿海談判影響供應方式。  
+**結構論：** Walter Rodney 的 *How Europe Underdeveloped Africa*（1972）聚焦歐洲資本、海權與殖民市場的不平等結構；Eltis 的航次材料展示跨洋運輸規模、航線與死亡風險。[3]  
+**分析要點：** 分開追蹤捕獲、販售、融資、航運、殖民地需求和法律制度。說明非洲政治行動者的選擇，不會消除歐洲商人、船運國與美洲種植園制度的責任；把非洲當作整體行為者同樣失真。
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+**English:** Thornton (1992) stresses African political agency in warfare, capture, trade, and coastal negotiation. Rodney’s *How Europe Underdeveloped Africa* (1972) emphasizes unequal European capital, naval power, and colonial markets; Eltis’s voyage evidence documents the scale and routes of transport. [3] Trace capture, sale, finance, shipping, plantation demand, and law separately. African political choices do not erase European commercial and colonial responsibility, and “Africa” was not a single actor.
 
-### 分歧 1：殖民前非洲 — 原始 vs 複雜 / Pre-colonial Africa — Primitive or Complex
-**核心問題 / Core question**: 殖民前非洲是原始還是複雜文明？
+### 3. 伊斯蘭化：商貿與學習網絡，還是征服擴張？ / Islamization: trade and scholarship, or conquest?
 
-- **一方觀點** / **Side A**: A: 原始 — 部落、落後
-- **另一方觀點** / **Side B**: B: 複雜 — 馬里帝國、大津巴布韋、貝寧青銅
+**網絡論：** 伊斯蘭可沿商路、學者與朝覲網絡傳播，並由地方統治者選擇性採納；西非穆斯林宮廷不代表所有居民同步皈依。  
+**征服與國家論：** 軍事擴張及改革運動在不同時地確實重要，但不能把全部伊斯蘭化歸約為征服。  
+**史料檢驗：** Ibn Battuta 對馬里宮廷的觀察記下其穆斯林旅人視角及對當地習俗的批評；把它與本地口述、書寫和考古證據對讀。區域、階層和年代不同，答案也不同。
 
-### 分歧 2：奴隸貿易 — 歐洲 vs 非洲 / Slave Trade — European or African
-**核心問題 / Core question**: 大西洋奴隸貿易是歐洲所為還是非洲共謀？
+**English:** Islam could spread through commerce, scholarship, pilgrimage, and selective adoption by rulers; a Muslim court did not mean uniform conversion. Military expansion and reform movements mattered in particular places and periods, but cannot explain every conversion. Ibn Battuta’s account of Mali records a Muslim traveler’s perspective and criticism of local practice; read it alongside local oral, written, and archaeological evidence.
 
-- **一方觀點** / **Side A**: A: 歐洲 — 需求、航運、買家
-- **另一方觀點** / **Side B**: B: 非洲 — 內陸部落酋長供應
+## 10Q — 深度問題 / Ten deep questions
 
-### 分歧 3：伊斯蘭非洲 — 皈依 vs 征服 / Islamic Africa — Conversion or Conquest
-**核心問題 / Core question**: 伊斯蘭在非洲擴張是和平皈依還是征服？
+1. 為何以「國家／無國家」二分法描述前殖民非洲會漏掉哪些政治組織？ / What political forms disappear when precolonial Africa is divided into states and stateless societies?
+2. 以馬里與斯瓦希里海岸為例，商業網絡如何改變統治者的收入與合法性？ / How did trade networks affect rulers’ revenue and legitimacy in Mali and on the Swahili coast?
+3. 哪些獨立證據可以互相校驗《松迪亞塔史詩》的歷史記憶？ / Which independent evidence can test historical memory in the Epic of Sundiata?
+4. Ibn Battuta 對馬里的描述中，哪些是親眼所見，哪些是轉述或文化評價？ / Which parts of Ibn Battuta’s Mali account are observation, hearsay, or cultural judgment?
+5. 跨撒哈拉商業如何依賴水源、駝隊、鹽礦與政治安全？ / How did trans-Saharan commerce depend on water, caravans, salt mines, and political security?
+6. 比較印度洋與大西洋網絡，誰控制航運、勞動與商品定價？ / Who controlled shipping, labor, and commodity prices across Indian Ocean and Atlantic networks?
+7. 如何區分非洲不同奴役制度與大西洋種族化、世襲奴隸制度？ / How should African systems of enslavement be distinguished from racialized, hereditary Atlantic slavery?
+8. SlaveVoyages 的登船與抵達估算能回答什麼問題？它無法直接量度哪些陸上暴力？ / What can SlaveVoyages embarkation and arrival estimates answer, and what inland violence do they not directly measure?
+9. 國家權力如何依賴同意、貢賦與武力？請以一個具體政體提出反例或修正。 / How did political power rely on consent, tribute, and force? Use one polity to qualify the model.
+10. 若書寫檔案稀少，如何建立可反駁、可交叉檢驗的歷史論證？ / How can historians build a testable, revisable argument where written archives are sparse?
 
-- **一方觀點** / **Side A**: A: 皈依 — 商人、蘇菲
-- **另一方觀點** / **Side B**: B: 征服 — 桑海、阿爾及利亞
+## 5DD — 五個深度研讀 / Five deep dives
 
----
+### DD1. 馬里帝國：商路、王權與外來觀察 / Mali: trade, kingship, and the outsider’s account
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+**中文：** 以 Ibn Battuta 的旅行記為入口，追問宮廷如何展示秩序、財富與穆斯林身份。1352 年他由摩洛哥南行，1352–1353 年在馬里；他對 Mansa Sulayman 宮廷的記述有具體細節，也有對地方習俗的價值判斷。先標出觀察和轉述，再與《松迪亞塔史詩》及考古材料比較。UNESCO《非洲通史》第二卷（1981）提供早期非洲歷史的比較背景。[4][6]
 
-1. 為什麼 **非洲文明的深度** 是理解 撒哈拉以南非洲史 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 奴隸貿易的破壞 在多大程度上決定了 History of Sub-Saharan Africa to 1860 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 殖民前的複雜王國 與 伊斯蘭在非洲的角色 之間的張力如何形塑了 pre-1860 的關鍵轉折？
-4. 如果把 非洲文明的深度 抽離出來，History of Sub-Saharan Africa to 1860 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 pre-1860 中，哪個領導人、事件或文本最能代表 口述傳統的歷史 的極致展現？
-6. 學者之間關於 奴隸貿易的破壞 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 History of Sub-Saharan Africa to 1860 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 殖民前的複雜王國 與 伊斯蘭在非洲的角色 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，History of Sub-Saharan Africa to 1860 的哪些歷史經驗正在重演？哪些已經過時？
+**English:** Begin with Ibn Battuta’s account and ask how the court displayed order, wealth, and Muslim identity. He traveled south from Morocco in 1352 and visited Mali in 1352–1353. His description of Mansa Sulayman’s court contains detail and value judgments. Separate observation from hearsay, then compare it with the Epic of Sundiata and archaeology. UNESCO’s *General History of Africa*, vol. II (1981), supplies comparative context. [4][6]
 
----
+### DD2. 口述史與《松迪亞塔史詩》 / Oral history and the Epic of Sundiata
 
-# 核心心智模型深化（中英對照）
+**中文：** Djibril Tamsir Niane 的 *Sundiata: An Epic of Old Mali*（法文版 1960；英文版 1965）是基於 griot 傳述的文學化整理，不是逐字錄音稿。把史詩視為關於政治記憶、王權正當性與傳承的證據，再使用 Vansina（1985）的方法檢查傳述情境及不同版本。避免從英雄敘事直接推算十三世紀事件的精確日期。
 
-## 1. 非洲文明的深度
+**English:** Djibril Tamsir Niane’s *Sundiata: An Epic of Old Mali* (French 1960; English 1965) is a literary rendering based on a griot’s narration, not a verbatim recording. Read it as evidence about political memory, legitimacy, and transmission. Apply Vansina’s (1985) methods to context and variants; do not derive exact thirteenth-century dates directly from heroic narrative.
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 非洲文明的深度 | 非洲文明的深度 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+### DD3. 斯瓦希里海岸：非洲與印度洋世界 / The Swahili coast in the Indian Ocean
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+**中文：** 海岸城市參與印度洋商業與伊斯蘭文化交流，同時保有非洲語言、社會和地方政治。用建築、陶瓷、墓葬和外來文獻互證，避免把海岸城邦說成阿拉伯殖民地。考古學家 Chapurukha Kusimba 的 *The Rise and Fall of Swahili States*（1999）分析沿海城邦與商業變遷；將其論點與 UNESCO《非洲通史》第二卷（1981）對讀。[4]
 
-### 1.3 犀利觀察 / Sharp observation
-講 非洲文明的深度 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 History of Sub-Saharan Africa to 1860 講成偉人故事，忽略了背後的權力結構和物質基礎。
+**English:** Coastal towns participated in Indian Ocean commerce and Islamic exchange while retaining African languages, societies, and local politics. Compare architecture, ceramics, burials, and external texts; do not reduce the city-states to Arab colonies. Archaeologist Chapurukha Kusimba’s *The Rise and Fall of Swahili States* (1999) studies coastal polities and commercial change; compare it with UNESCO’s *General History of Africa*, vol. II (1981). [4]
 
-### 1.4 Deep test question
-- 請舉出歷史上 非洲文明的深度 的兩個極端案例，並分析其後果
-- 如果抽離 非洲文明的深度，History of Sub-Saharan Africa to 1860 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，非洲文明的深度 怎樣決定了 pre-1860 的地緣政治？
+### DD4. 跨大西洋販奴：從航次數據到責任分析 / Atlantic trafficking: from voyage data to responsibility
 
-### 1.5 圖解 / Diagram
+**中文：** 以 SlaveVoyages 資料庫及 Eltis 的概述檢視登船地、目的地和航程。其概述給出的長期估算約為 1,250 萬人自非洲登船、約 1,070 萬人抵達美洲。[3] 數字記錄的是跨洋航次，不是完整捕獲人數，也不量度沿岸與內陸死亡。接著閱讀 Thornton（1992）、Lovejoy（1983/2000）和 Rodney（1972），辨認三者對政治能動性、制度變遷及不平等世界體系的不同問題設定。
+
+**English:** Use SlaveVoyages and Eltis’s overview to examine embarkation regions, destinations, and voyages. The overview estimates roughly 12.5 million embarked from Africa and 10.7 million arrived in the Americas. [3] These figures describe oceanic transport, not all people captured, and do not measure inland or coastal deaths. Then compare Thornton (1992), Lovejoy (1983/2000), and Rodney (1972) on agency, institutional change, and global inequality.
+
+### DD5. 1860 年作為邊界：歷史分期而非自然終點 / 1860 as a boundary, not a natural endpoint
+
+**中文：** 課名以 1860 年截斷，但非洲各區的變化不同步。奴隸貿易、廢奴海軍巡查、區域改革與政治重組並不在同一年結束。Eltis 指出跨大西洋航運在 1850 年後因巴西執法而急降，而最後一次遠洋販奴航程通常記為 1867 年；這個時間差正好提醒我們，1860 是課程邊界，不是所有歷史過程的終點。[3] 寫作時明示研究區域與時間尺度。
+
+**English:** The course title ends at 1860, but change did not occur simultaneously across Africa. Slave trading, abolitionist suppression, regional reform, and political reorganization had different chronologies. Eltis notes a sharp decline after Brazilian enforcement in 1850 and identifies the last transatlantic slaving voyage as 1867; the mismatch shows that 1860 is a course boundary, not the end of every process. [3] State the region and timescale in any argument.
+
+## 10SL — 十項史料研習與解答 / Ten source labs with model answers
+
+### SL1. Harvard 課程簡介 / Harvard course description
+
+**史料：** [Harvard History Foundations Courses](https://history.fas.harvard.edu/101-courses)，Hist 70 條目。[1]  
+**練習：** 從課程簡介抽取研究對象、截止時間和方法目標。  
+**答案：** 研究撒哈拉以南非洲至 1860 年，並介紹撰寫非洲史所用方法。頁面把它列為 Foundations 課程；它沒有在此頁公布詳細週次，因此本指南不虛構週次。
+
+**Source and task:** Harvard’s Hist 70 entry in [Foundations Courses](https://history.fas.harvard.edu/101-courses). [1] Extract subject, end date, and methodological aim.  
+**Model answer:** The course concerns sub-Saharan Africa to 1860 and methods of writing its history. The page lists it as a Foundations course but does not publish a detailed weekly syllabus; this guide therefore does not invent weeks.
+
+### SL2. Ibn Battuta 越撒哈拉旅行 / Ibn Battuta’s trans-Saharan journey
+
+**史料：** [UC Berkeley ORIAS, Journey to Mali, 1350–1351](https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351)，根據旅行記編寫的教學材料。[2]  
+**練習：** 找出穿越撒哈拉所需的物流因素，並指出作者視角。  
+**答案：** ORIAS 記載他於 1352 年 2 月自 Taghaza 出發，旅程依賴駱駝、季節、水源與商隊；他批評 Walata 的接待和地方性別習俗。這是由旅行記整理的現代教學文本，引用時應追到 Ibn Battuta 原文與 Dunn 英譯本。
+
+**Source and task:** UC Berkeley ORIAS’s teaching page, [Journey to Mali, 1350–1351](https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351), based on the travel account. [2] Identify logistical needs and the traveler’s perspective.  
+**Model answer:** ORIAS dates the departure from Taghaza to February 1352 and describes camels, season, water, and caravan travel. Ibn Battuta criticizes Walata’s hospitality and gender customs. Because this is a modern teaching adaptation, trace quotations to the travel text and Dunn translation.
+
+### SL3. 馬里宮廷的秩序 / Order at the Mali court
+
+**史料：** Ibn Battuta 對 Mansa Sulayman 接見儀式的記述，見 ORIAS 頁面所引 Dunn 英譯。[2]  
+**練習：** 哪些細節支持「宮廷權力透過儀式表演」？  
+**答案：** 侍從、武器、馬匹、翻譯及分層傳話呈現有秩序的覲見程序。這些細節能支持宮廷儀式分析，不能單獨證明全國行政制度或軍隊規模。
+
+**Source and task:** Ibn Battuta’s account of Mansa Sulayman’s audience, quoted through Dunn on the ORIAS page. [2] Which details show power performed through ceremony?  
+**Model answer:** Attendants, weapons, horses, interpreters, and relayed speech suggest an ordered audience. These details support analysis of court ritual, not a nationwide administrative structure or army census.
+
+### SL4. 《松迪亞塔史詩》的傳承 / Transmission of the Epic of Sundiata
+
+**史料：** Niane, *Sundiata: An Epic of Old Mali*（1960；英譯 1965）；Vansina, *Oral Tradition as History*（1985）。  
+**練習：** 寫出兩個評估傳承可靠性的問題。  
+**答案：** 誰講述及其傳承訓練為何？不同地區版本哪些部分相同、哪些依情境變動？這些問題評估特定敘事，並不預設口述材料比書寫材料可信或不可信。
+
+**Source and task:** Niane (1960; English translation 1965) and Vansina (1985). Form two questions about transmission.  
+**Model answer:** Who narrated the account, and how were they trained? Which elements recur across versions, and which change by context? These questions test a particular tradition without ranking oral evidence below or above writing in advance.
+
+### SL5. SlaveVoyages 數據範圍 / What SlaveVoyages measures
+
+**史料：** Eltis, “A Brief Overview of the Trans-Atlantic Slave Trade,” SlaveVoyages（原文 2007；2025 重刊）。[3]  
+**練習：** 解釋 12.5 million 與 10.7 million 各代表什麼。  
+**答案：** 前者是估計自非洲登船者，後者是估計抵達美洲者；差額與航程死亡等因素有關，但兩個估值本身不能逐一辨認死者或涵蓋所有內陸死亡。勿把登船數寫成被捕獲總數。
+
+**Source and task:** Eltis, “A Brief Overview of the Trans-Atlantic Slave Trade,” SlaveVoyages (original 2007; republished 2025). [3] Explain the 12.5 million and 10.7 million estimates.  
+**Model answer:** They estimate embarkations from Africa and arrivals in the Americas, respectively. Their difference reflects deaths and other losses during passage, but the estimates do not identify individual deaths or capture all inland mortality. Embarkations are not the total number captured.
+
+### SL6. 航運港口與區域差異 / Ports and regional variation
+
+**史料：** Eltis 的 SlaveVoyages 概述及航次資料。[3]  
+**練習：** 為何不能把一個非洲港口的模式推廣到全大陸？  
+**答案：** Eltis 指出 Luanda、Whydah 與 Bonny 的參與時段和航運量不同；港口型態、政治條件及美洲目的地也不同。應以區域和時間切片比較，而非假定單一供應中心。
+
+**Source and task:** Eltis’s SlaveVoyages overview and voyage data. [3] Why not generalize from one African port?  
+**Model answer:** Luanda, Whydah, and Bonny differed in duration and volume of participation; port systems, political conditions, and American destinations varied. Compare regions and periods rather than posit one supply center.
+
+### SL7. UNESCO《非洲通史》 / UNESCO’s General History of Africa
+
+**史料：** UNESCO, *General History of Africa*, vol. II, *Ancient Civilizations of Africa*（1981）。[4]  
+**練習：** 比較跨區域通史與地方口述材料各能回答什麼問題。  
+**答案：** 通史有助於建立跨地區脈絡與比較，但可能壓縮地方差異；地方口述可保存社群記憶及政治語彙，但須分析傳承情境。兩者互補，不能互相取代。
+
+**Source and task:** UNESCO, *General History of Africa*, vol. II, *Ancient Civilizations of Africa* (1981). [4] Compare what a synthesis and local oral account can answer.  
+**Model answer:** A synthesis supports regional context and comparison but can flatten local variation. Oral accounts preserve community memory and political vocabulary but require transmission analysis. They complement rather than replace each other.
+
+### SL8. Thornton 與 Rodney 的問題設定 / Thornton and Rodney’s questions
+
+**史料：** Thornton, *Africa and Africans in the Making of the Atlantic World, 1400–1800*（1992）；Rodney, *How Europe Underdeveloped Africa*（1972）。  
+**練習：** 各用一句話描述兩書的分析重心，並指出不能混同之處。  
+**答案：** Thornton 強調非洲政治行動者對大西洋世界形成的作用；Rodney 分析歐洲擴張與非洲經濟不平等的結構關係。前者不是免除歐洲責任，後者也不要求抹去非洲政治差異。
+
+**Source and task:** Thornton (1992) and Rodney (1972). State each emphasis and one distinction.  
+**Model answer:** Thornton foregrounds African political actors in the making of the Atlantic world; Rodney analyzes structural inequality tied to European expansion. Agency does not absolve European powers, while structural analysis need not erase African political differences.
+
+### SL9. 以證據測試「伊斯蘭化等於征服」 / Testing “Islamization equals conquest”
+
+**史料：** Ibn Battuta 的馬里記述、區域商業和朝覲資料；Harvard 課程頁所列研究方法目標。[1][2]  
+**練習：** 提出一個可檢驗「商業、學習、統治者採納、軍事征服」相對重要性的比較設計。  
+**答案：** 選兩個具體區域和時段，追蹤宗教機構、商人路線、統治者 patronage、軍事擴張及居民宗教實踐的不同證據。旅行者一人的見聞不能代表整個區域皈依率。
+
+**Source and task:** Ibn Battuta’s Mali account, evidence on commerce and pilgrimage, and Harvard’s stated methods aim. [1][2] Design a test of commerce, scholarship, ruler adoption, and conquest.  
+**Model answer:** Compare specified regions and periods using evidence on religious institutions, merchant routes, patronage, military expansion, and popular practice. One traveler cannot establish regional conversion rates.
+
+### SL10. 撰寫一段有界限的歷史論證 / Write a bounded historical argument
+
+**史料：** 任選一項上列第一手材料，再配一項研究著作；引用須區分原文與現代改寫。  
+**練習：** 用 150–200 字回答：「商業網絡是否足以解釋馬里帝國的權力？」提出主張、兩項證據和一項限制。  
+**示範答案：** 跨撒哈拉商業可解釋馬里統治者如何取得部分財富並維持政治中心，但不足以單獨解釋帝國權力。Ibn Battuta 記錄宮廷覲見儀式，呈現王權的公開秩序；鹽與黃金的商路則為區域交換提供資源。可是旅行記只呈現旅人到訪的宮廷和路線，不能量出整個帝國的稅收或地方忠誠。因此，較可靠的論點是商業提供條件，政治協商、軍事力量與地方關係共同塑造統治。
+
+**Source and task:** Pair one primary account above with a scholarly work; distinguish the original from modern adaptation. In 150–200 words, answer whether commerce alone explains Mali’s power, using a claim, two pieces of evidence, and one limitation.  
+**Model answer:** Trans-Saharan commerce helps explain how Mali’s rulers acquired resources and sustained a political center, but it cannot alone explain imperial power. Ibn Battuta records an audience ritual that displays public order; routes carrying salt and gold supplied resources for exchange. Yet his account covers a traveler’s itinerary and court encounter, not the empire’s total revenue or local loyalties. Commerce provided conditions; political negotiation, military force, and local relations also shaped rule.
+
+## 5MR — 五個課程專屬圖解 / Five course-specific diagrams
+
+### MR1. 區域網絡與證據 / Regional networks and evidence
+
 ```mermaid
-graph TD
-    A[非洲文明的深度 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+  Sahara[跨撒哈拉商路<br/>Trans-Saharan routes] --> Sahel[薩赫勒政治中心<br/>Sahelian polities]
+  Sahel --> Niger[尼日河流域<br/>Niger basin]
+  Indian[印度洋航運<br/>Indian Ocean shipping] --> Coast[斯瓦希里海岸<br/>Swahili coast]
+  Coast --> Inland[內陸交換網絡<br/>Inland exchange]
+  Atlantic[大西洋航線<br/>Atlantic routes] --> Ports[西非與中非港口<br/>West/Central African ports]
+  Ports --> Americas[美洲殖民地<br/>American colonies]
+  Oral[口述傳統<br/>Oral traditions] --> Triangulate[交叉驗證<br/>Triangulation]
+  Written[書寫記錄<br/>Written accounts] --> Triangulate
+  Archaeology[考古材料<br/>Archaeology] --> Triangulate
 ```
 
----
+### MR2. 馬里史料的閱讀流程 / Reading evidence on Mali
 
-## 2. 奴隸貿易的破壞
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 奴隸貿易的破壞 | 奴隸貿易的破壞 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 奴隸貿易的破壞 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 History of Sub-Saharan Africa to 1860 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 奴隸貿易的破壞 的兩個極端案例，並分析其後果
-- 如果抽離 奴隸貿易的破壞，History of Sub-Saharan Africa to 1860 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，奴隸貿易的破壞 怎樣決定了 pre-1860 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[奴隸貿易的破壞 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 殖民前的複雜王國
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 殖民前的複雜王國 | 殖民前的複雜王國 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 殖民前的複雜王國 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 History of Sub-Saharan Africa to 1860 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 殖民前的複雜王國 的兩個極端案例，並分析其後果
-- 如果抽離 殖民前的複雜王國，History of Sub-Saharan Africa to 1860 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，殖民前的複雜王國 怎樣決定了 pre-1860 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[殖民前的複雜王國 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 伊斯蘭在非洲的角色
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 伊斯蘭在非洲的角色 | 伊斯蘭在非洲的角色 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 伊斯蘭在非洲的角色 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 History of Sub-Saharan Africa to 1860 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 伊斯蘭在非洲的角色 的兩個極端案例，並分析其後果
-- 如果抽離 伊斯蘭在非洲的角色，History of Sub-Saharan Africa to 1860 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，伊斯蘭在非洲的角色 怎樣決定了 pre-1860 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[伊斯蘭在非洲的角色 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 口述傳統的歷史
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 口述傳統的歷史 | 口述傳統的歷史 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 口述傳統的歷史 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 History of Sub-Saharan Africa to 1860 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 口述傳統的歷史 的兩個極端案例，並分析其後果
-- 如果抽離 口述傳統的歷史，History of Sub-Saharan Africa to 1860 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，口述傳統的歷史 怎樣決定了 pre-1860 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[口述傳統的歷史 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** History of Sub-Saharan Africa to 1860 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** History of Sub-Saharan Africa to 1860 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 撒哈拉以南非洲史，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+  A[界定主張<br/>Define a claim] --> B[辨認作者與受眾<br/>Author and audience]
+  B --> C[標記親見或轉述<br/>Observation or hearsay]
+  C --> D[定位時間與路線<br/>Date and itinerary]
+  D --> E[與口述、考古對讀<br/>Compare oral and archaeological evidence]
+  E --> F[說明證據能支持的範圍<br/>Bound the conclusion]
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 History of Sub-Saharan Africa to 1860 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### MR3. 大西洋販奴的因果鏈 / Causal chain of Atlantic trafficking
+
+```mermaid
+flowchart LR
+  Capture[擄掠與戰爭<br/>Capture and warfare] --> Sale[販售與沿岸交易<br/>Sale and coastal exchange]
+  Sale --> Shipping[歐洲商業與船運<br/>European commerce and shipping]
+  Shipping --> Passage[強制跨洋運輸<br/>Forced Atlantic passage]
+  Passage --> Plantation[美洲種植園需求<br/>Plantation demand]
+  Plantation --> Profit[利潤與再投資<br/>Profit and reinvestment]
+  Profit --> Shipping
+  Law[法律與國家權力<br/>Law and state power] --> Shipping
+  Law --> Plantation
+```
+
+### MR4. 口述傳統與書寫材料的互證 / Triangulating oral and written evidence
+
+```mermaid
+flowchart TD
+  O[口述版本 A/B<br/>Oral variants A/B] --> T[傳承與情境<br/>Transmission and context]
+  W[旅行記或編年史<br/>Travel account or chronicle] --> Bias[作者目的與偏見<br/>Purpose and bias]
+  A[考古與語言證據<br/>Archaeology and linguistics] --> Compare[比較相合與矛盾<br/>Compare convergence and conflict]
+  T --> Compare
+  Bias --> Compare
+  Compare --> Claim[有限度、可修正的主張<br/>Bounded, revisable claim]
+```
+
+### MR5. 1860 截止線與不同時間尺度 / The 1860 boundary and uneven chronologies
+
+```mermaid
+timeline
+  title 課程截止線不是所有過程的終點 / Course boundary is not every process endpoint
+  1400-1800 : 大西洋世界形成，非洲區域各自參與 / Atlantic world expands and African regions participate differently
+  1850 : 巴西執法加強，跨洋販奴量急降 / Brazilian enforcement reduces traffic sharply
+  1860 : Hist 70 課程範圍截止 / Hist 70 scope ends
+  1867 : Eltis 記述最後一次跨大西洋販奴航程 / Eltis identifies last transatlantic slaving voyage
+```
+
+## 自學路徑與交付物 / Self-study sequence and deliverables
+
+1. **建立區域底圖 / Map the regions:** 在空白地圖標示撒哈拉、薩赫勒、尼日河、斯瓦希里海岸、Luanda、Whydah、Bonny，並為每個地點附一個所查年份或時期。
+2. **做兩份史料卡 / Make two source cards:** 一份分析 Ibn Battuta 對馬里宮廷的描述；一份分析 Niane 所整理的《松迪亞塔史詩》。每卡寫作者/傳述者、年代、受眾、目的、可支持主張及限制。
+3. **完成辯論短文 / Write a debate brief:** 以 800–1,000 字比較 Thornton（1992）與 Rodney（1972）對非洲能動性和世界體系的不同提問；以至少一項第一手史料支持自己的判斷。
+4. **提出數據註記 / Annotate a dataset:** 從 SlaveVoyages 選一組航次篩選結果，記錄查詢條件、計量單位、時間範圍和估算限制；不得把相關性寫成因果。
+5. **完成比較論證 / Submit a comparative argument:** 用一個跨撒哈拉或印度洋案例和一個大西洋案例，論證「連結」何時促成財富、何時擴張強制；明確限定地區和年代。筆記可依 repo 慣例存入 `06_Reading_Notes/`。
+
+## 參考資料 / References
+
+[1]: https://history.fas.harvard.edu/101-courses "Harvard History Department, Foundations Courses"
+[2]: https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351 "UC Berkeley ORIAS, Journey to Mali, 1350–1351"
+[3]: https://www.slavevoyages.org/blog/-brief-overview-of-the-transatlantic-slave-trade/154 "David Eltis, A Brief Overview of the Trans-Atlantic Slave Trade"
+[4]: https://unesdoc.unesco.org/ark:/48223/pf0000045646 "UNESCO, General History of Africa, Volume II"
+[5]: https://www.slavevoyages.org/ "SlaveVoyages: The Trans-Atlantic Slave Trade Database"
+[6]: https://sourcebooks.fordham.edu/halsall/source/1354-ibnbattuta.asp "Fordham University, Ibn Battuta: Travels in Asia and Africa, 1325–1354"

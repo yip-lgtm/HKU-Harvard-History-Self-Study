@@ -1,483 +1,280 @@
-# FYS 71M 全球資本主義 / Global Capitalism: Past, Present, Future
+# FYS 71M 全球資本主義：過去、現在、未來 / Global Capitalism: Past, Present, Future
 
-**Instructor**: Sophus Reinert
-**Department**: First-Year Seminar, Harvard Business School
-**Official source**: beta.my.harvard.edu
-**Big Question**: 什麼塑造了過去1000年來世界的資本主義？
-**Style**: research-based
+**課程類型：** Harvard First-Year Seminar 71M；Sophus A. Reinert；官方頁列為 2026 秋季、週二 18:00–20:00。哈佛歷史系頁面另存 2025 秋季開課紀錄，時間為週三 18:00–20:00；時段會隨學年改變，修課前以當期 my.harvard 為準。[1] [2]
 
----
+**課程問題 / Guiding question：** 資本主義是何種歷史制度？它如何跨地域形成，如何分配財富與權力，又有哪些可能的替代安排？哈佛課程介紹特別強調不同資本主義造成的不平等、宏觀經濟基本概念、國際收支與國民經濟核算，並以案例和蘇格拉底式討論推進。[1]
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+**自學成果 / Learning outcomes：** 完成後，學習者應能界定不同歷史語境中的資本主義；用第一手材料辨識市場、國家、勞動與帝國的關係；比較相互競爭的史學解釋；讀懂 GDP、經常帳與跨境資金流的基本口徑；提出有證據支持、也能說明限制的歷史論證。
 
-### 1. 資本主義的歷史起源 (Historical Origins of Capitalism)
-**真實學者**: Immanuel Wallerstein (耶魯大學) —《現代世界體系》(1974) 分析世界體系理論。  
-**真實事件**: 15世紀地理大發現；1500年大西洋奴隸貿易開始；1602年荷蘭東印度公司成立。  
-**真實數字**: 1500年大西洋奴隸貿易開始後，約1200萬非洲人被贩运。
+## 5MM｜五個心智模型 / Five mental models
 
-### 2. 工業革命與資本主義轉型 (Industrial Revolution and Capitalist Transformation)
-**真實學者**: Robert Allen (牛津大學) —《高工資經濟學》(2009) 分析工業革命的條件。  
-**真實事件**: 1760年代英國紡織機械化；1789年法國大革命；1848年《共產黨宣言》。  
-**真實數字**: 1750-1850年間，英國實際工資增長約30%。
+### 1. 資本主義是一組制度，不是永恆自然狀態 / Capitalism is an institutional arrangement
 
-### 3. 帝國主義與資本主義全球化 (Imperialism and Globalization of Capitalism)
-**真實學者**: Kevin O'Rourke (牛津大學) — 分析全球化與民粹主義。  
-**真實事件**: 1880年代殖民非洲瓜分；1914年一戰爆發；1944年布雷頓森林體系。  
-**真實數字**: 1880年代「瓜分非洲」使欧洲控制了约84%的非洲大陆。
+市場交換古已有之，但資本主義通常還涉及私有財產、以利潤為目的的投資、受僱勞動與持續資本累積。這些要素在不同地區與時代的組合並不相同。Karl Polanyi 在《大轉型》（1944）將「自我調節市場」視為政治建構，挑戰市場自然自生的敘事；Fernand Braudel《物質文明、經濟和資本主義》（1979–1984）則區分日常市場與能支配市場機會的資本主義層次。讀史時先問制度由誰制定、誰能退出、誰承擔成本，而不是先把「市場」當成答案。
 
-### 4. 大蕭條與福利國家 (Great Depression and the Welfare State)
-**真實學者**: Ben Bernanke (聯準會前主席) — 分析大蕭條的教訓。  
-**真實事件**: 1929年10月「黑色星期二」；1933年羅斯福新政；1938年《公平勞動標準法》。  
-**真實數字**: 大蕭條期間，美國失業率最高達25%。
+Markets existed long before capitalism. Capitalism commonly combines private property, profit-seeking investment, wage labor, and reinvestment, but these institutions took different forms across time and place. In *The Great Transformation* (1944), Karl Polanyi treated the self-regulating market as a political project. Fernand Braudel’s *Civilization and Capitalism* (1979–1984) distinguished everyday exchange from the power concentrated at the upper levels of economic life. Begin by asking who made the rules, who could opt out, and who bore the costs.
 
-### 5. 新自由主義與當代資本主義 (Neoliberalism and Contemporary Capitalism)
-**真實學者**: David Harvey (NYU) —《新自由主義簡史》(2005) 分析新自由主義的全球擴張。  
-**真實事件**: 1979年柴契爾執政；1980年代華盛頓共識；2008年金融危機。  
-**真實數字**: 2008年金融危機後，全球量化寬鬆政策向市場注入了约10兆美元。
+### 2. 全球連結依靠強制、協商與中介 / Global connections mix coercion, bargaining, and brokerage
 
----
+大西洋經濟不是單靠自由貿易形成。奴隸制度、殖民法規、商人網絡、金融信用與地方生產彼此交織。SlaveVoyages 彙集 1514–1866 年逾 36,000 次跨大西洋航行的資料，估算被強行運送的非洲人超過 1,200 萬；資料庫也揭示記錄的不完整及航次差異。[3] Sven Beckert《棉花帝國》（2014）將奴隸制、國家暴力與工業資本並置；Tirthankar Roy《全球經濟史》（2018）提醒讀者，亞洲生產者與市場不是歐洲擴張的被動背景。
 
+The Atlantic economy did not grow through free trade alone. Enslavement, colonial law, merchant networks, credit, and local production interacted. SlaveVoyages documents more than 36,000 trans-Atlantic voyages from 1514 to 1866 and estimates that more than 12 million Africans were forcibly transported; its records also expose uneven documentation and variation among voyages.[3] Sven Beckert’s *Empire of Cotton* (2014) connects slavery, state violence, and industrial capital. Tirthankar Roy’s *A Global Economic History* (2018) insists that Asian producers and markets were active participants, not a passive backdrop to European expansion.
 
+### 3. 工業化是能源、知識、勞動與制度的組合 / Industrialization combines energy, knowledge, labor, and institutions
 
-### Key equations (S.I. units where applicable)
+英國工業化不能由「煤炭」或「制度」單因解釋。Robert C. Allen《英國工業革命的英國解釋》（2009）強調高工資與廉價能源形成採用節勞技術的誘因；Joel Mokyr《啟蒙經濟》（2009）突出可用知識與技術創新；Kenneth Pomeranz《大分流》（2000）則比較歐洲與亞洲核心區，重視煤與新大陸資源等偶然條件。把解釋拆成可互相檢驗的機制：技術是否可得、是否有利可圖、能源與原料從何而來、勞動者如何被組織。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+Britain’s industrialization cannot be reduced to coal or institutions alone. Robert C. Allen’s *The British Industrial Revolution in Global Perspective* (2009) stresses high wages and cheap energy as incentives for labor-saving technology. Joel Mokyr’s *The Enlightened Economy* (2009) foregrounds useful knowledge and innovation. Kenneth Pomeranz’s *The Great Divergence* (2000) compares European and Asian core regions and emphasizes contingencies such as coal and New World resources. Test each mechanism: Was a technology available and profitable? Where did energy and inputs come from? How was labor organized?
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 4. 企業與金融依賴法律和國家能力 / Firms and finance depend on law and state capacity
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+股份公司、政府債務、中央銀行與有限責任制度改變了風險如何匯集和分攤。1602 年成立的荷蘭東印度公司（VOC）是早期大型特許股份公司之一；其貿易特權與武力權力來自國家授權，不能只當成現代企業的雛形。Naomi Lamoreaux《企業與美國民主》（2015）分析企業形態與政治制度的互動；Niall Ferguson《現金之升》（2008）整理金融工具史，但其進步敘事應與金融危機及受益者材料對讀。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+Joint-stock companies, public debt, central banks, and limited liability changed how risks were pooled and allocated. Founded in 1602, the Dutch East India Company (VOC) was an early large chartered joint-stock company. Its trading privileges and coercive powers depended on state authorization; it was not simply a modern corporation in embryo. Naomi Lamoreaux’s *Corporations and American Democracy* (2015) examines the interaction of corporate forms and political institutions. Read Niall Ferguson’s *The Ascent of Money* (2008) alongside evidence about crises and distribution, rather than as a story of inevitable financial progress.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### 5. 全球化是可逆的政治選擇 / Globalization is politically reversible
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+跨境商品、資本與人口流動會受技術影響，也受關稅、移民規則、貨幣安排和戰爭改變。1914 年前的金本位全球化、戰間期保護主義、1944 年布雷頓森林制度，以及 1970 年代後的金融自由化，並非同一種全球化。Harold James《全球化的終結》（2001）研究 1914 年前後的斷裂；Dani Rodrik《全球化悖論》（2011）分析民主、國家主權與深度經濟整合間的張力。比較時要指明流動的是貨物、資本、勞動或資訊，並說明政治規則。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+Cross-border flows respond to technology, but also to tariffs, migration rules, monetary arrangements, and war. Pre-1914 gold-standard integration, interwar protectionism, the Bretton Woods order established in 1944, and post-1970s financial liberalization were not one unbroken process. Harold James’s *The End of Globalization* (2001) studies the rupture around 1914. Dani Rodrik’s *The Globalization Paradox* (2011) analyzes tensions among democracy, national sovereignty, and deep economic integration. Specify whether goods, capital, labor, or information is moving, and identify the political rules.
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+## 3DG｜三個根本分歧 / Three historiographical disagreements
 
-### 分歧一：資本主義是什麼
-**學者A**: 自由市場經濟學家  
-論點：資本主義是自由市場和私有財產的制度。
+### 分歧一：資本主義始於何時？/ When did capitalism begin?
 
-**學者B**: Karl Polanyi (牛津) —《巨轉》(1944)  
-論點：資本主義是市場關係嵌入社會的歷史過程。
+**市場長時段論：** Braudel（1979–1984）區分市場經濟與資本主義，並將後者追溯到早期商業、金融與權力網絡。這能看見工業革命前的累積，但也可能把差異很大的商業社會都納入同一概念。
 
-### 分歧二：工業革命的起源
-**學者A**: 地理/資源解釋  
-論點：英國的煤炭資源和地理條件是關鍵。
+**工業與勞動制度論：** Robert Brenner〈前工業歐洲的農業階級結構與經濟發展〉（1976）強調財產關係與階級權力；Ellen Meiksins Wood《資本主義的起源》（1999）把競爭性市場依賴視為辨識資本主義的關鍵。此說使制度變遷更清楚，卻必須解釋全球商業資本如何與生產轉型相連。
 
-**學者B**: 制度解釋  
-論點：英國的專利制度和法治是關鍵。
+**判斷題：** 以一個 17 世紀企業或 18 世紀農村案例，說明採用哪一種定義會改變何種史料的解讀。
 
-### 分歧三：全球化是否可逆
-**學者A**: 全球化論者  
-論點：全球化是技術和市場力量的自然結果，不可逆轉。
+### 分歧二：大分流由歐洲內部條件還是全球關係造成？/ Was the Great Divergence driven within Europe or through global relations?
 
-**學者B**: 民粹主義者  
-論點：全球化是政治選擇，可以通過政策逆轉。
+**內部激勵與知識：** Allen（2009）及 Mokyr（2009）著眼相對價格、能源、發明與知識制度。**全球比較與資源：** Pomeranz（2000）指出比較應選取相似的亞洲與歐洲核心區，也須計入煤源和美洲資源；Beckert（2014）把奴隸制及國家力量納入工業棉業史。兩類解釋並非只能二選一，但對因果權重有實質分歧。
 
----
+**判斷題：** 指定一個可被史料支持或推翻的反事實，例如沒有美洲棉花供應時，英國棉紡業是否仍會以相同速度擴張？
 
-## 問題 3：10 個 PROBING 深度問題
+### 分歧三：自由市場與國家干預如何共存？/ How do markets and states coexist?
 
-1. 比較中世紀的商業革命和今天的信息革命：這兩次「革命」如何改變了經濟遊戲規則？
+**嵌入式市場：** Polanyi（1944）認為自由市場需要政治建構，也會引發社會保護的反向運動。**市場擴張與制度選擇：** Douglass North 與 Robert Thomas《西方世界的興起》（1973）以制度變化解釋經濟成長；Rodrik（2011）則指出市場整合必須與民主政治和政策空間協商。分析特定案例時，分清國家創造市場、矯正市場失靈、保護既得利益三種作用。
 
-2. 奴隸貿易在大西洋經濟中的角色是什麼？為什麼資本主義的「道德起源」離不開奴隸勞動？
+**判斷題：** 用一項關稅、公司特許或金融監管政策，判斷它究竟限制市場、創造市場，還是重新分配市場風險。
 
-3. 為什麼工業革命發生在英國而不是中國或印度？這種「分流」對現代世界的不平等有什麼影響？
+## 10Q｜由證據到判斷的問題 / Ten probing questions
 
-4. 1929年大蕭條和2008年金融危機有什麼相似和不同？這兩次危機如何改變了資本主義的制度？
+1. 市集與資本主義有何差別？提出一條可用史料檢驗的界線。 / How would you distinguish a market from capitalism? State a testable criterion.
+2. 早期股份公司哪些特徵與現代公司相似，哪些依賴帝國特權？ / Which features of early joint-stock companies resemble modern firms, and which depended on imperial privilege?
+3. SlaveVoyages 的航次資料能回答哪些問題？哪些個人經驗難以由航次表格呈現？ / What can voyage data answer, and whose experiences remain hard to see in a voyage table?
+4. 棉花商品鏈如何把非洲奴隸制、美國南方棉田、英國工廠與消費者連起來？ / How did cotton connect African enslavement, US plantations, British mills, and consumers?
+5. Allen、Mokyr、Pomeranz 對工業革命的機制有何不同？各自需要什麼證據？ / How do Allen, Mokyr, and Pomeranz differ on industrialization, and what evidence would test each account?
+6. 19 世紀自由貿易是普遍規則，還是帝國權力下不平等的政策組合？ / Was nineteenth-century free trade universal, or an unequal policy regime shaped by empire?
+7. 金本位如何約束政府的貨幣政策？誰承擔調整成本？ / How did the gold standard constrain policy, and who bore adjustment costs?
+8. GDP 衡量經濟生產時，哪些無酬勞動、環境成本與分配差異被遮蔽？ / What unpaid work, environmental costs, and distributional differences does GDP leave out?
+9. 布雷頓森林體系如何在固定匯率、資本流動與國內政策之間取捨？ / How did Bretton Woods balance exchange rates, capital mobility, and domestic policy?
+10. 對你選定的當代案例，什麼證據會使你修正「全球化增加繁榮／不平等」的主張？ / What evidence would make you revise a claim that globalization increases prosperity or inequality in a present-day case?
 
-5. 新自由主義（1970年代至今）對全球不平等有什麼影響？這種影響在已開發國家和開發中國家之間有什麼差異？
+## 5DD｜五個深度研讀 / Five deep dives
 
-6. 為什麼中國共產黨可以實行「市場社會主義」？這種制度創新是否挑戰了我們對「資本主義」的簡單定義？
+### DD1｜VOC：企業、特許權與帝國 / The VOC: corporation, charter, empire
 
-7. 比較亞當·斯密的「看不見的手」和今天的人工智慧：市場的「看不見的手」是否正在被演算法的「看得見的手」所取代？
+**English.** The VOC charter of 1602 authorized a company to trade east of the Cape of Good Hope and west of the Strait of Magellan, and to make agreements and build forts under delegated authority. Read the charter as a political document, not a neutral business plan. Ask how the state converted public authority into private corporate capacity and how Asian polities shaped the actual terms of trade. Compare charter language with company correspondence and local records.
 
-8. 為什麼美國的貧富差距比其他已開發國家更大？這種差距與美國資本主義的「特殊主義」有什麼關係？
+**中文。** 1602 年 VOC 特許狀授權公司在好望角以東、麥哲倫海峽以西從事貿易，並在授權下締約及築堡。把特許狀當成政治文件，而非中性的商業計畫。追問國家如何把公權力交給私人公司，也要考察亞洲政權如何影響實際交易條件。將特許文字與公司書信、地方記錄互相比較。
 
-9. 加密貨幣和區塊鏈技術是否代表了資本主義的下一次轉型？這種轉型對國家、金融機構和個人有什麼影響？
+### DD2｜奴隸航行：數量、個人與資料的沉默 / Slave voyages: scale, people, and silence
 
-10. 如果馬克思和恩格斯在今天寫《共產黨宣言》——他們會對21世紀的資本主義說什麼？
+**English.** SlaveVoyages estimates more than 12 million forced departures from Africa across the Atlantic. The database reconstructs voyages from dispersed records; its unit is a voyage, not a complete biography. Pair a quantitative query with a first-person narrative such as Olaudah Equiano’s *Interesting Narrative* (1789), while asking how Equiano’s contested life history and the genre of autobiography affect interpretation. Do not let aggregate totals erase coercion or individual agency.
 
----
+**中文。** SlaveVoyages 估算有逾 1,200 萬人被迫從非洲跨越大西洋。資料庫由散落記錄重建航次；統計單位是航次，不是完整人生。把資料查詢與 Olaudah Equiano《有趣的敘述》（1789）等第一人稱文本並讀，同時分析其生平爭議與自傳文類如何影響詮釋。總數不能抹去強制，也不能代替個體經驗。
 
-## 5 個 Mermaid 圖解
+### DD3｜工業革命：價格、知識和全球原料 / Industrialization: prices, knowledge, and global inputs
 
-### 圖1：全球GDP的歷史變化
+**English.** Allen’s price-incentive explanation and Mokyr’s knowledge-centered account identify different links between invention and adoption. Pomeranz and Beckert widen the frame to resources, empire, and coerced labor. A strong explanation can combine mechanisms only after showing how each operated. Compare wages, fuel prices, patent records, factory evidence, and cotton supply rather than treating “the Industrial Revolution” as one self-explanatory event.
+
+**中文。** Allen 的價格誘因說與 Mokyr 的知識說，指出發明如何被採用的不同環節。Pomeranz 與 Beckert 把視野擴展到資源、帝國和強迫勞動。好的解釋可以結合機制，但要先證明每一機制如何運作。比較工資、燃料價格、專利記錄、工廠資料與棉花供應，不要把「工業革命」當作自我解釋的單一事件。
+
+### DD4｜金本位、戰爭與政策空間 / Gold, war, and policy space
+
+**English.** The gold standard linked currencies to gold and constrained monetary choices, but adherence and enforcement varied. World War I disrupted the prewar order; interwar attempts to restore it encountered domestic demands and financial instability. Barry Eichengreen’s *Golden Fetters* (1992) explains how the system transmitted and intensified pressures during the Great Depression. Test the claim against country-level choices rather than assuming one universal experience.
+
+**中文。** 金本位把貨幣與黃金掛鈎，限制貨幣政策選擇，但各國遵守和執行方式不同。第一次世界大戰打斷戰前秩序；戰間期復辟金本位又面對國內需求與金融不穩。Barry Eichengreen《黃金枷鎖》（1992）分析金本位如何傳播並加劇大蕭條壓力。檢驗這項主張時要比較各國選擇，不可假定所有地方經驗相同。
+
+### DD5｜布雷頓森林與當代全球化 / Bretton Woods and globalization today
+
+**English.** Delegates from 44 countries met at Bretton Woods, New Hampshire, in July 1944 and designed institutions for postwar monetary cooperation, including the IMF and the International Bank for Reconstruction and Development. The system permitted more domestic policy space than later capital-mobility regimes, while its rules and power were unequal. Read the conference agreements beside Rodrik’s account of the political trilemma. Treat the “future” of capitalism as a question about institutions and distribution, not a forecast.
+
+**中文。** 44 國代表於 1944 年 7 月在新罕布夏州布雷頓森林會議，設計戰後貨幣合作機構，包括 IMF 與國際復興開發銀行。該制度相較後來資本高度流動的安排，保留較多國內政策空間，但規則與權力分配並不平等。把會議文件與 Rodrik 的政治三難論並讀。討論資本主義的「未來」應追問制度和分配，而非假裝能預言。
+
+## 10SL｜第一手史料工作坊 / Ten primary-source labs
+
+每項均採「觀察—脈絡—推論—限制」四步：先標出文類、作者、受眾和日期，再分辨作者主張與可獨立核實的事實。史料摘引以原文為準；中文說明是釋義，不冒充逐字翻譯。
+
+### SL1｜1602 VOC 特許狀 / VOC charter, 1602
+
+**來源：** [VOC 1602 年特許狀英譯全文，Australia on the Map Division](https://dutchaustralianculturalcentre.com.au/wp-content/uploads/2026/07/VOC-Charter.pdf)。這是 Peter Reynders 譯、Rupert Gerritsen 編的特許狀譯本；逐條記錄其對公司治理、出資與貿易範圍的規定。
+
+**任務：** 找出貿易地域、締約或築堡授權。解釋這些條款如何模糊公司與國家權力。指出特許狀的規範語言不能證明各地實際執行情形。
+
+### SL2｜航次資料與檔案記錄 / Voyage data and archival records
+
+**來源：** [SlaveVoyages 跨大西洋航行資料庫](https://www.slavevoyages.org/voyage/trans-atlantic)。資料庫依據航運、海關和其他歷史記錄整理航次，並提供估算工具。
+
+**任務：** 按出發地、目的地和年份篩選一組航次。記下欄位定義、缺值與估算方法；再查資料庫所連結的原始記錄，說明數列如何由檔案形成。區分登錄人數與實際被運送人數的估計。
+
+### SL3｜Equiano 的自傳 / Equiano’s autobiography, 1789
+
+**來源：** [Olaudah Equiano, *The Interesting Narrative*, 1789，Documenting the American South](https://docsouth.unc.edu/neh/equiano1/equiano1.html)。
+
+**任務：** 選一段談被擄、航程或自我教育的敘述。分析第一人稱見證如何建立可信度；補充學界對其出生地與文本自傳性的爭論，不以爭論取消奴隸制度史實。
+
+### SL4｜英國廢奴法 / British abolition statute, 1807
+
+**來源：** [Slave Trade Act 1807，英國議會法案文本](https://www.legislation.gov.uk/ukpga/Geo3/47/36/contents/enacted)。
+
+**任務：** 確認法例禁止的是何種交易及其生效日期。區分「禁止奴隸貿易」與「廢除奴隸制」；後者在大英帝國由 1833 年法案處理，且實施有時間與地域差異。
+
+### SL5｜斯密談分工 / Smith on division of labor, 1776
+
+**來源：** [Adam Smith, *The Wealth of Nations*, Book I, Chapter I，Library of Economics and Liberty](https://www.econlib.org/library/Smith/smWN1.html)。
+
+**任務：** 讀針廠例子，區分斯密的觀察、推論與修辭。再問分工如何依賴市場規模，以及工人經驗在這段分析中出現或缺席。
+
+### SL6｜棉花與奴隸制的制度脈絡 / Cotton and slavery
+
+**來源：** [Frederick Douglass, “The Meaning of July Fourth for the Negro,” 1852，National Park Service](https://www.nps.gov/articles/000/what-to-the-slave-is-the-fourth-of-july.htm)。
+
+**任務：** 這是廢奴演說而非棉花統計。辨認其政治受眾及論證策略；再用 Beckert（2014）與海關／生產資料補足物質供應鏈，避免把修辭演說誤作量化證據。
+
+### SL7｜馬克思與恩格斯的 1848 宣言 / The 1848 Manifesto
+
+**來源：** [《共產黨宣言》英譯全文，Marxists Internet Archive](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/)。
+
+**任務：** 找出作者如何描述資產階級、世界市場與生產變革。將其視為政治宣言：分析診斷與動員目的，不把預測直接當成已證明的歷史規律。
+
+### SL8｜Bretton Woods 協定文件 / Bretton Woods agreements, 1944
+
+**來源：** [1944 年聯合國貨幣金融會議議事錄及文件，FRASER 全文](https://fraser.stlouisfed.org/title/proceedings-documents-united-nations-monetary-financial-conference-bretton-woods-new-hampshire-july-1-22-1944-430/volume-i-7570/fulltext)；另參 [美國國務院歷史辦公室：Bretton Woods-GATT, 1941–1947](https://history.state.gov/milestones/1937-1945/bretton-woods)。FRASER 收錄會議原始文件；國務院頁提供後續脈絡。
+
+**任務：** 查明參會日期與機構設計。找出協定對匯率和國際收支調整的規則，並提出哪些國家代表權與利益未充分呈現的問題。
+
+### SL9｜金本位與大蕭條 / Gold standard and depression
+
+**來源：** [Barry Eichengreen, *Golden Fetters* 出版資訊與研究摘要，NBER](https://www.nber.org/books-and-chapters/golden-fetters-gold-standard-and-great-depression-1919-1939)。
+
+**任務：** 把學術解釋與一個國家的政策時序配對。避免把 1929 年股市崩盤和 1930 年代全球蕭條當成同一事件；說明貨幣制度如何傳導危機。
+
+### SL10｜全球貿易與國際收支 / Trade and balance of payments
+
+**來源：** [IMF：Balance of Payments and International Investment Position Manual, Sixth Edition](https://www.imf.org/external/pubs/ft/bop/2007/pdf/bpm6.pdf)。
+
+**任務：** 用手冊定義辨析經常帳、金融帳與國際投資部位。選一國一年的官方統計，寫明年份、貨幣、名目或實質口徑及資料來源；不可把經常帳赤字直接等同於國家「破產」。
+
+## 5MR｜歷史專屬圖表 / Five history-specific diagrams
+
+### 圖一：長期時間線 / Chronology
+
 ```mermaid
-graph LR
-    subgraph "全球GDP份額的歷史變化"
-        A["1700年\n中國/印度: ~50%\n歐洲: ~25%"]
-        B["1820年\n西歐: ~30%\n美國: ~3%"]
-        C["1900年\n美國: ~20%\n西歐: ~35%"]
-        D["1950年\n美國: ~40%\n西歐: ~25%"]
-        E["2023年\n美國: ~25%\n中國: ~18%"]
-    end
-    
-    A --> B --> C --> D --> E
+timeline
+    title 全球資本主義的制度轉折 / Institutional shifts in global capitalism
+    1602 : VOC 特許成立 / VOC chartered
+    1776 : 斯密《國富論》出版 / Smith publishes Wealth of Nations
+    1789 : Equiano 自傳出版 / Equiano's Narrative published
+    1807 : 英國禁止奴隸貿易 / British slave-trade abolition act
+    1848 : 《共產黨宣言》出版 / Communist Manifesto published
+    1914 : 世界大戰中斷戰前全球秩序 / War disrupts prewar order
+    1944 : 布雷頓森林會議 / Bretton Woods conference
+    1971 : 美國停止美元兌金 / US ends dollar-gold convertibility
 ```
 
-### 圖2：全球化的波次
+### 圖二：棉花商品鏈因果圖 / Cotton commodity-chain causal map
+
 ```mermaid
-graph LR
-    subgraph "全球化的歷史波次"
-        A["第一波\n1500-1800\n大西洋貿易"]
-        B["第二波\n1870-1914\n工業化全球化"]
-        C["第三波\n1945-1980\n美國主導的全球化"]
-        D["第四波\n1990-至今\n數字全球化"]
-    end
-    
-    A --> B --> C --> D
-    style D fill:#8f8
+flowchart LR
+    A[奴隸制與土地權力<br/>Slavery and land power] --> B[棉花種植與強迫勞動<br/>Cotton cultivation and coerced labor]
+    B --> C[跨大西洋航運與保險<br/>Shipping and insurance]
+    C --> D[英國紡織廠原料<br/>Mill inputs in Britain]
+    D --> E[紡織品與世界市場<br/>Textiles and world markets]
+    E --> F[利潤、工資與消費<br/>Profits, wages, consumption]
+    F --> G[政治衝突與廢奴動員<br/>Political conflict and abolition]
+    G -.制度改變但非即時消除不平等<br/>Reform without instant equality.-> A
 ```
 
-### 圖3：收入不平等的「象」形
+### 圖三：政策機制流程 / Policy mechanism
+
 ```mermaid
-graph TD
-    subgraph "全球收入不平等的歷史變化"
-        A["1700年\n高度不平等\n帝國和王朝"]
-        B["1820-1950\n不平等加劇\n殖民剝奪"]
-        C["1950-1980\n不平等下降\n福利國家"]
-        D["1980-至今\n不平等飆升\n新自由主義"]
-    end
-    
-    A --> B --> C --> D
-    style D fill:#f88
+flowchart TD
+    S[國家選擇政策<br/>State policy choice] --> R[市場規則與權利<br/>Market rules and rights]
+    R --> I[企業投資及勞動安排<br/>Investment and labor relations]
+    I --> O[產出、收入與風險分配<br/>Output, income, risk allocation]
+    O --> P[社會聯盟與政治回應<br/>Social coalitions and political response]
+    P --> S
+    X[戰爭、危機、技術變化<br/>War, crisis, technology] --> R
+    X --> I
 ```
 
-### 圖4：金融危機的歷史模式
+### 圖四：史學解釋比較 / Historiographical comparison
+
 ```mermaid
-graph LR
-    subgraph "主要金融危機（1720-2008）"
-        A["1720年\n南海泡沫\n英國"]
-        B["1792年\n華爾街崩盤\n美國"]
-        C["1873年\n長期蕭條\n全球"]
-        D["1929年\n大蕭條\n全球"]
-        E["2008年\n金融危機\n全球"]
-    end
-    
-    A --> B --> C --> D --> E
-    style D fill:#f88
-    style E fill:#f88
+flowchart TB
+    Q[工業化為何先在英國加速？<br/>Why did industrialization accelerate first in Britain?]
+    Q --> A[Allen 2009<br/>工資與能源價格誘因<br/>Wages and energy prices]
+    Q --> B[Mokyr 2009<br/>知識與創新制度<br/>Knowledge and innovation]
+    Q --> C[Pomeranz 2000<br/>比較區域、煤與新大陸資源<br/>Regional comparison, coal, New World resources]
+    Q --> D[Beckert 2014<br/>棉花、奴隸制、國家權力<br/>Cotton, slavery, state power]
 ```
 
-### 圖5：資本主義制度的多樣性
+### 圖五：國際收支概念關係 / Balance-of-payments concepts
+
 ```mermaid
-graph TD
-    subgraph "當代資本主義的類型"
-        A["自由市場資本主義"]
-        A1["美國、英國\n低監管\n強市場"]
-        
-        B["福利國家資本主義"]
-        B1["北歐\n高稅收\n高福利"]
-        
-        C["協調市場經濟"]
-        C1["德國、日本\n銀行主導\n利益相關者"]
-        
-        D["國家資本主義"]
-        D1["中國、新加坡\n國家干預\n戰略產業"]
-    end
-    
-    A --> B --> C --> D
+flowchart LR
+    T[跨境交易<br/>Cross-border transactions] --> C[經常帳<br/>Current account]
+    T --> F[金融帳<br/>Financial account]
+    C --> G[商品、服務、所得、移轉<br/>Goods, services, income, transfers]
+    F --> H[金融資產與負債交易<br/>Financial asset and liability transactions]
+    H --> I[國際投資部位存量變化<br/>Changes in international investment position]
+    J[統計差異與估值變化<br/>Errors and valuation changes] --> I
 ```
 
----
-
-## 總結
-
-**FYS 71M** 的核心洞察：全球資本主義不是一個自然現象，而是一個歷史構建。從奴隸貿易到信息革命，從帝國主義到區塊鏈——每一次轉型都是權力、制度和技術互動的結果。
-
-**三個必須記住的數字**：
-- **約10兆美元**：2008年金融危機後全球量化寬鬆總量
-- **約1200萬人**：大西洋奴隸貿易中被贩运的非洲人數量
-- **84%**：1880年代欧洲控制的非洲大陆比例
-
-**必須記住的日期**：
-- **1500年**：大西洋奴隸貿易開始
-- **1760年代**：英國工業革命開始
-- **1944年7月**：布雷頓森林會議
-- **2008年9月15日**：雷曼兄弟破產
-
-**research-based金句**：「資本主義不是一個有開關的機器，而是一個不斷演化的生物。從奴隸船上到華爾街，從棉紡廠到亞馬遜倉庫——資本主義的DNA一直在，但它的形式一直在變。問題不是資本主義是好是壞，而是誰在塑造它的規則，誰從中受益。」
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 核算練習：讀懂國際收支 / Accounting exercise
+
+以下是教學用假設數據，單位為十億美元，並非某國實際統計。商品與服務出口 120、進口 150；淨初次所得 8；淨移轉收入 −3。忽略資本帳與統計差異，依 IMF BPM6 的概念計算經常帳：
+
+\[
+CA=(120-150)+8-3=-25\text{ 十億美元}.
+\]
+
+**答案 / Answer：** 經常帳赤字為 250 億美元。此數字本身不說明赤字是否可持續；還須檢視融資來源、期限、幣別、儲備與經濟結構。 / The current-account deficit is $25 billion. That figure alone does not establish sustainability; examine financing, maturity, currency, reserves, and economic structure.
+
+## 5MR 之外的研讀交付物 / Study outputs
+
+1. **概念卡 / Concept card：** 用不超過 120 字中英文各寫一次本人的資本主義定義，並提供一個邊界案例。
+2. **史料短評 / Source critique：** 從 SL1–SL10 選一份史料，以 500–700 字說明作者、受眾、主張、沉默與可交叉查證的材料。
+3. **案例比較 / Comparative case：** 比較兩個地區或時段的企業／金融制度，提出一項有引文支持的因果主張和一項替代解釋。
+4. **國民帳備忘錄 / National-accounts memo：** 以官方數據解釋一個國家的 GDP 或經常帳變化，標示年份、口徑、單位與定義；至少指出一項衡量限制。
+5. **結課論證 / Final argument：** 以 1,200–1,500 字回答「誰制定全球市場規則、誰承擔其成本？」至少使用兩件第一手材料、三項學術研究，並回應一個相反解釋。
+
+## 5MR / 5DD 學習次序與自我評核
+
+先讀 DD1–DD3，建立公司、強迫勞動與工業化的連結；再讀 DD4–DD5，追蹤貨幣秩序與政策空間。每週選一題 10Q 以一件史料作答。結束時檢查：是否分清描述與因果？是否明示比較單位？是否提出反證可能？是否把統計數字與其口徑一併交代？
+
+## 參考資料 / References
+
+[1]: https://firstyearseminarprogram.college.harvard.edu/directory/global-capitalism-past-present-future-2/ "Harvard First-Year Seminar 71M course description"
+[2]: https://history.fas.harvard.edu/fall-courses "Harvard Department of History fall courses"
+[3]: https://www.slavevoyages.org/ "SlaveVoyages database"
+[4]: https://dutchaustralianculturalcentre.com.au/wp-content/uploads/2026/07/VOC-Charter.pdf "VOC charter translation"
+[5]: https://docsouth.unc.edu/neh/equiano1/equiano1.html "Olaudah Equiano, The Interesting Narrative"
+[6]: https://www.legislation.gov.uk/ukpga/Geo3/47/36/contents/enacted "Slave Trade Act 1807"
+[7]: https://www.econlib.org/library/Smith/smWN1.html "Adam Smith, The Wealth of Nations, Book I"
+[8]: https://www.nps.gov/articles/000/what-to-the-slave-is-the-fourth-of-july.htm "Frederick Douglass, 1852 address"
+[9]: https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ "Marx and Engels, Communist Manifesto"
+[10]: https://history.state.gov/milestones/1937-1945/bretton-woods "US Office of the Historian, Bretton Woods-GATT"
+[11]: https://www.nber.org/books-and-chapters/golden-fetters-gold-standard-and-great-depression-1919-1939 "Barry Eichengreen, Golden Fetters"
+[12]: https://www.imf.org/external/pubs/ft/bop/2007/pdf/bpm6.pdf "IMF Balance of Payments Manual, Sixth Edition"
+[13]: https://www.britannica.com/topic/Dutch-East-India-Company "Encyclopaedia Britannica, Dutch East India Company"
+[14]: https://www.cambridge.org/core/books/great-divergence/ "Kenneth Pomeranz, The Great Divergence"
+[15]: https://books.google.com/books?id=QMW7QgAACAAJ "Robert C. Allen, The British Industrial Revolution in Global Perspective"
+[16]: https://books.google.com/books?id=M9xjQgAACAAJ "Joel Mokyr, The Enlightened Economy"
+[17]: https://press.princeton.edu/books/paperback/9780691168128/empire-of-cotton "Sven Beckert, Empire of Cotton"
+[18]: https://press.princeton.edu/books/paperback/9780691152646/the-globalization-paradox "Dani Rodrik, The Globalization Paradox"
+[19]: https://fraser.stlouisfed.org/title/proceedings-documents-united-nations-monetary-financial-conference-bretton-woods-new-hampshire-july-1-22-1944-430/volume-i-7570/fulltext "Bretton Woods conference proceedings and documents"

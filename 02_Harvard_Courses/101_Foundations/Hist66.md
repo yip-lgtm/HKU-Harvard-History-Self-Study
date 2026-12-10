@@ -1,502 +1,237 @@
 # Hist 66 內戰的來臨 / The Coming of the Civil War
 
-**Instructor**: Walter Johnson
-**Department**: History, Harvard
-**Official source**: history.fas.harvard.edu
-**Big Question**: 我們如何將美國內戰置於19世紀帝國主義的背景下理解？
-**Style**: research-based
+**課程索引用途｜Course-guide index** · **類別｜Category:** Harvard Foundations / History  
+**主題｜Focus:** 19世紀美國奴隸制、領土擴張、政治危機與內戰成因。  
+**課程定位｜Course note:** 本檔沿用索引標題 Hist 66。哈佛官方 2021–22 American Studies 課程表列出 Walter Johnson 的 **History 1028, “Race, Capitalism, and the Coming of the Civil War”**，而非 Hist 66；兩者不可逕自視為同一正式課號。本指南以課程標題所示主題製作自學地圖，不宣稱是官方 syllabus。[Harvard course list](https://histlit.fas.harvard.edu/file_url/1497)；[Walter Johnson faculty profile](https://caps.gov.harvard.edu/directory/walter-johnson/)
 
----
+**核心問題｜Driving question:** 奴隸制如何透過擴張、政治代表權、聯邦權力與反奴隸制動員，把合眾國推向解體？「內戰的來臨」是結構長期累積，還是政治行動者在可避免的危機中做出的選擇？
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+## 如何使用這份課程地圖 / How to use this guide
 
-### 1. 奴隸制與美國帝國主義 (Slavery and American Imperialism)
-**真實學者**: Walter Johnson (哈佛) —《River of Dark Dreams》(2013) 分析奴隸種植園與帝國主義的關係。  
-**真實事件**: 1803年路易斯安那購地；1845年德克薩斯合併；1846-1848年美墨戰爭。  
-**真實數字**: 路易斯安那購地面積約210萬平方公里，價格1500萬美元。
+先讀五個心智模型，再選一項原始史料做 10SL 的逐字證據分析。每次閱讀記錄「作者、受眾、目的、語境、證據、沉默」，最後用 3DG 比較互相競爭的解釋。每個數字都要註明分母與定義；不要把奴隸人口、棉花出口、奴隸主財富與 GDP 混成同一指標。
 
-### 2. 海地革命與美國奴隸政治 (Haitian Revolution and American Slave Politics)
-**真實學者**: Robin Blackburn (羅格斯大學) —《The Overthrow of Colonial Slavery》(1988) 分析海地革命的影響。  
-**真實事件**: 1791年8月海地起義；1804年1月海地獨立；1825年美國承認海地（推遲）。  
-**真實數字**: 海地革命是歷史上唯一成功的奴隸起義。
+Read the five mental models first, then use one primary document for the 10-source-lab exercises. Record author, audience, purpose, context, evidence, and silences. Compare explanations through the three historiographical debates. Give every statistic a definition and denominator; enslaved population, cotton exports, slaveholders’ wealth, and GDP are not interchangeable measures.
 
-### 3. 內戰前的政治危機 (Political Crisis Before the Civil War)
-**真實學者**: David Blight (耶魯大學) —《Race and Reunion》(2001) 分析內戰記憶政治。  
-**真實事件**: 1850年逃奴法案；1854年堪薩斯-內布拉斯加法案；1857年德雷德·斯科特案；1859年布朗起義。  
-**真實數字**: 1850年逃奴法案迫使約10萬自由黑人逃往加拿大。
+## 5MM｜五個核心心智模型 / Five mental models
 
-### 4. 奴隸制度的政治經濟學 (Political Economy of Slavery)
-**真實學者**: Edward Baptist (康奈爾大學) —《The Half Has Never Been Told》(2014) 分析奴隸勞動的剝削。  
-**真實事件**: 1808年禁止國際奴隸貿易；1830年代棉花帝國興起；1850年代奴隸價格的飆升。  
-**真實數字**: 1860年奴隸制度價值約30億美元，相當於當時美國GDP的約50%。
+### MM1｜奴隸制是政治經濟制度，也是日常強制關係 / Slavery was political economy and coercive social order
 
-### 5. 美洲原住民的移除 (Removal of Indigenous Peoples)
-**真實學者**: Claudio Saunt (喬治亞大學) —《Unworthy Republic》(2020) 分析強制移除。  
-**真實事件**: 1830年印第安人移除法案；1838年切羅基族的眼淚之路；1862年宅基地法案。  
-**真實數字**: 切羅基族移除中約4,000人死亡（總數16,000人中的25%）。
+奴隸制不只是種植園勞動安排。它把人的法律身分、家庭、移動、勞動與身體置於可買賣和強制控制之下，也把棉花與信貸連入跨大西洋市場。Walter Johnson 的 *Soul by Soul*（1999）從新奧爾良奴隸市場追索販售與支配的經驗；*River of Dark Dreams*（2013）則把密西西比河谷奴隸制置於棉花、金融與美國帝國擴張史中。[Harvard faculty profile](https://caps.gov.harvard.edu/directory/walter-johnson/)
 
----
+Slavery was more than plantation labor. It made legal status, family ties, movement, work, and bodily autonomy subject to sale and coercion, while connecting cotton and credit to Atlantic markets. Walter Johnson’s *Soul by Soul* (1999) studies the New Orleans slave market; *River of Dark Dreams* (2013) places Mississippi Valley slavery within the histories of cotton, finance, and U.S. expansion.
 
+### MM2｜領土擴張把奴隸制的未來變成國家權力之爭 / Expansion made slavery’s future a contest over national power
 
+路易斯安那購地（1803）、德克薩斯併入（1845）及美墨戰爭後的領土割讓（1848）改變聯邦疆界，也迫使國會反覆面對新領土能否容許奴隸制。Wilentz 在 *The Rise of American Democracy*（2005）追蹤民主政治與奴隸制危機；Johnson（2013）提醒讀者，領土取得、資本與奴隸制擴張相互交織。要問的不是「擴張是否必然導致戰爭」，而是誰能決定新領土的勞動制度與代表權。
 
-### Key equations (S.I. units where applicable)
+The Louisiana Purchase (1803), annexation of Texas (1845), and Mexican Cession (1848) changed federal boundaries and repeatedly forced Congress to decide whether slavery could enter new territories. Sean Wilentz’s *The Rise of American Democracy* (2005) traces the relation between democratic politics and slavery; Johnson (2013) links territorial acquisition, capital, and slavery. Ask who could determine labor systems and political representation in new territories, rather than treating war as an automatic result of expansion.
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### MM3｜憲法制度將道德衝突轉成管轄權衝突 / Constitutional design translated moral conflict into jurisdictional conflict
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+國會、法院、總統與各州對奴隸制的權限彼此牽制。1850 年逃奴法、1854 年《堪薩斯—內布拉斯加法》、1857 年 *Dred Scott v. Sandford* 判決都把聯邦權力與奴隸制帶入公共衝突。David Potter 的 *The Impending Crisis, 1848–1861*（1976）分析政治制度如何無法調停區域對立。細讀法律文字時，分清法律主張、實際執行與政治後果。
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+Congress, courts, the presidency, and state governments contested jurisdiction over slavery. The Fugitive Slave Act of 1850, Kansas–Nebraska Act of 1854, and *Dred Scott v. Sandford* (1857) brought federal power and slavery into open conflict. David Potter’s *The Impending Crisis, 1848–1861* (1976) examines how political institutions failed to contain sectional conflict. In legal texts, distinguish doctrine, enforcement, and political consequence.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### MM4｜政治崩解是互動過程，不是單一事件的機械結果 / Disunion was an interaction, not a mechanical result of one event
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+政黨重組、堪薩斯流血衝突、約翰・布朗 1859 年襲擊哈珀斯渡口、林肯 1860 年當選、南方各州脫離與薩姆特堡交火，構成一連串彼此加劇的危機。南卡羅來納州 1860 年脫離宣言明言其不滿與奴隸制及北方未執行逃奴義務相關，這是解讀「州權」修辭的第一手證據。[宣言全文與摘錄](https://constitutioncenter.org/the-constitution/historic-document-library/detail/south-carolina-declaration-of-secession-1860)。James McPherson 的 *Battle Cry of Freedom*（1988）提供從政治危機到戰爭的綜合敘事。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+Party realignment, violence in Kansas, John Brown’s 1859 raid on Harpers Ferry, Lincoln’s 1860 election, secession, and the firing on Fort Sumter formed an escalating sequence. South Carolina’s 1860 declaration explicitly tied its grievances to slavery and Northern non-enforcement of fugitive-slave obligations, making it primary evidence for reading “states’ rights” rhetoric. McPherson’s *Battle Cry of Freedom* (1988) offers a broad account of the crisis and war.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### MM5｜奴隸者與被奴役者的行動都塑造戰爭與解放 / Enslaved people’s actions shaped the war and emancipation
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+被奴役者逃離、提供情報、加入聯邦軍及要求自由，改變了戰爭的軍事與政治條件。Lincoln 1863 年《解放宣言》只適用於當時反叛地區內指定範圍，並非立即在全國廢奴；第十三修正案於 1865 年廢除奴隸制。W. E. B. Du Bois 的 *Black Reconstruction in America*（1935）以「總罷工」詮釋奴隸逃離對戰爭的影響；Barbara J. Fields（1985）則追問種族觀念如何在奴隸制社會中生成。兩者皆要求讀者把自由視為行動與制度變化的結果。
 
-### 分歧一：內戰是否是「關於」奴隸制的戰爭
-**學者A**: 自由派史學如David Blight  
-論點：奴隸制是內戰的核心原因，「州權」只是掩飾。
+Flight, intelligence, enlistment in Union forces, and claims to freedom by enslaved people changed the military and political conditions of war. Lincoln’s 1863 Emancipation Proclamation applied to specified areas in rebellion; it did not abolish slavery nationwide. The Thirteenth Amendment did so in 1865. W. E. B. Du Bois’s *Black Reconstruction in America* (1935) interprets enslaved people’s flight as a “general strike”; Barbara J. Fields (1985) examines how racial ideology formed within slave society. Both direct attention to freedom as action and institutional change.
 
-**學者B**: 修正主義史學  
-論點：內戰有更複雜的原因，包括經濟、地區和階級因素。
+## 3DG｜三場史學分歧 / Three historiographical debates
 
-### 分歧二：奴隸制是否「高效」
-**學者A**: Baptist等學者  
-論點：奴隸制是「高效」的剝削制度，奴隸勞動創造了巨大剩餘價值。
+### DG1｜「州權」與奴隸制：理念還是具體財產秩序？ / States’ rights or slavery: abstract doctrine or concrete property order?
 
-**學者B**: Fogel和Engerman  
-論點：奴隸制是「低效」的，市場力量最終會消滅它。
+**A：** 脫離者以聯邦契約、州主權與北方違法為論據；南卡羅來納宣言提供了這套自我辯護的原文。**B：** 讀宣言全文會看到其核心爭點明確包括奴隸制及逃奴追捕。Charles B. Dew 的 *Apostles of Disunion*（2001）研究脫離使節的演說，指出捍衛奴隸制是動員白人南方支持分離的重要內容。比較雙方時，不能把政治語言當作中性的因果說明，也不能忽略它所維護的制度利益。
 
-### 分歧三：林肯的歷史評價
-**學者A**: 進步史學  
-論點：林肯是偉大的廢奴主義者。
+**A:** Secessionists invoked compact theory, state sovereignty, and Northern violations; South Carolina’s declaration is direct evidence of that defense. **B:** The declaration also makes slavery and fugitive rendition central disputes. Charles B. Dew’s *Apostles of Disunion* (2001), based on secession commissioners’ speeches, shows the defense of slavery as a major element in mobilizing white Southern support. Compare political language with the institutions and interests it protected.
 
-**學者B**: 修正主義如 Lerone Bennett Jr.  
-論點：林肯是種族主義者，廢奴並非他的首要目標。
+### DG2｜奴隸制資本主義：效率、成長與暴力如何同時衡量？ / Slave capitalism: how should efficiency, growth, and violence be measured?
 
----
+**A：** Robert Fogel 與 Stanley Engerman 的 *Time on the Cross*（1974）以量化方法主張美國奴隸制在特定尺度上具經濟效率，挑戰「必然低效、必然衰亡」的舊說。**B：** Herbert Gutman（1976）批評其資料與推論；Johnson（2013）和 Edward Baptist（2014）把強制、奴隸者經驗及擴張放回分析核心。爭論不等於「奴隸制是否殘酷」的道德二選一：效率由誰的產出、成本、時間尺度與被排除的人來定義？
 
-## 問題 3：10 個 PROBING 深度問題
+**A:** Fogel and Engerman’s *Time on the Cross* (1974) used quantitative methods to argue that U.S. slavery could be economically efficient by particular measures, challenging claims that it was inherently unproductive and doomed. **B:** Herbert Gutman (1976) criticized their evidence and inferences; Johnson (2013) and Edward Baptist (2014) foreground coercion, enslaved people’s experience, and expansion. The dispute asks whose output, costs, time horizon, and exclusions define “efficiency,” not whether slavery was morally acceptable.
 
-1. 比較1803年路易斯安那購地和2020年代的並購——美國領土擴張的「帝國主義」邏輯是否有連續性？
+### DG3｜解放由上而下還是由下而上？ / Emancipation from above or below?
 
-2. 海地革命（1791-1804）如何影響了美國對奴隸制度的政治態度？為什麼美國推遲承認海地直到1862年？
+**A：** Lincoln 的戰時政策、軍事需要與第十三修正案構成國家權力促成解放的關鍵路徑；James Oakes 的 *Freedom National*（2013）分析反奴隸制政治與聯邦權力。**B：** Du Bois（1935）強調被奴役者離開種植園削弱邦聯勞動體制，促使聯邦政策轉向。兩種解釋可以互相補足，但對因果順序、能動性與「解放」定義的排序不同。用軍事命令、逃亡紀錄和修憲材料檢驗它們。
 
-3. 分析「眼淚之路」（1838年）——約4,000名切羅基人在強制移除中死亡。這個歷史如何影響了我們理解當代原住民權利運動？
+**A:** Lincoln’s wartime policy, military needs, and the Thirteenth Amendment show how federal power enabled emancipation; James Oakes’s *Freedom National* (2013) studies antislavery politics and federal authority. **B:** Du Bois (1935) stresses how enslaved people’s flight weakened Confederate labor and pushed federal policy toward emancipation. These accounts can complement each other while assigning different weight to causal sequence, agency, and the meaning of freedom. Test them against military orders, flight records, and constitutional change.
 
-4. 奴隸制度價值約30億美元（1860年）——這個數字如何計算？奴隸制度對美國經濟的貢獻是否被傳統歷史敘事低估了？
+## 10Q｜十個深度問題 / Ten probing questions
 
-5. 比較美墨戰爭（1846-1848）和2003年伊拉克戰爭：這兩場「帝國主義戰爭」在動機、話語和代價上有什麼相似和不同？
+1. 為何 1820 年密蘇里妥協只能暫緩、不能解決奴隸制向西擴張的衝突？用疆界與國會權限作答。 / Why did the Missouri Compromise of 1820 postpone rather than resolve conflict over slavery’s westward expansion? Address borders and congressional authority.
+2. 1831 年 Nat Turner 起義後的法律反應如何揭示奴隸社會對抵抗的恐懼？應使用哪些地方檔案？ / What do legal responses after Nat Turner’s 1831 revolt reveal about fears of resistance, and which local records would test the claim?
+3. 1846–48 年美墨戰爭取得新領土後，Wil mot Proviso 為何引發區域衝突？ / Why did the Wilmot Proviso provoke sectional conflict after the Mexican–American War added territory in 1846–48?
+4. 1850 年逃奴法如何將奴隸制的執行延伸至自由州居民與官員？ / How did the Fugitive Slave Act of 1850 extend enforcement into free states?
+5. 1854 年《堪薩斯—內布拉斯加法》如何動搖政黨秩序並引發暴力？ / How did the Kansas–Nebraska Act of 1854 unsettle party politics and contribute to violence?
+6. *Dred Scott* 判決如何處理黑人公民身分及國會限制領土奴隸制的權力？判詞內部有哪些論證步驟？ / How did *Dred Scott* address Black citizenship and congressional authority over slavery in the territories? What are the opinion’s steps of reasoning?
+7. 比較南卡羅來納脫離宣言與林肯 1861 年第一次就職演說。雙方如何界定憲法、聯邦與奴隸制？ / Compare South Carolina’s declaration with Lincoln’s First Inaugural Address (1861). How did each define the Constitution, Union, and slavery?
+8. 約翰・布朗襲擊哈珀斯渡口（1859）如何改變南北方對暴力與廢奴主義的想像？ / How did John Brown’s 1859 raid reshape Northern and Southern understandings of violence and abolitionism?
+9. 1863 年《解放宣言》的法律範圍、軍事目的及被奴役者期待如何互相作用？ / How did the Emancipation Proclamation’s legal scope, military purpose, and enslaved people’s expectations interact?
+10. 哪些材料能讓我們分辨「內戰為何爆發」與「戰爭如何變成解放戰爭」這兩個問題？ / Which sources help distinguish why war began from how it became a war of emancipation?
 
-6. 為什麼南方的奴隸主精英願意為了「州權」冒險發動戰爭？這個「州權」的真正內容是什麼？
+## 5DD｜五個深度導讀 / Five deep dives
 
-7. 德雷德·斯科特案（1857年）為什麼成為內戰前的關鍵法律時刻？這個案件如何揭示了奴隸制和憲法之間的不可調和矛盾？
+### DD1｜領土取得如何使國會制度過載 / Expansion and the overload of congressional compromise
 
-8. 約翰·布朗（1859年）的起義是「英雄主義」還是「恐怖主義」？這個歷史評價的爭議如何繼續影響當代政治？
+新領土牽涉自由州與蓄奴州平衡、國會權力及奴隸制的地理邊界。1820 年密蘇里妥協、1850 年妥協及 1854 年堪薩斯—內布拉斯加法並非單純的折衷方案；它們改變決策規則，也讓政治參與者重新估算聯邦制度能否保障其利益。閱讀法案時，把地圖、州別入聯邦時間與法條放在一起。
 
-9. 比較內戰前的廢奴主義運動和今天的種族正義運動：這兩場運動在策略、話語和動員模式上有什麼相似和不同？
+New territories raised questions about free-state and slave-state balance, congressional authority, and slavery’s geographic limits. The Missouri Compromise (1820), Compromise of 1850, and Kansas–Nebraska Act (1854) changed decision rules as well as offering bargains. Read statutes alongside maps and statehood chronology to see how political actors judged whether federal institutions could protect their interests.
 
-10. 如果歷史可以重來——有什麼「關鍵時刻」可能避免內戰？這種反事實歷史思考有意義嗎？
+### DD2｜棉花、信貸與強制勞動 / Cotton, credit, and coerced labor
 
----
+棉花繁榮把種植園生產與國內外市場相連，也依賴強迫遷徙、買賣和暴力維持勞動控制。不要用「奴隸制值 30 億美元」或「佔 GDP 一半」這類缺乏統一定義的數字代替分析。先界定估算的是被奴役者市場價格、土地資產、產值或出口，再標明年份及比較分母。Johnson（2013）與 Baptist（2014）可作為討論資本主義與暴力的切入點；閱讀時也要比較其方法和證據。
 
-## 5 個 Mermaid 圖解
+Cotton linked plantation production to domestic and international markets, while forced migration, sale, and violence sustained labor control. Avoid undefined claims that slavery was “worth $3 billion” or “half of GDP.” Specify whether a figure measures the market value of enslaved people, land, output, or exports, and state year and denominator. Johnson (2013) and Baptist (2014) frame debates about capitalism and violence; compare their methods and evidence.
 
-### 圖1：美國領土擴張的時間線
+### DD3｜「州權」修辭與脫離宣言的證據 / States’ rights rhetoric and the evidence of secession declarations
+
+把南卡羅來納州宣言當作政治行動文件：它要向本州民眾及外界證成脫離。文本指責北方州未履行逃奴條款，並反對限制奴隸制擴張。這不表示所有白人南方人立場相同，也不代表一份宣言足以概括每個州的動機；它足以讓研究者檢驗抽象「州權」主張如何連到奴隸制利益。再與密西西比、德州等州的宣言比較。
+
+Read South Carolina’s declaration as an act of political persuasion aimed at residents and an international audience. It accuses Northern states of failing to enforce fugitive-slave obligations and objects to limits on slavery’s expansion. It does not represent every white Southerner or explain every state’s motives; it does show how abstract claims about states’ rights were tied to slavery. Compare it with Mississippi and Texas declarations.
+
+### DD4｜選舉、分離與林肯的憲政論述 / Election, secession, and Lincoln’s constitutional language
+
+林肯 1860 年勝選後，南卡羅來納於 12 月 20 日宣布脫離；其後十州在 1861 年 2 月前後加入邦聯。林肯 1861 年 3 月 4 日第一次就職演說主張聯邦不可分裂，同時承諾不干涉各州既存奴隸制。這個張力提醒讀者區分競選綱領、法律權力、政治策略與個人道德立場。[國會圖書館林肯手稿與文本](https://www.loc.gov/resource/mal.0773800/?st=text)
+
+After Lincoln’s 1860 victory, South Carolina seceded on December 20; ten other states joined the Confederacy by early February 1861. In his First Inaugural Address on March 4, Lincoln argued that the Union was perpetual while stating he would not interfere with slavery where it already existed. The tension requires separating campaign platform, legal power, political strategy, and personal moral position. Consult the Library of Congress manuscript and transcription.
+
+### DD5｜從戰爭到廢奴：政策與人民行動 / From war to emancipation: policy and popular action
+
+《解放宣言》以戰時總司令權力發布，適用範圍依其文本界定；它沒有涵蓋所有蓄奴地區。第十三修正案才在憲法層面廢奴。這條制度路徑與被奴役者逃離、聯邦軍招募黑人士兵等行動交織。分析時把政策文本、軍事檔案及個人證言並讀，避免把解放寫成單一總統命令的結果。
+
+The Emancipation Proclamation was issued under wartime authority and applied to the areas specified in its text; it did not cover every slaveholding area. The Thirteenth Amendment abolished slavery constitutionally. This institutional path intersected with enslaved people’s flight and Union recruitment of Black soldiers. Read policy texts alongside military records and personal testimony rather than treating emancipation as the result of one presidential order.
+
+## 10SL｜十項史料實驗與參考解答 / Ten source labs with model answers
+
+每題先引用一個具體詞句，再推論。模型答案是可辯論的示範，不是唯一解。 / Quote a specific phrase before inferring. Model answers demonstrate defensible reasoning, not the only possible answer.
+
+1. **南卡羅來納脫離宣言（1860）**：[全文與摘錄](https://constitutioncenter.org/the-constitution/historic-document-library/detail/south-carolina-declaration-of-secession-1860)。找出它如何連結逃奴法、北方州行為與奴隸制。**示範：**文本明稱對「奴隸制制度」的敵意，並控訴北方未履行逃奴義務；因此，至少對南卡羅來納而言，州權論述包含具體的奴隸制要求。 / Identify the links among fugitive-slave law, Northern conduct, and slavery. **Model:** The text names hostility to slavery and non-enforcement of fugitive obligations; its states’-rights argument includes concrete demands concerning slavery.
+2. **密西西比脫離宣言（1861）**：[Yale Avalon Project 原文](https://avalon.law.yale.edu/19th_century/csa_missec.asp)。摘錄其對奴隸制的描述，與南卡文本比對。**示範：**若兩份文本都把奴隸制置於理由中心，差異應從各自的修辭、受眾與地方利益解釋，而非抹平差異。 / Compare its account of slavery with South Carolina’s. **Model:** If both center slavery, explain differences through rhetoric, audience, and local interests rather than erasing variation.
+3. **林肯第一次就職演說（1861）**：[LOC 原件與逐字稿](https://www.loc.gov/resource/mal.0773800/?st=text)。標出他對聯邦持續性及既存奴隸制的表述。**示範：**他主張聯邦不可分裂，同時承諾不干涉各州既存奴隸制；這說明維持聯邦的當下目標不等於立即廢奴。 / Mark his claims about Union permanence and existing slavery. **Model:** He defended the Union while promising not to interfere with slavery where it existed; preserving the Union did not itself mean immediate abolition.
+4. **1850 年逃奴法**：[國會圖書館法案文本](https://www.loc.gov/resource/llsl.009/?sp=462)。找出聯邦專員、證詞規則或公民協助義務如何改變執行。**示範：**法律把逃奴追捕提升為聯邦責任，並在自由州引起對程序正義和地方自治的反彈。 / Identify how commissioners, testimony rules, or assistance duties altered enforcement. **Model:** Federal enforcement extended rendition into free states and provoked disputes over due process and local authority.
+5. **《堪薩斯—內布拉斯加法》（1854）**：[國會圖書館法規資料](https://www.loc.gov/item/llsl-v10/)。閱讀廢除密蘇里妥協限制的條款。**示範：**「人民主權」把奴隸制問題交給領地政治競爭，卻沒有消除衝突；它讓定居、選舉與暴力成為制度爭奪的一部分。 / Read the clause displacing the Missouri restriction. **Model:** Popular sovereignty relocated conflict to territorial politics; it did not remove it.
+6. ***Dred Scott v. Sandford*（1857）**：[美國最高法院判決](https://www.loc.gov/item/usrep060393/)。查主文對公民身分與國會領地權限的判斷。**示範：**判決不承認非裔美國人公民身分，並否定國會禁止領地奴隸制的權力；分析時須區分 Taney 主筆的法院意見與異議意見。 / Locate the holdings on citizenship and congressional territorial power. **Model:** The Court denied Black citizenship and congressional power to prohibit slavery in territories; distinguish Taney’s opinion from dissents.
+7. **《解放宣言》（1863）**：[美國國家檔案館原件](https://www.archives.gov/milestone-documents/emancipation-proclamation)。圈出適用範圍及軍事條款。**示範：**宣言以反叛地區為主要適用對象，兼具戰時措施與解放效力；它沒有以同一方式解放邊境蓄奴州。 / Mark its geographic scope and military clauses. **Model:** It targeted areas in rebellion and functioned as a wartime measure with emancipatory effects; border slave states were treated differently.
+8. **第十三修正案（1865）**：[美國國家檔案館憲法修正案](https://www.archives.gov/milestone-documents/13th-amendment)。比較其禁奴文字與《解放宣言》。**示範：**修正案把廢奴寫入憲法，適用範圍超出戰時宣言的地理限定；但其刑罰例外也值得批判性細讀。 / Compare its prohibition with the Proclamation. **Model:** The Amendment constitutionalized abolition beyond the Proclamation’s wartime geography; its punishment exception also merits scrutiny.
+9. **1860 人口普查的奴隸人口數**：[美國人口普查局](https://www.census.gov/about/history/stories/monthly/2025/june-2025.html)。數字 3,953,760 的對象是誰？**示範：**這是普查記錄的被奴役人口總數，不是奴隸主家庭數，也不是奴隸制的貨幣價值；分類制度本身亦應納入史料批判。 / Who is counted in 3,953,760? **Model:** It is the enumerated enslaved population, not slaveholding households or a monetary valuation; examine the census’s categories as well.
+10. **國家檔案館的戰時文件組**：[文件教學頁](https://www.archives.gov/education/lessons/civil-war-docs)。比較 Lee 辭職信、Grant 任命文件與解放宣言的作者和用途。**示範：**三份文件分別呈現軍官忠誠抉擇、聯邦軍事領導任命與戰爭政策；檔案的保存與選編也塑造後世可見的故事。 / Compare the authors and purposes of Lee’s resignation, Grant’s appointment, and the Proclamation. **Model:** They document an officer’s choice, federal command, and wartime policy; archival selection shapes the story later readers can see.
+
+## 5MR｜五幅課程專屬圖 / Five course-specific diagrams
+
+### MR1｜擴張與領土爭端時間線 / Expansion and territorial dispute timeline
+
 ```mermaid
-graph LR
-    subgraph "美國領土擴張（1783-1867）"
-        A["1783年\n獨立戰爭後\n13州"]
-        B["1803年\n路易斯安那購地\n210萬平方公里"]
-        C["1819年\n購買佛羅里達\n蘇聯和西班牙"]
-        D["1845年\n德克薩斯合併"]
-        E["1848年\n美墨戰爭後\n西部領土"]
-        F["1867年\n購買阿拉斯加\n720萬美元"]
-    end
-    
-    A --> B --> C --> D --> E --> F
-    style E fill:#f88
+timeline
+    title 領土擴張與奴隸制政治 / Expansion and slavery politics
+    1803 : 路易斯安那購地 / Louisiana Purchase
+    1820 : 密蘇里妥協 / Missouri Compromise
+    1845 : 德克薩斯併入 / Texas annexation
+    1846-1848 : 美墨戰爭 / Mexican-American War
+    1850 : 妥協與逃奴法 / Compromise and Fugitive Slave Act
+    1854 : 堪薩斯—內布拉斯加法 / Kansas-Nebraska Act
 ```
 
-### 圖2：奴隸制度在美國南部的地理分佈
+### MR2｜制度失靈的因果鏈 / Causal chain of institutional breakdown
+
 ```mermaid
-graph TD
-    subgraph "1860年奴隸制度的地理分佈"
-        A["奴隸人口最多的州"]
-        A1["維吉尼亞\n約50萬"]
-        A2["喬治亞\n約46萬"]
-        A3["密西西比\n約44萬"]
-        A4["阿拉巴馬\n約43萬"]
-        
-        B["奴隸比例最高的州"]
-        B1["密西西比\n55%"]
-        B2["阿拉巴馬\n45%"]
-        B3["路易斯安那\n44%"]
-        B4["南卡羅來納\n57%"]
-        
-        C["總奴隸人口\n約400萬"]
-    end
-    
-    A --> B --> C
-    style B fill:#f88
+flowchart LR
+    A[領土增長 / Territorial expansion] --> B[國會平衡爭議 / Congressional balance]
+    B --> C[政黨重組與領地衝突 / Party realignment and territorial conflict]
+    C --> D[司法與聯邦權限爭議 / Disputes over courts and federal power]
+    D --> E[區域不信任加深 / Deepening sectional distrust]
+    E --> F[脫離與戰爭 / Secession and war]
+    G[奴隸者抵抗與廢奴動員 / Enslaved resistance and abolitionism] --> E
 ```
 
-### 圖3：內戰前的關鍵政治事件
+### MR3｜1850–1865 政治與法律階段 / Political and legal phases, 1850–1865
+
 ```mermaid
-graph LR
-    subgraph "內戰前的政治危機（1850-1861）"
-        A["1850年\n逃奴法案\n政治地震"]
-        B["1852年\n湯姆叔叔的小屋\n�銷書"]
-        C["1854年\n堪薩斯-內布拉斯加\n法案"]
-        D["1857年\n德雷德·斯科特案"]
-        E["1859年\n布朗起義"]
-        F["1860年\n林肯當選\n南方退出"]
-    end
-    
-    A --> B --> C --> D --> E --> F
-    style F fill:#f88
+stateDiagram-v2
+    [*] --> 危機升高
+    危機升高 --> 政黨與司法衝突
+    政黨與司法衝突 --> 脫離
+    脫離 --> 聯邦戰爭
+    聯邦戰爭 --> 戰時解放
+    戰時解放 --> 憲法廢奴
+    憲法廢奴 --> [*]
+    note right of 戰時解放 : 1863 解放宣言範圍有限 / limited geographic scope
+    note right of 憲法廢奴 : 1865 第十三修正案 / Thirteenth Amendment
 ```
 
-### 圖4：奴隸制度的經濟規模
+### MR4｜三種解釋路徑對讀 / Three explanatory approaches
+
 ```mermaid
-graph TD
-    subgraph "奴隸制度的經濟規模（1860年）"
-        A["奴隸人口\n約400萬人"]
-        
-        B["奴隸總價值\n約30億美元"]
-        B1["當時GDP的約50%"]
-        B2["超過所有美國工業的價值"]
-        
-        C["棉花出口\n約1.9億美元"]
-        C1["佔美國出口額60%"]
-        
-        D["奴隸主精英"]
-        D1["約38萬奴隸主家庭"]
-        D2["控制南方政治"]
-    end
-    
-    A --> B --> C --> D
-    style B fill:#f88
+flowchart TB
+    A[內戰成因 / Causes of war]
+    A --> B[制度與政黨 / Institutions and parties]
+    A --> C[奴隸制與資本 / Slavery and capital]
+    A --> D[奴隸者能動性 / Enslaved people's agency]
+    B --> E[解釋脫離與政治僵局 / Explains disunion and impasse]
+    C --> F[解釋利益與擴張 / Explains interests and expansion]
+    D --> G[解釋戰時政策轉變 / Explains wartime policy change]
+    E --> H[綜合解釋須交代因果順序 / Synthesis must specify causal order]
+    F --> H
+    G --> H
 ```
 
-### 圖5：切羅基族移除（眼淚之路）
+### MR5｜原始史料閱讀矩陣 / Primary-source reading matrix
+
 ```mermaid
-graph TD
-    subgraph "1838年切羅基族強制移除"
-        A["1830年\n印第安人移除法案\n傑克遜總統"]
-        
-        B["1835年\n「新墨西哥」條約\n大多數切羅基人反對"]
-        
-        C["1838年\n強制移除開始\n聯邦軍隊執行"]
-        
-        D["眼淚之路"]
-        D1["約16,000人移除"]
-        D2["約4,000人死亡\n(25%)"]
-        D3["冬季行軍\n疾病和飢餓"]
-    end
-    
-    A --> B --> C --> D
-    style D fill:#f88
+flowchart LR
+    A[來源作者與日期 / Author and date] --> B[受眾與目的 / Audience and purpose]
+    B --> C[原文用語 / Wording]
+    C --> D[可直接支持的主張 / Claim directly supported]
+    C --> E[沉默與限制 / Silence and limits]
+    D --> F[與另一史料交叉比對 / Compare another source]
+    E --> F
+    F --> G[形成可反駁的歷史論證 / Build a falsifiable historical argument]
 ```
 
----
-
-## 總結
-
-**Hist 66** 的核心洞察：美國內戰不是一個孤立的「內部」事件，而是與美國帝國主義、奴隸制度和美洲原住民移除緊密相連的。理解這段歷史是理解當代美國種族問題和帝國主義遺產的前提。
-
-**三個必須記住的數字**：
-- **400萬**：1860年美國奴隸人數
-- **30億美元**：1860年奴隸制度的總價值
-- **約50%**：奴隸制度價值佔當時美國GDP的比例
-
-**必須記住的日期**：
-- **1857年3月6日**：德雷德·斯科特案裁決
-- **1859年10月16日**：約翰·布朗起義
-- **1860年11月6日**：林肯當選總統
-- **1861年4月12日**：邦聯軍隊攻擊桑特堡
-
-**research-based金句**：「美國內戰不是一個關於『自由』vs『奴隸制』的簡單故事。這是一個關於帝國主義的故事——美國用奴隸勞動開發南方，用戰爭掠奪墨西哥，用種族主義團結白人的帝國主義。內戰不是美國歷史的『例外』，而是它的『本質』。」
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 建議自學順序 / Suggested study sequence
+
+1. **定位與背景：**閱讀 Harvard 課表及 Johnson 教師頁，確認課名脈絡；讀 Potter（1976）相關章節建立 1848–61 年政治年表。  
+2. **制度與領土：**閱讀 1850 逃奴法、1854 法案及 *Dred Scott* 判決；每份材料記錄權限、受影響者與執行機制。  
+3. **脫離與戰爭：**分析至少兩州脫離宣言和 Lincoln 第一次就職演說；寫一頁比較文本。  
+4. **戰爭與解放：**閱讀《解放宣言》及第十三修正案，再以 Du Bois（1935）和 Oakes（2013）比較能動性與國家權力。  
+5. **綜合交付：**提交 1,200–1,500 字中英雙語短論，回答「哪些因素使妥協失效？戰爭如何改變其目標？」附至少三份第一手史料及三項學術研究，並為每個直接引文標明段落或頁碼。
+
+1. **Orient:** Use Harvard’s course list and Johnson’s profile to establish the course context; read the relevant sections of Potter (1976) and build a chronology for 1848–61.  
+2. **Institutions and territory:** Read the Fugitive Slave Act, the 1854 act, and *Dred Scott*; record jurisdiction, affected groups, and enforcement.  
+3. **Secession and war:** Analyze at least two state declarations and Lincoln’s First Inaugural Address; write a one-page comparison.  
+4. **War and emancipation:** Read the Proclamation and Thirteenth Amendment; compare Du Bois (1935) and Oakes (2013) on agency and federal power.  
+5. **Capstone:** Submit a 1,200–1,500-word bilingual essay on failed compromise and the war’s changing aims, using at least three primary sources and three scholarly works. Give paragraph or page references for every quotation.
+
+## 參考書目與可查核連結 / Selected references
+
+### 官方課程及第一手史料 / Official course information and primary sources
+
+- Harvard Department of History, **“Race, Capitalism, and the Coming of the Civil War,” History 1028**, *Courses That Count: American Studies 2021–2022*. [課程表 PDF/頁面](https://histlit.fas.harvard.edu/file_url/1497)。
+- Harvard University, **Walter Johnson faculty profile**, books and research areas. [Faculty profile](https://caps.gov.harvard.edu/directory/walter-johnson/)。
+- South Carolina, **Declaration of Secession** (1860). [National Constitution Center text and excerpt](https://constitutioncenter.org/the-constitution/historic-document-library/detail/south-carolina-declaration-of-secession-1860)。
+- Abraham Lincoln, **First Inaugural Address** (March 4, 1861). [Library of Congress manuscript and transcription](https://www.loc.gov/resource/mal.0773800/?st=text)。
+- U.S. National Archives, **Emancipation Proclamation** and **Thirteenth Amendment**. [Milestone documents](https://www.archives.gov/milestone-documents)。
+- U.S. Census Bureau, **1860 enslaved population count: 3,953,760**. [History and the Census: Juneteenth](https://www.census.gov/about/history/stories/monthly/2025/june-2025.html)。
+- U.S. National Archives, **Letters, Telegrams, and Photographs Illustrating Factors that Affected the Civil War**. [Teaching set and archival identifiers](https://www.archives.gov/education/lessons/civil-war-docs)。
+
+### 史學著作 / Scholarly works
+
+- Fields, Barbara J. “Ideology and Race in American History.” In *Region, Race, and Reconstruction: Essays in Honor of C. Vann Woodward*, 1985.
+- Fogel, Robert William, and Stanley L. Engerman. *Time on the Cross: The Economics of American Negro Slavery*. 1974.
+- Gutman, Herbert G. *The Black Family in Slavery and Freedom, 1750–1925*. 1976.
+- Johnson, Walter. *Soul by Soul: Life Inside the Antebellum Slave Market*. 1999.
+- Johnson, Walter. *River of Dark Dreams: Slavery and Empire in the Cotton Kingdom*. 2013.
+- McPherson, James M. *Battle Cry of Freedom: The Civil War Era*. 1988.
+- Oakes, James. *Freedom National: The Destruction of Slavery in the United States, 1861–1865*. 2013.
+- Potter, David M. *The Impending Crisis, 1848–1861*. 1976.
+- Wilentz, Sean. *The Rise of American Democracy: Jefferson to Lincoln*. 2005.
+- Du Bois, W. E. B. *Black Reconstruction in America, 1860–1880*. 1935.
+- Dew, Charles B. *Apostles of Disunion: Southern Secession Commissioners and the Causes of the Civil War*. 2001.
+- Baptist, Edward E. *The Half Has Never Been Told: Slavery and the Making of American Capitalism*. 2014.

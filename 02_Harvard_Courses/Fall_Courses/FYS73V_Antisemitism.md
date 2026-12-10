@@ -1,739 +1,263 @@
-# FYS 73V
-**Antisemitism, Then and Now**
+# FYSEMR 73V — Antisemitism, Then and Now
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**課程 / Course:** FYSEMR 73V（Harvard History Department 列作 FYS 73V）  
+**學期 / Term:** Fall 2025；課程頁列授課教師 Derek Penslar，週一 3:00–5:00 pm。[1]  
+**用途 / Purpose:** 中英雙語自學指南；以歷史為主軸，借助神學、哲學、社會學與心理學，追問反猶觀念如何變形、何以被制度與群體行動放大，以及如何分辨反猶與政治批評。[1]  
+**範圍 / Scope:** 古代至當代，涵蓋基督教與伊斯蘭社會；宗教與法律文本、政治論述、論戰、文學、藝術及電影。[1]
 
-- （待填寫）
+> **核心問題 / Driving question:** 反猶主義在互相矛盾的指控之間，如何維持其政治效力？它何時是宗教論戰、社會排斥、陰謀敘事、種族化政治，何時又被國家轉成迫害？
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+## 5MM — 五個核心心智模型 / Five mental models
 
-- （待填寫）
+### 1. 概念會變，指控的社會功能可以延續 / Changing concepts, recurring social work
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+反猶主義不是跨時代不變的單一思想。早期及中世紀基督教反猶論述常以神學指控、替罪羊與宗教差異為根據；十九世紀後，民族主義、種族思想與「科學」語彙使舊偏見取得新形式。Gavin I. Langmuir 在 *Toward a Definition of Antisemitism*（1990）區分可由現實互動解釋的敵意與虛構性指控；David Nirenberg 在 *Anti-Judaism: The Western Tradition*（2013）則追蹤「猶太性」如何成為西方思想批判自身社會的象徵資源。[2][3]
 
-1. （待填寫）
+Antisemitism is not one unchanged doctrine across time. Early and medieval Christian polemic often invoked theology, scapegoating, and religious difference; nineteenth-century nationalism and racial thought recast older prejudice in the language of science. Gavin I. Langmuir’s *Toward a Definition of Antisemitism* (1990) distinguishes hostility grounded in social interaction from fantastical accusations. David Nirenberg’s *Anti-Judaism: The Western Tradition* (2013) traces how “Jewishness” became a recurring symbol through which Western thinkers criticized their own societies.[2][3]
 
-# FYS73V 反猶主義 / Antisemitism
-**學期**：ancient-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+### 2. 矛盾指控不是邏輯錯誤，而是動員資源 / Contradictory accusations as political resources
 
----
+猶太人曾被同時描繪成過度封閉與過度同化、資本家與革命者、無根者與對以色列過度忠誠者。矛盾本身能讓陰謀論隨政治需要改寫：經濟危機、戰敗或社會變遷均可被歸咎於同一群體。Harvard 課程頁明確把這組矛盾作為課程問題。[1] 分析時應問誰散播指控、指控服務何種利益、由什麼制度傳播，而非把矛盾當成「猶太人特性」的證據。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+Jews have been portrayed as both insular and over-assimilated, capitalist and revolutionary, rootless and excessively loyal to Israel. Contradiction makes conspiracy narratives adaptable: economic crisis, military defeat, or social change can all be blamed on the same group. Harvard’s course description explicitly foregrounds these contradictions.[1] Ask who circulates a claim, whose interests it serves, and which institutions amplify it; never treat the contradiction as evidence about Jewish people.
 
-1. **反猶主義的長線根源**
-   **反猶主義的長線根源**
+### 3. 從觀念到迫害須追蹤制度鏈 / Trace the institutional chain from ideas to persecution
 
-2. **宗教 vs 種族反猶**
-   **宗教 vs 種族反猶**
+偏見不會自動等於國家暴力。應追蹤論述如何被法律分類、行政命令、媒體宣傳、經濟剝奪、警察與軍事力量轉化為行動。納粹大屠殺（1933–1945）是國家支持的迫害與謀殺，六百萬歐洲猶太人遭殺害；USHMM 指出，納粹動員的是早已存在的反猶偏見，而不是憑空創造仇恨。[4] 這一模型同時要求分析受害者、旁觀者、合作者與抵抗者的行動空間。
 
-3. **現代反猶的偽科學**
-   **現代反猶的偽科學**
+Prejudice does not automatically become state violence. Trace how discourse becomes legal classification, administrative orders, propaganda, economic dispossession, and coercive action. The Holocaust (1933–1945) was state-sponsored persecution and murder in which six million European Jews were killed; the US Holocaust Memorial Museum explains that Nazi mobilization drew on older antisemitic prejudice.[4] This model also asks about the agency of victims, bystanders, collaborators, and resisters.
 
-4. **大屠殺的後果**
-   **大屠殺的後果**
+### 4. 第一手材料既記錄事件，也製造其對象 / Primary sources record events and construct their targets
 
-5. **當代反猶的回潮**
-   **當代反猶的回潮**
+法令、法院紀錄、傳單、報刊、私人書信、證詞與影像有不同受眾及目的。迫害者文本能顯示制度如何分類人群，卻不能直接當作其指控屬實的證據；倖存者證詞能呈現經驗與記憶，也要標明回憶的時間位置。讀材料時拆分「文本說了什麼」「文本能證明什麼」「哪些人沒有留下自己的聲音」。
 
----
+Edicts, court records, pamphlets, newspapers, private letters, testimony, and images have different audiences and purposes. Persecutors’ documents reveal how institutions classified people; they do not prove the accusations true. Survivor testimony reveals experience and memory, while its temporal position should be made explicit. Separate what a document says, what it can establish, and whose voices are absent.
 
+### 5. 當代定義是治理工具，也是爭論對象 / Contemporary definitions are tools and objects of debate
 
+IHRA 在 2016 年通過非法律拘束力的工作定義，並以例子說明語境判斷；其文本同時指出，對以色列的批評若類似對其他國家的批評，不能因此視為反猶。[5] American Historical Association 於 2026 年討論 IHRA、Jerusalem Declaration 與 Nexus 等框架的制度沿革及對歷史研究的影響。[6] 比較定義時，應檢視用途（教育、資料收集、校園政策或法律）、判準、語境及可能的誤用；不要把某一框架當成無爭議的歷史定律。
 
-### Key equations (S.I. units where applicable)
+IHRA adopted a non-legally binding working definition in 2016 and supplied contextual examples; its text also states that criticism of Israel comparable to criticism of another country cannot be regarded as antisemitic.[5] In 2026, the American Historical Association discussed the institutional histories of the IHRA, Jerusalem Declaration, and Nexus frameworks and their effects on historical inquiry.[6] Compare definitions by purpose—education, data collection, campus policy, or law—criteria, context, and potential misuse; no single framework is an uncontested law of history.
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+## 3DG — 三個史學與公共爭論 / Three debates
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 1. 延續性與斷裂 / Continuity and rupture
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**A — 長時段延續：** Nirenberg（2013）追蹤古典與基督教思想中反猶意象的反覆使用，強調觀念庫具有長期延續性。[3]  
+**B — 歷史轉型：** Langmuir（1990）強調不同時期的指控類型及社會條件並不相同；十九世紀「反猶主義」一詞及種族化政治，不能直接投射回古代。[2]  
+**判斷 / Test:** 比較兩時期具體文本、法制與行動者；不要只因出現相似詞語就推定因果連續。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**A — Long continuity:** Nirenberg (2013) traces recurring anti-Jewish images in classical and Christian thought and stresses the durability of this repertoire.[3]  
+**B — Historical transformation:** Langmuir (1990) emphasizes that accusations and social conditions differ across periods; nineteenth-century racial politics and the term “antisemitism” cannot simply be projected onto antiquity.[2]  
+**Test:** Compare texts, law, and actors in each period. Similar wording alone does not establish causal continuity.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### 2. 宗教排斥與現代種族化 / Religious exclusion and modern racialization
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**A — 宗教制度的長期作用：** 教義、禮儀及教會權威塑造歐洲反猶偏見；USHMM 指出基督教思想在歐洲反猶歷史中的核心作用。[4]  
+**B — 現代政治轉型：** 十九世紀世俗民族主義、種族理論及國家分類改造舊有偏見；僅以神學不能說明納粹時代的種族法與滅絕政策。[2][4]  
+**判斷 / Test:** 區分宗教反猶、反猶主義一詞的現代出現、以及納粹種族迫害；觀察舊語彙如何被新制度挪用。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**A — Long role of religious institutions:** Doctrine, ritual, and ecclesiastical authority shaped European anti-Jewish prejudice; the USHMM identifies Christian thought as central to its European history.[4]  
+**B — Modern political transformation:** Nineteenth-century secular nationalism, racial theory, and state classification recast older prejudices; theology alone cannot explain Nazi racial law and genocide.[2][4]  
+**Test:** Distinguish religious anti-Judaism, the modern emergence of “antisemitism,” and Nazi racial persecution. Examine how new institutions repurposed old language.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+### 3. 以色列批評、反猶辨識與言論空間 / Criticism of Israel, antisemitism, and speech
 
-### 分歧 1：反猶 — 宗教 vs 種族 / Antisemitism — Religious or Racial
-**核心問題 / Core question**: 反猶主義是宗教性質還是種族性質？
+**A — 反猶可能借政治語言表達：** IHRA 列出把猶太人集體歸咎以色列行動、使用反猶刻板印象等例子，同時要求考慮整體語境。[5]  
+**B — 定義的制度化可能壓縮研究與言論：** AHA 2026 文件梳理對 IHRA 工作定義模糊處及其可能影響學術自由的批評，也交代其他定義框架。[6]  
+**判斷 / Test:** 個案分析指涉對象、措辭、雙重標準、行動脈絡與制度後果；批評政府政策本身不自動等於反猶，反猶指控也不因政治立場而自動成立。
 
-- **一方觀點** / **Side A**: A: 宗教 — 基督教神學指控
-- **另一方觀點** / **Side B**: B: 種族 — 19 世紀偽科學種族
+**A — Antisemitism can be expressed through political language:** IHRA gives examples such as holding Jews collectively responsible for Israeli actions and using classic antisemitic stereotypes, while requiring attention to context.[5]  
+**B — Institutional definitions may constrain inquiry and speech:** The AHA’s 2026 account presents criticism of ambiguity and potential effects on academic freedom, alongside alternative frameworks.[6]  
+**Test:** Examine the target, wording, alleged double standard, context, and institutional consequences. Criticism of government policy is not automatically antisemitic; an allegation of antisemitism is not automatically valid because of the speaker’s politics.
 
-### 分歧 2：以色列與反猶 — 相關 vs 區分 / Israel and Antisemitism — Related or Distinct
-**核心問題 / Core question**: 對以色列批評是否等同反猶？
+## 10Q — 深度理解問題 / Deep understanding questions
 
-- **一方觀點** / **Side A**: A: 相關 — 反猶借反以表達
-- **另一方觀點** / **Side B**: B: 區分 — 反以是政治批評
+1. Harvard 課程以「群體仇恨是否有跨時代共通因素」作為問題。你會用哪些跨時期指標測試，而不把特定時代概念硬套古代？ / Harvard asks whether group hatred has cross-period common bonds. What indicators would you use without imposing modern categories on antiquity?[1]
+2. 對照中世紀宗教指控與十九世紀種族化指控：哪些內容延續，哪些制度與政治語境改變？ / Compare medieval religious accusations with nineteenth-century racialized ones: what persisted, and what institutions and political contexts changed?[2][4]
+3. 為何同一群體會被描述為既資本主義又革命、既無根又過度忠誠？這些矛盾如何使陰謀論難以被反證？ / Why could the same group be depicted as both capitalist and revolutionary, rootless and excessively loyal? How do such contradictions make conspiracy theories resistant to disproof?[1][4]
+4. 一項偏見要經過哪些法律、行政及物質環節，才可能成為大規模迫害？用納粹德國的一個可查史料鏈回答。 / Through which legal, administrative, and material steps can prejudice become mass persecution? Use one documented chain from Nazi Germany.[4]
+5. 用同一套史料批判方法，讀迫害者法令與倖存者證詞時，證據用途有何不同？ / How does the evidentiary use differ when reading a persecutor’s decree and a survivor’s testimony?
+6. Zola 的《我控訴！》是如何將 Dreyfus 案從軍事司法問題轉成公共政治爭論？作者的介入又限制了何種證據判斷？ / How did Zola’s “J’accuse…!” recast the Dreyfus Affair as public political controversy, and what limits did his intervention place on evidentiary judgment?[7]
+7. IHRA 工作定義明言其非法律拘束力。這一性質對教育、資料收集與校園紀律的使用有何差異？ / IHRA explicitly calls its definition non-legally binding. How does that status matter for education, data collection, and campus discipline?[5]
+8. 何種證據能支持「反猶觀念延續」的論點？何種證據會支持「不同時代的斷裂」？ / What evidence would support continuity in antisemitic ideas, and what evidence would support historical rupture?[2][3]
+9. 比較 IHRA、Jerusalem Declaration 與 Nexus：各自服務什麼目的，哪些案例可能得到不同判斷？ / Compare the purposes of IHRA, the Jerusalem Declaration, and Nexus. Which cases might they classify differently?[6]
+10. Harvard 課程問仇恨是「疾病」還是多種社會病理的症狀。如何用心理需求、制度誘因和個人選擇構成可檢驗而非免責的解釋？ / Harvard asks whether hatred is an illness or a symptom of social maladies. How can psychological needs, institutional incentives, and personal choice form a testable explanation without excusing perpetrators?[1]
 
-### 分歧 3：當代反猶 — 左 vs 右 / Contemporary Antisemitism — Left or Right
-**核心問題 / Core question**: 當代反猶主要是左翼還是右翼？
+## 5DD — 五個深度研讀 / Five deep dives
 
-- **一方觀點** / **Side A**: A: 左 — 反以社會主義者
-- **另一方觀點** / **Side B**: B: 右 — 白人至上主義者
+### DD1. 古代與早期基督教：相似性不等於同一性 / Antiquity and early Christianity: resemblance is not identity
 
----
+**中文：** 課程以古代至當代為跨度，但「反猶主義」是現代詞，研究古代應明確說明討論的是反猶偏見、反猶太教論述或後世分析概念。USHMM 將歐洲歷史中的反猶偏見追溯到古代與早期基督教，並指出基督教替代論及「弒神」指控如何塑造長期敵意。[4] 這不表示古代各地的猶太經驗完全相同；要比較政治地位、法律身分、宗教論戰及暴力證據。
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+**English:** The course spans antiquity to the present, but “antisemitism” is a modern term. When studying antiquity, specify whether the evidence concerns anti-Jewish prejudice, anti-Judaism, or a later analytical category. The USHMM traces European anti-Jewish prejudice to antiquity and early Christianity, noting the influence of supersessionist claims and deicide accusations.[4] This does not make Jewish experiences identical across ancient societies; compare political status, legal standing, religious polemic, and evidence of violence.
 
-1. 為什麼 **反猶主義的長線根源** 是理解 反猶主義 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 宗教 vs 種族反猶 在多大程度上決定了 Antisemitism 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 現代反猶的偽科學 與 大屠殺的後果 之間的張力如何形塑了 ancient-present 的關鍵轉折？
-4. 如果把 反猶主義的長線根源 抽離出來，Antisemitism 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 ancient-present 中，哪個領導人、事件或文本最能代表 當代反猶的回潮 的極致展現？
-6. 學者之間關於 宗教 vs 種族反猶 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Antisemitism 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 現代反猶的偽科學 與 大屠殺的後果 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Antisemitism 的哪些歷史經驗正在重演？哪些已經過時？
+### DD2. 中世紀社會：法律身分、謠言與群體暴力 / Medieval society: legal status, rumor, and collective violence
 
----
+**中文：** 研究中世紀英格蘭等地時，並置王權敕令、地方司法紀錄、教會論述與社群生活材料。宗教指控可能在危機時被轉成迫害，但不能把某一地區的事件概括為全歐洲經驗。史料讀法要標明作者、受眾、保存脈絡，並分清官方分類與猶太社群自我描述。
 
-# 核心心智模型深化（中英對照）
+**English:** For medieval England and comparable cases, read royal edicts alongside local court records, ecclesiastical writing, and evidence of communal life. Religious accusation could be mobilized into persecution during crisis, but one region’s events cannot stand for all of Europe. Identify an author, audience, and preservation context, and distinguish official classification from Jewish self-description.
 
-## 1. 反猶主義的長線根源
+### DD3. 解放、民族主義與 Dreyfus 案 / Emancipation, nationalism, and the Dreyfus Affair
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 反猶主義的長線根源 | 反猶主義的長線根源 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+**中文：** 現代公民身分擴展與民族認同並行，並未消除排斥。法國軍官 Alfred Dreyfus 於 1894 年被錯誤定罪；Émile Zola 於 1898 年 1 月 13 日在《L’Aurore》發表《J’accuse…!》，公開挑戰軍方與司法處理。[7] 將 Zola 的論戰文本與法院材料、新聞及後續平反紀錄互讀，可分析證據、軍事保密、民族主義與反猶動員如何相互作用。
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+**English:** The expansion of modern citizenship occurred alongside national identity and did not eliminate exclusion. French army officer Alfred Dreyfus was wrongly convicted in 1894. On January 13, 1898, Émile Zola published “J’accuse…!” in *L’Aurore*, publicly challenging the military and judicial handling of the case.[7] Read Zola’s polemic against court records, journalism, and later exoneration to examine evidence, military secrecy, nationalism, and antisemitic mobilization.
 
-### 1.3 犀利觀察 / Sharp observation
-講 反猶主義的長線根源 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Antisemitism 講成偉人故事，忽略了背後的權力結構和物質基礎。
+### DD4. 種族化國家與大屠殺 / Racialized state and the Holocaust
 
-### 1.4 Deep test question
-- 請舉出歷史上 反猶主義的長線根源 的兩個極端案例，並分析其後果
-- 如果抽離 反猶主義的長線根源，Antisemitism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，反猶主義的長線根源 怎樣決定了 ancient-present 的地緣政治？
+**中文：** 納粹政權將猶太身分以血統法規分類，剝奪權利，再以戰爭、佔領、驅逐與屠殺實施種族滅絕。USHMM 定義大屠殺為 1933–1945 年納粹德國及其盟友、合作者對六百萬歐洲猶太人的系統性迫害與謀殺。[4] 研究須把反猶宣傳與官僚政策、警察及軍事行動、地方合作者、受害者證言連起來，不能只用「仇恨」概括決策機制。
 
-### 1.5 圖解 / Diagram
+**English:** The Nazi state classified Jews through descent-based laws, stripped rights, and used war, occupation, deportation, and murder to carry out genocide. The USHMM defines the Holocaust as the systematic, state-sponsored persecution and murder of six million European Jews by Nazi Germany and its allies and collaborators from 1933 to 1945.[4] Link propaganda to bureaucratic policy, police and military action, local collaboration, and victim testimony; “hatred” alone does not explain the mechanisms of decision and implementation.
+
+### DD5. 當代定義與公共爭論 / Contemporary definitions and public debate
+
+**中文：** IHRA 的工作定義於 2016 年通過，文本為「非法律拘束力」，並附有需依整體語境理解的例子。[5] AHA 2026 文件將其置於 IHRA、Jerusalem Declaration（2021）及 Nexus（2021）的歷史中，並討論定義在政策及歷史研究中的影響。[6] 學習者應以案例比較：辨認反猶刻板印象、對猶太人集體歸責、對以色列政策批評與政治辯論中對定義的運用，逐項說明判斷依據。
+
+**English:** IHRA adopted its working definition in 2016; the text calls it non-legally binding and supplies examples to be read in context.[5] The AHA’s 2026 document situates it alongside the Jerusalem Declaration (2021) and Nexus (2021), discussing effects on policy and historical inquiry.[6] Compare cases: identify antisemitic stereotypes, collective blame of Jews, criticism of Israeli policy, and the use of definitions in political debate. State the evidence for each judgment.
+
+## 10SL — 十項史料研習與參考解答 / Ten source labs with model answers
+
+### SL1. Harvard 課程說明作為課程史料 / The Harvard course description as a source
+
+**史料：** [Harvard Center for Jewish Studies 課程頁](https://cjs.fas.harvard.edu/academics/courses/courses-fall-2025/antisemitism-then-and-now/)，FYSEMR 73V，Fall 2025。[1]  
+**任務 / Task:** 標出課程提出的兩個核心問題、時間範圍與跨學科方法。 / Identify two driving questions, the chronological scope, and the interdisciplinary approach.  
+**參考解答 / Model answer:** 課程從古代到當代、比較基督教與伊斯蘭社會，將歷史與神學、哲學、社會科學相結合。這是課程設計的證據，不是對任何歷史論點的證明。 / It spans antiquity to the present, compares Christian and Islamic societies, and joins history to theology, philosophy, and social science. It documents course design, not proof of a historical claim.
+
+### SL2. USHMM 對反猶主義的概述 / USHMM’s account of antisemitism
+
+**史料：** [USHMM, “Antisemitism: An Introduction”](https://encyclopedia.ushmm.org/content/en/article/antisemitism)。[4]  
+**任務 / Task:** 摘錄其定義、長時段論點，以及對大屠殺的描述。 / Extract its definition, long-term argument, and description of the Holocaust.  
+**參考解答 / Model answer:** USHMM 把反猶主義界定為對猶太人的偏見或仇恨；指出它延續於大屠殺前後，並稱大屠殺為 1933–1945 年納粹德國及其盟友、合作者對六百萬歐洲猶太人的國家支持之迫害與謀殺。解讀時分開機構性概述與個別檔案證據。 / The USHMM defines antisemitism as prejudice against or hatred of Jews, says it preceded and outlasted the Holocaust, and describes the Holocaust as state-sponsored persecution and murder of six million European Jews by Nazi Germany and its allies and collaborators, 1933–1945. Distinguish an institutional overview from evidence in an individual archive.
+
+### SL3. Dreyfus 案：Zola 的介入 / The Dreyfus Affair: Zola’s intervention
+
+**史料：** [以色列國家圖書館《J’accuse…!》資源](https://www.nli.org.il/en/education/teaching-resources/primary-sources/nnl_edu997013134916205171)，介紹 Émile Zola 於 1898 年 1 月 13 日刊於《L’Aurore》的公開信。[7]  
+**任務 / Task:** 找出 Zola 對軍方或司法機關提出的一項指控，並辨認其修辭目的。 / Identify one accusation against the military or judiciary and its rhetorical purpose.  
+**參考解答 / Model answer:** Zola 把 Dreyfus 案寫成對軍方掩蓋錯誤及司法不公的公開控訴，旨在迫使公共討論重開案件。這封信是介入性論戰文本；逐項事實仍應與審判紀錄交叉核對。 / Zola framed the case as public accusations of military concealment and judicial injustice to force renewed debate. The letter is an interventionist polemic; its factual claims should be checked against trial records.
+
+### SL4. IHRA 定義：語境與範例 / IHRA definition: context and examples
+
+**史料：** [IHRA 工作定義全文](https://holocaustremembrance.com/resources/working-definition-antisemitism)，2016 年 5 月 26 日通過。[5]  
+**任務 / Task:** 摘錄定義本文及其對以色列批評的語境提示。 / Extract the definition and its contextual note on criticism of Israel.  
+**參考解答 / Model answer:** 本文稱反猶主義是對猶太人的某種認知，可能表現為對猶太人的仇恨；文本稱其非法律拘束力，並說與對其他國家相似的以色列批評不能被視為反猶。分析時同時閱讀例子與語境，不可只摘單一例子。 / The text defines antisemitism as a certain perception of Jews that may be expressed as hatred, labels itself non-legally binding, and says criticism of Israel comparable to that of another country cannot be regarded as antisemitic. Read examples in context rather than in isolation.
+
+### SL5. 反猶指控的長時段閱讀 / Reading long-term anti-Jewish discourse
+
+**史料：** David Nirenberg, *Anti-Judaism: The Western Tradition*（2013）。[3]  
+**任務 / Task:** 選取一章，追蹤作者如何比較不同时代的「猶太性」意象。 / Choose a chapter and trace how the author compares images of “Jewishness” across periods.  
+**參考解答 / Model answer:** 有力回答需引出具體文本與語境，展示意象如何被思想家用來批判其社會；不可把思想史上的「猶太性」直接當作真實猶太社群的描述。 / A strong answer cites texts and context to show how thinkers used images of Jewishness to criticize their societies; it does not confuse an intellectual construct with descriptions of actual Jewish communities.
+
+### SL6. 分辨社會敵意與幻想指控 / Distinguishing social hostility from fantastical accusation
+
+**史料：** Gavin I. Langmuir, *Toward a Definition of Antisemitism*（1990）。[2]  
+**任務 / Task:** 依 Langmuir 的分析區分可追溯至具體社會互動的敵意與虛構性指控，並說明分類限制。 / Use Langmuir to distinguish hostility tied to social interaction from fantastical accusations, and explain the limits of the distinction.  
+**參考解答 / Model answer:** 分類可幫助辨識指控是否把超自然或秘密陰謀歸於猶太人，但材料可能兼具社會衝突與幻想成分。應把它作為分析工具，而非涵蓋所有時代的機械分類。 / The distinction can reveal claims that assign supernatural powers or secret conspiracies to Jews, but a source may combine social conflict and fantasy. Use the categories analytically, not as a mechanical taxonomy for every period.
+
+### SL7. 法律分類、國家政策與個人行動 / Legal classification, state policy, and individual action
+
+**史料：** 可在 [USHMM 反猶主義百科條目](https://encyclopedia.ushmm.org/content/en/article/antisemitism) 所列歷史分期中，選一項法令或官方文書，並與同時期受害者材料對讀。[4]  
+**任務 / Task:** 建立「分類—權利變動—執行—個人後果」證據鏈。 / Build an evidence chain from classification to rights changes, implementation, and personal consequences.  
+**參考解答 / Model answer:** 合格分析須引用文書日期、發布機關及具體條款，再以另一種材料證明實施或後果；法令本身不能單獨證明每個地方如何執行。 / A sound analysis cites the document’s date, issuing authority, and provision, then uses another source to establish implementation or consequence; a decree alone cannot establish local practice everywhere.
+
+### SL8. 受害者證詞：經驗與記憶 / Survivor testimony: experience and memory
+
+**史料：** USHMM 收錄的 [Hanne Hirsch Liebmann 口述史](https://encyclopedia.ushmm.org/content/en/oral-history/hanne-hirsch-liebmann-describes-harassment-and-anti-jewish-sentiment-in-germany)，涉及 1933 年抵制、1938 年暴力、1940 年被遣至 Gurs 及其後逃亡經歷。[4]  
+**任務 / Task:** 從證詞摘取一項親歷事件，標出講述者、事件與錄音的時間距離，並找一項外部佐證。 / Extract one witnessed event, identify narrator and temporal distance between event and testimony, and locate corroboration.  
+**參考解答 / Model answer:** 口述史把政策與家庭生活相連，展現個人所見及記憶。其時間線可與官方文件、地點紀錄或其他證詞互證，但不可因回憶性質而把見證本身降為無效。 / Oral history connects policy to family life and shows individual experience and memory. Corroborate chronology with official documents, site records, or other testimony without dismissing testimony because it is retrospective.
+
+### SL9. 比較三種當代定義框架 / Comparing three contemporary frameworks
+
+**史料：** AHA 2026 文件對 IHRA（2016）、Jerusalem Declaration（2021）及 Nexus（2021）的沿革與爭論作比較。[6]  
+**任務 / Task:** 為每一框架記錄制定年份、預期用途及一項分析差異；提出一個具體案例作比較。 / Record adoption year, intended use, and one analytical difference for each framework; compare them using one concrete case.  
+**參考解答 / Model answer:** 不要只貼標籤；要引用框架文本的實際條款，說明案例中的言語對象、語境與行為。AHA 文件是歷史學會對定義沿革與史學影響的說明，不等於替任何個案作出裁決。 / Do not rely on labels: cite actual provisions and explain the target, context, and conduct in the case. The AHA document explains the histories and historiographical effects of definitions; it does not adjudicate every case.
+
+### SL10. 從案例提出可檢驗解釋 / Building a testable explanation from a case
+
+**史料：** 選用本指南 SL3 的 Zola 文本及 SL4 的 IHRA 定義，另配一份可定位的同期新聞或法庭材料。[5][7]  
+**任務 / Task:** 用 250–400 字寫一個因果主張，指出支持與反證材料各一項。 / Write a 250–400-word causal claim and identify one supporting and one disconfirming source.  
+**參考解答 / Model answer:** 可主張反猶刻板印象如何影響公眾對 Dreyfus 案的解讀，但須分清直接證據與後見解釋；若材料只證明某人使用偏見語言，不能直接推論所有司法參與者的動機。 / One may argue that antisemitic stereotypes shaped public interpretations of the Dreyfus Affair, while distinguishing direct evidence from retrospective interpretation. Evidence that one actor used prejudiced language does not establish the motives of every participant in the justice system.
+
+## 5MR — 五個 Mermaid 歷史圖表 / Five historical diagrams
+
+### MR1. 課程時間軸 / Course chronology
+
 ```mermaid
-graph TD
-    A[反猶主義的長線根源 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title Antisemitism, Then and Now — selected periods
+    古代 : 反猶偏見的古代背景
+    早期與中世紀 : 基督教論述與制度性排斥
+    近代至十九世紀 : 公民身分變動、民族主義與種族化
+    1894 : Dreyfus 被定罪
+    1898-01-13 : Zola 發表 J'accuse...!
+    1933-1945 : 納粹德國及其盟友、合作者迫害並殺害六百萬歐洲猶太人
+    2016-05-26 : IHRA 通過工作定義
+    2021 : Jerusalem Declaration 與 Nexus 文件發布
+    2025-Fall : Harvard FYSEMR 73V 開課
 ```
 
----
+### MR2. 偏見如何變為制度暴力 / From prejudice to institutional violence
 
-## 2. 宗教 vs 種族反猶
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 宗教 vs 種族反猶 | 宗教 vs 種族反猶 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 宗教 vs 種族反猶 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Antisemitism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 宗教 vs 種族反猶 的兩個極端案例，並分析其後果
-- 如果抽離 宗教 vs 種族反猶，Antisemitism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，宗教 vs 種族反猶 怎樣決定了 ancient-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[宗教 vs 種族反猶 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 現代反猶的偽科學
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 現代反猶的偽科學 | 現代反猶的偽科學 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 現代反猶的偽科學 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Antisemitism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 現代反猶的偽科學 的兩個極端案例，並分析其後果
-- 如果抽離 現代反猶的偽科學，Antisemitism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，現代反猶的偽科學 怎樣決定了 ancient-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[現代反猶的偽科學 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 大屠殺的後果
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 大屠殺的後果 | 大屠殺的後果 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 大屠殺的後果 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Antisemitism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 大屠殺的後果 的兩個極端案例，並分析其後果
-- 如果抽離 大屠殺的後果，Antisemitism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，大屠殺的後果 怎樣決定了 ancient-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[大屠殺的後果 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代反猶的回潮
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代反猶的回潮 | 當代反猶的回潮 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代反猶的回潮 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Antisemitism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代反猶的回潮 的兩個極端案例，並分析其後果
-- 如果抽離 當代反猶的回潮，Antisemitism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代反猶的回潮 怎樣決定了 ancient-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代反猶的回潮 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Antisemitism 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Antisemitism 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 反猶主義，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[既有偏見與刻板印象<br/>Prejudice and stereotypes] --> B[危機中的政治動員<br/>Mobilization during crisis]
+    B --> C[法律與行政分類<br/>Legal and administrative classification]
+    C --> D[權利剝奪與財產掠奪<br/>Dispossession and exclusion]
+    D --> E[警察、軍事及地方執行<br/>Police, military, local enforcement]
+    E --> F[迫害、驅逐與屠殺<br/>Persecution, deportation, murder]
+    G[抵抗、救援與倖存者行動<br/>Resistance, rescue, survivor agency] -.作用於各階段.-> E
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Antisemitism 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### MR3. 指控形式與政治語境 / Accusation forms and political contexts
+
+```mermaid
+flowchart LR
+    A[宗教論戰<br/>Religious polemic] --> D[把群體塑造成威脅<br/>Constructing Jews as threat]
+    B[民族與種族分類<br/>National and racial classification] --> D
+    C[陰謀論與替罪羊<br/>Conspiracy and scapegoating] --> D
+    D --> E[政策、排斥或暴力<br/>Policy, exclusion, or violence]
+    F[危機與政治利益<br/>Crisis and political interests] --> C
+    F --> B
+```
+
+### MR4. 定義框架比較步驟 / Comparing definition frameworks
+
+```mermaid
+flowchart TD
+    A[具體言論或行動<br/>Specific speech or act] --> B[辨認對象與語境<br/>Identify target and context]
+    B --> C[核對反猶刻板印象或集體歸責<br/>Check stereotypes or collective blame]
+    C --> D[檢視 IHRA 例子及語境提示<br/>Read IHRA examples in context]
+    C --> E[檢視 Jerusalem Declaration 條款<br/>Read Jerusalem Declaration provisions]
+    C --> F[檢視 Nexus 條款<br/>Read Nexus provisions]
+    D --> G[說明判斷及不確定性<br/>Explain judgment and uncertainty]
+    E --> G
+    F --> G
+```
+
+### MR5. 史料批判與交叉驗證 / Source criticism and corroboration
+
+```mermaid
+flowchart TD
+    A[史料<br/>Source] --> B[作者、受眾、日期<br/>Author, audience, date]
+    B --> C[目的、體裁、保存脈絡<br/>Purpose, genre, provenance]
+    C --> D[文本可直接證明什麼？<br/>What does it directly establish?]
+    D --> E[與另一類史料交叉比對<br/>Compare another source type]
+    E --> F[標明推論與證據界線<br/>Separate inference from evidence]
+    F --> G[形成可反駁的歷史解釋<br/>Make a falsifiable historical interpretation]
+```
+
+## 自學輸出 / Self-study deliverables
+
+完成本指南後，提交一份雙語短文（800–1,000 字）和一頁史料分析表。短文須選取一個歷史案例，提出因果論點，引用至少兩項第一手材料、兩位具名學者及年份，並對一項反證作回應。史料表列出作者、日期、受眾、體裁、直接證據、沉默處及交叉驗證來源。將筆記保存至 repo 的 `06_Reading_Notes/`；如發展研究計畫，可放入 `07_Outputs_MPhil_Portfolio/`。
+
+After completing this guide, produce a bilingual 800–1,000-word essay and a one-page source-analysis sheet. The essay must make a causal argument about one case, cite at least two primary sources and two named scholars with publication years, and address one counter-source. The source sheet records author, date, audience, genre, direct evidence, silences, and corroborating sources. Save notes in `06_Reading_Notes/`; place a developed research proposal in `07_Outputs_MPhil_Portfolio/`.
+
+## 參考文獻 / References
+
+[1]: https://cjs.fas.harvard.edu/academics/courses/courses-fall-2025/antisemitism-then-and-now/ "FYSEMR 73V – Antisemitism, Then and Now, Harvard Center for Jewish Studies"
+[2]: https://www.ucpress.edu/book/9780520061439/toward-a-definition-of-antisemitism "Gavin I. Langmuir, Toward a Definition of Antisemitism, 1990"
+[3]: https://press.uchicago.edu/ucp/books/book/chicago/A/bo13457181.html "David Nirenberg, Anti-Judaism: The Western Tradition, 2013"
+[4]: https://encyclopedia.ushmm.org/content/en/article/antisemitism "Antisemitism: An Introduction, United States Holocaust Memorial Museum"
+[5]: https://holocaustremembrance.com/resources/working-definition-antisemitism "IHRA Working Definition of Antisemitism, adopted 26 May 2016"
+[6]: https://www.historians.org/resource/definitions-of-antisemitism-and-their-impact-on-historians/ "American Historical Association, Definitions of Antisemitism and Their Impact on Historians, 2026"
+[7]: https://www.nli.org.il/en/education/teaching-resources/primary-sources/nnl_edu997013134916205171 "Émile Zola, J’accuse…!, National Library of Israel primary source resource"
