@@ -1,663 +1,223 @@
 # HIST4038 遷移與檔案 / Migration and Archives in Hong Kong History
 
-/** HKU | 6 credits */
+**HKU School of History｜Capstone｜6 credits｜Semester 1｜Instructor: Alastair McClure｜Assessment: 100% coursework** [1]
 
-/**Instructor**: Rotating (2025-26 focus: South Asian migration to Hong Kong)
-**Department**: History, HKU
-**Official source**: [HKU History Course Description](https://history.hku.hk/ug_cd/), [SAHK Project](https://sahk.history.hku.hk/)
-**Course Description**: Hong Kong is often described as a city built on migration. This upper-year seminar course will consider how scholars have understood the place of migration from the perspective of history, ranging from Hong Kong's emergence as a colonial port city through to key developments in the twentieth and twenty-first centuries. We will engage with the major issues and questions posed by historians of migration from both local and global perspectives, including political belonging, citizenship, border controls and technologies of exclusion, labour and mobility, economy and culture. The course is primarily orientated towards guiding students to the completion of a significant independent project in the form of an extended research essay or an archival project. Archival projects will require students to propose, plan, and execute the collection and organization of material that contributes to the recording of Hong Kong history. Examples might include oral histories, the preservation of local community or institutional records, or non-conventional approaches to the collection of historical sources and records. Students should be aware that the focus of this course will change depending on the instructor. In 2025-26 the primary focus will be on South Asian migration to Hong Kong.
-**Assessment**: 100% coursework.
-**Style**: research-based — 犀利、聚焦香港南亞裔社群的歷史——那些被主流歷史話語忽略的聲音
+> **課程地圖 / Course map.** 本檔是自學課程指南，不是官方 syllabus。港大課程頁將 HIST4038 定為高年級研討課，研究香港由殖民港口形成至二十、二十一世紀的遷移，議題包括政治歸屬、公民身份、邊境管制、勞動與流動、經濟和文化。學生以獨立研究論文或檔案項目完成課程。課程焦點會隨教師而異；官方頁標示 2025–26 年度重點為南亞移民。[1]
+>
+> This is a self-study guide, not an official syllabus. HKU describes HIST4038 as an upper-year seminar on migration from Hong Kong’s emergence as a colonial port through the twentieth and twenty-first centuries. Its questions include belonging, citizenship, border control, labour, mobility, economy and culture. Students develop either an extended research essay or an archival project. The focus varies by instructor; the official page identifies South Asian migration as the 2025–26 focus.[1]
 
----
+## 本課的研究立場 / Research stance
 
-## 問題 1：5 個核心心智模型
+「香港由移民建成」是研究命題，不是免證口號。問誰移動、誰控制移動、誰被記錄，以及哪些制度令某些人的移動成為可見或不可見。不要把「南亞裔」當作單一社群：印度、巴基斯坦、尼泊爾及其他南亞來源群體有不同語言、宗教、階級、遷移路徑和殖民經驗。政府人口分類可作比較起點，不能替代個人自我認同與歷史語境。[2]
 
-### 1. 香港作為移民城市——被建構的多元種族城市
-**定義**: 香港從一個約 5,000 人的小漁村（1841 年），發展為 750 萬人口的國際都會——這個過程幾乎完全是由移民驅動的。但香港的「中國性」是後來建構的——1949 年前，香港的身份是相當多元和模糊的。
+“Hong Kong was built by migration” is a research proposition, not a self-proving slogan. Ask who moved, who governed movement, who was recorded, and which institutions made some mobilities visible and others hard to find. “South Asian” is not one community: people connected to India, Pakistan, Nepal and elsewhere have distinct languages, religions, class positions, routes and imperial histories. Census categories are useful starting points, not substitutes for historical context or self-identification.[2]
 
-**學者**: **Elizabeth Sinn** — *Power and Charity: The Early History of Tung Wah Hospital* (1989); *A Syncretic Approach to the Study of Singapore's and Hong Kong's History* 等香港移民史研究。
+## 5MM｜五個核心心智模型 / Five mental models
 
-**學者**: **John Carroll** — *A Concise History of Hong Kong* (2020); *Edge of Empires: Chinese Elites and British Colonials in Hong Kong* (2007)。
+### 1. 遷移制度，而非單純人口流動 / Migration as an institution
 
-**學者**: **Helen Siu** 和 **Agnes Ku** — 編輯 *Hong Kong: Society, Culture and Politics in Post-colonial Hong Kong* (2008, HKU Press)。
+移民史要同時讀出行動者與制度：帝國軍隊和警隊招募、港口勞動、殖民行政、家庭團聚、難民政策與跨境商業，都會創造不同的流動條件。追問勞動需求如何轉成招募與管制，再追問移民如何利用、改寫或迴避這些安排。香港公共檔案處整理的南亞相關檔案索引，可用來把這些問題落在香港檔案記錄上。[3]
 
-**驗證**: 香港移民潮時間線：
-- **1840 年代**: 珠三角農民移入（估計 5,000 → 20,000 人）
-- **1920-30 年代**: 上海企業家移入（紡織業、银行业）
-- **1949-50 年代**: 內地政治移民（估計 100 萬人）
-- **1970-80 年代**: 越南船民（高峰期約 20 萬人）
-- **1990 年代至今**: 內地新移民（單程證持有人，每年約 50,000 人）
-- **南亞裔**: 1840 年代至今——印度、巴基斯坦、尼泊爾裔社群
+Migration history reads people and institutions together. Imperial military and police recruitment, port labour, colonial administration, family formation, refugee policy and commerce created different conditions of movement. Trace how labour demand became recruitment and control, then ask how migrants used, altered or evaded those arrangements. The SAHK project’s inventory of South Asia-related Hong Kong Public Records Office material provides a route into the records.[3]
 
-**數字**: 1945 年香港人口約 60 萬；1960 年突破 300 萬；2023 年約 750 萬。1950 年代移民（1949 年後）大部分是上海企業家——他們帶來了紡織業技術和資本，奠定了香港工業化的基礎。
+### 2. 分類是治理工具 / Classification as a technology of rule
 
-### 2. 南亞裔移民的特殊歷史——被忽略的貢獻者
-**定義**: 2025-26 年度的 HIST4038 聚焦於南亞裔移民（印度、巴基斯坦、尼泊爾）歷史。南亞裔社群是香港最古老的非華人社群之一，但長期被主流歷史話語忽略。
+殖民國家和現代人口普查以不同表格把人分成種族、籍貫、國籍、語言或職業類別。這些分類不是透明的社會事實；它們服務於特定行政目的，也可能把多重身份壓平。2021 年人口普查報告稱香港有 619,568 名少數族裔人士，佔總人口 8.4%；其中南亞裔佔少數族裔的 16.5%，並非全港人口的 16.5%。在南亞裔內，印度人佔 6.9%、尼泊爾人 4.8%、巴基斯坦人 3.9%。[2]
 
-**學者**: **Ian Stone** — 研究南亞裔香港人社群的先驅學者；**Gunnel Forsberg** — 研究巴基斯坦裔社群。
+Colonial states and modern censuses sort people by race, origin, nationality, language or occupation. Such categories are not transparent social facts; they serve administrative purposes and can flatten layered identities. The 2021 census report counted 619,568 ethnic-minority residents, 8.4% of Hong Kong’s population. South Asians made up 16.5% of ethnic minorities, not 16.5% of the whole population. Indians were 6.9%, Nepalese 4.8% and Pakistanis 3.9% of ethnic minorities.[2]
 
-**學者**: **SAHK Project** — HKU 發起的「香港南亞裔」數位人文研究項目，利用數位方法記錄南亞裔香港人的歷史（https://sahk.history.hku.hk/）。
+### 3. 檔案沉默在記錄形成時發生 / Archival silence begins at record-making
 
-**驗證**: 南亞裔香港人社群的歷史：
-- **1845 年**: 香港已有印度裔警員記錄
-- **1880 年代**: 印度商人在上環和西環建立商舖社區
-- **1900 年代**: 香港警隊中約 10% 是印度裔警員
-- **1900 年代**: 尼泊爾裔廓爾喀士兵（Gurkhas）開始大量移入
-- **1947 年**: 印度獨立後，南亞裔香港人的公民身份問題開始凸顯
-- **1997 年後**: BNO 護照、特區護照的「雙重身份」問題
+檔案不是過去的完整倉庫。事件如何被記錄、哪些文件被保存、哪些材料進入檔案館，以及後人如何編排和引用，都會塑造歷史可見度。Michel-Rolph Trouillot 在 *Silencing the Past*（1995）把沉默分析為歷史生產不同環節中的權力作用；這提醒研究者不能把「找不到」直接解釋成「不存在」。[4]
 
-**數字**: 根據 2021 年人口普查，香港南亞裔人口約 62,000 人（佔總人口 0.8%），包括印度裔（約 30,000）、巴基斯坦裔（約 18,000）和尼泊爾裔（約 12,000）。
+Archives are not complete storehouses of the past. What gets recorded, preserved, accessioned, arranged and later cited shapes historical visibility. In *Silencing the Past* (1995), Michel-Rolph Trouillot analyses silencing as an operation of power at different moments in historical production. An absent file therefore cannot be read automatically as evidence that an event or person did not exist.[4]
 
-### 3. 檔案研究方法——檔案的幽靈
-**定義**: HIST4038 的核心技能之一是檔案研究——如何在 HKU 圖書館、香港歷史檔案館（Hong Kong Records Office）和英國國家檔案館（Kew Gardens）的館藏中，找到與移民史相關的一手史料。
+### 4. 跨檔案互證比單一檔案更有解釋力 / Triangulation across archives
 
-**學者**: **Michel-Rolph Trouillot** — *Silencing the Past* (1995)。Trouillot 的「檔案幽靈」（archival silence）概念：主流歷史檔案中邊緣群體的「隐形」，不是因為他們不存在，而是因為殖民檔案只記錄對殖民統治有用的信息。
+殖民官員的報告能說明治理者如何描述人口，卻未必能說明當事人的生活。將行政文件與私人信件、宗教組織記錄、報刊、照片、口述訪談和物件互讀，可以檢查彼此的沉默、目的與偏差。SAHK 專案明確指出南亞遷移史料散見香港及其他地方，並正整理本地檔案與私人文件。[3]
 
-**學者**: **SAHK Project** — 識別了南亞裔香港歷史的關鍵檔案來源：
-- **英國國家檔案館（Kew Gardens）**：英帝國殖民檔案，包含「印度獨立聯盟」（Indian Independence League of Hong Kong）等記錄
-- **英屬印度國家檔案館（New Delhi）**：警務、軍事、移民和護照記錄
-- **英國圖書館（India Office Records）**：1947 年前印度事務記錄
-- **香港歷史檔案館**：印度商會、公民身份問題等記錄
+Administrative reports reveal how officials described populations, but not necessarily how the people lived. Read them alongside private papers, religious-organization records, newspapers, photographs, interviews and objects. Comparison exposes each source’s silences, purposes and distortions. The SAHK project notes that South Asian migration materials are dispersed across Hong Kong and beyond, and is compiling local records and private papers.[3]
 
-**驗證**: 南亞裔移民在主流歷史檔案中的「隐形」：
-- 官方檔案主要以英語書寫，反映殖民當局的視角
-- 華人勞工和南亞裔勞工被記錄為統計數字，沒有個人敘事
-- 宗教實踐、社區生活的記錄極少
+### 5. 口述史是共同建構的史料 / Oral history as a co-produced source
 
-**替代史料**: 口述歷史、照片、教堂和廟宇記錄、體育會記錄（如香港印度商會 Indian Chamber of Commerce）、清真寺和錫克教寺（Gurdwara）記錄
+訪談同時記錄過往經驗與當下回憶；提問方式、語言選擇、關係信任和公開條件都會影響敘事。Alistair Thomson 的〈Four Paradigm Transformations in Oral History〉（2007）梳理口述史由「記憶作資料」走向重視主觀性、訪談關係和數位媒介的轉變。口述史協會 2018 年原則要求尊重敘述者及其社群，並將倫理視為整個研究流程的一部分。[5][6]
 
-### 4. 口述歷史與邊緣群體——發聲的工具
-**定義**: 對於主流歷史檔案中「隐形」的群體，口述歷史是重建其歷史的關鍵工具。受訪者的記憶不是「客觀事實」，而是主觀建構——但這種主觀建構本身，就是理解過去的重要窗口。
+An interview records remembered experience in the present. Questions, language, trust and conditions of access shape what is narrated. Alistair Thomson’s “Four Paradigm Transformations in Oral History” (2007) traces a field moving beyond memory as data to engage subjectivity, interview relationships and digital media. The Oral History Association’s 2018 principles centre respect for narrators and communities and ethics throughout the process.[5][6]
 
-**學者**: **Alistair Thomson** — *Four Lives: Australian Oral History*，口述歷史方法論經典。
+## 3DG｜三個史學分歧 / Three historiographical debates
 
-**學者**: **SAHK Project** — 利用口述歷史記錄南亞裔香港人的個人故事。
+### 1. 檔案的沉默：證據缺失，還是權力效果？ / Archival silence: missing evidence or an effect of power?
 
-**驗證**: 口述歷史的挑戰：
-- **語言障礙**: 南亞裔長者的語言障礙（中英雙語 vs 三語——英語、烏爾都語、旁遮普語、尼泊爾語等）
-- **信任建立**: 研究者如何與社區建立信任？南亞裔社群對大學研究者的態度如何？
-- **記憶政治**: 個人記憶如何與集體記憶和國家話語協商？
+**立場 A：**檔案缺口可能來自保存偶然、行政銷毀、未移交或檢索方式不合；研究者應先追查檔案生成與保管鏈。**立場 B：**如 Trouillot（1995）所論，權力早在事件被命名、文件被製作及歷史被編寫時已發揮作用；沉默不是單純「檔案館漏收」。最好的研究不預設其中一方，而以具體系列、制度與文件生命史判斷缺口如何形成。[4]
 
-### 5. 公民身份與邊界——誰屬於香港？
-**定義**: 移民史研究的核心問題之一是公民身份（citizenship）和邊界（borders）。誰被允許進入、誰被排除，是國家權力的核心表現。
+**View A:** A gap may result from accidental loss, administrative destruction, non-transfer or poor search terms; first reconstruct record creation and custody. **View B:** As Trouillot (1995) argues, power operates when events are named, documents produced and histories written; silence is not merely an archival oversight. Strong research tests both explanations against a specific record series and its life history.[4]
 
-**學者**: **Arif Dirlik** — 研究全球化時代的邊界和公民身份；**Engseng Ho** — 研究跨國主義和離散社群。
+### 2. 帝國招募：機會、強制，還是兩者並存？ / Imperial recruitment: opportunity, coercion or both?
 
-**學者**: **Helen Siu** 和 **Agnes Ku** — 研究香港的公民身份政治和身份認同。
+**立場 A：**軍警招募與港口就業可能帶來收入、技能、跨地域網絡及家庭定居機會。**立場 B：**招募制度亦服務殖民秩序，將移民置於種族化職位、紀律和法律分類之下。研究印度警員，不應把「受雇」簡化成自願同謀，也不應把所有選擇都化約成受害。使用香港警隊名冊、官方報告、薪餉與紀律記錄，再與個人或家庭材料對讀。印度裔警員的招聘是香港南亞史研究的重要案例；Alastair McClure 的研究關注帝國法律、國家暴力與遷移，可提供法制問題的脈絡。[7]
 
-**驗證**: 南亞裔香港人的公民身份歷史變遷：
-- **1842-1947**: 英帝國臣民（British subject）地位——印度和巴基斯坦人自動享有居港權
-- **1947 年後**: 印度和巴基斯坦獨立後，公民身份開始出現模糊地帶
-- **1980 年代**: 中英談判期間，公民身份問題開始凸顯
-- **1997 年後**: BNO 護照 vs 特區護照的「雙重身份」問題；南亞裔香港人在「一國兩制」框架下的法律地位
+**View A:** Military, police and port employment could provide income, skills, networks and routes to settlement. **View B:** Recruitment also served colonial order and placed migrants within racialised jobs, discipline and legal categories. Do not reduce employment either to willing collaboration or to victimhood. Pair police lists, official reports, pay and disciplinary records with personal or family evidence. Indian recruitment into Hong Kong policing is a key case; Alastair McClure’s work on imperial law, state violence and migration frames the legal questions.[7]
 
----
+### 3. 「南亞裔」：分析類別，還是抹平差異？ / “South Asian”: analytical category or erasure?
 
+**立場 A：**統稱有助辨識共同面對的制度、種族化與城市空間經驗，也有利於比較人口統計。**立場 B：**它可能把印度、巴基斯坦、尼泊爾及各宗教、語言、階級和世代差異壓成一個同質群體。學者 John Nguyet Erni 與 Lisa Yuk-ming Leung 在 *Understanding South Asian Minorities in Hong Kong*（2014）以少數族裔再現和公共論述為分析對象；研究時要同時測試共享處境與群體內差異。[8]
 
+**View A:** A collective label can reveal shared institutional, racialising and urban experiences and help compare census data. **View B:** It can flatten distinctions among people connected to India, Pakistan and Nepal, as well as differences of religion, language, class and generation. John Nguyet Erni and Lisa Yuk-ming Leung’s *Understanding South Asian Minorities in Hong Kong* (2014) examines minority representation and public discourse. Test both shared conditions and internal differences.[8]
 
-### Key equations (S.I. units where applicable)
+## 10Q｜十個深度問題 / Ten deep questions
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+1. 香港作為「殖民港口」的框架，如何改變我們理解 1841 年後人口移動的方式？哪些移動是自發、受雇、被迫或由國家管理？ / How does the “colonial port” frame change how we explain migration after 1841? Which movements were voluntary, recruited, forced or state-managed?
+2. 同一人在警察名冊、人口普查和家庭訪談中，可能被如何不同分類？分類改變了什麼政策與歷史敘述？ / How might one person be classified differently in a police list, census and family interview? What changes when the category changes?
+3. 若檔案描述印度警員為勞動力或治安工具，研究者如何重建他們作為家庭成員、移民和政治行動者的生活？ / If records describe Indian constables as labour or instruments of order, how can historians recover their lives as family members, migrants and political actors?
+4. 哪些記錄能證明一個群體「在場」？人口數字、宗教空間、個人名字和口述回憶各自能回答什麼問題？ / What counts as evidence of a community’s presence? What can counts, religious spaces, personal names and oral memories each establish?
+5. 2021 年人口普查中的族裔統計，如何受其分類、分母和涵蓋人口影響？哪些歷史問題不能由這組數字回答？ / How do census categories, denominators and population coverage shape 2021 ethnic statistics? Which historical questions cannot be answered by those numbers?
+6. 將香港與印度、巴基斯坦、尼泊爾或其他港口城市比較時，如何避免把不同帝國制度硬套成單一遷移模型？ / How can comparison with India, Pakistan, Nepal or other port cities avoid forcing distinct imperial systems into one migration model?
+7. 口述證詞與殖民警務文件互相矛盾時，應如何處理記憶、行政目的、時間差和權力關係？ / When testimony conflicts with colonial policing records, how should memory, administrative purpose, temporal distance and power relations be assessed?
+8. 「公民身份」與「居留權」在殖民、1947 年後與 1997 年後是否指同一法律狀態？應查閱哪些法令、條約或政策文本？ / Do “citizenship” and “right of abode” denote the same legal status under colonial rule, after 1947 and after 1997? Which statutes, treaties or policies must be read?
+9. 社區檔案由誰收集、描述、擁有與開放？研究者與社區如何共享決策權和成果？ / Who collects, describes, owns and opens a community archive? How can researchers share decisions and results with the community?
+10. 一個可行的 6 學分獨立研究項目，如何把問題範圍、來源可及性、倫理承諾與交付物連成一體？ / How can a feasible six-credit independent project align a bounded question, accessible sources, ethical commitments and a deliverable?
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+## 5DD｜五個深度研讀 / Five deep dives
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### DD1｜把「移民城市」變成可檢驗命題 / Turning “migration city” into a testable claim
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**English.** Migration is not a single cause of urban growth. A project should specify a corridor, period, institution and outcome—for example, recruitment into colonial policing and the later settlement of families. Separate arrivals, departures and resident population; do not infer one from another. The official course description itself spans port formation to the present and asks students to connect mobility with citizenship, labour and culture.[1]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**中文。** 遷移不是單一的城市成長原因。研究應界定路徑、時段、制度與結果，例如殖民警隊招募和家庭後續定居。入境流量、離境流量與常住人口是不同數據，不能互相代替。官方課程描述由殖民港口談至當代，並要求把流動與公民身份、勞動及文化連起來。[1]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### DD2｜南亞裔不是同一條遷移線 / South Asians do not share one migration route
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**English.** Census categories allow cross-sectional comparison, but they do not explain historical formation. The 2021 report’s percentages have a clear denominator: shares are among ethnic minorities. It reports Indians at 6.9%, Nepalese at 4.8% and Pakistanis at 3.9% of that group.[2] Historical work must then ask how occupations, political boundaries, family networks and religion shaped distinct routes. Erni and Leung (2014) show why minority representation itself warrants study.[8]
 
-## 問題 2：3 個根本分歧
+**中文。** 人口普查分類可供同一時點比較，卻不能自行解釋社群如何形成。2021 年報告的百分比以少數族裔為分母：印度人 6.9%、尼泊爾人 4.8%、巴基斯坦人 3.9%。[2] 歷史研究再追問職業、政治邊界、家庭網絡和宗教如何塑造不同路徑。Erni 與 Leung（2014）說明少數族裔如何被再現，本身也是研究問題。[8]
 
-### 分歧 1：香港身份——多元文化 vs 同化壓力？
-**核心問題**: 香港的南亞裔社群如何在「華人主導的社會」中保持自己的文化認同？他們面臨的是多元文化共存，還是持續的同化壓力？
+### DD3｜從名冊追到個人 / From register to person
 
-- **A 方（多元文化）**: 香港是國際都會，多元文化和諧共處。南亞裔社群保留了自己的宗教、語言和社區結構
-- **B 方（同化壓力）**: 實際上存在系統性的歧視和邊緣化——華人主導的社會結構限制了南亞裔的教育和就業機會
-- **學者**: **Helen Siu** 等研究者揭示香港多元種族話語的虛構性
+**English.** A police register can identify names, ranks or dates, but those entries are administrative traces, not biographies. Search for repeated names across years, compare spelling variants, and link records to family papers or public directories only when the match is defensible. McClure’s 2024 book, *Trials of Sovereignty*, studies discretionary justice and criminal law in British India from 1857 to 1922; it is a model for asking how legal categories shaped imperial subjects, not a direct history of Hong Kong policing.[7]
 
-### 分歧 2：殖民時期——印度裔的特權 vs 歧視？
-**核心問題**: 在英帝國的殖民體系中，南亞裔（印度人）扮演了什麼角色？他們是殖民權力的「合作者」，還是同樣受制於殖民歧視？
+**中文。** 警察名冊可提供姓名、職級或日期，但名冊條目是行政痕跡，不是完整傳記。可以跨年追蹤姓名、比較拼法，再與家族文件或名錄連結；身分比對須有可靠依據。McClure 於 2024 年出版的 *Trials of Sovereignty* 研究 1857 至 1922 年英屬印度的裁量司法與刑法。它提供法律分類如何塑造帝國臣民的分析方法，並非香港警務史本身。[7]
 
-- **A 方（合作者）**: 印度裔警員和軍人服務於殖民政府，享有比華人更高的社會地位
-- **B 方（歧視）**: 印度裔在殖民體系中仍是「二等臣民」——英國人 > 印度人 > 華人的殖民種族秩序
-- **學者**: **Alastair McClure** (HKU) 的英帝國殖民法律史研究
+### DD4｜口述史的記憶與倫理 / Memory and ethics in oral history
 
-### 分歧 3：回歸後——公民身份的延續 vs 斷裂？
-**核心問題**: 1997 年回歸後，南亞裔香港居民的法律地位和社會地位，與回歸前相比是延續還是斷裂？
+**English.** Memory is evidence of remembered experience, not a recording untouched by time. Interviewees select, reinterpret and sometimes withhold; interviewers also shape the record. The Oral History Association’s 2018 principles place respect, collaboration and ethics across preparation, interviewing, preservation and access.[5] Build consent and access choices into project design before recording; explain future use in a language the narrator understands.
 
-- **A 方（延續）**: 「一國兩制」保持了香港的特殊法律體系，南亞裔的居留權基本延續
-- **B 方（斷裂）**: 國安法實施、對少數族裔的打壓、《基本法》框架下的政治權利不確定
+**中文。** 記憶是回憶經驗的證據，不是未受時間影響的錄音。受訪者會選擇、重釋或保留內容，訪談者也會塑造記錄。口述史協會 2018 年原則將尊重、協作與倫理貫穿準備、訪談、保存及開放。[5] 錄音前就要設計同意與使用限制，並以受訪者理解的語言說明資料日後用途。
 
----
+### DD5｜做社區檔案，不替社區發言 / Community archives without speaking for the community
 
-## 問題 3：10 個深度問題
+**English.** An archival project is more than gathering interesting documents. It defines selection criteria, description, rights, storage, access and continuity. The SAHK project says its source material is dispersed and describes work to compile local-record inventories and collect private papers.[3] A student project can make a bounded contribution—such as a source guide or a small, consented oral-history collection—while documenting provenance and restrictions. Agree on custody and access with contributors before accepting materials.
 
-1. **什麼是「檔案的幽靈」（archival silence）？** 南亞裔移民在香港歷史檔案中的「隐形」，如何揭示了殖民檔案本身的意識形態偏見？Michel-Rolph Trouillot 的理論如何應用於香港南亞裔歷史研究？
+**中文。** 檔案項目不只是收集有趣文件，還要界定選件、描述、權利、保存、開放和延續方式。SAHK 說明相關史料分散，並整理本地檔案清單、蒐集私人文件。[3] 學生可完成範圍清楚的成果，例如史料指南或經同意的小型口述史集，同時記錄來源與使用限制。接收材料前，先與提供者商定保管及閱覽方式。
 
-2. **英屬印度軍團（Indian Army）在香港**：1840-1940 年代，英屬印度軍團在香港的軍事參與（如防守香港、參與二戰）如何影響了印度裔社群的形成？這些印度裔士兵的後代在香港的生活經歷是什麼？
+## 10SL｜十項史料實作與參考解答 / Ten source labs with model analyses
 
-3. **香港「印度社群」vs「巴基斯坦社群」的比較**：這兩個社群的宗教、語言、階級和移民時間有什麼差異？為什麼這種差異經常被「南亞裔」這一籠統標籤遮蔽？
+> 下列練習以可查的原始材料類型為中心，不杜撰引文。SAHK 已公布其初步香港公共檔案處南亞相關記錄索引；實作時依該索引確認實際檔案號、題名和日期，再引用原件。[3]
+>
+> These labs work from identifiable primary-source types and do not invent quotations. SAHK has published an initial index of South Asia-related Hong Kong Public Records Office material; consult it to confirm exact file numbers, titles and dates before citing an item.[3]
 
-4. **香港警隊中的印度裔警員**：為什麼印度裔香港人在殖民時期的香港警隊中佔有很高的比例？這種「警員職業模式」對印度裔社群的社會流動性和社區結構有什麼影響？
+1. **人口普查表 / Census table.** 讀 2021 年族裔報告。**解答：**先抄清分母；619,568 是少數族裔總數、佔人口 8.4%，南亞裔 16.5% 是少數族裔內比例。它是 2021 年分類結果，不能直接代表殖民時期人口。[2] / Read the 2021 ethnicity report. **Model answer:** establish denominators first: 619,568 is the ethnic-minority total and 8.4% of Hong Kong’s population; 16.5% is South Asians’ share within ethnic minorities. This is a 2021 classification, not a proxy for colonial population.[2]
+2. **警務名冊或年度報告 / Police register or annual report.** 從 SAHK 索引選一件印度警員相關記錄。**解答：**摘錄文件的行政目的與被計數單位，再找薪級、職責或離職記錄互證；不能由職員比例推斷個人認同。 / Select an Indian-policing record through the SAHK index. **Model answer:** identify the document’s administrative purpose and unit counted; triangulate rank, duties or departure records. Staffing proportions cannot establish personal identity.
+3. **殖民政府公報 / Colonial government gazette.** 找一則與招募、警務或人口分類相關的公告。**解答：**記下發布機關、日期、適用對象和命令效力；將公告視為國家行動的證據，不當作政策已被完整執行的證明。 / Locate a notice on recruitment, policing or classification. **Model answer:** record issuer, date, subjects and legal force; treat it as evidence of state action, not proof of complete implementation.
+4. **法律文本 / Legal text.** 對讀香港《基本法》第 24 條和《入境條例》的相關定義。**解答：**先分開永久性居民身份、居留權與國籍；法律文本規定類別，個案行政執行須另找證據。 / Compare Article 24 of the Basic Law with relevant definitions in the Immigration Ordinance. **Model answer:** distinguish permanent-resident status, right of abode and nationality; the law defines categories, while case-level implementation requires further evidence.
+5. **家族文件 / Family paper.** 與同意提供者合作，選一張照片、信件或證件。**解答：**記錄持有人、來源、日期判斷依據與語言；將文件所述與影像細節分開，標記推論而非事實。 / Work with a consenting contributor on a photograph, letter or identity document. **Model answer:** record custodian, provenance, dating basis and language; separate written claims from visual details and label inferences.
+6. **宗教機構材料 / Religious-institution record.** 詢問機構是否有章程、紀念冊、活動單或建築記錄可供查閱。**解答：**先確認保管權和開放條件；分析其為成員、捐獻、儀式或社群邊界留下的證據，勿將宗教等同族裔。 / Ask whether an institution holds minutes, commemorative publications, event leaflets or building records. **Model answer:** establish custody and access first; assess evidence of membership, giving, ritual or community boundaries without equating religion with ethnicity.
+7. **報刊 / Newspaper.** 在歷史報刊中搜尋一則南亞居民相關報道。**解答：**記下刊物讀者、編輯立場、新聞類型和稱謂；同一群體被稱為「外人」或「居民」會形成不同敘事。 / Search historical newspapers for a report concerning South Asian residents. **Model answer:** note readership, editorial position, genre and labels; calling a group “strangers” or “residents” builds different narratives.
+8. **口述訪談 / Oral interview.** 設計一段生命史訪談並先擬同意說明。**解答：**讓敘述者選擇語言與可公開範圍，避免誘導性問題；轉錄時保留停頓或不確定語句，依倫理協議限制存取。[5] / Design a life-history interview and consent statement. **Model answer:** let narrators choose language and access conditions, avoid leading questions, preserve hesitation where meaningful and restrict access as agreed.[5]
+9. **檔案缺席 / Archival absence.** 為一個未找到的群體或事件繪製查找紀錄。**解答：**列明已查系列、年代、詞彙變體和目錄層級；再測試是否有文件移交、保存或描述偏差。結論應描述檢索邊界，不把沉默直接寫成不存在。[4] / Document a search for a group or event not yet found. **Model answer:** list series, dates, spelling variants and catalogue levels searched; test transfer, preservation and description bias. State the search boundary rather than equating silence with non-existence.[4]
+10. **跨來源微型個案 / Cross-source microhistory.** 用一個人物、機構或街區連結至少兩類材料。**解答：**做來源矩陣：每件材料的產生者、目的、時間距離、可支持主張與盲點；只寫兩種以上來源可互證的結論，並保留矛盾作分析。 / Link at least two source types around one person, institution or neighbourhood. **Model answer:** build a source matrix for creator, purpose, temporal distance, supportable claims and blind spots. Limit conclusions to corroborated claims and analyse contradictions rather than smoothing them away.
 
-5. **宗教與身份**：南亞裔香港人的印度教、伊斯蘭教、錫克教宗教實踐，如何塑造了他們的社區認同？香港的宗教自由保障與實際的宗教歧視之間存在什麼差距？
+## 建議學習路徑 / Suggested study sequence
 
-6. **香港印度商會（Indian Chamber of Commerce）的歷史**：這個商會成立於什麼時候？它的主要功能和會員構成是什麼？它如何反映了香港印度商人在殖民經濟中的位置？
+1. **定位課程：**先讀港大 HIST4038 課頁，再記下自己選的是研究論文還是檔案項目。[1] / **Orient:** read the HKU course page and decide between an essay and archival project.[1]
+2. **縮小問題：**限定一個群體、一段時間、一個制度或地點，以及可取得的材料。/ **Bound the question:** specify a community, period, institution or place, and accessible evidence.
+3. **建立來源清單：**從 SAHK 的香港公共檔案處索引出發，補入人口普查、報刊、私人材料或口述史。[3] / **Build a source list:** begin with SAHK’s PRO inventory and add census, press, private papers or oral testimony.[3]
+4. **寫出史學爭論：**說清楚自己的研究如何回應「遷移與制度」、「檔案沉默」或「群體分類」其中一項分歧。/ **State the historiographical intervention:** explain how the project addresses one debate about migration and institutions, archival silence or group categories.
+5. **先做小型試查：**試取一件文件或一段訪談，確認可讀性、語言、權利與時間成本，再承諾完整項目。/ **Pilot first:** test one file or interview for legibility, language, rights and time before committing to a full project.
+6. **完成可交付成果：**論文應有問題、史學脈絡、方法、證據分析和參考書目；檔案項目應有選件政策、來源描述、權利/限制和可持續保存安排。/ **Deliver:** an essay should include question, historiography, method, evidence analysis and bibliography; an archive project should include selection policy, provenance descriptions, rights/restrictions and a preservation plan.
 
-7. **什麼是「少數族裔」的「模範少数」（model minority）話語？** 這種話語如何影響了我們對香港南亞裔社群的理解？這種話語的局限性是什麼？
+## 5MR｜五幅研究圖 / Five research diagrams
 
-8. **回歸後的南亞裔香港人**：1997 年後，隨著《基本法》和《國安法》的實施，南亞裔香港居民的政治權利和公民身份有什麼具體變化？他們如何應對這些政治變化？
-
-9. **從「記憶政治」（memory politics）角度**：香港的南亞裔社群如何記憶自己的歷史？口述歷史項目如何挑戰或強化這種集體記憶？
-
-10. **SAHK Project 的數位方法**：HKU 的「香港南亞裔」數位人文項目（https://sahk.history.hku.hk/）如何結合數位工具和傳統檔案方法來記錄南亞裔香港人的歷史？這個項目的方法論創新有哪些值得借鑒的地方？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 香港作為移民城市
-
-### 1.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 | 關鍵數據 |
-|---|---|---|---|
-| Migration-driven growth | 移民驅動增長 | 香港人口增長的主要動力 | 1945:60萬→1960:300萬 |
-| Refugee waves | 难民潮 | 政治動亂驅動的移民 | 1949, 1950s, 1989 |
-| Ethnic Chinese migrants | 華人移民 | 華人主體 | 佔總人口95% |
-| South Asian migrants | 南亞裔移民 | 印度、巴基斯坦、尼泊爾裔 | 佔總人口0.8% |
-
-### 1.3 袁騰飛式犀利觀察
-歷史書本把香港講成「華人的香港」——但香港從一開始就是一個多種族的城市。
-
-1842 年英國佔領香港島時，島上除了約 5,000 名華人，還有少數印度水手和商人。英帝國的殖民不只是「英國人管治華人」，而是「一個多種族帝國在不同地方使用不同族群」的複雜操作。
-
-**香港的「中國性」是後來建構的**——1949 年後大量內地移民的湧入，使華人成為絕對多數；但在此之前，香港的身份是相當多元和模糊的。南亞裔社群（印度人、巴基斯坦人、尼泊爾人）在香港的歷史超過 180 年——比大多數香港華人家族更長。
-
-### 1.5 圖解：香港移民時間線
+### 1. 時間與尺度 / Chronology and scale
 ```mermaid
-gantt
-    title 香港主要移民潮
-    dateFormat YYYY
-    axisFormat %Y
-    
-    section 華人移民
-    Early settlers        :a1, 1840, 10年
-    Shanghai entrepreneurs:a2, 1920, 20年
-    1949 refugees        :a3, 1949, 10年
-    1990s Mainlanders   :a4, 1990, 30年
-    
-    section 南亞裔移民
-    Indian sepoys       :b1, 1840, 100年
-    Pakistani merchants  :b2, 1880, 80年
-    Nepali Gurkhas      :b3, 1900, 90年
-    Indian merchants     :b4, 1920, 60年
-    
-    section 重大節點
-    1997 Handover      :c1, 1997, 1y
-    BNO controversy     :c2, 2020, 5y
+timeline
+    title Migration and archive research / 遷移與檔案研究
+    1841 : Hong Kong colonial port begins / 香港殖民港口形成
+    1857 : British India legal order changes after rebellion / 印度起義後英屬印度法律秩序變動
+    1947 : Partition and independence reshape South Asian political boundaries / 印巴分治與獨立重塑南亞政治邊界
+    1997 : Hong Kong sovereignty transfer / 香港主權移交
+    2014 : Erni and Leung publish study of South Asian minority representation / Erni、Leung 出版南亞少數族裔研究
+    2021 : Census counts ethnic-minority population / 人口普查統計少數族裔
+    2025 : HKU page identifies South Asian migration as 2025–26 course focus / 港大課頁列明 2025–26 課程聚焦南亞遷移
 ```
 
----
-
-## 2. 南亞裔移民的特殊歷史
-
-### 2.1 南亞裔社群的主要類型
-| 社群 | 主要宗教 | 移民時間 | 主要職業 | 關鍵機構 |
-|---|---|---|---|---|
-| 印度裔（印度人） | 錫克教、印度教、伊斯蘭教 | 1840 年代至今 | 警員、商人和專業人士 | Gurdwaras, Indian Chamber of Commerce |
-| 巴基斯坦裔 | 伊斯蘭教 | 1880 年代至今 | 小商戶、餐飲業 | Mosques, 伊斯蘭中心 |
-| 尼泊爾裔 | 印度教、佛教 | 1900 年代至今 | 軍人、保安、警員 | Hindu temples |
-| 斯里蘭卡裔 | 佛教、基督教 | 1940 年代至今 | 較少記錄 | 社區組織較少 |
-
-### 2.2 圖解：香港南亞裔社群的主要類型
+### 2. 檔案形成鏈 / The record-making chain
 ```mermaid
-graph TD
-    A[South Asian communities in Hong Kong<br/>香港南亞裔社群] --> B[Indian community<br/>印度裔社群<br/>Mostly Punjabi Sikh<br/>主要來自旁遮普邦錫克教徒<br/>1840s-present]
-    A --> C[Pakistani community<br/>巴基斯坦裔社群<br/>Mostly Muslim<br/>主要來自開伯爾-普什圖<br/>1880s-present]
-    A --> D[Nepalese community<br/>尼泊爾裔社群<br/>Gurkha soldiers<br/>廓爾喀士兵<br/>1900s-present]
-    A --> E[Sri Lankan community<br/>斯里蘭卡裔社群<br/>Smaller population<br/>人口較少<br/>1940s-present]
-    
-    B --> B1[Police force<br/>警隊]
-    B --> B2[Indian Chamber of Commerce<br/>印度商會]
-    B --> B3[Gurdwaras<br/>錫克教寺]
-    
-    C --> C1[Small businesses<br/>小商戶]
-    C --> C2[Mosques<br/>清真寺]
-    
-    D --> D1[Military<br/>軍隊]
-    D --> D2[Security services<br/>保安服務]
-    
-    E --> E1[Limited records<br/>記錄有限]
-    
-    style A fill:#f96
-    style B fill:#9f6
-    style C fill:#9f6
-    style D fill:#f90
+flowchart LR
+    A[Movement / 移動] --> B[Encounter with institution / 遇到制度]
+    B --> C[Record created / 文件形成]
+    C --> D[Selection and preservation / 選擇與保存]
+    D --> E[Description and access / 描述與開放]
+    E --> F[Historical claim / 歷史主張]
+    B --> G[Unrecorded or informal life / 未記錄或非正式生活]
+    G -. triangulate .-> F
+    D -. loss or exclusion .-> H[Silence / 沉默]
+    H --> F
 ```
 
----
-
-## 3. 檔案研究方法
-
-### 3.1 南亞裔香港歷史的關鍵檔案來源
-| 檔案館 | 語言 | 包含內容 | 挑戰 |
-|---|---|---|---|
-| 英國國家檔案館（Kew） | 英語 | 印度獨立聯盟、公民身份記錄、進口統計 | 需要親自或申請複印件 |
-| 英屬印度國家檔案館 | 英語、印地語 | 警務、軍事、移民護照記錄 | 部分數位化但仍需親自查閱 |
-| 英國圖書館（India Office） | 英語 | 1947 年前印度事務記錄 | 需提前申請 |
-| 香港歷史檔案館 | 中英 | 印度商會、公民身份問題 | 部分文件有使用限制 |
-| HKU Special Collections | 中英 | 私人檔案和大學記錄 | 範圍有限 |
-| SAHK Project | 多語 | 數位化檔案和口述歷史 | 持續更新 |
-
-### 3.2 圖解：香港南亞裔歷史的檔案來源
-```mermaid
-graph LR
-    A[Archival sources<br/>檔案來源] --> B[HK Records Office<br/>香港歷史檔案館<br/>Colonial administrative records<br/>殖民行政記錄]
-    A --> C[British National Archives<br/>英國國家檔案館<br/>Kew Gardens<br/>印度事務檔案]
-    A --> D[Religious institutions<br/>宗教機構記錄<br/>Gurdwaras, Mosques<br/>寺廟]
-    A --> E[Oral testimonies<br/>口述史料<br/>Elderly community members<br/>社區長者]
-    A --> F[Family documents<br/>家族文件<br/>Photos, letters<br/>照片書信]
-    A --> G[India Office Records<br/>英國圖書館<br/>India Office Records]
-    
-    B --> H[Government reports<br/>政府報告]
-    B --> I[Immigration records<br/>移民記錄]
-    B --> J[Police records<br/>警隊記錄]
-    
-    style A fill:#f96
-    style E fill:#f66
-    style G fill:#9f6
-```
-
----
-
-## 4. 口述歷史與邊緣群體
-
-### 4.1 圖解：口述歷史訪談設計
+### 3. 來源互證矩陣 / Triangulating evidence
 ```mermaid
 flowchart TD
-    A[Oral history project design<br/>口述歷史項目設計] --> B[Research question<br/>研究問題<br/>How do Pakistani Hong Kongers<br/>understand their identity?]
-    B --> C[Identify interviewees<br/>識別受訪者<br/>Diversity: age, gender, religion, class]
-    C --> D[Ethics approval<br/>倫理審批<br/>HKU IRB]
-    D --> E[Prepare questions<br/>準備問題<br/>Life story, community, discrimination]
-    E --> F[Conduct interviews<br/>進行訪談<br/>2-3 hours each, multilingual]
-    F --> G[Transcribe<br/>轉錄]
-    G --> H[Analyze themes<br/>分析主題]
-    H --> I[Write history<br/>撰寫歷史<br/>Integrate with archival research]
-    I --> J[Share with community<br/>與社區分享]
-    
-    style A fill:#f96
-    style F fill:#9f6
-    style J fill:#c00,color:#fff
+    Q[Research question / 研究問題] --> P[Public records / 公共檔案]
+    Q --> N[Newspapers / 報刊]
+    Q --> F[Family papers / 家族文件]
+    Q --> O[Oral testimony / 口述證詞]
+    P --> C[Compare creator, purpose, date / 比較產生者、目的、日期]
+    N --> C
+    F --> C
+    O --> C
+    C --> R[Corroborated claim / 互證主張]
+    C --> X[Contradiction retained for analysis / 保留矛盾供分析]
 ```
 
----
-
-## 5. 公民身份與邊界
-
-### 5.1 圖解：香港南亞裔公民身份的歷史變遷
+### 4. 口述史倫理流程 / Oral-history ethics workflow
 ```mermaid
-graph LR
-    A[Citizenship history<br/>公民身份歷史] --> B[Colonial period 1842-1945<br/>殖民時期<br/>British subject status<br/>英帝國臣民地位]
-    A --> C[Post-war 1945-1980s<br/>戰後時期<br/>Post-independence ambiguity<br/>獨立後身份模糊]
-    A --> D[1980s-1997<br/>過渡時期<br/>Sino-British negotiations<br/>中英談判]
-    A --> E[Post-1997<br/>回歸後<br/>HKSAR Basic Law<br/>基本法框架]
-    
-    B --> B1[Full rights<br/>完整權利<br/>As British subjects]
-    C --> C1[Citizenship ambiguity<br/>公民身份模糊]
-    D --> D1[BNO controversy<br/>BNO 護照爭議]
-    E --> E1[National Security Law<br/>國安法<br/>BNO vs SAR passports<br/>BNO vs 特區護照]
-    
-    style A fill:#f96
-    style E fill:#c00,color:#fff
-    style C fill:#f66
+flowchart LR
+    A[Community conversation / 社群溝通] --> B[Purpose and consent / 目的與同意]
+    B --> C[Interview plan / 訪談設計]
+    C --> D[Recording / 錄音]
+    D --> E[Review and transcript / 回看與逐字稿]
+    E --> F[Agreed access conditions / 約定開放條件]
+    F --> G[Preservation and return / 保存與回饋]
 ```
 
----
-
-# SAHK Project 簡介
-
-HKU 的「香港南亞裔」（South Asians in Hong Kong, SAHK）數位人文研究項目（https://sahk.history.hku.hk/）是 HIST4038 的重要資源。該項目：
-
-1. **Mapping Migration**: 通過歷史 GIS 地圖，可視化南亞裔移民到香港的歷史流向
-2. **Archiving South Asian Hong Kong**: 與 HKU Special Collections 合作，建立專門的南亞裔香港人檔案
-3. **數位工具**: 提供數位工具和資源，教育學生、教師和公眾了解南亞裔香港人的歷史
-
-該項目由 HKU 歷史系教師主導，結合數位人文方法和傳統檔案技術，填補了南亞裔香港人歷史研究的空白。
-
----
-
-# 總結
-
-1. **香港的多元種族歷史被嚴重低估**: 歷史書本把香港簡化為「華人社會」，掩蓋了印度、巴基斯坦、尼泊爾裔社群對香港長達一個半世紀的歷史貢獻。南亞裔社群在香港的歷史超過 180 年——比大多數香港華人家族更長。
-
-2. **檔案的幽靈揭示了殖民權力的意識形態**: 南亞裔在主流歷史檔案中的「隐形」，不是因為他們不存在，而是因為殖民檔案只記錄對殖民統治有用的信息。這種「檔案幽靈」是理解殖民歷史偏見的關鍵概念。
-
-3. **口述歷史是邊緣群體發聲的關鍵工具**: 當官方檔案保持沉默時，社區長者的記憶填補了歷史的空白。HKU 的 SAHK Project 正在系統性地記錄南亞裔香港人的口述歷史。
-
-4. **回歸後的公民身份政治**: 在南亞裔香港居民群體中，回歸帶來了新的法律不確定性——BNO 護照、特區護照、「一國兩制」框架下的政治權利。
-
-5. **香港的多元種族歷史是理解香港特殊性的關鍵**: 如果我們只看到「華人香港」，我們就無法真正理解香港與中國內地的根本差異——香港是帝國殖民、跨境移民和多元文化交匯的產物。
-
-**自學建議**: 配合 SAHK Project 的數位資源（https://sahk.history.hku.hk/）+ Michel-Rolph Trouillot 的 *Silencing the Past* (1995) + Elizabeth Sinn 的香港移民史研究，輸出社區歷史報告到 `06_Reading_Notes/`。
-
----
-
-## 延伸閱讀：香港移民史與南亞裔研究書單
-
-### 移民史
-| 書名 | 作者 | 年份 | 核心內容 |
-|---|---|---|---|
-| *A Concise History of Hong Kong* | John Carroll | 2020 | 香港移民史章節 |
-| *Power and Charity* | Elizabeth Sinn | 1989 | 香港華人慈善與移民 |
-| *Hong Kong: Society, Culture and Politics* | Siu & Ku (eds.) | 2008 | 身份認同研究 |
-| *Hong Kong: A Documentary History* | 余光弘 | Various | 文獻彙編 |
-
-### 南亞裔香港人研究
-| 資源 | URL | 內容 |
-|---|---|---|
-| SAHK Project | sahk.history.hku.hk | 南亞裔香港歷史數位檔案 |
-| India Office Records | British Library | 1947 年前印度事務 |
-| National Archives of India | nationalarchives.nic.in | 警務、軍事記錄 |
-| HKU Oral History Archives | sunzi.lib.hku.hk/hkoh | 口述歷史 |
-
-### 香港南亞裔社區關鍵機構
-| 機構 | 成立時間 | 功能 |
-|---|---|---|
-| 香港印度商會 | 1960 年代 | 商業網絡 |
-| 錫克教寺 (Gurdwara) | 1901 年前 | 宗教社區 |
-| 伊斯蘭脫利善會 | 伊斯蘭脫利堂 | 伊斯蘭社群 |
-| Nepalese Society HK | 1960 年代 | 廓爾喀人社區 |
-
-### SAHK Project 的研究方法創新
-1. **Digital Mapping**: 利用 GIS 技術可視化南亞裔移民流向
-2. **Crowdsourced Archives**: 邀請社區成員提交家族文件和照片
-3. **Multilingual Archive**: 英語、中文、烏爾都語、旁遮普語、尼泊爾語檔案並存
-4. **Community Collaboration**: 與社區組織合作，確保研究的社區參與性
-
-### 歷史研究與當代生活的連結
-南亞裔香港人的歷史不是「過去的歷史」——它是當代生活的組成部分。今天的南亞裔香港人面臨的教育和就業歧視，其歷史根源可以追溯到殖民時期的「種族秩序」。理解這段歷史，是理解當代香港多元種族共存問題的必要前提。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### 5. 專題研究的選擇 / Choosing a capstone project
+```mermaid
+flowchart TD
+    A[Question / 問題] --> B{Evidence accessible? / 史料可得？}
+    B -- yes --> C{Permissions and ethics workable? / 權限與倫理可行？}
+    B -- no --> D[Revise scope or source base / 調整範圍或來源]
+    C -- yes --> E{Essay or archive deliverable? / 論文或檔案成果？}
+    C -- no --> D
+    E --> F[Essay: argument and analysis / 論文：論證與分析]
+    E --> G[Archive: selection, description, access / 檔案：選件、描述、開放]
+```
+
+## 核心閱讀 / Core reading
+
+- Michel-Rolph Trouillot, *Silencing the Past: Power and the Production of History* (1995). 檔案沉默與歷史生產權力的理論基礎。[4]
+- Alistair Thomson, “Four Paradigm Transformations in Oral History,” *The Oral History Review* 34, no. 1 (2007): 49–70. 口述史方法論轉變。[6]
+- John Nguyet Erni and Lisa Yuk-ming Leung, *Understanding South Asian Minorities in Hong Kong* (Hong Kong University Press, 2014). 香港南亞少數族裔再現與公共論述。[8]
+- Alastair McClure, *Trials of Sovereignty: Mercy, Violence and the Making of Criminal Law in British India, 1857–1922* (Cambridge University Press, 2024). 英屬印度法律與帝國治理；用作法律史方法參照。[7]
+- Oral History Association, “Principles and Best Practices” (adopted 2018). 訪談倫理、合作、保存與開放標準。[5]
+- HKU South Asians in Hong Kong project, “Archiving South Asian Hong Kong.” 研究問題與本地檔案索引入口。[3]
+
+## References
+
+[1]: https://www.history.hku.hk/courses/hist4038 "HKU HIST4038 Migration and Archives in Hong Kong History"
+[2]: https://www.census2021.gov.hk/doc/pub/21C_Articles_Ethnic_Minorities.pdf "2021 Population Census: Ethnic Minorities"
+[3]: https://sahk.history.hku.hk/about-3 "South Asians in Hong Kong: Archiving South Asian Hong Kong"
+[4]: https://books.google.com/books?id=tJJmAAAAMAAJ "Silencing the Past: Power and the Production of History"
+[5]: https://oralhistory.org/principles-and-best-practices-revised-2018/ "OHA Principles and Best Practices"
+[6]: https://doi.org/10.1525/ohr.2007.34.1.49 "Four Paradigm Transformations in Oral History"
+[7]: https://www.history.hku.hk/people/alastair-mcclure "Alastair McClure, HKU School of History"
+[8]: https://hkupress.hku.hk/image/catalog/pdf-preview/9789888208357.pdf "Understanding South Asian Minorities in Hong Kong"

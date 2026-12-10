@@ -1,743 +1,280 @@
-# GenEd 1206
-**Asian Americans as an American Paradox**
+# Gen Ed 1206: Asian Americans as an American Paradox
 
-優先級：★★★★
+**Harvard Program in General Education · Histories, Societies, Individuals · Last offered Spring 2026** [1]  
+**Faculty:** Ju Yon Kim, Erika Lee, and Taeku Lee [1]  
+**學期範圍 / Scope:** 19th century to the present, with transnational contexts.  
+**自學用途 / Purpose:** Course guide for independent study; this is not a claim to reproduce Harvard's private syllabus.
 
-> 亞裔與美國對亞政策的互動
+Harvard frames the course around how paradoxical conceptions of Asian Americans shaped identities, cultural and political contributions, and debates about race, immigration, and foreign policy. Its stated contrasts include colonial subject and settler, “model minority” and “yellow peril,” foreign friend and enemy, and person of color and “honorary white.” [1] This guide treats those labels as changing political positions, not timeless traits.
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+哈佛把課程核心定為：亞裔美國人身上的矛盾性想像，如何影響其身分、文化與政治參與，以及種族、移民和外交政策辯論。課程列出的對照包括殖民地臣民與定居者、「模範少數族裔」與「黃禍」、外國友人與敵人，以及有色人種與「榮譽白人」。[1] 本指南把這些標籤視為隨政治情境改變的位置，不是族群天性。
 
-- （待填寫）
+## 5 mental models / 五個核心心智模型
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+1. **Racialization is made by institutions / 種族化由制度製造。** Law, courts, labor markets, media, and war assign racial meanings and consequences. The 1882 Chinese Exclusion Act made Chinese laborers a specifically prohibited class; it also shaped documentation, return, and naturalization rules. Read the law as an instrument of state power, not merely as public prejudice. [2] [3]
 
-- （待填寫）
+2. **Belonging is conditional and reversible / 歸屬有條件，也可能被撤回。** Japanese American citizens were subject to forced removal and incarceration during World War II without individualized charges. Executive Order 9066 authorized military exclusion zones without naming an ethnicity; subsequent military implementation targeted people of Japanese ancestry on the West Coast. Citizenship did not ensure equal protection in practice. [4]
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+3. **Empire and migration connect domestic and transnational history / 帝國與移民把國內史連到跨國史。** U.S. rule in the Philippines after 1898 produced colonial subjects who could migrate under a status different from that of aliens, while U.S. wars in Asia shaped migration from Korea and Vietnam. “Asian American” therefore cannot be reduced to a single immigrant story. Erika Lee's *The Making of Asian America* (2015) offers a broad account of these changing migrations and institutions. [5]
 
-1. （待填寫）
+4. **Stereotypes can shift while racial hierarchy persists / 刻板印象會變，種族階序未必消失。** Ellen D. Wu's *The Color of Success* (2014) traces how Chinese and Japanese Americans came to be praised as “model minorities” in mid-20th-century debates, while remaining marked as outsiders. The compliment could serve Cold War claims about U.S. democracy and could be used to contrast groups; it does not describe all Asian Americans equally. [6]
 
-# GenEd1206 亞裔美國人的悖論 / Asian Americans as an American Paradox
-**學期**：1850-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+5. **Panethnic identity is built through coalition and conflict / 泛亞裔身分在結盟與衝突中形成。** “Asian American” gained political force through organizing, including the 1968 student movement at San Francisco State and UC Berkeley, yet it never erased differences of class, language, national origin, migration route, or colonial history. Analyze coalition as a historical achievement with limits, not a natural unity. [7]
 
----
+## 3 historiographical disagreements / 三個根本分歧
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+### 1. Is “model minority” mainly praise or racial discipline? / 「模範少數族裔」是讚美還是種族治理？
 
-1. **模範少數族裔的迷思**
-   **模範少數族裔的迷思**
+**Argument A:** Postwar visibility and claims of educational and economic success could counter older exclusionary images and support claims to national belonging.  
+**Argument B:** Wu (2014) shows the category was politically constructed in the Cold War and civil-rights era; its celebration could obscure structural barriers and set Asian Americans against other people of color.  
+**How to adjudicate:** Compare the specific media, policy, and community studied; disaggregate by ethnicity, migration status, class, and generation. Avoid treating an aggregate stereotype as evidence about an individual.
 
-2. **排華法案的長線影響**
-   **排華法案的長線影響**
+**甲方：** 戰後的能見度，以及教育和經濟成就的論述，可能反駁舊有排斥形象，並支持國民歸屬主張。  
+**乙方：** Wu（2014）指出，這個類別在冷戰與民權時代被政治性地建構；讚揚可能遮蔽制度障礙，也可能把亞裔美國人與其他有色人種對立。  
+**判斷方法：** 對照具體媒體、政策和社群，按族裔、移民身分、階級與世代拆分資料。不可把群體刻板印象當作個人證據。
 
-3. **日裔集中營的二戰記憶**
-   **日裔集中營的二戰記憶**
+### 2. How should wartime incarceration be explained? / 戰時拘禁應如何解釋？
 
-4. **越南、菲律賓的多元經驗**
-   **越南、菲律賓的多元經驗**
+**Argument A:** Wartime officials invoked military necessity and fear after Pearl Harbor; examine the contemporaneous security claims and chain of command.  
+**Argument B:** The Commission on Wartime Relocation and Internment of Civilians concluded in *Personal Justice Denied* (1982) that the exclusion and incarceration were not justified by military necessity, but resulted from race prejudice, war hysteria, and failure of political leadership. [8]  
+**How to adjudicate:** Put the order, military proclamations, contemporaneous intelligence assessments, court decisions, and the later commission's evidence side by side. Distinguish what EO 9066 literally authorized from how the policy was implemented.
 
-5. **當代反亞裔仇恨**
-   **當代反亞裔仇恨**
+**甲方：** 戰時官員以珍珠港事件後的軍事必要與安全恐懼辯護；應檢視當時的安全主張及決策鏈。  
+**乙方：** 戰時遷移與拘禁民事委員會在《否定的正義》（1982）中認定，排除與拘禁並非軍事必要，而源於種族偏見、戰時歇斯底里與政治領導失職。[8]  
+**判斷方法：** 並讀行政命令、軍方公告、當時情報評估、法院判決及後來委員會的證據。區分 EO 9066 的字面授權與政策實際執行。
 
----
+### 3. Is Asian American history best told as immigration history or empire history? / 亞裔美國史應以移民史還是帝國史為主軸？
 
+**Argument A:** Migration, exclusion, family networks, and settlement explain important differences among communities and generations.  
+**Argument B:** Colonial rule, military occupation, and U.S. foreign policy shaped who could move, under what legal status, and why; a migration-only frame can hide those structures. Harvard's course description explicitly places colonial subjects and foreign policy beside migration and race. [1]  
+**How to adjudicate:** Trace one community across both sides of the Pacific and distinguish legal status, military context, and local agency. Neither “immigrant” nor “colonial subject” describes every person.
 
+**甲方：** 移民、排斥、親族網絡與定居經驗，有助說明不同社群和世代的差異。  
+**乙方：** 殖民統治、軍事佔領與美國外交政策，左右誰能移動、取得何種法律身分及移動原因；只用移民框架可能掩蓋這些結構。哈佛課程描述把殖民地臣民與外交政策，並置於移民及種族議題之中。[1]  
+**判斷方法：** 追蹤一個社群在太平洋兩岸的經歷，辨明法律身分、軍事脈絡與地方能動性。「移民」或「殖民地臣民」都不能代表所有人。
 
-### Key equations (S.I. units where applicable)
+## 10 deep questions / 十個深度問題
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+1. What changes when we treat “Asian American” as a historically made political identity rather than a stable demographic label? / 把「亞裔美國人」視為歷史形成的政治身分，而非固定人口標籤，會改變哪些解釋？
+2. Which provisions of the 1882 Chinese Exclusion Act controlled entry, return, and status? What did the law leave to officials to decide? / 1882 年《排華法案》哪些條文控制入境、返美與身分？哪些裁量權留給官員？
+3. Why did a facially ethnicity-neutral EO 9066 lead to mass removal of Japanese Americans? Identify each step between authorization and implementation. / 為何文字上未指明族裔的 EO 9066，最後造成日裔美國人集體遷移？逐步指出授權到執行之間的環節。
+4. How did the wartime incarceration of Japanese Americans coexist with military service by Japanese American soldiers? / 日裔美國人遭戰時拘禁，如何與日裔美軍服役同時存在？
+5. How did U.S. colonial rule in the Philippines shape Filipino migration and political status differently from Chinese migration under exclusion? / 美國在菲律賓的殖民統治，如何使菲律賓移民的法律與政治身分不同於排華時期的中國移民？
+6. What evidence supports Wu's account of the rise of the “model minority” image, and what communities or experiences sit outside her central cases? / 哪些證據支持 Wu 對「模範少數族裔」形象興起的解釋？哪些社群或經驗不在她的主要個案之中？
+7. What did the Immigration and Nationality Act of 1965 change in law, and what did family-reunification and occupational preferences mean in practice? [12] / 1965 年《移民與國籍法》改變了哪些法律規則？親屬團聚與職業偏好在實務上有何意義？
+8. When does a panethnic coalition strengthen political action, and when can it conceal differences in class, national origin, or refugee experience? / 泛族裔聯盟何時能加強政治行動？何時會掩蓋階級、原居地或難民經驗差異？
+9. How do the terms “internment,” “incarceration,” and “concentration camp” shape interpretation of Japanese American wartime confinement? / 「拘留」、「監禁」與「集中營」等詞如何影響對日裔美國人戰時囚禁的理解？
+10. Compare one 19th-century exclusion document with a contemporary policy or media source. Which historical continuities are demonstrable, and which are only analogy? / 將一份 19 世紀排斥文件與一份當代政策或媒體材料比較。哪些歷史延續可由證據證明？哪些只是類比？
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+## 5 deep dives / 五個深度研讀
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 1. Exclusion as law and paperwork / 排斥作為法律與文書治理
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+The Chinese Exclusion Act, signed May 6, 1882, suspended Chinese laborer immigration for ten years and imposed documentation rules on return and entry. Congress extended exclusion through the Geary Act of 1892 and made it permanent in 1902; repeal came in 1943, while a quota remained. [2] [3] The primary text's categories and certificate requirements show how racial exclusion operated through ordinary administration as well as public rhetoric. Mae M. Ngai's *Impossible Subjects* (2004) places exclusion within the making of modern U.S. immigration categories. [9]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+1882 年 5 月 6 日簽署的《排華法案》暫停中國勞工移民十年，並對返美及入境設下證明文件要求。國會以 1892 年《吉瑞法》延長排斥，1902 年永久化；1943 年雖廢除排斥，仍保留配額。[2] [3] 法案原文的分類與證件要求說明，種族排斥不只靠公開言論，也透過日常行政運作。Mae M. Ngai 的《不可能的臣民》（2004）將排斥置於現代美國移民類別形成的脈絡中。[9]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 2. War, citizenship, and incarceration / 戰爭、公民權與拘禁
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+EO 9066 was signed on February 19, 1942. Its text allowed military commanders to designate areas from which “any or all persons” could be excluded; it did not name Japanese Americans. Subsequent military orders targeted Japanese Americans, and roughly 122,000 people of Japanese ancestry were forcibly removed and incarcerated, nearly 70,000 of them U.S. citizens, according to the National Archives. [4] The wording-to-implementation gap is the analytical problem: separate presidential authorization, military policy, congressional enforcement, and court review.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+EO 9066 於 1942 年 2 月 19 日簽署。原文授權軍方指揮官劃定可排除「任何或所有人士」的區域，並未點名日裔美國人。其後軍方命令鎖定日裔美國人；美國國家檔案館指出，約 122,000 名日裔人士遭強制遷移及拘禁，其中近 70,000 人是美國公民。[4] 分析關鍵在授權文字與執行之間的落差：分清總統授權、軍方政策、國會執法及法院審查。
 
-### 分歧 1：模範少數族裔 — 讚美 vs 刻板 / Model Minority — Praise or Stereotype
-**核心問題 / Core question**: 『模範少數族裔』是讚美還是刻板印象？
+### 3. Colonial status and Pacific mobility / 殖民地身分與太平洋流動
 
-- **一方觀點** / **Side A**: A: 讚美 — 努力、成就
-- **另一方觀點** / **Side B**: B: 刻板 — 掩蓋多元、壓迫黑人和拉美裔
+The Philippines became a U.S. colony after the 1898 Treaty of Paris; Filipino migration therefore cannot be collapsed into the legal history of Chinese exclusion. Compare colonial subjecthood, labor recruitment, U.S. citizenship and territorial status, and the 1934 Tydings–McDuffie Act, which set a transition to Philippine independence and imposed a quota of 50 Filipino immigrants per year, while exempting movement to Hawaii. [10] Paul A. Kramer, *The Blood of Government* (2006), analyzes how colonial rule shaped racial politics in both the United States and the Philippines. [13] Ask who defined Filipino political status and how Filipino migrants and organizers acted within—and against—that structure.
 
-### 分歧 2：日裔集中營 — 必要 vs 錯誤 / Japanese Internment — Necessary or Wrong
-**核心問題 / Core question**: 1942-45 日裔集中營是戰時必要還是錯誤？
+1898 年《巴黎條約》後，菲律賓成為美國殖民地；因此，菲律賓移民史不能併入中國排斥法制史。比較殖民地臣民身分、勞工招募、美國公民與領土身分，以及 1934 年《泰丁斯—麥杜菲法》所定的獨立過渡與每年 50 人的菲律賓移民配額。Paul A. Kramer 在《政府之血》（2006）分析美國殖民統治及其種族邏輯。[10] 追問誰界定菲律賓人的政治身分，以及移民與組織者如何在該結構之內、之外行動。
 
-- **一方觀點** / **Side A**: A: 必要 — 珍珠港後間諜恐懼
-- **另一方觀點** / **Side B**: B: 錯誤 — 種族定性、未保護公民權
+### 4. Making and using the model-minority image / 「模範少數族裔」形象的形成與用途
 
-### 分歧 3：反亞裔仇恨 — 疫情 vs 長期 / Anti-Asian Hate 2020s — Pandemic or Long Roots
-**核心問題 / Core question**: 2020 起的反亞裔仇恨是疫情造成還是長期種族主義？
+Wu (2014) traces the mid-20th-century construction of the model-minority figure through journalism, social science, community politics, Cold War diplomacy, and civil-rights debates. [6] Read the stereotype as an argument made by identifiable writers and institutions. Ask what evidence they selected, what variation they omitted, and what political work the comparison with other racialized groups performed. A source showing praise is evidence that the image circulated; it is not proof that the group was uniformly prosperous.
 
-- **一方觀點** / **Side A**: A: 疫情 — 病毒被標籤為『中國病毒』
-- **另一方觀點** / **Side B**: B: 長期 — 19 世紀排華、傅滿洲
+Wu（2014）追蹤 20 世紀中葉「模範少數族裔」形象如何經由新聞、社會科學、社群政治、冷戰外交與民權辯論形成。[6] 把刻板形象視為特定作者與機構提出的論述。追問其選取哪些證據、略過哪些差異，以及與其他受種族化群體比較發揮何種政治作用。讚揚性材料能證明這種形象流通，不能證明整個族群都富裕成功。
 
----
+### 5. Redress, memory, and public evidence / 平反、記憶與公共證據
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+The 1982 commission report *Personal Justice Denied* documented wartime exclusion and incarceration and rejected military necessity as its justification. Congress's Civil Liberties Act of 1988 formally apologized and authorized a $20,000 payment to each eligible surviving Japanese American confined under the wartime program. [8] [11] Put the commission's retrospective findings beside EO 9066 and wartime orders: ask how later investigators used archives, testimony, and institutional records to revise the public account. Redress changed public memory and law; it did not restore lost time or property in full.
 
-1. 為什麼 **模範少數族裔的迷思** 是理解 亞裔美國人的悖論 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 排華法案的長線影響 在多大程度上決定了 Asian Americans as an American Paradox 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 日裔集中營的二戰記憶 與 越南、菲律賓的多元經驗 之間的張力如何形塑了 1850-present 的關鍵轉折？
-4. 如果把 模範少數族裔的迷思 抽離出來，Asian Americans as an American Paradox 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1850-present 中，哪個領導人、事件或文本最能代表 當代反亞裔仇恨 的極致展現？
-6. 學者之間關於 排華法案的長線影響 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Asian Americans as an American Paradox 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 日裔集中營的二戰記憶 與 越南、菲律賓的多元經驗 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Asian Americans as an American Paradox 的哪些歷史經驗正在重演？哪些已經過時？
+1982 年委員會報告《否定的正義》記錄戰時排除與拘禁，並否定軍事必要作為正當理由。國會 1988 年《公民自由法》正式道歉，並授權向符合資格、在戰時計畫中被拘禁且仍在世的日裔美國人各支付 20,000 美元。[8] [11] 將委員會的回顧調查與 EO 9066 及戰時命令並讀，追問後來的調查者如何用檔案、證詞和機構紀錄修正公共敘事。平反改變了公共記憶與法律，卻無法完整返還失去的時間或財產。
 
----
+## 10 source-lab questions / 十題史料分析與參考解答
 
-# 核心心智模型深化（中英對照）
+Use the source with its context. Each answer models a defensible inference, not the only possible interpretation. / 先把史料放回脈絡。以下答案示範可辯護的推論，不是唯一解讀。
 
-## 1. 模範少數族裔的迷思
+### 1. Read the Chinese Exclusion Act, section 1 / 閱讀《排華法案》第一條
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 模範少數族裔的迷思 | 模範少數族裔的迷思 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+**Primary source:** [1882 act transcript, National Archives][2]. What does the law prohibit, and how does it justify the prohibition?  
+**Model answer:** Section 1 suspends Chinese laborer immigration for ten years and frames the arrival of laborers as a threat to local “good order.” The law racializes a labor category and converts a political claim into federal rule. Its stated rationale is evidence of congressional framing, not neutral proof that Chinese immigrants caused disorder. [2]
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+**第一手史料：**[1882 年法案全文，美國國家檔案館][2]。法律禁止甚麼？如何為禁令辯護？  
+**參考答案：**第一條暫停中國勞工移民十年，並把勞工到來描述為威脅地方「良好秩序」。法律將勞動類別種族化，再把政治主張變成聯邦規則。法案中的理由是國會如何框定問題的證據，不是中國移民造成失序的中立證明。[2]
 
-### 1.3 犀利觀察 / Sharp observation
-講 模範少數族裔的迷思 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Asian Americans as an American Paradox 講成偉人故事，忽略了背後的權力結構和物質基礎。
+### 2. Follow the paperwork / 追蹤證件制度
 
-### 1.4 Deep test question
-- 請舉出歷史上 模範少數族裔的迷思 的兩個極端案例，並分析其後果
-- 如果抽離 模範少數族裔的迷思，Asian Americans as an American Paradox 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，模範少數族裔的迷思 怎樣決定了 1850-present 的地緣政治？
+**Primary source:** [1882 act transcript][2]. What does a returning Chinese laborer have to prove?  
+**Model answer:** Sections 3–5 set out identification and certificate procedures for certain Chinese laborers already in the United States who leave and seek to return. Read these provisions as a system of surveillance and conditional mobility: the right to return depends on state-issued proof. Compare the statute's categories with actual case files or certificates before claiming how consistently it worked. [2]
 
-### 1.5 圖解 / Diagram
+**第一手史料：**[1882 年法案全文][2]。離境後希望返美的中國勞工須證明甚麼？  
+**參考答案：**第三至五條規定部分已在美國的中國勞工離境後返美時，須經身分辨認並持有證件。這是一種監察與有條件流動制度：返美權利繫於政府簽發的證明。若要論證制度執行是否一致，應再比較個案卷宗或實際證件。[2]
+
+### 3. Separate the text of EO 9066 from its implementation / 區分 EO 9066 原文與執行
+
+**Primary source:** [EO 9066 transcript, National Archives][4]. Does the order name Japanese Americans?  
+**Model answer:** No. It authorizes military areas and exclusion of “any or all persons” but does not name an ethnic group. The later targeting of Japanese Americans must be established through implementation records and proclamations, not attributed to wording absent from the order. [4]
+
+**第一手史料：**[EO 9066 全文，美國國家檔案館][4]。命令有沒有點名日裔美國人？  
+**參考答案：**沒有。命令授權劃定軍事區並排除「任何或所有人士」，卻未點名族群。後來針對日裔美國人的政策，須以執行紀錄及軍方公告證明，不能錯說成命令原文已點名。[4]
+
+### 4. Identify who bears the burden / 判斷誰承受政策代價
+
+**Primary source:** [EO 9066 transcript][4]. Who receives discretion and who is made subject to it?  
+**Model answer:** The order gives discretion to the Secretary of War and designated military commanders to define areas and restrictions. Residents may face exclusion and depend on officials for transport, food, and shelter. The document shows an asymmetry of authority; it does not by itself establish how each location carried out removal.
+
+**第一手史料：**[EO 9066 全文][4]。誰取得裁量權？誰受其支配？  
+**參考答案：**命令把劃定區域及限制的裁量權交給陸軍部長與指定軍方指揮官。居民可能被排除，並須依賴官員安排交通、食物與住所。文件呈現權力不對稱，但不能單獨證明各地如何執行遷移。
+
+### 5. Read the National Archives' incarceration counts critically / 批判閱讀國家檔案館的拘禁數字
+
+**Secondary source:** [National Archives EO 9066 essay][4]. It reports about 122,000 people forcibly moved and nearly 70,000 U.S. citizens. What is the value and limit of these numbers?  
+**Model answer:** The figures establish the approximate scale and show that citizens formed a majority of those confined. They do not tell us individual experiences, local variation, or the source methodology without further investigation. Cite them as the National Archives' summary figures, not as a precise census of every case. [4]
+
+**二手權威來源：**[國家檔案館 EO 9066 說明][4]報告約 122,000 人遭強制遷移，其中近 70,000 人是美國公民。這些數字有何價值與限制？  
+**參考答案：**數字說明拘禁規模，也顯示公民占受拘禁者多數。單憑數字無法交代個人經驗、地方差異或統計方法；進一步使用須查其來源。引用時應標明是國家檔案館的概述數字，而非所有個案的精確普查。[4]
+
+### 6. Compare law with retrospective investigation / 比較法令與事後調查
+
+**Primary/official source:** [Commission report, *Personal Justice Denied*][8]. How does the commission's judgment differ from EO 9066's stated wartime purpose?  
+**Model answer:** EO 9066 invokes protection against espionage and sabotage; the commission later concluded the mass exclusion and incarceration were not justified by military necessity and identified race prejudice, war hysteria, and leadership failure. One is an executive authorization and its rationale; the other is a later investigation's finding based on a broader record. [4] [8]
+
+**官方調查：**[委員會報告《否定的正義》][8]。委員會結論與 EO 9066 的戰時理由有何差異？  
+**參考答案：**EO 9066 以防止間諜活動與破壞為由；委員會後來認定大規模排除與拘禁並非軍事必要，並指出種族偏見、戰時歇斯底里及領導失職。前者是行政授權及其理由，後者是根據更廣泛紀錄作出的事後調查結論。[4] [8]
+
+### 7. Trace the model-minority image / 追查模範少數族裔形象
+
+**Scholar's interpretation:** Ellen D. Wu, *The Color of Success* (2014). What kinds of evidence should test her account?  
+**Model answer:** Compare newspapers, social-science publications, government discourse, community organizations, and foreign-policy context across time. Wu's argument is about how an image was produced and used; a single celebratory article can illustrate circulation but cannot establish the full history or social condition of all Asian American communities. [6]
+
+**學者論點：**Ellen D. Wu，《成功的色彩》（2014）。應用哪些材料檢驗她的論點？  
+**參考答案：**跨時期比較報紙、社會科學出版物、政府論述、社群組織及外交脈絡。Wu 討論形象如何被製造及使用；一篇讚揚文章可說明形象流通，不能證明整段歷史或所有亞裔社群的社會處境。[6]
+
+### 8. Compare exclusion across legal categories / 比較不同法律分類下的排斥
+
+**Primary and official sources:** [Chinese Exclusion Act][2] and Library of Congress's [Chinese Exclusion Act guide][3]. What changed between 1882 and repeal in 1943?  
+**Model answer:** The 1882 law suspended Chinese laborer immigration for ten years; Congress extended and later made exclusion permanent. Repeal in 1943 ended the exclusion law but retained a very small annual quota. “Repeal” therefore changed the legal regime without immediately producing open immigration. [2] [3]
+
+**第一手及官方資料：**[《排華法案》][2]與國會圖書館[史料指引][3]。1882 年至 1943 年廢除期間有何變化？  
+**參考答案：**1882 年法律暫停中國勞工移民十年；國會其後延長並永久化排斥。1943 年廢除排斥法，但仍保留極小年度配額。因此，「廢除」改變了法律制度，並未立即帶來開放移民。[2] [3]
+
+### 9. Distinguish a primary source from a historical claim / 區分第一手史料與歷史論斷
+
+**Task:** A newspaper in 1942 calls removal “voluntary.” What would you check before citing it?  
+**Model answer:** Identify the author, audience, date, publication context, and whether the article quotes government language. Compare it with military proclamations, government instructions, testimony, and accounts of deadlines or coercion. The article is primary evidence of public language; whether removal was genuinely voluntary is a separate claim requiring corroboration. [4]
+
+**練習：**1942 年報紙把遷移稱為「自願」。引用前要核對甚麼？  
+**參考答案：**確認作者、讀者、日期、出版脈絡，以及文章是否沿用政府措辭。再與軍方公告、政府指示、證詞及期限或強制措施的記錄比較。報紙是公共語言的一手證據；遷移是否真正自願則是另一個需要交叉驗證的主張。[4]
+
+### 10. Write a sourced micro-argument / 撰寫有來源的短論證
+
+**Task:** In 150–200 words, explain one contradiction in the course title using one primary document and one scholarly work.  
+**Model answer outline:** State a claim about a particular historical contradiction; quote or paraphrase one specific provision or phrase from the primary document; explain what the document can establish; connect it to an argument by Wu (2014), Ngai (2004), or Lee (2015); name one limit or counterexample. The claim must be narrower than “Asian Americans were always outsiders.”
+
+**練習：**用 150–200 字，引用一份第一手文件與一部學術著作，說明課程標題中的一個矛盾。  
+**參考作答架構：**先對特定歷史矛盾提出論點；引用或轉述第一手文件的一項具體條文或語句；說明該文件能證明甚麼；連結 Wu（2014）、Ngai（2004）或 Lee（2015）的論點；再指出一項限制或反例。論點範圍須小於「亞裔美國人一直是外人」這種概括。
+
+## 5 course-specific Mermaid diagrams / 五幅本課專屬圖表
+
+### 1. Legal regime timeline / 法律制度時間軸
+
 ```mermaid
-graph TD
-    A[模範少數族裔的迷思 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title Asian American immigration and status / 亞裔移民與身分法制
+    1882 : Chinese Exclusion Act suspends Chinese laborer immigration for ten years
+    1892 : Geary Act extends exclusion
+    1902 : Exclusion made permanent
+    1943 : Chinese exclusion repealed, quota remains
+    1965 : Immigration and Nationality Act replaces national-origins system
 ```
 
----
+### 2. From authorization to incarceration / 從授權到拘禁
 
-## 2. 排華法案的長線影響
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 排華法案的長線影響 | 排華法案的長線影響 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 排華法案的長線影響 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Asian Americans as an American Paradox 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 排華法案的長線影響 的兩個極端案例，並分析其後果
-- 如果抽離 排華法案的長線影響，Asian Americans as an American Paradox 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，排華法案的長線影響 怎樣決定了 1850-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[排華法案的長線影響 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[EO 9066 signed<br/>1942-02-19] --> B[Military areas designated]
+    B --> C[Military proclamations and exclusion]
+    C --> D[Forced removal and assembly centers]
+    D --> E[Ten incarceration sites]
+    E --> F[Commission investigation<br/>1982]
+    F --> G[Civil Liberties Act<br/>1988]
 ```
 
----
+### 3. Shifting racial positions / 變動的種族位置
 
-## 3. 日裔集中營的二戰記憶
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 日裔集中營的二戰記憶 | 日裔集中營的二戰記憶 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 日裔集中營的二戰記憶 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Asian Americans as an American Paradox 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 日裔集中營的二戰記憶 的兩個極端案例，並分析其後果
-- 如果抽離 日裔集中營的二戰記憶，Asian Americans as an American Paradox 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，日裔集中營的二戰記憶 怎樣決定了 1850-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[日裔集中營的二戰記憶 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+stateDiagram-v2
+    [*] --> Exclusion
+    Exclusion --> WartimeEnemy: war and security panic
+    WartimeEnemy --> ModelMinority: Cold War racial liberalism
+    ModelMinority --> ConditionalBelonging: praise alongside outsider status
+    ConditionalBelonging --> Coalition: organizing and panethnic politics
+    Coalition --> [*]
 ```
 
----
+### 4. Migration, empire, and policy / 移民、帝國與政策
 
-## 4. 越南、菲律賓的多元經驗
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 越南、菲律賓的多元經驗 | 越南、菲律賓的多元經驗 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 越南、菲律賓的多元經驗 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Asian Americans as an American Paradox 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 越南、菲律賓的多元經驗 的兩個極端案例，並分析其後果
-- 如果抽離 越南、菲律賓的多元經驗，Asian Americans as an American Paradox 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，越南、菲律賓的多元經驗 怎樣決定了 1850-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[越南、菲律賓的多元經驗 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代反亞裔仇恨
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代反亞裔仇恨 | 當代反亞裔仇恨 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代反亞裔仇恨 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Asian Americans as an American Paradox 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代反亞裔仇恨 的兩個極端案例，並分析其後果
-- 如果抽離 當代反亞裔仇恨，Asian Americans as an American Paradox 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代反亞裔仇恨 怎樣決定了 1850-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代反亞裔仇恨 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Asian Americans as an American Paradox 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Asian Americans as an American Paradox 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 亞裔美國人的悖論，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[US empire and wars in Asia] --> B[Colonial and geopolitical status]
+    B --> C[Distinct migration routes]
+    D[Immigration law] --> C
+    E[Labor demand and family networks] --> C
+    C --> F[Communities with unequal legal positions]
+    F --> G[Coalition and internal difference]
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Asian Americans as an American Paradox 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### 5. Source criticism workflow / 史料批判流程
+
+```mermaid
+flowchart TD
+    A[Identify document and date] --> B[Who created it, for whom?]
+    B --> C[What authority or purpose shaped it?]
+    C --> D[What does the text explicitly say?]
+    D --> E[What is omitted or imposed in practice?]
+    E --> F[Compare with independent records and scholarship]
+    F --> G[Make a bounded claim with citation]
+```
+
+## Suggested self-study sequence / 建議自學次序
+
+1. Read Harvard's official [course description][1] and write a one-paragraph definition of the “paradox.” / 閱讀哈佛[官方課程描述][1]，用一段文字界定「悖論」。
+2. Annotate the 1882 act and EO 9066. Mark wording, authority, target, and consequence separately. / 標註 1882 年法案及 EO 9066，分開記錄用詞、授權者、對象與後果。
+3. Read one chapter each from Lee (2015), Ngai (2004), and Wu (2014); record each author's question, evidence, and scale of analysis. / 閱讀 Lee（2015）、Ngai（2004）及 Wu（2014）各一章，記下研究問題、證據及分析尺度。
+4. Complete the ten source-lab questions. Cite primary sources directly and distinguish quotation from paraphrase. / 完成十題史料練習，直接引用一手材料，清楚區分引文與轉述。
+5. Write a 1,000-word comparative essay on one paradox across two periods. Include one primary source from each period and explain what the comparison cannot establish. / 撰寫 1,000 字比較論文，選一個悖論跨兩個時期分析；每個時期引用一份第一手材料，並說明比較無法證明甚麼。
+
+## Selected scholarship and primary sources / 核心學術著作與第一手史料
+
+- Erika Lee, *The Making of Asian America: A History* (2015). A broad history of Asian migration, community formation, and changing racial position. [5]
+- Mae M. Ngai, *Impossible Subjects: Illegal Aliens and the Making of Modern America* (2004). An account of immigration law and the production of legal categories. [9]
+- Ellen D. Wu, *The Color of Success: Asian Americans and the Origins of the Model Minority* (2014). A history of the model-minority image and its political contexts. [6]
+- Paul A. Kramer, *The Blood of Government: Race, Empire, the United States, and the Philippines* (2006). A study of U.S. colonial rule and race in the Philippines. [13]
+- Chinese Exclusion Act, May 6, 1882, National Archives; primary document. [2]
+- Executive Order 9066, February 19, 1942, National Archives; primary document. [4]
+- Commission on Wartime Relocation and Internment of Civilians, *Personal Justice Denied* (1982); official retrospective investigation. [8]
+- Civil Liberties Act of 1988, Public Law 100-383; statutory apology and redress. [11]
+
+## References
+
+[1]: https://gened.college.harvard.edu/directory/asian-americans-as-an-american-paradox/ "Harvard Gen Ed: Asian Americans as an American Paradox"
+[2]: https://www.archives.gov/milestone-documents/chinese-exclusion-act "National Archives: Chinese Exclusion Act"
+[3]: https://guides.loc.gov/chinese-exclusion-act "Library of Congress: Chinese Exclusion Act Primary Documents"
+[4]: https://www.archives.gov/milestone-documents/executive-order-9066 "National Archives: Executive Order 9066"
+[5]: https://www.simonandschuster.com/books/The-Making-of-Asian-America/Erika-Lee/9781476739410 "Erika Lee: The Making of Asian America"
+[6]: https://press.princeton.edu/books/paperback/9780691168029/the-color-of-success "Princeton University Press: The Color of Success"
+[7]: https://www.sfsu.edu/departments/asian-american-studies/about-asian-american-studies "San Francisco State University: History of Asian American Studies"
+[8]: https://www.archives.gov/research/japanese-americans/justice "National Archives: Personal Justice Denied"
+[9]: https://press.princeton.edu/books/paperback/9780691160825/impossible-subjects "Princeton University Press: Impossible Subjects"
+[10]: https://immigrationhistory.org/item/tydings-mcduffie-act/ "Immigration and Ethnic History Society: Tydings-McDuffie Act of 1934"
+[11]: https://www.congress.gov/bill/100th-congress/house-bill/442 "Congress.gov: Civil Liberties Act of 1988"
+[12]: https://prologue.blogs.archives.gov/2015/09/17/fifty-year-later-a-brief-history-of-the-immigration-act-of-1965/ "National Archives: Immigration Act of 1965"
+[13]: https://uncpress.org/9780807856536/the-blood-of-government/ "University of North Carolina Press: The Blood of Government"

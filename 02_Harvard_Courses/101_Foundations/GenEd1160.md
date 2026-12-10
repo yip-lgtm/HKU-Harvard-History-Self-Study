@@ -1,497 +1,253 @@
 # GenEd 1160 哈佛的中世紀 / Harvard Gets Medieval
 
-**Instructor**: Daniel Lord Smail
-**Department**: History, Harvard
-**Official source**: history.fas.harvard.edu / gened.college.harvard.edu
-**Big Question**: 為什麼我們的世界充滿了中世紀的意象和主題？當我們開始探索這個充滿偏見的時期時，我們從過去和自己身上學到了什麼？
-**Style**: research-based
+**課程 / Course:** Gen Ed 1160（亦列作 GENED 1160）  
+**教師 / Instructor:** Daniel Lord Smail  
+**哈佛課程頁 / Official course page:** [Harvard Program in General Education](https://gened.college.harvard.edu/directory/harvard-gets-medieval/)；[History Department listing](https://history.fas.harvard.edu/class/gened-1160-harvard-gets-medieval)  
+**原課程問題 / Course question:** 中世紀意象如何進入當代世界？研究中世紀物件時，我們對過去和自身學到甚麼？  
+**課程性質 / Format:** 以哈佛收藏的物件、圖像與文本為入口，由個案推至其歷史脈絡；官方頁面記載五個物件模組、虛擬展覽課程作業，以及向博物館提出收藏建議的期末提案。[1]
 
----
+> **使用方式 / How to use this guide:** 這是課程地圖與自學指南，不是官方週次表。哈佛公開頁面說明五個模組以五件藏品起步，但未列出每件物件的名稱或週次；以下依官方公開的主題設計五條探究路徑，不冒充實際課綱。課程頁標示最近一次開課為 Spring 2026；系所課表另列 Spring 2025 的授課時段，時段可能因學期而異。[1][2]
+>
+> This is a course map, not an official week-by-week syllabus. Harvard describes five object-led modules but does not name the five objects or publish a week sequence on the public course page. The five inquiry paths below follow the published themes without claiming to reproduce the actual syllabus. The course page lists Spring 2026 as the last offering; the department page separately lists a Spring 2025 meeting time, which may change by term.[1][2]
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+## 課程範圍與成果 / Scope and learning outcomes
 
-### 1. 中世紀的多樣性 (Diversity of the Medieval)
-**真實學者**: Chris Wickham (牛津大學) —《The Inheritance of Rome》(2009) 分析羅馬帝國衰落後歐洲的多樣性。  
-**真實事件**: 476年9月4日西羅馬帝國滅亡；800年12月25日查理曼加冕；1066年10月14日諾曼征服。  
-**真實數字**: 中世紀持續了約1000年（476-1453），涵蓋多種文明。
+哈佛課程聚焦西歐亞與北非的中世紀世界，從羅馬帝國衰落至歐洲人與新世界接觸前夕。課程明確涵蓋阿拉伯、希臘與拉丁文明，並以物件的取得史和原生脈絡連結收藏史、技術、經濟、社會關係、信仰、貿易、權力、他者觀、時間與曆法。[1]
 
-### 2. 哈佛收藏的中世紀文物 (Harvard's Medieval Collections)
-**真實學者**: Daniel Lord Smail 本身是哈佛中世紀研究者，專注於法律和社會史。  
-**真實事件**: 哈佛藝術博物館的中世紀收藏；哈佛圖書館的手稿收藏；霍頓圖書館的阿拉伯文獻。  
-**真實數字**: 哈佛收藏超過10萬件中世紀文物和手稿。
+The course focuses on medieval western Eurasia and North Africa, from the decline of the Roman Empire to the eve of European contact with the New World. Its stated scope includes Arabic, Greek, and Latin civilizations. It connects the history of collecting to objects’ original contexts, technologies, economies, social relations, belief, trade, power, ideas about others, time, and calendars.[1]
 
-### 3. 聖徒、奇蹟與巫術 (Saints, Miracles, and Witchcraft)
-**真實學者**: Jeffrey Russell (加州大學) —《A History of Heaven》(1993) 分析中世紀的宗教想像。  
-**真實事件**: 1215年第四次拉特蘭大公會議；1484年教宗英諾森八世的巫術通論；1492年西班牙驅逐猶太人。  
-**真實數字**: 歐洲約有50-100萬人被指控為巫術，其中數萬人被處決。
+完成本指南後，學習者應能：
 
-### 4. 貿易網絡與權力結構 (Trade Networks and Power Structures)
-**真實學者**: Janet Abu-Lughod (哥倫比亞大學) —《Before European Hegemony》(1989) 分析前現代全球貿易。  
-**真實事件**: 馬可波羅1254年抵達中國；1291年馬可波羅返回威尼斯；1347年黑死病登陸歐洲。  
-**真實數字**: 1347-1351年的黑死病估計殺死了30-60%的歐洲人口。
+1. 區分物件的製作、使用、流傳、取得與展示等不同歷史階段。
+2. 從物質特徵與文字記錄提出可檢驗的問題，並說清楚推論的限制。
+3. 把物件放進跨區域交流及不對稱權力關係中，而非當作孤立的「文明代表」。
+4. 比較中世紀行動者的信仰與分類方式，以及現代博物館和歷史學家的解釋。
+5. 用第一手史料與學術研究提出有證據支持的展品說明及收藏建議。
 
-### 5. 時間和日曆的認知革命 (Cognitive Revolution: Time and Calendar)
-**真實學者**: David Landes (哈佛) —《Revolution in Time》(1983) 分析時鐘發明和現代性的起源。  
-**真實事件**: 1386年索邦神學院的第一座公共時鐘；1300年代機械時鐘的普及；1582年格里曆改革。  
-**真實數字**: 14世紀機械時鐘普及前，「小時」的長度因季節和地點而異。
+By the end, learners should be able to distinguish an object’s making, use, circulation, acquisition, and display; develop testable questions from material and textual evidence; situate objects in cross-regional exchange and unequal power; compare medieval categories with modern curatorial interpretation; and make evidence-based exhibition and collecting proposals using primary sources and scholarship.
 
----
+## 5MM：五個核心心智模型 / Five mental models
 
+### MM1｜物件有多重生命 / Objects have multiple lives
 
+一件器物的歷史不止於製造年代。原用途、再利用、交易、捐贈、發掘、收藏與展出都會改變其意義。追蹤每一階段，能將物件史與收藏機構自身的歷史分開分析。Smail 對晚期中世紀家庭清冊和債務追索文書的研究，展示如何由物質文化和行政記錄重建社會關係（Smail 2016）。[3]
 
-### Key equations (S.I. units where applicable)
+An object’s history does not stop at its date of manufacture. Original use, reuse, exchange, donation, excavation, collecting, and display can each change its meaning. Tracking those stages separates an object’s history from the institution’s history. Smail’s study of household inventories and debt collection documents demonstrates how material culture and administrative records can reconstruct social relations (Smail 2016).[3]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### MM2｜「中世紀」是分析尺度，不是單一文明 / “The Middle Ages” is a frame, not a single civilization
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+「中世紀」把不同地區、語言、政權和宗教傳統放進一個方便比較、卻容易掩蓋差異的時段標籤。從羅馬後的歐洲與地中海社會比較制度和物質證據，可見轉變速度並不一致；不要把 476 年當成所有地方同步改變的開關。Wickham 的研究以 400–800 年歐洲與地中海為比較範圍，分析羅馬政權解體後各地經濟與社會結構的差異（Wickham 2005）。[4]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+“Medieval” groups regions, languages, polities, and religious traditions into a useful but potentially flattening chronological label. Comparing institutions and material evidence across post-Roman Europe and the Mediterranean shows uneven change; 476 is not a switch that transformed every region at once. Wickham compares Europe and the Mediterranean from 400 to 800 and traces varied economic and social structures after Roman rule (Wickham 2005).[4]
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### MM3｜信仰敘事也是社會證據 / Belief narratives are social evidence
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+聖徒、奇蹟、審判與來世的敘事，首先是特定作者為特定讀者寫成的文本。它們不能直接當作事件的透明紀錄；但能顯示權威如何建立、共同體如何界定正義，以及讀者被教導如何理解偶然與苦難。Smail 的《Imaginary Cartographies》研究晚期中世紀馬賽的空間想像、所有權與身分（Smail 1999）。[5]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+Stories of saints, miracles, ordeals, and the afterlife were written by particular authors for particular audiences. They are not transparent records of events, but they reveal how authority was made, how communities defined justice, and how readers were taught to interpret chance and suffering. Smail’s *Imaginary Cartographies* examines spatial imagination, possession, and identity in late medieval Marseille (Smail 1999).[5]
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### MM4｜交換網絡同時傳遞商品、知識與權力 / Networks move goods, knowledge, and power
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+交易路線不是地圖上的線，而是由港口、商人、稅賦、信用、語言和政治保護組成的關係網。物件的材料或形式可以提出交流假說，但單一相似物不能獨自證明直接接觸。應把器物、文書、考古脈絡和學者解釋交叉比對。哈佛課程把貿易網絡、權力結構與對他者的信念列為探究主題。[1]
 
-### 分歧一：「黑暗時代」vs. 文化創新
-**學者A**: 傳統觀點  
-論點：中世紀是歐洲文明的低谷，野蠻和無知統治。
+Trade routes are not lines on a map; they are networks of ports, merchants, taxes, credit, languages, and political protection. An object’s materials or form can suggest exchange, but resemblance alone cannot prove direct contact. Compare objects with documents, archaeological context, and scholarly interpretation. Harvard identifies trade networks, power structures, and beliefs about others as course topics.[1]
 
-**學者B**: 當代學者如 Charlemagne scholarship  
-論點：中世紀是文化創新的時期，特別是在宗教、藝術和制度方面。
+### MM5｜時間與曆法是制度，也是一種世界觀 / Time and calendars are institutions and worldviews
 
-### 分歧二：中世紀巫術 vs. 早期現代巫術恐慌
-**學者A**: Keith Thomas (牛津大學) —《Religion and the Decline of Magic》(1971)  
-論點：巫術恐慌是16-17世紀的現象，反映了宗教改革和社會變革的焦慮。
+曆法和計時方法讓共同體安排節慶、農務、法律程序與日常生活，也把宗教宇宙觀落實為公共秩序。讀曆法文本要問：誰有權命名日期？哪些週期被視為重要？哪一種時間被標準化？這些問題正對應官方課程所說的中世紀時間與曆法認知。[1]
 
-**學者B**: Jeffrey Russell (加州大學)  
-論點：巫術概念在中世紀已經形成，為後來的恐慌奠定了基礎。
+Calendars and timekeeping organize festivals, farming, legal procedure, and daily life while translating religious cosmologies into public order. When reading a calendar text, ask who names dates, which cycles matter, and whose time becomes standard. These questions follow Harvard’s stated interest in medieval conceptions of time and calendars.[1]
 
-### 分歧三：十字軍是中世紀的「例外」還是「本質」
-**學者A**: Jonathan Riley-Smith (劍橋大學)  
-論點：十字軍是中世紀宗教和政治的正常表現。
+## 3DG：三個史學分歧 / Three historiographical debates
 
-**學者B**: 批評者  
-論點：十字軍的暴力和宗教狂熱是歐洲文化中的病態。
+### DG1｜羅馬衰亡，還是區域轉型？ / Roman collapse or regional transformation?
 
----
+**一方：**傳統「衰亡」框架突出西羅馬政治權力在第五世紀的瓦解，容易把它寫成文明斷裂。  
+**另一方：**Wickham（2005）以跨區域比較顯示，羅馬後的經濟與社會變化因地而異，不能只用帝國政權終結概括。  
+**判斷方法：**比較政治統治、城市生活、交易和物質文化的不同證據，檢查「衰亡」是否適合每一地區。爭點不是要否認政治崩解，而是何種尺度最能解釋後續變化。[4]
 
-## 問題 3：10 個 PROBING 深度問題
+**Position A:** A traditional “decline” frame foregrounds the collapse of western Roman political authority in the fifth century and can make it appear as a civilizational break.  
+**Position B:** Wickham (2005) shows through regional comparison that post-Roman economic and social change varied, so the end of imperial rule cannot explain every region.  
+**How to assess:** Compare political rule, urban life, exchange, and material evidence. The issue is not whether political authority collapsed, but which scale best explains what followed.[4]
 
-1. 哈佛為什麼從19世紀末開始熱情收集中世紀文物？這種收藏癖好反映了什麼樣的文化焦慮和願望？
+### DG2｜經濟連結：地中海斷裂，還是多中心網絡？ / Economic connection: a broken Mediterranean or a network of centers?
 
-2. 比較476年西羅馬帝國的「滅亡」和1991年蘇聯的「解體」：大國崩潰有什麼共同模式？為什麼歷史學家傾向於過度戲劇化這些時刻？
+**一方：**Pirenne（1937）提出伊斯蘭擴張改變地中海連結、促成西歐轉型的長程論述；Leyser（2018）回顧此論點及後續批評。[9]  
+**另一方：**後來的考古與區域研究要求把時間、地區和交換形式拆開檢驗；Wickham（2005）比較不同區域經濟，避免以單一斷裂解釋全境。  
+**判斷方法：**界定「連結」指長距離貿易、城市供應、貨幣流通還是政治統合，再逐項比對證據。兩種說法都須接受地區和年代的測試。[4]
 
-3. 中世紀的「巫術」概念和現代的「巫術恐慌」有什麼連續性？這種恐懼如何反映了社會變革時期的人類焦慮？
+**Position A:** Pirenne (1937) advanced a long-range thesis in which Islamic expansion altered Mediterranean connections and contributed to western European transformation; Leyser (2018) reviews the thesis and later challenges.[9]  
+**Position B:** Later archaeological and regional work disaggregates period, region, and form of exchange; Wickham (2005) compares regional economies rather than explaining all change through one rupture.  
+**How to assess:** Specify whether “connection” means long-distance trade, urban provisioning, money circulation, or political integration, then test each against evidence. Both arguments require regional and chronological testing.[4]
 
-4. 分析哈佛收藏中來自阿拉伯、希臘和拉丁文明的中世紀文物：為什麼哈佛要收藏這些「外來」文明的文物？這反映了什麼樣的帝國主義文化政治？
+### DG3｜收藏是知識建構，還是權力挪移？ / Does collecting produce knowledge or relocate power?
 
-5. 黑死病（1347-1351）殺死了歐洲30-60%的人口——這種規模的災難會帶來什麼樣的社會和心理影響？它如何改變了歐洲的宗教和政治思想？
+**一方：**博物館收藏能保存、整理並讓公眾接觸物件，策展也能把不熟悉的歷史置於比較脈絡。  
+**另一方：**取得與展示不是中性的：捐贈者、購買者、殖民或考古制度、分類名稱都會影響哪些物件被看見、誰能詮釋。Harvard 課程本身追問十九世紀末以來哈佛為何收集中世紀物件，並以期末收藏建議反思今日的策展取捨。[1]
 
-6. 中世紀的「異端」和「正統」如何區分？這種區分如何為宗教裁判所和十字軍運動提供了意識形態基礎？
+**Position A:** Museum collections preserve, organize, and make objects accessible; curation can place unfamiliar histories in comparative context.  
+**Position B:** Acquisition and display are not neutral. Donors, buyers, colonial or archaeological systems, and catalog labels shape what is visible and who interprets it. Harvard’s course asks why the university began collecting medieval objects in the late nineteenth century and ends by inviting proposals about present-day collecting priorities.[1]
 
-7. 比較中世紀的「修道院經濟」和當代的「科技巨頭」：這兩種經濟實體如何處理創新、壟斷和社會責任的問題？
+## 10Q：由物件出發的深度問題 / Ten probing questions
 
-8. 時間感知的機械化（時鐘的發明）如何改變了人類的工作、祈禱和社會組織？這種改變是「進步」還是「異化」？
+1. 一件物件的製作、使用、交易、收藏和展出各自留下甚麼證據？哪些階段仍不可見？
+2. 「中世紀」的起訖如何隨地區、宗教傳統和研究問題改變？用單一日期分期會遮蔽甚麼？
+3. 物件材料、工藝與磨損可以告訴我們甚麼？哪些解釋必須由文字或考古脈絡補足？
+4. 一篇奇蹟故事既講述信仰，也在處理權威與社會秩序嗎？如何從文本結構檢驗？
+5. 一份朝聖、貿易或法律文書如何呈現旅行者、交易者與統治者之間不平等的流動能力？
+6. 物件跨越語言和宗教邊界時，哪些形式被借用、改造或重新命名？如何分辨接觸與巧合？
+7. 一張地圖或曆法把哪些地方與時間放在中心？畫圖者希望使用者採取甚麼行動？
+8. 當收藏目錄用「伊斯蘭」「拜占庭」或「西方」分類物件時，這些標籤解釋了甚麼，又遮住甚麼？
+9. 哈佛的取得、捐贈與展示史如何改變一件中世紀物件對今日觀眾的意義？
+10. 你會向博物館建議增補哪一類物件或聲音？提出建議時，如何同時說明證據、缺口、取得倫理與觀眾？
 
-9. 哈佛作為一個機構如何體現了中世紀的制度遺產？大學、圖書館、博物館——這些機構的歷史根源在哪裡？
+1. What evidence survives from an object’s making, use, exchange, collecting, and display? Which stages remain invisible?
+2. How do the boundaries of “the Middle Ages” shift by region, religious tradition, and research question? What does one date conceal?
+3. What can materials, craft, and wear tell us? Which interpretations need textual or archaeological context?
+4. Does a miracle story address authority and social order as well as belief? How can the text’s structure test that reading?
+5. How does a pilgrimage, trade, or legal document represent unequal capacities for movement among travelers, traders, and rulers?
+6. When an object crosses linguistic or religious boundaries, what is borrowed, adapted, or renamed? How can contact be distinguished from coincidence?
+7. Which places and times does a map or calendar place at its center? What action does its maker invite the user to take?
+8. What do catalog labels such as “Islamic,” “Byzantine,” or “Western” explain, and what do they obscure?
+9. How have Harvard’s acquisition, donation, and display histories changed an object’s meaning for present-day viewers?
+10. What category of object or voice would you ask a museum to add? How would you address evidence, gaps, acquisition ethics, and audience?
 
-10. 當我們今天使用「封建主義」、「專制主義」、「黑暗時代」這些詞時，我們是在描述歷史現實，還是在投射我們自己的偏見？
+## 5DD：五個深度探究 / Five deep dives
 
----
+### DD1｜物件與取得史 / Objects and acquisition histories
 
-## 5 個 Mermaid 圖解
+**中文：**追蹤一件藏品，至少分出原製作、原使用、流傳、進入收藏和現代展示五個環節。把可觀察的材質、尺寸、磨損或銘文與目錄、捐贈紀錄分欄記錄。哈佛課程特別把物件取得時的歷史情境納入分析；教師 Smail 的研究也以清冊等文書處理物質文化和社會關係（Smail 2016）。[1][3]
 
-### 圖1：中世紀的時間跨度
+**English:** Trace one collection object through at least five stages: making, original use, circulation, acquisition, and present display. Record observable material, dimensions, wear, or inscriptions separately from catalog and donation records. Harvard explicitly includes the context of acquisition; Smail’s work also uses inventories to study material culture and social relations (Smail 2016).[1][3]
+
+### DD2｜信仰文本與奇蹟 / Belief texts and miracles
+
+**中文：**讀 Caesarius of Heisterbach《奇蹟對話錄》節選時，辨認故事中的說話者、聽眾、罪行、神判與結局。文本把熱鐵神判敘述成神意的證明；史料分析應問修士作者如何以故事訓練修士讀者，而不是把敘述直接當作神蹟發生的外部證明。[7]
+
+**English:** In the excerpt from Caesarius of Heisterbach’s *Dialogus Miraculorum*, identify speaker, audience, alleged offense, ordeal, and outcome. The text presents a hot-iron ordeal as proof of divine judgment. Ask how a monastic author uses the story to instruct monastic readers rather than treating the narrative as independent proof that a miracle occurred.[7]
+
+### DD3｜法律文本的受益者與邊界 / Legal texts, beneficiaries, and limits
+
+**中文：**哈佛法學院圖書館的 HLS MS 172 是一張拉丁文《大憲章》羊皮紙，館藏記錄定年 1300 年，記載愛德華一世在其在位第二十八年、3 月 28 日頒行的文本。[6]逐條讀原件影像，標記限制王權的措辭、明確受保障的人群，以及文本沒有涵蓋的人。法律原件的存在不等於條文曾平等適用；須把規範文字和社會實踐分開。
+
+**English:** Harvard Law School Library identifies HLS MS 172 as a Latin parchment Magna Carta dated 1300, issued on 28 March in the twenty-eighth year of Edward I’s reign.[6] Read the digitized manuscript and mark clauses that constrain royal power, people explicitly protected, and those the text does not include. The existence of a legal original does not show that its protections applied equally; distinguish prescription from practice.
+
+### DD4｜交易網絡與移動 / Exchange networks and mobility
+
+**中文：**從一件進口材料或異地工藝的藏品出發，畫出至少三種可能移動：物、人、技術或觀念。每條連線都標記證據類型及不確定處。不能只靠「外觀相似」斷言貿易路線；應追問材料產地、考古位置、文書記錄和中介者如何互相印證。這與課程將貿易、權力及他者觀並置的設計一致。[1]
+
+**English:** Begin with an object made from an imported material or a distant craft tradition. Map at least three possible movements of goods, people, techniques, or ideas. Label each link with its evidence type and uncertainty. Resemblance alone cannot establish a trade route; compare material origin, archaeological context, documentary evidence, and intermediaries. This follows the course’s pairing of trade, power, and perceptions of others.[1]
+
+### DD5｜博物館、分類與公共記憶 / Museums, classification, and public memory
+
+**中文：**把物件原來的用途、哈佛取得時的敘事、今日目錄標籤和展場說明並列。分析每次重新分類讓甚麼變得可見、甚麼退到背景。期末成果須提出一項具體收藏或展示建議，說明相關史料、代表性缺口、取得或借展倫理，以及如何避免把單一物件說成整個文明的代表。這直接回應官方課程的虛擬展覽和博物館提案作業。[1]
+
+**English:** Compare an object’s original use, the account of its acquisition by Harvard, its current catalog label, and its gallery text. Explain what each reclassification makes visible or pushes aside. The final deliverable should propose a specific collecting or display change, cite evidence, identify a gap in representation, address acquisition or loan ethics, and avoid making one object stand for an entire civilization. This adapts the course’s virtual-gallery and museum-proposal assignments.[1]
+
+## 10SL：史料分析與參考解答 / Ten source labs with model answers
+
+每題先讀所連第一手材料，再寫 100–150 字分析。參考解答示範一種有證據的讀法，不是唯一答案。
+
+For each exercise, read the linked primary source first and write a 100–150 word analysis. The model answer demonstrates one evidence-based reading, not the only possible interpretation.
+
+1. **Bede 的序言：作者如何建立可信度？ / Bede’s preface: how does the author establish credibility?** 讀 [《英吉利教會史》第一卷序言](https://sourcebooks.web.fordham.edu/basis/bede-book1.asp)。
+   - **參考解答：**Bede 把作品獻給 Ceolwulf 王，交代 Nothelm、Albinus 等資訊來源，也說明歷史能鼓勵善行、使讀者避惡。這同時呈現知識來源、王權讀者和道德目的。序言的自我說明是作者如何希望作品被信任的證據，不足以單獨驗證每一項敘事。**Answer:** Bede dedicates the work to King Ceolwulf, names information channels including Nothelm and Albinus, and presents history as moral instruction. This reveals sources, royal audience, and purpose. The preface shows how Bede asks to be trusted; it cannot by itself verify every narrative claim.[8]
+2. **Bede 的奇蹟敘事：哪些聲音被保留？ / Bede’s miracle narrative: whose voices survive?** 在同一文本讀第一卷第十八至二十章標題及相關段落。[8]
+   - **參考解答：**章節標題把 Germanus 的治癒、火災和戰事勝利歸於聖者祈禱。敘事提供的是教會作者的因果框架；應記錄受益者、見證者是否具名，以及奇蹟如何服務宗教權威論證。**Answer:** The chapter headings attribute healing, a fire, and victory to Germanus’s prayer. The text offers an ecclesiastical causal frame. Record who benefits, whether witnesses are named, and how the miracle supports claims to religious authority.[8]
+3. **Caesarius 的神判故事：證明了甚麼？ / Caesarius’s ordeal story: what does it prove?** 讀[《奇蹟對話錄》神判節選](https://sourcebooks.web.fordham.edu/source/heisterbach-ordeal.asp)。
+   - **參考解答：**故事中有修士、漁夫、神判和懲罰性結局，形成「認罪—免傷—復犯—受罰」的道德結構。它可用來研究修道院的正義觀和敘事教育，不能當作神意或神判可靠性的實驗證據。**Answer:** The monk, fisherman, ordeal, and punitive ending form a moral sequence of confession, protection, relapse, and punishment. This is evidence for monastic ideas of justice and narrative instruction, not experimental proof of divine intervention or the ordeal’s reliability.[7]
+4. **《大憲章》1300 原件：讀者從物件看見甚麼？ / The 1300 Magna Carta: what can the object show?** 打開[哈佛館藏數位原件](https://nrs.harvard.edu/URN-3:HLS.LIBR:105882087)，記錄載體、語言、日期和尺寸。[6]
+   - **參考解答：**館藏描述標明拉丁文、羊皮紙、一張、51 × 45 公分，日期為 1300 年 3 月 28 日。這些資訊可以支持物件描述和檔案識別；要論其政治效力，還需讀條文並研究頒行、重發與實踐。**Answer:** The catalog identifies a Latin parchment sheet, 51 × 45 cm, dated 28 March 1300. These metadata support object description and identification. Claims about political effect require reading the clauses and studying promulgation, reissue, and practice.[6]
+5. **《大憲章》與法律語言：保障有何範圍？ / Magna Carta and legal language: who is protected?** 從同一原件選一條款，抄錄原文關鍵詞並指出它指涉的人群。[6]
+   - **參考解答：**合格分析須精確引用條款，而不是把後世「普世自由」觀念倒投回 1300 年。先辨認條文所稱的身份和程序，再比較文本規範與具體歷史實踐。**Answer:** A sound reading quotes the clause precisely rather than projecting later notions of universal liberty onto 1300. Identify the statuses and procedures named, then compare the prescription with historical practice.[6]
+6. **物件傳記：把觀察和推論分開 / Object biography: separate observation from inference.** 從哈佛課程頁所述的物件類型（如朝聖瓶或陶片）選一件實際館藏，將可觀察特徵和推論分列。[1]
+   - **參考解答：**顏色、材質、尺寸、裂痕或銘文屬可觀察記錄；用途、製作者身分或旅行路線則是推論，須有比較物或目錄支持。若尚無藏品編號，先從博物館公開目錄選定並引用，不以課程簡介中的例子假裝已查到特定藏品。**Answer:** Color, material, dimensions, cracks, and inscriptions are observations. Use, maker identity, and travel route are inferences requiring comparison or catalog evidence. Select and cite a cataloged object rather than treating an example in the course description as an identified artifact.
+7. **收藏取得史：物件何時進入哈佛？ / Acquisition history: when did an object enter Harvard?** 為已選藏品找目錄或捐贈記錄，對照其原始脈絡。[1]
+   - **參考解答：**把取得日期、取得方式、前持有人和來源地分別記錄。館藏開始時間不等於物件製造或首次使用時間；若來源鏈不完整，展示文字應指出現有記錄支持的最早節點。**Answer:** Record acquisition date, method, previous owner, and provenance separately. Entry into the collection is not the date of manufacture or first use. If the chain is incomplete, identify the earliest point supported by the record.
+8. **地圖與時間：中心如何形成？ / Maps and time: how is a center made?** 以課程頁提出的中世紀地圖或曆法主題為對象，讀一件可查證的館藏原件或數位影像。[1]
+   - **參考解答：**辨識方向、中心、邊界、節日或月份排列，再問它服務的使用者和行動。不能只因地圖不符合現代比例尺便稱其「錯誤」；須先弄清它的宗教、政治或儀式用途。**Answer:** Identify orientation, center, boundaries, festivals, or month sequence, then ask for whom and for what action it was designed. Do not call a map “wrong” for lacking modern scale before establishing its religious, political, or ritual purpose.
+9. **跨區域交流：物件能證明哪一種接觸？ / Cross-regional exchange: what contact can an object prove?** 以一件呈現異地材料或工藝的藏品寫出「已知—假說—待驗證」三欄分析。[1]
+   - **參考解答：**物件可直接證明某種材料或技法存在於其製作或出土情境；它未必證明製作者、使用者或中介者來自材料產地。比較化學成分、工藝特徵、出土層位與文書，可逐步縮小可能路徑。**Answer:** An object can establish that a material or technique existed in its production or find context. It does not necessarily identify the maker, user, or intermediary as originating where the material came from. Composition, craft traits, archaeological layer, and documents can narrow possible routes.
+10. **策展提案：如何以證據補足空缺？ / Curatorial proposal: how can evidence address a gap?** 寫一段 150 字提案，沿用課程期末作業的博物館建議形式。[1]
+   - **參考解答：**提出一類具體藏品或一項詮釋改動，指出它回應的收藏缺口，列出支持它的目錄或史料，並說明取得倫理和觀眾受益。不可只用「增加多元性」作結論而不說明選擇標準。**Answer:** Propose a specific object category or interpretive change, name the collecting gap it addresses, cite catalog or documentary evidence, and explain acquisition ethics and audience benefit. “Add diversity” is not a sufficient proposal without selection criteria.
+
+## 5MR：五張課程專屬圖 / Five course-specific diagrams
+
+### MR1｜從藏品到歷史主張 / From collection object to historical claim
+
 ```mermaid
-graph LR
-    subgraph "中世紀的千年分期"
-        A["早期中世紀\n476-1000\n羅馬遺產"]
-        B["中期中世紀\n1000-1300\n十字軍\n大學\n城堡"]
-        C["晚期中世紀\n1300-1453\n黑死病\n百年戰爭\n農民起義"]
-    end
-    
-    A --> B --> C
+flowchart LR
+    A[物件觀察<br/>Material observation] --> B[取得與來源<br/>Acquisition and provenance]
+    B --> C[原生脈絡<br/>Original context]
+    C --> D[交叉比對史料<br/>Corroborate with sources]
+    D --> E[有限度的歷史主張<br/>Scoped historical claim]
+    E --> F[展示與新問題<br/>Display and new questions]
+    F --> A
 ```
 
-### 圖2：哈佛的中世紀收藏來源
+### MR2｜物件的多重生命 / An object’s multiple lives
+
 ```mermaid
-graph TD
-    subgraph "哈佛收藏的中世紀世界"
-        A["阿拉伯文明"]
-        A1["伊斯蘭手稿"]
-        A2["天文儀器"]
-        A3["陶瓷和玻璃"]
-        
-        B["希臘拜占庭"]
-        B1["東正教聖像"]
-        B2["法律文本"]
-        B3["建築構件"]
-        
-        C["拉丁西方"]
-        C1["騎士盔甲"]
-        C2["宗教聖物"]
-        C3["紡織品"]
-        
-        D["北非和近東"]
-        D1["摩爾藝術品"]
-        D2["沙漠文物"]
-    end
-    
-    A --> B --> C --> D
+flowchart TD
+    A[製作 / Making] --> B[使用 / Use]
+    B --> C[再利用或流通 / Reuse or circulation]
+    C --> D[取得與入藏 / Acquisition]
+    D --> E[分類與展示 / Cataloging and display]
+    E --> F[當代再詮釋 / Contemporary reinterpretation]
+    F -.改變物件意義.-> E
 ```
 
-### 圖3：黑死病的全球傳播
+### MR3｜信仰文本的史料讀法 / Reading a belief narrative as evidence
+
 ```mermaid
-graph LR
-    subgraph "黑死病的傳播路線（1347-1351）"
-        A["1346年\n中亞起源\n鼠疫桿菌"]
-        B["1347年\n登陸西西里\n和君士坦丁堡"]
-        C["1348年\n義大利\n、法國\n死亡率50%"]
-        D["1349年\n英格蘭\n、德國"]
-        E["1350年\n北歐\n、俄羅斯"]
-        F["1351年\n斯堪的納維亞\n總死亡30-60%歐洲"]
-    end
-    
-    A --> B --> C --> D --> E --> F
-    style F fill:#f88
+flowchart LR
+    A[作者與制度位置<br/>Author and institutional position] --> B[預期讀者<br/>Intended audience]
+    B --> C[敘事：罪行、奇蹟、裁決<br/>Narrative: offense, miracle, judgment]
+    C --> D[文本要建立的權威<br/>Authority the text constructs]
+    D --> E[可支持的歷史問題<br/>Historical questions it can support]
+    C -.不可直接等同事件證明.-> F[外部驗證須另尋證據<br/>Independent corroboration needed]
 ```
 
-### 圖4：中世紀巫術觀念的演變
+### MR4｜跨區域交流的證據鏈 / Evidence chain for cross-regional exchange
+
 ```mermaid
-graph TD
-    subgraph "中世紀到近代早期的巫術觀念"
-        A["早期中世紀\n巫術=迷信\n並非大罪"]
-        
-        B["1000-1200\n巫術恐懼上升\n宗教裁判"]
-        
-        C["1484年\n教宗英諾森八世\n《巫術的咆哮》"]
-        
-        D["1563年\n英國巫術法\n開始大規模迫害"]
-        
-        E["1660年代\n最後的大型\n巫術恐慌\n沙勒維爾"]
-    end
-    
-    A --> B --> C --> D --> E
+flowchart TD
+    A[材料與工藝特徵<br/>Material and craft traits] --> D{多種證據互證？<br/>Multiple evidence types?}
+    B[出土或收藏脈絡<br/>Find or collection context] --> D
+    C[文書、圖像或比較物<br/>Documents, images, comparanda] --> D
+    D -->|是 / Yes| E[提出可修正的交流路徑<br/>Propose a revisable route]
+    D -->|否 / No| F[保留為待檢驗假說<br/>Retain as a hypothesis]
 ```
 
-### 圖5：中世紀大學的興起
+### MR5｜由課程問題到博物館提案 / From course question to museum proposal
+
 ```mermaid
-graph TD
-    subgraph "中世紀大學網絡"
-        A["博洛尼亞大學\n1088年\n法學"]
-        
-        B["巴黎大學\n1150年\n神學"]
-        
-        C["牛津大學\n1167年\n文法"]
-        
-        D["劍橋大學\n1209年\n逃離牛津"]
-        
-        E["哈佛大學\n1636年\n清教傳承"]
-    end
-    
-    A --> B --> C --> D --> E
-    style E fill:#8f8
+flowchart LR
+    A[課程問題 / Course question] --> B[選定藏品 / Select an object]
+    B --> C[讀物件與第一手文本 / Read object and primary source]
+    C --> D[辨認取得史與詮釋缺口 / Identify provenance and interpretive gap]
+    D --> E[提出收藏或展示改變 / Propose collecting or display change]
+    E --> F[說明證據、倫理與觀眾 / State evidence, ethics, audience]
 ```
 
----
+## 自學交付物 / Self-study deliverables
 
-## 總結
+**虛擬展覽 / Virtual gallery:** 選 3–5 件可從公開館藏目錄查證的物件。每件提供目錄連結、描述、取得／來源資訊、至少一條第一手文本或同時代記錄、雙語展籤及一段說明證據限制的策展論證。勿把官方課程介紹中的物件類型當成已確認的展品。
 
-**GenEd 1160** 的核心洞察：中世紀不是「黑暗時代」，而是一個充滿活力和創新的時期。哈佛對中世紀文物的收藏反映了西方文化對自身歷史根源的持續迷戀——這種迷戀既是對「純潔」過去的懷舊，也是對「進步」敘事的焦慮。
+**Virtual gallery:** Select 3–5 objects identifiable in public collection catalogs. For each, provide the catalog link, description, acquisition/provenance information, at least one primary text or contemporary record, bilingual label, and a curatorial note explaining evidentiary limits. Do not treat object types named in the course description as confirmed course objects.
 
-**三個必須記住的數字**：
-- **1000年**：中世紀的持續時間（476-1453）
-- **30-60%**：黑死病殺死的歐洲人口比例
-- **10萬件**：哈佛收藏的中世紀文物數量
+**博物館提案 / Museum proposal:** 以 500–700 字中英雙語短文提出一項收藏增補或展示修改。列出問題、證據、代表性缺口、來源／取得倫理、可執行步驟和評估觀眾理解的方法。此成果對應哈佛課程公開說明的學期末博物館提案。[1]
 
-**必須記住的日期**：
-- **476年9月4日**：西羅馬帝國滅亡
-- **800年12月25日**：查理曼加冕
-- **1066年10月14日**：諾曼征服英格蘭
-- **1347年**：黑死病登陸歐洲
+**Museum proposal:** In a 500–700 word bilingual brief, propose one collecting addition or display change. State the question, evidence, representation gap, provenance/acquisition ethics, practical steps, and how you would assess audience understanding. This follows the museum proposal described in Harvard’s course outline.[1]
 
-**research-based金句**：「哈佛收藏中世紀，就像一個人收藏自己祖先的照片。不是因為祖先有多麼光鮮，而是因為我們需要知道自己從哪裡來。中世紀距離我們1000年，但距離我們的心很近——因為那些教堂、那些大學、那些法律制度，很多還在。」
+## 參考文獻 / References
 
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+[1]: https://gened.college.harvard.edu/directory/harvard-gets-medieval/ "Harvard Program in General Education, Harvard Gets Medieval"
+[2]: https://history.fas.harvard.edu/class/gened-1160-harvard-gets-medieval "Harvard Department of History, GENED 1160 Harvard Gets Medieval"
+[3]: https://medieval.fas.harvard.edu/people/daniel-lord-smail "Harvard Medieval Studies, Daniel Lord Smail"
+[4]: https://global.oup.com/academic/product/framing-the-early-middle-ages-9780199264490 "Chris Wickham, Framing the Early Middle Ages: Europe and the Mediterranean, 400–800, 2005"
+[5]: https://cornellpress.cornell.edu/book/9780801436260/imaginary-cartographies/ "Daniel Lord Smail, Imaginary Cartographies: Possession and Identity in Late Medieval Marseille, Cornell University Press, 1999"
+[6]: https://nrs.harvard.edu/URN-3:HLS.LIBR:105882087 "Harvard Law School Library, Magna Carta, 1300, HLS MS 172"
+[7]: https://sourcebooks.web.fordham.edu/source/heisterbach-ordeal.asp "Caesarius of Heisterbach, Dialogus Miraculorum, excerpt on confession, ordeal, and miracle"
+[8]: https://sourcebooks.web.fordham.edu/basis/bede-book1.asp "Bede, Ecclesiastical History of the English Nation, Book I"
+[9]: https://www.historytoday.com/archive/feature/charlemagne-muhammad-and-fall-rome "Conrad Leyser, Charlemagne, Muhammad and the Fall of Rome, History Today, 2018"

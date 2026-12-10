@@ -1,743 +1,300 @@
-# GenEd 1159
-**American Capitalism**
+# GenEd 1159: American Capitalism
 
-優先級：★★★
+**課程類別：** Harvard General Education / History Foundations  
+**核心問題：** 資本主義如何在北美出現、擴張，並重塑勞動、家庭、政治權力與日常生活？  
+**時段：** 約 1600 年至當代；課程採跨大西洋與全球視角，不把美國經濟史當作封閉的民族故事。  
+**授課者：** Sven Beckert（Harvard 課程資料列名）
 
-> 資本主義與軍事-工業複合體背景
+> 本文件是 GenEd 1159 自學課程指南，不是逐週正式 syllabus。Harvard History Department 將 GenEd 1159 列為 Foundations course；Harvard 的課程介紹涵蓋北美經濟形成、奴隸制、內戰、企業、政府與全球經濟。[History Foundations](https://history.fas.harvard.edu/101-courses)；[Program on the Study of Capitalism：American Capitalism](https://studyofcapitalism.harvard.edu/our-classes)
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+## 課程路徑與學習成果
 
-- （待填寫）
+完成本指南後，學習者應能：
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+1. 以歷史方式定義資本主義，辨認市場交換、資本投資、僱傭勞動、商品化和國家制度如何在不同時空組合。
+2. 解釋殖民地土地與貿易、奴隸制棉花、工業化、鐵路與企業管理、大眾消費、福利國家和金融化之間的關聯。
+3. 分析奴隸、原住民、工人、商人、女性、企業家與政府官員如何在不對稱權力下行動。
+4. 用第一手史料提出可被反證的主張，並把作者身分、受眾、目的、沉默和制度脈絡納入解讀。
+5. 比較學者對奴隸制與資本主義、國家與市場、經濟成長與不平等的不同解釋。
 
-- （待填寫）
+### 建議自學節奏
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+| 單元 | 時段與問題 | 核心材料／輸出 |
+|---|---|---|
+| 1. 土地、帝國與交換 | 1600–1750：誰控制土地、勞動和貿易？ | William Cronon, *Changes in the Land* (1983)；地圖與商品流向筆記 |
+| 2. 奴隸制、大西洋與棉花 | 1750–1865：奴隸制如何連接種植園、信貸、工廠和國家？ | Frederick Douglass (1845)；Edward Baptist, *The Half Has Never Been Told* (2014)；來源分析 |
+| 3. 工業、勞動與國家 | 1790–1914：基建、企業與勞工如何共同造就市場？ | Hamilton (1791)、Homestead Act (1862)、工會文件；因果圖 |
+| 4. 公司、消費與新政 | 1890–1970：大企業、大政府和家庭生活如何互相塑造？ | Alfred Chandler, *The Visible Hand* (1977)；Lizabeth Cohen, *Making a New Deal* (1990) |
+| 5. 金融化與全球化 | 1970–當代：金融、貿易與政策如何改變風險分配？ | Kim Phillips-Fein, *Invisible Hands* (2009)；Jonathan Levy, *Ages of American Capitalism* (2021) |
 
-1. （待填寫）
+這是自學排序，不代表 Harvard 每年固定開課週次。歷史系官方頁面確認課程代碼與 Foundations 身分；可用當年課表核對實際開課。[Harvard History Foundations](https://history.fas.harvard.edu/101-courses)
 
-# GenEd1159 美國資本主義 / American Capitalism
-**學期**：1607-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+## 5 個核心心智模型（5MM）
 
----
+### 1. 資本主義是制度組合，不是單一市場
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+**中文：** 市場本身古已有之。資本主義的歷史問題，是投資、雇用勞動、私有財產、信用、公司與國家規則如何組成特定制度，並將生產導向可累積的收益。這些制度有多種版本，不能把殖民種植園、十九世紀鐵路公司和當代金融市場壓扁成一個不變的模式。Joyce Appleby 在 *The Relentless Revolution* (2010) 強調資本主義作為歷史轉型；Jonathan Levy 在 *Ages of American Capitalism* (2021) 以不同資本形態組織美國經濟史。
 
-1. **資本主義的多種形態**
-   **資本主義的多種形態**
+**English:** Markets are older than capitalism. The historical question is how investment, wage labor, property, credit, corporations, and state rules combine to direct production toward accumulating returns. Plantation capitalism, railroad corporations, and contemporary finance are related but not identical formations. See Joyce Appleby, *The Relentless Revolution* (2010), and Jonathan Levy, *Ages of American Capitalism* (2021).
 
-2. **奴隸制與資本積累**
-   **奴隸制與資本積累**
+### 2. 強制與自由勞動並非互斥的兩個世界
 
-3. **工業化與工廠**
-   **工業化與工廠**
+**中文：** 奴隸制不是「市場之外」的殘餘：被奴役者被當作財產買賣，棉花作為商品進入國際工業鏈，奴隸主亦使用信用與保險。不過，把所有資本主義都還原為奴隸制，同樣抹去工資勞動、原住民土地剝奪、家務勞動和政治制度的差異。Sven Beckert 的 *Empire of Cotton* (2014) 把棉花鏈放進帝國與工業全球史；Baptist 的 *The Half Has Never Been Told* (2014) 聚焦暴力與生產力。
 
-4. **金融資本主義**
-   **金融資本主義**
+**English:** Slavery was not outside markets: enslaved people were commodified, cotton entered global industrial chains, and slaveholders used credit and insurance. Yet reducing all capitalism to slavery erases wage labor, Indigenous dispossession, unpaid domestic work, and institutional differences. Sven Beckert, *Empire of Cotton* (2014), places cotton in imperial and industrial history; Edward Baptist, *The Half Has Never Been Told* (2014), emphasizes violence and productivity.
 
-5. **當代不平等**
-   **當代不平等**
+### 3. 國家不是市場的旁觀者
 
----
+**中文：** 政府以土地測量、條約、關稅、銀行、貨幣、公司法、基建和軍事力量界定市場的邊界。Hamilton 於 1791 年主張以政策扶植製造業；1862 年《宅地法》則以聯邦土地制度鼓勵定居與耕作。兩者都顯示「市場」依賴政治選擇，但也要追問誰承擔擴張代價，以及誰被排除在權利之外。
 
+**English:** Governments shape markets through surveying, treaties, tariffs, banking, currency, corporate law, infrastructure, and force. Hamilton’s 1791 manufacturing report advocated public support for industry; the 1862 Homestead Act used federal land policy to encourage settlement and cultivation. Both reveal political choices behind markets and raise questions about who bore expansion’s costs and who lacked access to rights.
 
+### 4. 基建與企業把地方經濟編入更大尺度
 
-### Key equations (S.I. units where applicable)
+**中文：** 運河、鐵路、電報、標準時間、倉儲和管理層級降低部分交易成本，也把農村、城市、港口和金融市場連成一體。William Cronon 的 *Nature’s Metropolis* (1991) 說明芝加哥如何將腹地納入城市商品網絡；Alfred Chandler 的 *The Visible Hand* (1977) 解釋大型企業管理如何取代部分市場協調。效率提升與集中控制往往同時發生。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**English:** Canals, railroads, telegraphs, standard time, storage, and managerial hierarchies reduced some transaction costs while linking farms, cities, ports, and finance. William Cronon’s *Nature’s Metropolis* (1991) traces Chicago’s commodity networks; Alfred Chandler’s *The Visible Hand* (1977) explains how managerial firms replaced some market coordination. Greater efficiency could coexist with concentrated control.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 5. 成長與風險分配必須一起研究
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**中文：** 資本主義創造財富，也把失業、債務、價格波動、污染和照護成本分配給不同群體。大蕭條與 2008 年危機不是單純的「市場故障」故事；要分析信用擴張、監管、家庭資產負債表和救助政策如何互動。比較 Lizabeth Cohen, *Making a New Deal* (1990)，Kim Phillips-Fein, *Invisible Hands* (2009)，與 Levy (2021)，能看出消費者、企業和政策聯盟的歷史變化。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**English:** Capitalism creates wealth while distributing unemployment, debt, price shocks, pollution, and care costs unevenly. The Great Depression and the 2008 crisis cannot be explained as mere market malfunctions; analyze credit, regulation, household balance sheets, and public rescue together. Lizabeth Cohen, *Making a New Deal* (1990), Kim Phillips-Fein, *Invisible Hands* (2009), and Levy (2021) illuminate changing coalitions among consumers, firms, and policymakers.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+## 3 個根本史學分歧（3DG）
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 分歧一：奴隸制是美國資本主義的核心引擎，還是重要但非唯一制度？
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**立場 A：** Beckert (2014) 與 Baptist (2014) 將棉花、奴隸制、金融、工業需求和國家力量連成全球資本積累史。其強項是揭示自由勞動敘事遮蔽的強制與跨境聯繫。  
+**立場 B：** Peter Kolchin, *American Slavery* (1993)，以及其他比較奴隸制研究提醒，奴隸制制度、地區與市場關係有差別；資本主義不能被棉花單一商品完全代表。  
+**可裁決的問題：** 追查不同環節的證據：棉花產量、奴隸買賣與抵押、英美工廠採購、金融契約和政策。因果鏈存在，不等於每一環都由單一原因支配。
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+**English:** Beckert (2014) and Baptist (2014) connect cotton, slavery, finance, industrial demand, and state power in a global accumulation story. Comparative slavery scholarship, including Peter Kolchin’s *American Slavery* (1993), cautions against treating one commodity or regional system as the whole of capitalism. Test the debate link by link: output, sales and mortgages, factory demand, finance, and policy.
 
-### 分歧 1：美國資本主義 — 獨特 vs 變體 / American Capitalism — Unique or Variant
-**核心問題 / Core question**: 美國資本主義是獨特模式還是普通變體？
+### 分歧二：美國成長主要由市場創業推動，還是由國家建構與帝國擴張促成？
 
-- **一方觀點** / **Side A**: A: 獨特 — 個人主義、創業
-- **另一方觀點** / **Side B**: B: 變體 — 與歐洲資本主義基本相同
+**立場 A：** Appleby (2010) 強調市場機會、創業和制度變化的能動性。  
+**立場 B：** Beckert (2014)、Cronon (1991) 以及土地史研究凸顯殖民擴張、土地權力、交通投資與國家規則。  
+**分析方法：** 避免把「市場」與「國家」當成互斥選項。以一條具體商品鏈追問：誰取得土地與基建、誰融資、誰設定規則、誰承擔風險？
 
-### 分歧 2：奴隸制與資本 — 基礎 vs 異常 / Slavery and Capitalism — Foundational or Aberration
-**核心問題 / Core question**: 奴隸制是資本主義基礎還是歷史異常？
+**English:** Appleby (2010) emphasizes market opportunity, entrepreneurship, and institutional change. Beckert (2014), Cronon (1991), and scholarship on land foreground expansion, property power, infrastructure, and public rules. Rather than oppose “market” and “state,” trace who obtained land and infrastructure, supplied credit, set rules, and carried risk in one commodity chain.
 
-- **一方觀點** / **Side A**: A: 基礎 — 棉花、工業革命融資
-- **另一方觀點** / **Side B**: B: 異常 — 美國後來轉向僱傭勞動
+### 分歧三：企業管理提高效率，還是集中權力並削弱民主控制？
 
-### 分歧 3：不平等 — 功能性 vs 系統性 / Inequality — Functional or Systemic
-**核心問題 / Core question**: 資本主義不平等是功能性激勵還是系統性問題？
+**立場 A：** Chandler (1977) 解釋大型管理企業如何有效協調生產、物流和銷售，回應規模化經濟的需求。  
+**立場 B：** 工人史與政治經濟研究指出，企業集中可壓低勞動者議價能力、塑造消費文化並影響政策；Cohen (1990) 展示工人與消費者如何在新政年代組織、協商。  
+**證據判準：** 把生產率和協調成本，與工資、工作時間、工會力量、消費者選擇和監管能力並列，而不是拿企業規模直接當作「效率」的證明。
 
-- **一方觀點** / **Side A**: A: 功能性 — 努力回報
-- **另一方觀點** / **Side B**: B: 系統性 — 結構性種族、階級壁壘
+**English:** Chandler (1977) explains managerial corporations as efficient coordinators of production, logistics, and sales at scale. Labor and political-economy histories show how concentration could weaken bargaining power, shape consumption, and influence policy; Cohen (1990) documents worker and consumer organization in the New Deal era. Compare productivity and coordination costs with wages, hours, union power, consumer choice, and regulation.
 
----
+## 10 個深度理解問題（10Q）
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+1. 若市場交換早於資本主義，哪些制度變化足以讓某段歷史被稱為資本主義？**If exchange predates capitalism, which institutional changes justify calling a period capitalist?**
+2. 棉花鏈中哪些環節仰賴奴隸制、信用、法律或工業需求？哪一環節最難用單一因果解釋？**Which links in the cotton chain depended on slavery, credit, law, or industrial demand, and which resist a single-cause explanation?**
+3. Hamilton 的 1791 年製造業報告如何將國家安全、財政和產業政策連結？**How did Hamilton’s 1791 report connect national security, public finance, and industrial policy?**
+4. 《宅地法》如何同時創造土地機會、聯邦控制和對原住民土地的侵奪？應如何呈現法律文本未寫出的代價？**How did the Homestead Act create opportunity and federal control while dispossessing Indigenous peoples?**
+5. 以 Cronon (1991) 的芝加哥為例，鐵路、穀倉、商品分類和金融如何改變腹地生產？**How did railroads, elevators, grading, and finance reorganize hinterland production in Cronon’s Chicago?**
+6. Chandler (1977) 所說的管理協調，有何可觀察指標？哪些勞工經驗會使「效率」敘事不完整？**What observable evidence supports Chandler’s managerial coordination thesis, and which workers’ experiences complicate “efficiency”?**
+7. Cohen (1990) 如何說明工人既是生產者，也是消費政治的參與者？**How does Cohen show workers acting as both producers and participants in consumer politics?**
+8. 新政政策是修補資本主義、重組資本主義，還是兩者兼具？用法規與工人／企業反應作答。**Did the New Deal repair capitalism, reorganize it, or both? Use legislation and responses from workers and firms.**
+9. 1970 年代以來的保守派組織如何改變監管、勞動和福利政策？Phillips-Fein (2009) 的材料有何盲點？**How did conservative organizing reshape regulation, labor, and welfare policy after the 1970s, and what are Phillips-Fein’s evidentiary limits?**
+10. 用 2008 年危機比較殖民時期的風險安排：哪些相似是制度機制，哪些只是修辭類比？**Compare risk allocation in 2008 with an earlier period: which similarities are institutional mechanisms and which are rhetorical analogy?**
 
-1. 為什麼 **資本主義的多種形態** 是理解 美國資本主義 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 奴隸制與資本積累 在多大程度上決定了 American Capitalism 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 工業化與工廠 與 金融資本主義 之間的張力如何形塑了 1607-present 的關鍵轉折？
-4. 如果把 資本主義的多種形態 抽離出來，American Capitalism 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1607-present 中，哪個領導人、事件或文本最能代表 當代不平等 的極致展現？
-6. 學者之間關於 奴隸制與資本積累 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 American Capitalism 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 工業化與工廠 與 金融資本主義 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，American Capitalism 的哪些歷史經驗正在重演？哪些已經過時？
+## 5 個深度研讀（5DD）
 
----
+### DD1. 從交換到資本主義制度 / From exchange to capitalist institutions
 
-# 核心心智模型深化（中英對照）
+**中文：** 研究一個商品市場時，先辨認生產資料由誰控制、勞動者如何取得生計、資金如何融通、價格與契約由誰執行。這些要素可能同時存在，卻未必構成同一制度。北美殖民經濟包含原住民交換網絡、歐洲商業帝國、種植園奴隸制和家庭生產。Cronon 的 *Changes in the Land* (1983) 將環境變化與英殖民財產制度相連，提醒研究者不能把土地只看成市場商品。
 
-## 1. 資本主義的多種形態
+**English:** To study a commodity market, identify who controls productive resources, how workers sustain themselves, how capital is financed, and who enforces prices and contracts. These elements can coexist without forming one uniform system. Colonial North America included Indigenous exchange networks, European commercial empires, plantation slavery, and household production. Cronon’s *Changes in the Land* (1983) links ecological change to English property regimes and cautions against treating land as merely a market commodity.
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 資本主義的多種形態 | 資本主義的多種形態 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+### DD2. 棉花、奴隸制與工業革命的跨域因果鏈 / Cotton, slavery, and industrialization
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+**中文：** 棉花研究要跨越種植園、奴隸拍賣與抵押、港口、保險、英國工廠和消費市場。Beckert (2014) 將棉花放進帝國與全球工業史；Baptist (2014) 強調奴隸主以暴力提高生產的機制。兩者的論點可透過不同史料檢驗：商業帳簿揭示流量，奴隸敘事揭露強制，工廠紀錄顯示需求。Douglass 的敘述是有作者目的的反奴隸制證言，不應被當成中立統計；其經驗與商業文件並讀，才能同時看見制度與人的能動性。
 
-### 1.3 犀利觀察 / Sharp observation
-講 資本主義的多種形態 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
+**English:** Cotton history crosses plantations, slave sales and mortgages, ports, insurance, British mills, and consumers. Beckert (2014) situates cotton in imperial and global industrial history; Baptist (2014) stresses the violence through which enslavers raised output. Test their arguments with distinct evidence: business accounts for flows, enslaved people’s narratives for coercion, and mill records for demand. Douglass’s narrative is purposeful antislavery testimony, not neutral statistics; read it alongside commercial records to see both structure and agency.
 
-### 1.4 Deep test question
-- 請舉出歷史上 資本主義的多種形態 的兩個極端案例，並分析其後果
-- 如果抽離 資本主義的多種形態，American Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，資本主義的多種形態 怎樣決定了 1607-present 的地緣政治？
+### DD3. 土地、聯邦政府與美國西進 / Land, federal power, and expansion
 
-### 1.5 圖解 / Diagram
+**中文：** 《宅地法》於 1862 年 5 月 20 日通過，法條規定合資格申請者可申請至多 160 英畝公地，並以居住、耕作和手續完成取得產權。國家檔案館指出，實際土地分配亦涉及投機者、鐵路與其他利益，法案並未消除貧困。更重要的是，「公地」不是空地：理解定居政策須同時研究原住民土地權、軍事衝突與聯邦測量制度。以條文作為國家自我描述，再用原住民族條約和地方紀錄補足被排除者視角。
+
+**English:** Passed on May 20, 1862, the Homestead Act let eligible applicants claim up to 160 acres of public land, subject to residence, cultivation, and filing requirements. The National Archives notes that speculators, railroads, and other interests also obtained land, and the Act did not eliminate poverty. “Public land” was not empty land: settlement policy must be studied alongside Indigenous claims, military conflict, and federal surveys. Read the statute as the state’s self-description, then use treaties and local records to recover excluded perspectives.
+
+### DD4. 企業管理、勞工與大眾消費 / Managerial firms, labor, and mass consumption
+
+**中文：** Chandler (1977) 將大型企業的崛起解釋為多地生產、運輸與銷售需要集中協調。這個說法應以企業組織與營運材料檢驗，並與工作場所的證言對照。Cohen (1990) 顯示大蕭條時期工人透過工會、政治和消費者身份組織自身。若只看企業帳目，勞動者容易變成成本；若只讀工人回憶錄，也可能看不見資本配置規模。並讀兩種材料，才能說明管理效率由誰定義、利益如何分配。
+
+**English:** Chandler (1977) explains the rise of large firms as a response to the need to coordinate production, transport, and sales across locations. Test this with corporate organization and operating records, then compare workplace testimony. Cohen (1990) shows workers organizing through unions, politics, and consumer identities during the Depression. Corporate accounts alone can turn workers into costs; memoirs alone may miss the scale of capital allocation. Read both to ask who defined efficiency and who received its gains.
+
+### DD5. 金融化、政策與風險 / Financialization, policy, and risk
+
+**中文：** 金融化不只是金融業變大，也涉及企業收益來源、家庭負債、退休金投資和政府監管的變化。Phillips-Fein (2009) 追蹤保守派運動對政策的影響；Levy (2021) 提供長時段資本形態的框架。研究當代金融時要分清楚資產價格、收入、債務與財富等不同指標，並確認資料期間與分母。比較 2008 年住房金融危機的貸款契約、證券化和救助政策，追問損失如何在家庭、金融機構與納稅人之間轉移。
+
+**English:** Financialization involves more than a larger finance sector; it changes corporate income, household debt, pension investment, and regulation. Phillips-Fein (2009) traces conservative political organizing, while Levy (2021) offers a long-run framework of changing forms of capital. Keep asset prices, income, debt, and wealth distinct, and state each measure’s period and denominator. In the 2008 housing crisis, compare loan contracts, securitization, and public rescue to identify how losses shifted among households, firms, and taxpayers.
+
+## 10 個史料分析練習與解答（10SL）
+
+每題先寫一項可驗證主張，再辨認作者、日期、受眾、目的、證據與沉默。以下引文極短，連結指向原始文件或官方館藏。
+
+### SL1. Hamilton 的製造業政策（1791）
+
+**史料：** Alexander Hamilton, *Report on Manufactures*, 1791-12-05；[Founders Online 文件與編者導言](https://founders.archives.gov/documents/Hamilton/01-10-02-0001-0001)。  
+**練習：** 報告如何論證製造業對新共和國有用？是否只是替商人利益辯護？  
+**解答要點：** Hamilton 將產業多樣化、國家財政、技術和經濟獨立連結。Founders Online 編者導言指出，報告涉及關稅、獎勵金和製造業，也置於公債與銀行政策脈絡。它是財政部長向國會提出的政策論證，不是對政策成效的中性評估。以其建議與後續法規、工廠發展比較，才能區分主張和結果。
+
+### SL2. 原住民經濟與土地制度（1630 年代材料）
+
+**史料：** William Cronon, *Changes in the Land* (1983)，以殖民文書、地圖和生態證據重建新英格蘭；[出版者頁面](https://us.macmillan.com/books/9780809016341/changesinthelandrevisededition/)。  
+**練習：** 選一份地契或殖民地土地紀錄，誰把土地界定為可轉讓財產？文件排除了何種原住民使用權？  
+**解答要點：** 先區分原住民土地使用與英殖民者的排他所有權概念。地契能證明殖民法律如何主張權利，不能單獨證明原住民同意或土地「無主」。需與條約、地方語言紀錄及土地使用證據交叉閱讀。
+
+### SL3. Douglass 的奴隸制證言（1845）
+
+**史料：** Frederick Douglass, *Narrative of the Life of Frederick Douglass, an American Slave* (1845)；[UNC Documenting the American South：1845 初版逐字本](https://docsouth.unc.edu/neh/douglass/douglass.html)。  
+**練習：** 敘述如何呈現識字、暴力和勞動控制？作者為何公開出版？  
+**解答要點：** Douglass 以第一人稱記錄奴隸制度對身體、家庭和知識的控制。出版目的包括反奴隸制倡議，因此要分析敘事選擇與預期讀者。其證言對經驗和反抗具有不可替代價值；若要量化勞動條件，仍須並讀帳簿、法律和其他證詞。
+
+### SL4. 棉花與奴隸制的商業鏈（1817–1858）
+
+**史料：** Tench Coxe, “A Memoir … upon the Subject of the Cotton Wool Cultivation…” (1817)；James Henry Hammond, “Cotton is King” (1858)；相關收錄見 Harvard History of American Capitalism 課程 syllabus [PDF](https://thebhc.org/sites/default/files/syllabi/beckert2.pdf)。  
+**練習：** 比較兩份文件如何把棉花描述為國家財富或政治力量。  
+**解答要點：** Coxe 的報告把棉花視為農業與製造業機會；Hammond 的演說把棉花出口與南方政治立場連結。兩者都代表有利益的政治經濟言說。要證明實際依賴，另查出口、工廠原料、奴隸市場及信用資料，不能只引用演說修辭。
+
+### SL5. 十小時工作日與工人主張（1829）
+
+**史料：** “The Mechanics Remonstrate against Extension of the Working Day beyond Ten Hours” (1829)，見 Beckert 的 Harvard 歷史課程 syllabus [PDF](https://thebhc.org/sites/default/files/syllabi/beckert2.pdf)。  
+**練習：** 請指出工人如何界定合理工作日，並問請願書面向誰。  
+**解答要點：** 請願者用集體陳情把時間控制轉成公共政策問題。它能呈現組織者的主張，不能代表所有工人或直接證明工時普遍狀況。將文本與工廠規則、工資帳簿及雇主回應對照。
+
+### SL6. 《宅地法》（1862）
+
+**史料：** [美國國家檔案館《宅地法》全文與逐字稿](https://www.archives.gov/milestone-documents/homestead-act)。  
+**練習：** 條文的資格條件、160 英畝、居住耕作規則如何塑造理想定居者？  
+**解答要點：** 法條要求特定公民／入籍資格、忠誠誓言與實際定居耕作；它呈現聯邦政府以土地分配推動擴張的政策。文本未交代原住民被剝奪土地的完整過程，也不保證申請者能取得工具或成功定居。國家檔案館的說明指出，土地亦流向投機者、鐵路及其他利益。
+
+### SL7. 企業與管理協調（1911）
+
+**史料：** Frederick Winslow Taylor, *The Principles of Scientific Management* (1911)；課程閱讀條目見 Harvard syllabus [PDF](https://thebhc.org/sites/default/files/syllabi/beckert2.pdf)。  
+**練習：** Taylor 如何將工人動作與時間轉化成管理知識？誰擁有制定標準的權力？  
+**解答要點：** Taylor 主張透過測量與標準化重組工作。文本呈現管理者的理想方案，不能當成所有工廠的實際操作紀錄。與工人訪談、工會材料及生產數據對讀，評估生產率、工人自主和工資的變化。
+
+### SL8. 大蕭條的個人記憶（1929 經驗，後來口述）
+
+**史料：** Arthur A. Robertson 的華爾街經紀人回憶，收錄於 Studs Terkel, *Hard Times* (1970)；課程 syllabus 列出該口述史 [PDF](https://thebhc.org/sites/default/files/syllabi/beckert2.pdf)。  
+**練習：** 口述史如何將 1929 年金融崩潰轉成個人經驗？記憶與事件時間差造成何種限制？  
+**解答要點：** 回憶能揭示受訪者如何理解危機及其人生後果；它不是 1929 年即時紀錄。將其與報紙、股市資料及銀行紀錄比較，並注意 Terkel 的採訪和編輯如何塑造可讀敘事。
+
+### SL9. 新政時代的企業與工人（1930 年代）
+
+**史料：** National Labor Relations Act (1935) 原文；[美國國家勞資關係委員會法規歷史頁](https://www.nlrb.gov/guidance/key-reference-materials/national-labor-relations-act)。  
+**練習：** 法律如何描述集體談判與勞資衝突？它是否平等保障雇主和工人？  
+**解答要點：** 法律建立聯邦勞動關係框架並承認組織與集體談判權。應區分法定權利與執行結果；閱讀條文後再查 NLRB 案件、工會記錄和企業回應，觀察權利如何落地及其邊界。
+
+### SL10. 2008 年危機的政策辯論（2009）
+
+**史料：** Julie Creswell, “Profits for Buyout Firms as Company Debt Soared,” *The New York Times*, 2009-10-05；原課程閱讀清單列入該文，見 Harvard syllabus [PDF](https://thebhc.org/sites/default/files/syllabi/beckert2.pdf)。  
+**練習：** 報導如何連結私募股權獲利、公司債務與危機後果？單篇新聞能否證明普遍因果？  
+**解答要點：** 文章是危機後的新聞調查，可提供案例、當事人說法和具體交易。它不能單獨代表整個私募股權產業，也不能隔離其他危機成因。對照公司財報、貸款文件、破產紀錄及監管資料，再檢驗其代表性。
+
+## 5 張課程專屬 Mermaid 圖（5MR）
+
+### MR1. 時間與制度節點
+
 ```mermaid
-graph TD
-    A[資本主義的多種形態 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title 美國資本主義：制度轉變與爭議
+    1600-1750 : 原住民經濟與殖民土地制度並存
+    1791 : Hamilton 提交製造業報告
+    1793 : Whitney 棉花軋花機專利
+    1861-1865 : 內戰與奴隸制廢除
+    1862 : Homestead Act
+    1870-1914 : 鐵路、鋼鐵與大型企業擴張
+    1930s : 大蕭條與新政制度重組
+    1970s-2008 : 金融化與全球供應鏈深化
+    2008 : 住房金融危機
 ```
 
----
+### MR2. 棉花鏈：強制、金融與全球市場
 
-## 2. 奴隸制與資本積累
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 奴隸制與資本積累 | 奴隸制與資本積累 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 奴隸制與資本積累 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 奴隸制與資本積累 的兩個極端案例，並分析其後果
-- 如果抽離 奴隸制與資本積累，American Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，奴隸制與資本積累 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[奴隸制與資本積累 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    L[土地控制與擴張] --> P[奴隸制種植園勞動]
+    P --> C[棉花商品化]
+    C --> F[商人信用、保險與運輸]
+    F --> M[英美紡織工廠需求]
+    M --> R[利潤、政治力量與再投資]
+    R --> L
+    P -->|暴力與家庭分離| H[被奴役者及其家庭承受代價]
+    L -->|土地剝奪| I[原住民族承受代價]
 ```
 
----
+### MR3. 市場與國家的互構
 
-## 3. 工業化與工廠
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 工業化與工廠 | 工業化與工廠 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 工業化與工廠 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 工業化與工廠 的兩個極端案例，並分析其後果
-- 如果抽離 工業化與工廠，American Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，工業化與工廠 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[工業化與工廠 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 金融資本主義
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 金融資本主義 | 金融資本主義 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 金融資本主義 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 金融資本主義 的兩個極端案例，並分析其後果
-- 如果抽離 金融資本主義，American Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，金融資本主義 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[金融資本主義 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代不平等
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代不平等 | 當代不平等 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代不平等 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Capitalism 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代不平等 的兩個極端案例，並分析其後果
-- 如果抽離 當代不平等，American Capitalism 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代不平等 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代不平等 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** American Capitalism 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** American Capitalism 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國資本主義，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    S[國家制度與法律] -->|土地、貨幣、公司、關稅| M[市場交換與投資]
+    S -->|基建、契約執行、警力| C[生產與流通能力]
+    M -->|稅收、遊說、危機| S
+    M --> W[工作、工資、消費]
+    C --> O[成長與區域整合]
+    W --> D[不平等與勞資衝突]
+    D -->|工會、選舉、改革| S
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 American Capitalism 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### MR4. 史學爭論定位圖
+
+```mermaid
+graph LR
+    subgraph G1[市場機制與企業組織]
+        A[Appleby 2010：市場轉型與創業]
+        C[Chandler 1977：企業管理與協調]
+    end
+    subgraph G2[國家、強制與全球連結]
+        B[Beckert 2014：帝國、棉花與全球資本]
+        D[Baptist 2014：奴隸制、暴力與產出]
+    end
+    A -.比較與爭論.-> B
+    C -.效率與權力的張力.-> D
+    A --- C
+    B --- D
+```
+
+> 位置是本指南為比較閱讀所作的分析性定位，不是作者自我分類，也不是量化研究結果。
+
+### MR5. 第一手史料分析流程
+
+```mermaid
+flowchart TD
+    A[選定原始文件] --> B[驗證日期、作者與版本]
+    B --> C[辨認受眾、目的和制度位置]
+    C --> D[逐句標出主張與證據]
+    D --> E[找出沉默者與未呈現成本]
+    E --> F[選第二種來源交叉核對]
+    F --> G{證據支持主張？}
+    G -->|支持且有界限| H[寫出有限、可反證的結論]
+    G -->|衝突或不足| I[縮小主張並說明不確定處]
+```
+
+## 參考資料與課程入口
+
+### 官方課程資料
+
+- Harvard Department of History, [Foundations Courses](https://history.fas.harvard.edu/101-courses)：列出 GenEd 1159，說明 Foundations 課程定位。
+- Harvard Program on the Study of Capitalism, [American Capitalism (Spring 2020)](https://studyofcapitalism.harvard.edu/our-classes)：課程範圍與學習目標。
+- Sven Beckert, [History of American Capitalism syllabus](https://thebhc.org/sites/default/files/syllabi/beckert2.pdf)：提供課程主題、閱讀和第一手史料清單；該 syllabus 為不同年度課程材料，非 GenEd 1159 當年逐週表。
+
+### 史學著作
+
+- William Cronon, *Changes in the Land: Indians, Colonists, and the Ecology of New England* (1983); *Nature’s Metropolis: Chicago and the Great West* (1991).
+- Alfred D. Chandler Jr., *The Visible Hand: The Managerial Revolution in American Business* (1977).
+- Lizabeth Cohen, *Making a New Deal: Industrial Workers in Chicago, 1919–1939* (1990).
+- Peter Kolchin, *American Slavery, 1619–1877* (1993).
+- Sven Beckert, *Empire of Cotton: A Global History* (2014).
+- Edward E. Baptist, *The Half Has Never Been Told: Slavery and the Making of American Capitalism* (2014).
+- Kim Phillips-Fein, *Invisible Hands: The Businessmen’s Crusade Against the New Deal* (2009).
+- Joyce Appleby, *The Relentless Revolution: A History of Capitalism* (2010).
+- Jonathan Levy, *Ages of American Capitalism: A History of the United States* (2021).
+
+### 自學交付物
+
+完成後在 `06_Reading_Notes/` 建立一份中英對照研究筆記：選一件商品或制度，附一張來源鏈圖、兩份第一手史料批判、至少兩位學者的對讀，以及一段 500–700 字的論證。論證須界定時間、地點和因果範圍，並指出一項可能推翻自身主張的證據。

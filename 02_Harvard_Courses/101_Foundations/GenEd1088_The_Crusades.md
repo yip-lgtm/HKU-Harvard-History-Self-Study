@@ -1,741 +1,241 @@
-# GenEd 1088
-**The Crusades and the Making of East and West**
+# Gen Ed 1088｜The Crusades and the Making of East and West
 
-優先級：★
+**Harvard General Education · Dimiter Angelov · Last offered Spring 2026**  
+**自學定位：**以十字軍時代檢視「東方／西方」如何成為有歷史的分類，而非古已有之的兩個固定文明。哈佛官方課程大問題是：「How did we come to think of the world as split into East and West?」本指南供自學與史料分析，不代表哈佛正式 syllabus。課程時段及授課安排以[哈佛課程頁](https://gened.college.harvard.edu/directory/the-crusades-and-the-making-of-east-and-west/)為準；哈佛歷史系將它列入 Foundations 課程，並說明這類課程訓練歷史研究與寫作。[課程目錄](https://history.fas.harvard.edu/101-courses)
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**時間範圍：**以教宗烏爾班二世在克萊芒會議（1095）至阿卡失守（1291）為主軸。十字軍運動並未於 1291 年消失；本指南以此作為拉丁東方主要據點結束的界標，不把它當成全部十字軍史的終點。  
+**學習成果：**能辨析中世紀不同社群的目標與記憶；批判性閱讀拉丁、希臘、阿拉伯及猶太材料；以證據評估宗教、政治、商業與殖民解釋；寫出有論證且承認證據限制的短篇歷史分析。
 
-- （待填寫）
+## 使用方法
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+先讀第一手材料，再讀學者研究。每次筆記記下作者、寫作年代、受眾、體裁、目的、資訊來源及沉默之處。傳世演說的後來文字版本不是逐字錄音；編年史的修辭也不是戰場統計。引文請以所用譯本核對，不要把轉述加引號。
 
-- （待填寫）
+主要材料入口為 Fordham University 的[十字軍史料選集](https://sourcebooks.fordham.edu/sbook1k.asp)：頁面按克萊芒、第一次十字軍、耶路撒冷王國、第三與第四次十字軍及拉丁東方陷落等主題編排，並列不同作者版本。頁面中的翻譯與外部連結有各自的編輯和權利狀態；引用時記錄實際讀到的文本與譯者。
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+## 5MM｜五個核心心智模型
 
-1. （待填寫）
+### 1. 誓願制度把信仰變成可執行的集體行動
 
-# GenEd1088 十字軍東征 / The Crusades and the Making of East and West
-**學期**：1095-1291
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+十字軍不只是「宗教熱情」或「領土掠奪」的代名詞。教會授予的救贖承諾、十字標記、誓願、法律特權與募兵網絡，讓遠征成為一種有制度支撐的行動。個人可能同時追求虔敬、家族利益、名望或物質安全；分析需分辨制度提供的動機與個人的具體選擇。烏爾班二世在 1095 年的講道沒有留下由他親筆記錄的逐字稿；Fulcher of Chartres、Robert the Monk 等作者留下彼此不同的敘述，差異本身就是史料問題。[Fordham：克萊芒演說五種版本](https://sourcebooks.fordham.edu/source/urban2-5vers.asp)
 
----
+**Mental model:** institutions translated spiritual promises into recruitment, legal status and organized violence.  
+**心智模型：**制度把救贖承諾轉譯為招募、法律身分與有組織的暴力。研究者不把信仰視作偽裝，也不假定信仰能單獨解釋每個人的參戰決定。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+### 2. 「東／西」是接觸、衝突與敘事共同製造的邊界
 
-1. **宗教戰爭的多重動機**
-   **宗教戰爭的多重動機**
+拉丁基督徒、拜占庭基督徒、穆斯林與猶太社群並非各自封閉。共同敵人、競爭、外交、交易、翻譯及暴力都改變邊界。把「十字軍＝西方對伊斯蘭」當成固定兩方，會抹掉拜占庭與拉丁人的衝突、穆斯林政權間的競爭，以及跨宗教的地方協作。比較同一事件在不同作者筆下如何被命名，才能追蹤身份邊界如何形成。
 
-2. **東西交流的窗口**
-   **東西交流的窗口**
+**Mental model:** identities are historically made through institutions, encounters and retrospective storytelling.  
+**心智模型：**身份由制度、接觸與事後敘事在歷史中形成。哈佛課程把「東／西觀念如何出現」列為中心問題；這是待證的歷史問題，不是預設答案。[Harvard Gen Ed 1088](https://gened.college.harvard.edu/directory/the-crusades-and-the-making-of-east-and-west/)
 
-3. **穆斯林視角的十字軍**
-   **穆斯林視角的十字軍**
+### 3. 動機、資源與結果必須分層分析
 
-4. **拉丁國家的失敗**
-   **拉丁國家的失敗**
+誓願與救贖觀念可解釋人們如何理解行動，土地、繼承、商業利益、君主權力與後勤則能解釋行動如何展開及由誰受益。動機不等於結果：一位誓願者可能真心虔敬，行動仍造成征服、財產轉移與平民受害。研究時將「行動者自述」「可觀察的制度／資源」和「事後結果」分開，再檢驗其連結。
 
-5. **當代迴響**
-   **當代迴響**
+**Mental model:** distinguish stated intention, enabling structures and outcomes.  
+**心智模型：**分開行動者宣稱的意圖、促成行動的結構與實際結果。這可以避免把虔誠一概還原成貪婪，也避免把宗教語言當成完整因果解釋。
 
----
+### 4. 史料的沉默與不對稱本身就是證據問題
 
+拉丁編年史、希臘敘述、阿拉伯史家記載與猶太社群的紀念文本，作者身分、傳播路徑與保存狀況各異。倖存文本不等於當時所有人的聲音。比較來源時，先問作者何時寫、是否親歷、依賴誰、為誰寫；再問哪些經驗被記錄、哪些被排除。Ibn al-Athir 的後來敘述可與十字軍參與者的紀錄對讀，但不能把任何一方當成整個社群的單一聲音。
 
+**Mental model:** provenance and preservation shape what can be known.  
+**心智模型：**史料來源與保存過程決定哪些歷史能被看見。Fordham 的材料索引可作起點；研究者仍須追到具體文本與其版本。[Fordham Medieval Sourcebook](https://sourcebooks.fordham.edu/sbook1k.asp)
 
-### Key equations (S.I. units where applicable)
+### 5. 記憶把中世紀事件持續改寫為現代身份政治
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+十字軍在後世被描繪成信仰英雄史、歐洲擴張先例、東西永恆衝突，或殖民暴力的早期案例。這些說法是不同時代的記憶政治，不應直接投射回十一、十二世紀。閱讀現代政治語言時，追問它選用了哪些中世紀事件、忽略了哪些人，以及「東／西」分類如何服務當代目的。
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**Mental model:** memory is evidence about later societies as well as a claim about the medieval past.  
+**心智模型：**記憶既是後世社會的史料，也是對中世紀過去提出的主張。哈佛課程明確涵蓋十字軍的歷史與記憶。[Harvard Gen Ed 1088](https://gened.college.harvard.edu/directory/the-crusades-and-the-making-of-east-and-west/)
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+## 3DG｜三個根本史學分歧
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### 1. 信仰戰爭，還是殖民擴張？
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**A：宗教史解釋。**把教宗號召、贖罪觀、誓願與參與者的虔敬視為不可化約的因果力量；Jonathan Riley-Smith 的 *The First Crusade and the Idea of Crusading*（1986）研究十字軍理念與早期運動。  
+**B：殖民與權力解釋。**強調征服、領地治理、人口與財產關係，並研究十字軍如何連結歐洲擴張。哈佛課程簡介稱其包含「the first experiments of European colonization」；這是課程提出的解釋方向，不代表「殖民」一詞沒有爭議。[Harvard 官方課程說明](https://gened.college.harvard.edu/directory/the-crusades-and-the-making-of-east-and-west/)  
+**判準：**逐一比較講道、特許狀、編年史與領地制度。動機、制度與後果可同時存在，不能只靠一句「真正原因」裁決。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**A: Religious explanation** treats vows, penitential ideas and piety as genuine motives (Riley-Smith, *The First Crusade and the Idea of Crusading*, 1986). **B: Colonial-power explanation** foregrounds conquest, rule and unequal transfers of land and resources; Harvard’s own description frames Latin expansion as an early experiment in European colonization. **Test:** compare sermons, charters, narratives and institutions rather than infer motive from outcome alone.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### 2. 接觸促進交流，還是以暴力和不平等為主？
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+**A：連結與交流。**港口、商業、外交、翻譯與共居可促成知識及技術流動。  
+**B：不對稱與暴力。**圍城、屠殺、強制統治與被迫遷徙，不應被「文化交流」敘事沖淡。Thomas Asbridge 的 *The Crusades: The War for the Holy Land*（2010）提供面向廣泛讀者的綜合敘述；比較時仍要回到不同社群的一手材料。  
+**判準：**指定人群、地點、時段與交流媒介，避免把一地的商業連繫推廣成普遍和平共處。
 
-### 分歧 1：十字軍 — 宗教戰 vs 殖民主義 / Crusades — Religious War or Colonialism
-**核心問題 / Core question**: 十字軍是宗教戰爭還是殖民征服？
+**A: Contact history** asks how ports, trade, diplomacy and translation moved people and knowledge. **B: Violence-and-inequality history** insists that siege, massacre, coercive rule and displacement are not side effects to be hidden beneath an “exchange” story. **Test:** specify whose contact, where, when and through which institutions; do not generalize from one city to the whole Mediterranean.
 
-- **一方觀點** / **Side A**: A: 宗教 — 教皇號召、朝聖
-- **另一方觀點** / **Side B**: B: 殖民 — 威尼斯商人、土地貴族
+### 3. 1291 是終結，還是方便但有限的分期界線？
 
-### 分歧 2：文化交流 — 神話 vs 現實 / Cultural Exchange — Myth or Reality
-**核心問題 / Core question**: 十字軍時代的東西交流是真是假？
+**A：聚焦拉丁東方。**阿卡於 1291 年被馬穆魯克軍隊攻陷，標誌拉丁人在黎凡特主要沿海據點的終結，適合作為課程主軸的結尾。  
+**B：跨地域十字軍。**十字軍理想和遠征延續於其他戰場與後世政治；若把 1291 寫成整個十字軍運動的絕對終點，就把地中海之外的運動排除。Christopher Tyerman 的 *The Debate on the Crusades*（2011）討論十字軍定義與史學爭議；Cambridge 的 *The Cambridge History of the Crusades*（2026）亦指出研究範圍自二十世紀後半拓展。  
+**判準：**每段歷史先說清楚你採用的「十字軍」定義與地理範圍。
 
-- **一方觀點** / **Side A**: A: 真實 — 阿拉伯醫學、數學傳入
-- **另一方觀點** / **Side B**: B: 神話 — 戰爭為主，接觸有限
+**A: A Levant-centered periodization** treats Acre’s fall in 1291 as the end of the principal Latin coastal footholds. **B: A broader movement** follows crusading beyond the Latin East and beyond 1291. **Test:** state the geographic and institutional definition before choosing a period boundary (Tyerman, *The Debate on the Crusades*, 2011; Maier, “The Historiography of the Crusades,” 2026).
 
-### 分歧 3：拉丁國家 — 可行 vs 失敗 / Crusader States — Feasibility or Failure
-**核心問題 / Core question**: 十字軍國家是可行殖民還是注定失敗？
+## 10Q｜深度理解問題
 
-- **一方觀點** / **Side A**: A: 可行 — 延續 200 年
-- **另一方觀點** / **Side B**: B: 失敗 — 依賴歐洲、本地阿拉伯人反對
+1. 烏爾班二世演說的五種記載為何不同？差異能告訴我們哪些事，不能告訴我們哪些事？
+2. 誓願、救贖承諾與家族／政治利益如何同時形塑參戰決定？請用兩種不同體裁的史料作答。
+3. 1096 年萊茵地區對猶太人的暴力，如何挑戰「十字軍只在東方對穆斯林作戰」的概括？
+4. 第一次十字軍進入拜占庭領域時，盟友關係何處合作、何處衝突？誰留下了主要敘事？
+5. 以耶路撒冷王國或安條克公國為例，何種人口、外交、財政與軍事條件支撐拉丁政權？「依賴西歐」如何具體證明？
+6. 1099 年耶路撒冷陷落的拉丁與阿拉伯敘事在事件選擇、道德語言及作者目的上有何不同？
+7. 第四次十字軍於 1204 年攻陷君士坦丁堡，如何改變「基督教共同體」作為政治口號的可信度？
+8. 以薩拉丁與第三次十字軍的材料為例，英雄形象如何遮蔽聯盟、談判與後勤？
+9. 「殖民」一詞套用在中世紀拉丁東方，在哪些比較面向上有解釋力？它在哪些方面可能造成時代錯置？
+10. 現代政治人物或媒體如何援引十字軍？選一例，分析其引用的中世紀記憶與被省略的歷史。
 
----
+**English prompts:** 1) Why do the five accounts of Urban II’s speech differ, and what can each tell us? 2) How did vows and material interests coexist? 3) How does anti-Jewish violence in the Rhineland complicate a simple East-versus-Islam account? 4) Where did Byzantine-Latin cooperation break down? 5) What sustained a Latin polity, and what evidence supports claims of dependence? 6) Compare Latin and Arabic accounts of Jerusalem in 1099. 7) What did 1204 do to claims of Christian unity? 8) How do heroic biographies obscure logistics and alliances? 9) What does “colonialism” explain, and where is it anachronistic? 10) How does one modern invocation of the Crusades select and omit medieval memory?
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+## 5DD｜五個深度研讀
 
-1. 為什麼 **宗教戰爭的多重動機** 是理解 十字軍東征 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 東西交流的窗口 在多大程度上決定了 The Crusades and the Making of East and West 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 穆斯林視角的十字軍 與 拉丁國家的失敗 之間的張力如何形塑了 1095-1291 的關鍵轉折？
-4. 如果把 宗教戰爭的多重動機 抽離出來，The Crusades and the Making of East and West 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1095-1291 中，哪個領導人、事件或文本最能代表 當代迴響 的極致展現？
-6. 學者之間關於 東西交流的窗口 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 The Crusades and the Making of East and West 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 穆斯林視角的十字軍 與 拉丁國家的失敗 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，The Crusades and the Making of East and West 的哪些歷史經驗正在重演？哪些已經過時？
+### DD1｜克萊芒演說：傳世話語如何成為歷史事件
 
----
+Fulcher of Chartres、Robert the Monk、Gesta Francorum、Balderic of Dol 與 Guibert of Nogent 對 1095 年演說留下不同記載。它們不是同一份逐字稿的五個抄本；成文時間、作者位置與敘事目的不同。分析時先標出文本距事件的時間，再比較其動員理由、受眾想像與用詞，最後提出「哪些版本可支持何種有限推論」。[Fordham 原文與版本索引](https://sourcebooks.fordham.edu/source/urban2-5vers.asp)
 
-# 核心心智模型深化（中英對照）
+Fulcher of Chartres, Robert the Monk, the *Gesta Francorum*, Balderic of Dol and Guibert of Nogent preserve different accounts of the 1095 sermon. They are not five verbatim transcripts. Compare date of composition, authorial position, imagined audience and appeal. Conclude with a limited claim about what the texts can establish, rather than reconstructing exact words.
 
-## 1. 宗教戰爭的多重動機
+### DD2｜第一次十字軍與多社群視角
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 宗教戰爭的多重動機 | 宗教戰爭的多重動機 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+1096—1099 年的遠征穿越拜占庭領土，經歷安納托利亞與敘利亞，並於 1099 年攻陷耶路撒冷。讀拉丁敘事時，與 Anna Komnene 的《阿歷克西亞德》相關段落及後來的阿拉伯史家敘述對讀。作者不是「西方」「東方」的代言人；應辨認政治立場、時間距離與文本目的。特別追查拜占庭皇帝與拉丁領袖對承諾、控制權和戰利品的不同期待。
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+The expedition of 1096–1099 crossed Byzantine territory and Anatolia before Jerusalem fell in 1099. Read Latin narratives alongside relevant passages in Anna Komnene’s *Alexiad* and later Arabic histories. No author speaks for an entire civilization. Track political position, temporal distance and the competing expectations over oaths, control and spoils.
 
-### 1.3 犀利觀察 / Sharp observation
-講 宗教戰爭的多重動機 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Crusades and the Making of East and West 講成偉人故事，忽略了背後的權力結構和物質基礎。
+### DD3｜1096 年萊茵地區暴力：遠征如何向內轉向
 
-### 1.4 Deep test question
-- 請舉出歷史上 宗教戰爭的多重動機 的兩個極端案例，並分析其後果
-- 如果抽離 宗教戰爭的多重動機，The Crusades and the Making of East and West 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，宗教戰爭的多重動機 怎樣決定了 1095-1291 的地緣政治？
+十字軍動員伴隨萊茵地區對猶太社群的攻擊。可用 Solomon bar Samson 的中世紀希伯來編年史（記述 1096 年事件，成文於十二世紀中葉）與 Albert of Aachen、Ekkehard of Aura 等拉丁記載互讀。這些材料在受害者視角、宗教語言與敘事功能上不對稱。先提取可比較的事件，再分析作者如何呈現強制、抵抗與記憶；不可將群體暴力寫成抽象的「副作用」。[Fordham：萊茵地區猶太人史料](https://sourcebooks.fordham.edu/source/1096jews.asp)
 
-### 1.5 圖解 / Diagram
+Crusading mobilization also coincided with attacks on Jewish communities in the Rhineland. Compare Solomon bar Samson’s mid-twelfth-century Hebrew account of 1096 with Latin accounts by Albert of Aachen and Ekkehard of Aura. The sources are asymmetrical in perspective and purpose. Establish the events each records, then examine how coercion, resistance and communal memory are narrated. Do not reduce mass violence to an abstract “side effect.”
+
+### DD4｜1204 年君士坦丁堡：盟友、債務與戰爭目標
+
+第四次十字軍於 1204 年攻陷君士坦丁堡。讀者可用 Niketas Choniates 的拜占庭敘事及拉丁參與者 Villehardouin 的記述，追問原定目標、威尼斯運輸契約、債務與政治介入如何改變遠征路徑。不要把「商業利益」簡化成唯一動機，也不要讓「意外偏航」洗去各方的決策責任。將事前承諾、途中選擇及事後辯護分成三欄比較。
+
+The Fourth Crusade captured Constantinople in 1204. Compare the Byzantine account of Niketas Choniates with Villehardouin’s Latin narrative. Ask how the stated goal, Venetian transport agreement, debt and political intervention redirected the expedition. Commercial interest alone is not a complete explanation; “accidental diversion” alone does not erase responsibility. Separate prior commitments, decisions along the route and retrospective justifications.
+
+### DD5｜1291 與記憶：何者結束、何者延續
+
+阿卡於 1291 年陷落，結束拉丁人在黎凡特的主要據點，但未終結所有十字軍倡議。把一手材料中的戰事敘述，與後來的歐洲及中東記憶文本分開處理。對每一段「十字軍仍在延續」或「十字軍已經結束」的說法，註明其地理界限、制度定義與寫作時代。Tyerman（2011）可引導史學史閱讀；Harvard 課程則明確把歷史與記憶並置。[Harvard 課程頁](https://gened.college.harvard.edu/directory/the-crusades-and-the-making-of-east-and-west/)
+
+Acre fell in 1291, ending the principal Latin footholds in the Levant but not every crusading project. Keep contemporary accounts of the siege separate from later European and Middle Eastern memories. For each claim that crusading either continued or ended, state its geographic scope, institutional definition and date of composition. Tyerman (2011) offers an entry to historiography; Harvard’s course explicitly studies history and memory together.
+
+## 10SL｜十個史料分析練習與答案要點
+
+答案要點是論證方向，不是唯一標準答案。每題須引用具體文本或文件，並說明來源限制。
+
+1. **演說版本比較 / Compare the sermon versions.** 材料：Fulcher、Robert the Monk 與 Gesta Francorum 的演說版本。[文本入口](https://sourcebooks.fordham.edu/source/urban2-5vers.asp) **答案要點：**版本差異顯示作者各自安排動員理由和聽眾；多個版本共享的母題仍不能自動證明逐字原話。
+2. **檢驗參戰動機 / Test motives.** 材料：教宗特權與誓願相關文件，參見[Fordham 特權史料](https://sourcebooks.fordham.edu/source/cde-privs.asp)。**答案要點：**法律保障證明制度安排存在，不能單獨證明所有參與者的內心動機；需與書信或編年史互證。
+3. **記錄萊茵暴力 / Document Rhineland violence.** 材料：Solomon bar Samson 與拉丁敘述。[Fordham 編選](https://sourcebooks.fordham.edu/source/1096jews.asp) **答案要點：**分辨事件記載、宗教修辭與社群紀念；指出受害者材料的視角，不以另一方沉默否定暴力。
+4. **拆解拜占庭承諾 / Examine Byzantine-Latin agreements.** 材料：Anna Komnene《阿歷克西亞德》與拉丁編年史。**答案要點：**比較對效忠、歸還土地及皇帝控制權的描述；兩邊對承諾的理解可能不同，須避免假定單一共識。
+5. **比較 1099 年耶路撒冷敘述 / Compare accounts of Jerusalem in 1099.** 材料：拉丁第一次十字軍史料與阿拉伯史家材料。**答案要點：**分別標示作者與成文年代，分析勝利敘事、暴力描述與被略去的平民經驗；不要將晚出的記載當成親歷證詞。
+6. **分析 1204 年決策鏈 / Trace decisions in 1204.** 材料：Villehardouin 與 Niketas Choniates。**答案要點：**把運輸債務、政治求援、軍事行動和事後辯護排出先後；契約能說明制度約束，不足以獨自解釋動機。
+7. **判讀阿拉伯作者位置 / Locate an Arabic historian.** 材料：Ibn al-Athir 對法蘭克人及遠征的敘述；由[Fordham 十字軍材料索引](https://sourcebooks.fordham.edu/sbook1k.asp)定位文本。**答案要點：**確認文本成書年代與其回溯視角；「穆斯林觀點」不是單一立場，需與其他地域和時期的作者比較。
+8. **重建拉丁政權的生存條件 / Explain Latin polities.** 材料：城鎮特許、外交文書、編年史與商業材料。**答案要點：**提出明確個案，說明人口、堡壘、海運、盟約與收入如何互動；不可用「本地人反對」概括所有地方居民。
+9. **評估殖民類比 / Evaluate colonial comparison.** 材料：土地特許、法律制度、定居與治理記載，並讀 Harvard 課程描述。**答案要點：**指出征服與權力不平等支持比較的面向；說明現代殖民主義概念的年代差異，以及中世紀宗教制度的特殊性。
+10. **追蹤現代記憶 / Analyze modern memory.** 材料：一則可定位日期與作者的當代演說、教材或媒體文本，配對一份中世紀材料。**答案要點：**逐句辨識引用、類比與省略；先說明中世紀文本本身，再論現代使用如何重構「東／西」。
+
+## 5MR｜五幅歷史專屬圖
+
+### 1. 時間線：事件不是單一路徑
+
 ```mermaid
-graph TD
-    A[宗教戰爭的多重動機 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title Crusading in the eastern Mediterranean, 1095–1291
+    1095 : Urban II's call at Clermont
+    1096 : First Crusade armies depart and Rhineland violence
+    1099 : Jerusalem captured by the First Crusade
+    1187 : Saladin retakes Jerusalem after Hattin
+    1204 : Fourth Crusade captures Constantinople
+    1291 : Mamluk forces capture Acre
 ```
 
----
+### 2. 因果圖：信仰、制度、資源與結果
 
-## 2. 東西交流的窗口
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 東西交流的窗口 | 東西交流的窗口 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 東西交流的窗口 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Crusades and the Making of East and West 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 東西交流的窗口 的兩個極端案例，並分析其後果
-- 如果抽離 東西交流的窗口，The Crusades and the Making of East and West 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，東西交流的窗口 怎樣決定了 1095-1291 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[東西交流的窗口 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 穆斯林視角的十字軍
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 穆斯林視角的十字軍 | 穆斯林視角的十字軍 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 穆斯林視角的十字軍 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Crusades and the Making of East and West 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 穆斯林視角的十字軍 的兩個極端案例，並分析其後果
-- 如果抽離 穆斯林視角的十字軍，The Crusades and the Making of East and West 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，穆斯林視角的十字軍 怎樣決定了 1095-1291 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[穆斯林視角的十字軍 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 拉丁國家的失敗
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 拉丁國家的失敗 | 拉丁國家的失敗 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 拉丁國家的失敗 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Crusades and the Making of East and West 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 拉丁國家的失敗 的兩個極端案例，並分析其後果
-- 如果抽離 拉丁國家的失敗，The Crusades and the Making of East and West 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，拉丁國家的失敗 怎樣決定了 1095-1291 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[拉丁國家的失敗 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代迴響
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代迴響 | 當代迴響 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代迴響 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Crusades and the Making of East and West 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代迴響 的兩個極端案例，並分析其後果
-- 如果抽離 當代迴響，The Crusades and the Making of East and West 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代迴響 怎樣決定了 1095-1291 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代迴響 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** The Crusades and the Making of East and West 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** The Crusades and the Making of East and West 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 十字軍東征，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
+flowchart LR
+    A[Preaching and penitential ideas] --> B[Vows and recruitment]
+    C[Political rivalries] --> B
+    D[Transport, money and logistics] --> E[Route and military choices]
+    B --> E
+    E --> F[Conquest and Latin rule]
+    E --> G[Violence against communities]
+    F --> H[New institutions and boundaries]
     G --> H
+    H --> I[Later memories of East and West]
 ```
 
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
+### 3. 分期圖：課程主軸與範圍界線
+
 ```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
+stateDiagram-v2
+    [*] --> Call1095
+    Call1095 --> FirstCrusade: 1096–1099
+    FirstCrusade --> LatinEast: 12th–13th centuries
+    LatinEast --> Acre1291: principal Latin foothold ends
+    Acre1291 --> LaterCrusading: movement continues elsewhere
+    LaterCrusading --> [*]
 ```
 
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
+### 4. 史學爭論圖：同一史料可回答不同問題
+
 ```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
+flowchart TB
+    S[Primary source with provenance] --> R[Religious institutions and vows]
+    S --> P[Power, land and governance]
+    S --> C[Contact, trade and translation]
+    S --> V[Violence and unequal rule]
+    R --> Q[Which claims does this source support?]
+    P --> Q
+    C --> Q
+    V --> Q
+    Q --> M[Compare authors, genres and dates]
+    M --> T[Qualified historical argument]
 ```
 
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
+### 5. 來源比較矩陣
+
 ```mermaid
-flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+flowchart LR
+    L[Latin narrative] --> X[Compare event, audience and purpose]
+    G[Greek narrative] --> X
+    A[Arabic narrative] --> X
+    J[Jewish communal account] --> X
+    X --> E[Shared evidence]
+    X --> D[Disagreement and silence]
+    E --> C[Claim bounded by evidence]
+    D --> C
 ```
 
----
+## 10 分鐘口頭報告提綱
 
-# 總結 / Closing 5-Point Deep Insights
+**題目：**「1095 至 1291 年的十字軍運動如何參與塑造『東方／西方』？」  
+1 分鐘界定時間與空間；2 分鐘提出一項由史料支持的論點；3 分鐘並讀兩種不同社群／體裁材料；2 分鐘分析制度、權力或交流機制；1 分鐘交代反證與史料限制；1 分鐘回答此個案能否支持較大的「東／西」敘事。
 
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
+**10-minute oral brief:** Define scope; state a source-based thesis; compare two genres or communities; explain one mechanism; address a counterexample and source limitation; conclude whether the case supports a larger East/West narrative.
 
-**自學建議 / Study tips**: 配合 The Crusades and the Making of East and West 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
+## References｜選讀研究與可查核來源
 
+### 官方課程資料
 
+- Harvard Program in General Education, [“The Crusades and the Making of East and West,” Gen Ed 1088](https://gened.college.harvard.edu/directory/the-crusades-and-the-making-of-east-and-west/), Dimiter Angelov; last offered Spring 2026.
+- Harvard Department of History, [Foundations Courses](https://history.fas.harvard.edu/101-courses), Gen Ed 1088 listing and description of Foundations courses.
 
-## Key References (袁騰飛式 Research-Based)
+### 第一手材料與史料入口
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+- Fordham University, Internet Medieval Sourcebook, [Selected Sources: The Crusades](https://sourcebooks.fordham.edu/sbook1k.asp). Primary-source guide with sections on Clermont, the First Crusade, Jerusalem, later expeditions and the Latin East.
+- [Urban II’s Speech at Clermont: Five Versions](https://sourcebooks.fordham.edu/source/urban2-5vers.asp), accounts attributed to Fulcher of Chartres, Robert the Monk, Gesta Francorum, Balderic of Dol and Guibert of Nogent.
+- [Attacks on the Jews, 1096](https://sourcebooks.fordham.edu/source/1096jews.asp), including Latin accounts and Solomon bar Samson.
+- Anna Komnene, *The Alexiad*, trans. E. R. A. Sewter (1969). Byzantine narrative of Alexios I’s reign and encounters with western armies.
+- Villehardouin, *The Conquest of Constantinople*, trans. M. R. B. Shaw (1963). Latin participant’s account of the Fourth Crusade.
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+### 學術研究
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+- Jonathan Riley-Smith, *The First Crusade and the Idea of Crusading* (1986). Crusading ideas and the First Crusade.
+- Christopher Tyerman, *The Debate on the Crusades* (2011). Modern interpretations and the changing definition of crusading.
+- Thomas Asbridge, *The Crusades: The War for the Holy Land* (2010). Broad narrative synthesis of the campaigns.
+- Christoph T. Maier, “The Historiography of the Crusades,” in *The Cambridge History of the Crusades* (Cambridge University Press, print publication 2026), pp. 3–28, [chapter page](https://www.cambridge.org/core/books/cambridge-history-of-the-crusades/historiography-of-the-crusades/8DDD37C4376EFA3EE79DA544287A2500). The chapter summarizes the widening scope of crusade studies and the earlier master narrative centred on 1095–1291.
 
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+**自學交付物：**完成一份 1,000–1,500 字中英雙語史料比較短文；至少分析兩份不同作者或社群的第一手文本，引用一項上述學術研究，附作品／譯本資訊與可點擊連結。將讀書筆記按 repo 慣例放入 `06_Reading_Notes/`，作品集成果按需要整理至 `07_Outputs_MPhil_Portfolio/`；本指南本身仍位於 `02_Harvard_Courses/101_Foundations/`。

@@ -1,650 +1,218 @@
 # HIST4039 科技、創意與音樂 / In the Mix: Technology & Creativity in the Big Business of Music
 
-/** HKU | 6 credits */
+**HKU History | 6 credits | Assessment: 100% coursework**  
+**Instructor listed in the course record:** William Kelson. HKU’s official staff profile describes Kelson as a historian of modern China and the world economy; it does not describe a music-industry specialization.[1]  
+**Course record:** [HKU History undergraduate course descriptions](https://history.hku.hk/ug_cd/). The title, course code, credit value, instructor, and assessment above are retained from this repository’s course record; the HKU catalogue page currently yields no readable text in this research session.
 
-/**Instructor**: William Kelson | Department: History, HKU
-**Official source**: [HKU History Course Description](https://history.hku.hk/ug_cd/)
-**Course Description**: This course examines how changes in recording technology have reshaped the music industry and defined the creative possibilities available to musicians. From mechanical recording devices and analog studio equipment to digital production tools and streaming platforms, the course explores how technological innovation has influenced artistic practices, labor relations, and commercial structures in the music business. Through reading, listening, and their own research, students will explore how recording technologies both enabled new forms of musical expression and imposed constraints shaped by corporate interests and market demands. Emphasizing the intersection of technology, creativity, and capitalism, the course situates popular music within broader histories of media, business, and culture.
-**Assessment**: 100% coursework.
-**Style**: research-based — 犀利、聚焦科技與資本主義如何改造了音樂——從黑膠唱片到 Spotify，誰在控制你的耳朵？
+This self-study guide asks how recording and distribution technologies reorganized musical practice, ownership, work, and listening. It does not assume that technology automatically liberates artists or inevitably subordinates them to firms. The historical task is to identify who controlled each stage and what evidence would alter that account.
 
----
+## Learning route
 
-## 問題 1：5 個核心心智模型
+1. Start with the Library of Congress (LOC) digitized Edison and Berliner collections. Listen to an early recording and inspect its object record.[2][3]
+2. Read Mark Katz’s *Capturing Sound* (2004), then compare it with Jacques Attali’s *Noise* (English translation, 1985) and David Hesmondhalgh’s *The Cultural Industries*, 4th ed. (2019).[4][5][6]
+3. Work through the ten source labs (10SL). Each requires a short claim, an observation from the document or recording, and one limitation.
+4. Submit a 1,500–2,000-word comparative essay or an equivalent audio essay with transcript: compare two media transitions and show how one changed production, distribution, ownership, or listening. Cite at least two primary sources and three named scholars.
 
-### 1. 錄音技術與權力——權力從表演者轉移到唱片公司
-**定義**: 錄音技術的發明根本改變了音樂的權力結構——從現場表演（表演者控制）到錄音製品（唱片公司控制）。1877 年愛迪生發明 phonograph，1888 年柏林納發明 gramophone，這一刻是權力轉移的起點。
+## 5MM: Five mental models
 
-**學者**: **Jacques Attali** — *Noise: The Political Economy of Music* (1977 法文版，1985 英文版)。Attali 從政治經濟學角度分析錄音技術對音樂的控制，是這個領域的先驅理論家。
+### 1. Recording makes sound repeatable, but repeatability is not control by itself
 
-**學者**: **Mark Katz** — *Capturing Sound: How Technology Has Changed Music* (2004, University of California Press)。研究從留聲機到數位時代的錄音技術歷史。
+Edison’s 1877 tinfoil phonograph made sound playback possible; the Library of Congress traces the subsequent shift toward wax cylinders and public entertainment recordings.[2] Berliner’s disc system, patented in the United States on 8 November 1887, used lateral grooves and a disc format. The LOC describes the advantages sought: durable copies and mass reproduction.[3] Reproducibility created new possibilities for circulation, but control depended on patents, manufacturing, capital, and distribution.
 
-**學者**: **William Kelson** (HKU) — 授課導師，專門研究音樂史和科技。
+Katz (2004) calls attention to the ways recording alters performance and listening, not just the device itself.[4] **Question:** when listeners treat a recording as a definitive performance, which musical choices become repeatable and which parts of live performance become less visible?
 
-**驗證**: 
-- **1877 年**: 愛迪生發明 phonograph（留聲機），第一次可以「固定」聲音
-- **1888 年**: 柏林納發明 gramophone（唱片機），建立了大量複製的技術基礎
-- **1902 年**: Enrico Caruso 的錄音（10 美元/張，售出 100 萬張）——第一個百萬銷量唱片，標誌著唱片工業的誕生
-- **1904 年**: Victor Talking Machine Company 和 Columbia Phonograph Company 瓜分市場
-- **1920 年**: 廣播電台出現，音樂進入「免費」時代——但為唱片公司帶來了新的分銷渠道
+### 2. A medium is a commercial arrangement, not just a container
 
-### 2. 唱片工業的商業模式——從 LP 到 CD 到流媒體
-**定義**: 唱片工業從 1900 年代到 2000 年代經歷了多次商業模式轉型：78 rpm 唱片 → LP 唱片 → 卡帶 → CD → MP3 → 流媒體（streaming）。每次技術轉型都伴隨著唱片公司利潤模式的重新配置，而藝術家的報酬往往在每次轉型中減少。
+A cylinder, disc, LP, cassette, CD, download, and stream each combine a format with specific production costs, copying constraints, retail or network channels, and rights. Berliner’s discs made stampable duplication central to his business model; the LOC collection documents his patent, records, papers, and industry development.[3] Hesmondhalgh (2019) argues that cultural industries face distinctive uncertainty: firms invest in a portfolio of works while trying to organize creativity and manage markets.[6]
 
-**學者**: **David Hesmondhalgh** — *The Cultural Industries* (2007, rev. 2019, SAGE)。研究唱片工業的政治經濟學。
+Do not infer artist income from a platform’s per-stream headline. Payments flow to rights holders under agreements; Spotify’s own royalty explainer describes a streamshare system and explicitly distinguishes platform payments from what an individual artist receives.[7] The relevant evidence is the contract, rights chain, and accounting basis.
 
-**學者**: **Keith Negus** — *Producing Pop/Rock* (1992, Oxford University Press)。研究流行音樂工業的創意勞動。
+### 3. Copyright constructs markets and conflicts
 
-**學者**: **Theodor Adorno** — *On Popular Music* (1941)。批判理論家 Adorno 對流行音樂的批判性分析——流行音樂是「標準化」的產品，壓抑創意多樣性。
+Copyright does not simply reward creativity; it defines rights to reproduce, distribute, perform, and license works. A recording may involve distinct compositions and sound recordings, with different owners and licenses. The U.S. Copyright Office’s 2015 *Copyright and the Music Marketplace* documents the complexity of music licensing and proposes reforms.[8]
 
-**驗證**: 
-- **CD 時代（1982-2000）**: CD 售價約 20-25 美元/張，唱片公司拿走約 50% 利潤，藝術家平均獲得約 10-15%
-- **MP3 時代（1999-2010）**: Napster 等 P2P 平台興起，盜版泛濫，唱片工業利潤暴跌
-- **流媒體時代（2010-）**: Spotify 播放 1,000 次約得 3-5 美元，藝術家通常只獲得 20-30% 的收入
+The Ninth Circuit’s 2001 *A&M Records v. Napster* opinion treated unauthorized P2P copying as not fair use in the case before it. It considered purpose, creative nature, copying of whole works, and market evidence; it did not establish that every later digital use has the same outcome.[9] Attali (1985) offers a broader political-economic interpretation: changing forms of musical production and circulation can prefigure changes in social organization.[5]
 
-**數字**: 2023 年全球唱片工業總收入約 500 億美元，流媒體佔約 67%。Spotify 2023 年付給藝術家約 70 億美元——但實際上，Spotify 平台上約 90% 的播放量來自約 10% 的藝術家。
+### 4. New tools redistribute labor as well as creative possibility
 
-### 3. 創意勞動與剝削——唱片合約的不平等權力關係
-**定義**: 錄音工業的核心剝削模式是「錄音合約」（recording contract）——唱片公司墊付錄音成本，藝術家以「未來版税」償還，而實際上大多數藝術家永遠達不到「收支平衡點」。
+Multitrack recording, synthesizers, sampling, and digital audio workstations can expand what performers make possible. They also change who performs, edits, owns, and receives credit for work. Use Katz (2004) to analyze changed performance practices; use Hesmondhalgh (2019) to ask how organizations structure cultural labor. Avoid the shortcut “technology caused genre X”: identify practitioners, institutions, techniques, and evidence in a particular case.
 
-**學者**: **Dave Laing** — *Music and Copyright* (2005, Edinburgh University Press)。研究音樂工業的知識產權問題。
+### 5. Listening is historical practice
 
-**學者**: **Ross** — 研究流媒體經濟學和藝術家報酬問題。
+Portable players, radio, records, headphones, and recommendation systems reorganize where, when, and with whom music is heard. A recording can be replayed privately; radio schedules can create shared listening; streaming interfaces make catalogues searchable while ranking and recommendation mediate discovery. The distinction is not simply “old passive / new active.” Compare a particular audience practice, its sources, and the limits of what a platform’s own account can establish.
 
-**驗證**: 
-- **Prince vs Warner Bros. (1993-1996)**: Prince 試圖擺脫合約控制，但 Warner Bros. 拒絕釋放他的版權——這揭示了唱片合約如何系統性地剝削藝術家的創意控制權
-- **Taylor Swift 從 Spotify 撤歌（2015 年）**: 揭示了流媒體時代藝術家與平台之間圍繞「合理報酬」的嚴重矛盾
-- **Spotify 的藝術家報酬爭議**: 2021 年數據：Spotify 上每流播放 1,000 次，藝術家平均獲得約 0.003-0.005 美元——要達到美國最低工資（每小時 7.25 美元），需要約 150 萬次播放
+## 3DG: Three grounded disagreements
 
-### 4. 流媒體革命——Spotify 代表的平台資本主義
-**定義**: 2010 年代流媒體的興起（Spotify 2008, Apple Music 2015）是自 CD 以來最大規模的唱片工業重組。流媒體對藝術家的報酬遠低於 CD 時代，Spotify 的「播放量」貨幣化模型導致了「垃圾量」（gaming streams）問題。
+### 1. Does recording democratize access or concentrate control?
 
-**學者**: **Simon Frith** — *Sound Effects: Youth, Leisure and the Politics of Rock* (1981, Hutchinson)。流行音樂研究的先驅。
+**Access thesis:** records and digital networks let performances travel beyond a venue and can lower the cost of reaching listeners. The LOC collections document the expanding recorded repertoire and circulation of discs.[2][3]
 
-**學者**: **Mark Perry** — 研究流媒體經濟學。
+**Concentration thesis:** ownership of masters, patents, production facilities, distribution, or recommendation can concentrate bargaining power. Hesmondhalgh (2019) provides a framework for corporate power and cultural production.[6]
 
-**學者**: **Spotify research collective** — Spotify 自己的研究者發表的關於流媒體經濟學的研究。
+**Adjudication:** specify whose access—performers, consumers, or rights holders—and compare access to production, distribution, and income separately. “Democracy” cannot be measured by upload availability alone.
 
-**驗證**: 
-- **Spotify 的價值鏈**: 用戶月費 10 美元 → Spotify 保留 30% → 唱片公司拿走 50-60% → 藝術家獲得 10-20%
-- **K-pop 的全球化**: BTS（HYBE）2023 年 Spotify 播放量超過 200 億次，專輯《4》打破串流記錄——這種全球化背後是 SM Entertainment、YG Entertainment、HYBE 等南韓唱片公司的精確市場策略
-- **中國大陸的流媒體市場**: QQ 音樂、網易雲音樂和蝦米音樂（已關閉）的市場份額競爭——騰訊的版權獨家模式（2015-2021）被中國監管機構（SAMR）打擊
+### 2. Is a sound recording a document of performance or a constructed work?
 
-### 5. 全球南方與音樂工業——被忽略的市場
-**定義**: 唱片工業的歷史長期被「西方中心」主導——但拉丁美洲、非洲和南亞的本地音樂市場規模巨大，且有獨特的運作邏輯。
+**Document thesis:** recording preserves evidence of a performance that might otherwise disappear. An early recording is also a source for vocal style, repertoire, and recording conditions.
 
-**學者**: **Larry Cronk** 和 **Nina Krick** — 研究全球南方市場的音樂工業。
+**Construction thesis:** recording technologies and studio choices shape the recorded event. Editing, microphone placement, take selection, and playback standards influence what listeners hear. Katz (2004) analyzes recording’s effects on musical practices.[4]
 
-**學者**: **Fong** — 研究粵語流行曲（Cantopop）和國語流行曲（Mandopop）。
+**Adjudication:** distinguish the historical event, recording process, surviving object, and later playback. A recording is evidence, not an unmediated window.
 
-**驗證**: 
-- **拉丁美洲市場**: Reggaeton、Salsa 的全球化——2019 年 Latin music 在 Spotify 的播放量增長 43%
-- **非洲市場**: Afrobeats、Amapiano 的全球化——尼日利亞音樂市場規模估計超過 1 億美元
-- **印度市場**: Bollywood 音樂市場規模估計約 13 億美元
-- **中國市場**: 流媒體主導（QQ 音樂、網易雲音樂擁有約 8 億用戶）
+### 3. Did P2P file-sharing primarily infringe rights or expose a broken distribution model?
 
----
+**Rights-holder thesis:** in *A&M Records v. Napster* (2001), the Ninth Circuit affirmed that the file transfers at issue were not fair use, emphasizing non-transformative copying and evidence about the market.[9]
 
+**Market-change thesis:** P2P offered search and access that existing retail channels did not. The court record itself notes Napster’s claimed uses, including sampling and access to owned works, before assessing the actual system and evidence.[9]
 
+**Adjudication:** separate legal holding from historical explanation. The opinion answers a legal dispute; it cannot by itself measure every user’s motivation or prove the long-run effects of piracy on sales.
 
-### Key equations (S.I. units where applicable)
+## 10Q: Ten deep questions
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+1. What does a 19th-century recording preserve, and what does its recording process leave out?
+2. Why did Berliner pursue discs and lateral grooves rather than simply improve the cylinder? What evidence in the LOC collection supports your answer?[3]
+3. How did the transition from office dictation to entertainment affect the business case for phonographs?[2][3]
+4. Does a mass-produced disc make music more accessible, more standardized, or both? Define “accessible” and identify the people who benefit.
+5. How did the LP encourage listeners to understand a sequence of tracks as an album? What contemporary artifacts could test that claim?
+6. In a multitrack studio, where does performance end and production begin? Use a documented recording session, not an abstract claim.
+7. Which copyright interests are involved when a listener streams a cover recording? Separate the composition from the sound recording.[8]
+8. What did the Ninth Circuit actually decide in *Napster* (2001), and which historical questions did the judgment leave open?[9]
+9. How does the platform’s explanation of royalty calculations differ from an artist’s claim about take-home income? Which contract or accounting records are needed to compare them?[7]
+10. Does recommendation software narrow musical discovery or make obscure works more findable? Design a small, reproducible listening comparison and state its limits.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+## 5DD: Five deep dives
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### DD1 — Edison’s phonograph: invention and intended use
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**English.** The LOC account connects Edison’s sound-recording work to telegraphy and telephony, and says he recorded on tinfoil-coated cylinders in 1877. Edison initially set the invention aside, resumed work with wax cylinders in 1887, and his company eventually marketed selections for public entertainment.[2] This sequence complicates a simple story of an invention immediately becoming a music business. The source is an institutional retrospective; students should compare it with Edison’s patents, company records, and surviving recordings.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**中文。** 美國國會圖書館記載，愛迪生的留聲機研究與電報、電話工作有關；他在 1877 年把聲音錄到覆錫紙圓筒上，之後一度擱置，至 1887 年再以蠟筒改良。[2] 公司後來才把預錄內容推向娛樂市場。這段時間差提醒我們：發明不會自動變成成熟商品。閱讀機構的回顧時，仍要回到專利、公司文件與實物錄音。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### DD2 — Berliner’s disc and reproducibility
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**English.** The LOC describes Berliner’s lateral-cut disc method and patent dated 8 November 1887. The disc addressed the durability and reproduction problems associated with soft cylinders; manufacturing exact copies became central to the format’s commercial promise.[3] This did not make the disc a neutral container. It encouraged a system in which a master could generate many consumer copies, while factories, patents, and sales networks determined who could reproduce and sell them.
 
-## 問題 2：3 個根本分歧
+**中文。** 美國國會圖書館指出，柏林納採用橫向刻紋唱片，其美國專利日期為 1887 年 11 月 8 日。唱片方案回應了軟質圓筒耐用度與複製上的限制；大量製作副本於是成為商業前景的一部分。[3] 唱片並非中性的容器。母版可以衍生大量商品，但能否複製和銷售，仍取決於工廠、專利與分銷網絡。
 
-### 分歧 1：流媒體——音樂民主化 vs 藝術家剝削？
-**核心問題**: Spotify 等流媒體平台是「音樂民主化」的工具（讓任何人都可以發布和傳播音樂），還是對藝術家的系統性剝削？
+### DD3 — Copyright as infrastructure
 
-- **A 方（民主化）**: 流媒體讓任何人都可以發布音樂，觸及全球觀眾——這是民主化的勝利
-- **B 方（剝削）**: 流媒體對藝術家的報酬遠低於 CD 時代——Spotify 的商業模式是系統性剝削藝術家的創意勞動
-- **數據**: 要靠 Spotify 謀生，藝術家每月需要約 100 萬次播放——實際上只有約 0.4% 的 Spotify 藝術家能達到這個門檻
+**English.** The Copyright Office’s 2015 report treats music licensing as a system involving distinct works, rights, and intermediaries.[8] A recording can embody a composition and a separately protected sound recording. For a historical case, map the rights before making claims about “the artist’s royalty.” The report is a policy document, so use it for the legal and licensing framework, not as a neutral verdict on whether the system is fair.
 
-### 分歧 2：科技——創意解放者 vs 控制工具？
-**核心問題**: 錄音技術的發明對創意實踐是解放性的（釋放了更多創意可能性）還是控制性的（讓唱片公司能够更有效地剝削藝術家）？
+**中文。** 美國版權局 2015 年報告把音樂授權視為由不同作品、權利與中介構成的制度。[8] 一段錄音可能同時涉及樂曲作品與獨立受保護的錄音。研究歷史個案時，先畫出權利關係，再討論「藝術家版稅」。該文件是政策研究，適合說明授權架構，不是制度公平與否的終局裁決。
 
-- **A 方（解放）**: 錄音技術讓藝術家可以創造以前不可能的聲音——電子音樂、Ambient、Hip-hop 都是錄音技術的產物
-- **B 方（控制）**: 錄音技術讓唱片公司能够固定藝術家的表演，剝奪他們的談判能力——從那一刻起，藝術家的權力就開始衰落
+### DD4 — Napster and the limits of a court decision
 
-### 分歧 3：盜版——盜竊 vs 市場教育的必要代價？
-**核心問題**: 音樂盜版（MP3 盜版、P2P 下載）是對藝術家知識產權的侵犯，還是在數字時代市場結構重構過程中的「必要的」市場教育成本？
+**English.** The Ninth Circuit’s 2001 ruling concerned an injunction and the record before the court. It rejected Napster’s fair-use defense for the transfers described, considering the creative nature of songs, whole-work copying, and evidence about CD sales and digital markets.[9] A judgment can establish the court’s legal reasoning. It cannot substitute for audience history, sales research, or later platform analysis.
 
-- **A 方（盜竊）**: 盜版是對藝術家勞動的盜竊——Napster 等 P2P 平台系統性侵犯了藝術家的版權
-- **B 方（市場教育）**: 盜版幫助建立了數字音樂市場——很多人是通過 Napster 等平台第一次接觸到某些藝術家，後來成為付費用戶
-- **數據**: 2000-2010 年間，唱片工業總收入從約 370 億美元暴跌至約 150 億美元——這種暴跌是盜版導致的，還是市場結構轉型的結果？
+**中文。** 第九巡迴上訴法院 2001 年的判決處理的是初步禁制令與當時提交的證據。法院不接受 Napster 對該等檔案傳輸提出的合理使用抗辯，並考慮歌曲的創作性、整首複製及 CD 銷售和數位市場的證據。[9] 判決可以證明法院如何推理，卻不能代替聽眾史、銷售研究或後來的平台分析。
 
----
+### DD5 — Streaming and the missing denominator
 
-## 問題 3：10 個深度問題
+**English.** Spotify says its royalties are allocated by streamshare and paid to rights holders, who then distribute income under their agreements.[7] Therefore, a single “per-stream rate” is not a universal wage rate. A defensible comparison must specify period, territory, subscription and ad revenue, rights owner, distributor or label deductions, and the artist’s contract. Spotify is a primary source for its own stated process, not an independent audit of every contract.
 
-1. **1877 年愛迪生留聲機的發明**如何改變了「現場表演」的意義？從那時候起，音樂同時存在於兩個「空間」：現場和錄音——這種「雙重存在」如何改變了藝術家和聽眾之間的關係？
+**中文。** Spotify 說明，其版稅按播放份額計算，款項先付予權利人，再按合約分配。[7] 因此，「每次播放的固定單價」不能當成通用工資率。可比較的研究須交代期間、地區、訂閱與廣告收入、權利人、發行或唱片公司扣款，以及藝人合約。Spotify 是其制度說明的一手來源，不是所有合約的獨立審計。
 
-2. **1902 年 Enrico Caruso 的「百萬銷量唱片」**和 **2023 年 BTS 的「Spotify 播放量」**——這兩種「成功」測量標準背後的商業邏輯有什麼根本差異？Caruso 從一張唱片賺了多少錢？BTS 從 200 億次播放量賺了多少錢？
+## 10SL: Ten source labs with model readings
 
-3. **Theodor Adorno 在 1941 年寫的「關於流行音樂」**是 80 多年前的文章——這篇文章對理解當代流媒體音樂經濟還有相關性嗎？Adorno 對流行音樂「標準化」的批判如何適用於今天的演算法推薦？
+For each lab, write 150–250 words: identify source type and date; quote or describe one specific feature; explain what it supports; name one limitation. The model notes below demonstrate a defensible reading rather than a single required interpretation.
 
-4. **從馬克思主義政治經濟學角度**：分析唱片工業的「剩餘價值」是如何被創造和分配的——藝術家的「創意勞動」如何被唱片公司轉化為剩餘價值？這種剝削關係在流媒體時代發生了什麼變化？
+1. **Edison’s 1877 phonograph.** Source: LOC history and collection of Edison recordings.[2] Model reading: the institutional chronology links the tinfoil cylinder to later wax-cylinder and entertainment uses. It supports a transition narrative, not a claim that Edison instantly created a mass music market. Find one digitized recording and describe its sound and catalog metadata.
+2. **Berliner’s gramophone patent, 8 November 1887.** Source: patent specification reproduced by the LOC.[3] Model reading: the patent establishes a technical claim and date. It cannot alone prove commercial adoption. Compare the patent diagram or claims with the LOC’s explanation of disc production.
+3. **Berliner, “The Gramophone.”** Source: LOC essay on early recording devices and discs.[3] Model reading: compare the author’s account of cylinders’ limitations with the practical choices in Berliner’s process. Mark which statements are retrospective interpretation and which refer to a dated patent or object.
+4. **Early recorded sound as an object.** Source: one Edison or Berliner audio item in the LOC catalogue.[2][3] Model reading: listen twice, first for musical content and then for surface noise, duration, and vocal or instrumental technique. Metadata identifies a surviving object; it does not reveal every condition of the original session.
+5. **“A&M Records v. Napster,” 2001.** Source: Ninth Circuit opinion, 239 F.3d 1004.[9] Model reading: separate facts alleged, district-court ruling, appellate reasoning, and holding. Do not summarize “Napster was illegal” without specifying the conduct and legal issue.
+6. **Copyright and the Music Marketplace, 2015.** Source: U.S. Copyright Office report.[8] Model reading: map the different licensing interests for compositions and sound recordings. Because it is a policy report, identify the reform agenda alongside its evidence.
+7. **Attali, *Noise*, 1985 English edition.** Source: publisher description and book.[5] Model reading: treat Attali’s account as a theoretical proposition linking music and political economy. Test it against one concrete format transition rather than citing it as proof of a specific business fact.
+8. **Katz, *Capturing Sound*, 2004.** Source: scholarly monograph.[4] Model reading: select one “phonograph effect” and trace how it changes musicians’ practice or listeners’ habits. Do not reduce the book to a claim that technology alone determines music.
+9. **Hesmondhalgh, *The Cultural Industries*, 4th ed., 2019.** Source: SAGE contents and overview.[6] Model reading: use its chapters on ownership, digital networks, creativity, and labor to frame the institutional question. Then test that framework against primary evidence from a specific company or contract.
+10. **Spotify’s royalty explanation.** Source: Spotify Loud & Clear and process explainer.[7] Model reading: the company explains payment to rights holders through streamshare; it does not promise a fixed per-play rate to every artist. Treat it as evidence of corporate self-description and compare with contracts, artist statements, and independent research.
 
-5. **K-pop 的全球化**: BTS 和 BLACKPINK 如何成為全球流行音樂現象？這種全球化背後的唱片公司策略（SM Entertainment, YG Entertainment, HYBE）與好萊塢的全球化策略有什麼相似之處？
+## 5MR: Five historical diagrams
 
-6. **中國大陸的流媒體音樂市場**: QQ 音樂、網易雲音樂和蝦米音樂（已關閉）在中國大陸的市場份額競爭，如何反映了中國政府對內容平台的政治管控？騰訊的版權獨家模式（2015-2021）如何被中國監管機構（SAMR）打擊？
+### MR1 — Recording and circulation timeline
 
-7. **AI 生成音樂**: 當人工智能可以根據你的「口味」自動生成音樂時，唱片公司和藝術家的角色會發生什麼根本性變化？誰擁有 AI 生成音樂的版權？這個法律真空如何填補？
-
-8. **香港流行音樂（Cantopop）的黃金時代（1970-1990）**: 許冠傑、張國榮、Beyond 等藝術家如何從「錄音工業技術限制」和「創意商業需求」的張力中創造了一種獨特的本地流行音樂形式？
-
-9. **從 Jacques Attali 的「噪音政治經濟學」角度**：分析當代「粉絲文化」（fan culture）如何成為了唱片公司和藝術家之間新興的第三力量？粉絲的「應援」文化對藝術家報酬有什麼影響？（例如：K-pop 粉絲的「專輯購買」帮助 BTS 打榜）
-
-10. **Spotify 與中國市場的缺席**: 為什麼 Spotify 沒有進入中國大陸市場？這背後的政治和經濟原因是什麼？這種缺席如何影響了中國本土流媒體平台的發展軌跡？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 錄音技術與權力
-
-### 1.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 | 關鍵年份 |
-|---|---|---|---|
-| Phonograph (Edison) | 留聲機（愛迪生） | 聲音的首次固定 | 1877 |
-| Gramophone (Berliner) | 唱片機（柏林納） | 大量複製的技術基礎 | 1888 |
-| Recording industry | 錄音工業 | 唱片公司和藝術家的權力關係 | 1900- |
-| Sound fixation | 聲音固定 | 現場表演 vs 錄音製品 | 1877 |
-
-### 1.3 袁騰飛式犀利觀察
-1877 年愛迪生發明留聲機時，全世界的音樂家都沒有意識到這意味著什麼。
-
-留聲機不僅是「錄下聲音」的工具——它是權力轉移的工具。在留聲機發明之前，音樂的權力在表演者手裏；留聲機發明之後，權力轉移到了能夠控制錄音設備和分銷渠道的人手裏。
-
-從那一刻起，「音樂」這種人類最本能的表達形式，就被納入了資本主義的生產-分銷-消費循環——而這個循環的利潤，主要被唱片公司和投資者拿走了。
-
-藝術家從「權力中心」變成了「可以被替換的產品」——這是錄音技術發明帶來的最深刻轉變。
-
-### 1.5 圖解：錄音技術的權力轉移
-```mermaid
-graph LR
-    A[Pre-1877: Live performance<br/>1877年前：現場表演] -->|Edison phonograph 1877| B[1900-1960: Recording era<br/>1900-1960：錄音時代]
-    B -->|CD technology 1982| C[1980-2000: CD era<br/>1980-2000：CD時代]
-    C -->|MP3 & P2P 1999| D[2000-2010: Digital crisis<br/>2000-2010：數位危機]
-    D -->|Spotify 2008| E[2010-present: Streaming era<br/>2010-：流媒體時代]
-    
-    A --> A1[Performer power<br/>表演者權力<br/>Full creative control<br/>完全創意控制]
-    B --> B1[Record company power<br/>唱片公司權力<br/>Distribution monopoly<br/>分銷壟斷]
-    C --> C1[Peak corporate power<br/>唱片公司權力高峰<br/>Physical media monopoly<br/>實體媒體壟斷]
-    D --> D1[Transition chaos<br/>過渡時期混亂<br/>Piracy explosion<br/>盜版爆炸]
-    E --> E1[Platform power<br/>平台權力<br/>Spotify, Apple Music, Tencent<br/>平台主導價值鏈]
-    
-    style A fill:#9f6
-    style B1 fill:#f96
-    style C1 fill:#f96
-    style E1 fill:#c00,color:#fff
-```
-
----
-
-## 2. 唱片工業的商業模式
-
-### 2.1 錄音工業利潤分配的歷史變遷
-| 年代 | 主要媒介 | 藝術家報酬比例 | 唱片公司份額 |
-|---|---|---|---|
-| 1900-1950s | 78 rpm, 78s | 約 5-10% 版税 | 約 50% |
-| 1950s-1980s | LP, vinyl | 約 10-15% 版税 | 約 40-50% |
-| 1982-2000 | CD | 約 10-15% 版税 | 約 40-50% |
-| 2000-2010 | Digital downloads | 約 10-15% 版税 | 約 30-40% |
-| 2010- | Streaming | 約 20-30% of platform revenue | 約 50-60% |
-
-### 2.2 圖解：流媒體平台的價值鏈
-```mermaid
-graph LR
-    A[User pays $10/month<br/>用戶月費10美元] --> B[Spotify keeps 30%<br/>Spotify留30%<br/>Operating costs + profit<br/>運營成本+利潤]
-    A --> C[Record companies 50-60%<br/>唱片公司獲50-60%<br/>Sony, Universal, Warner<br/>三大唱片公司]
-    A --> D[Artists: 10-20%<br/>藝術家：10-20%<br/>After label deduction<br/>唱片公司扣減後]
-    
-    D --> E[1000 plays = $3-5<br/>1000播放=3-5美元]
-    E --> F[Need 1 million plays/month<br/>每月需要100萬播放<br/>To earn US minimum wage<br/>才能達到美國最低工資]
-    
-    C --> G[Major labels negotiate<br/>大唱片公司談判能力強]
-    G --> H[Indie labels get less<br/>獨立唱片公司獲得更少]
-    
-    style A fill:#9f6
-    style E fill:#f66
-    style D fill:#f90
-```
-
----
-
-## 3. 創意勞動與剝削
-
-### 3.1 圖解：唱片合約的剝削邏輯
-```mermaid
-flowchart LR
-    A[Recording contract<br/>錄音合約] --> B[Record company advances<br/>唱片公司墊付錄音成本]
-    B --> C[Artist records album<br/>藝術家錄製專輯]
-    C --> D[Company keeps 50%+<br/>公司保留50%以上利潤]
-    D --> E[Artist repays advance<br/>藝術家償還墊付成本]
-    E -->|Most artists never recoup| F[Artist earns nothing<br/>藝術家分文未得]
-    E -->|But artist still owns| G[Master recordings<br/>母帶所有權歸公司]
-    F --> H[Company: Profit<br/>公司：盈利]
-    
-    style A fill:#f96
-    style G fill:#c00,color:#fff
-    style H fill:#f66
-```
-
----
-
-## 4. 流媒體革命
-
-### 4.1 全球音樂市場份額（2023）
-| 市場 | 份額 | 主要平台 |
-|---|---|---|
-| 美國 | 40% | Spotify, Apple Music, Amazon |
-| 西歐 | 25% | Spotify dominant |
-| 亞洲 | 20% | QQ Music, Spotify, JOOX |
-| 拉丁美洲 | 10% | Spotify, YouTube Music |
-| 其他 | 5% | Various |
-
-### 4.2 圖解：全球音樂市場的地緣政治
-```mermaid
-graph LR
-    subgraph "Global South music markets"
-        A1[Latin America<br/>拉丁美洲<br/>Reggaeton, Salsa<br/>Streaming growth 43%/yr]
-        A2[Africa<br/>非洲<br/>Afrobeats, Amapiano<br/>Nigerian market $100M+]
-        A3[South Asia<br/>南亞<br/>Bollywood music<br/>Bollywood: $1.3B industry]
-        A4[China<br/>中國<br/>Streaming dominance<br/>QQ Music, NetEase<br/>800M users]
-    end
-    
-    subgraph "Western music industry"
-        B1[US/Europe<br/>美國/歐洲<br/>Streaming saturated<br/>Spotify dominates]
-        B2[Indie artists<br/>獨立藝術家<br/>Struggle for visibility<br/>為可見度掙扎]
-    end
-    
-    A4 --> C[Tencent Music: 900M users<br/>騰訊音樂：9億用戶]
-    B1 --> D[Spotify: 500M users<br/>Spotify：5億用戶]
-    
-    style A1 fill:#9f6
-    style A4 fill:#f96
-    style B1 fill:#f90
-```
-
----
-
-## 5. AI 與音樂的未來
-
-### 5.1 AI 生成音樂的倫理和法律問題
-| 問題 | 描述 |
-|---|---|
-| 版權歸屬 | AI 生成音樂誰擁有版權？訓練 AI 的藝術家是否有權主張？ |
-| 藝術家替代 | 如果 AI 可以生成「足夠好」的音樂，唱片公司和藝術家的角色是什麼？ |
-| 市場影響 | AI 生成音樂會進一步压低藝術家的報酬嗎？ |
-| 創意多樣性 | AI 會導致音樂的「標準化」加劇嗎？ |
-
-### 5.2 圖解：錄音技術的進化
 ```mermaid
 timeline
-    title Evolution of Recording Technology
-    1877 : Edison phonograph<br/>Sound fixation begins
-    1888 : Berliner gramophone<br/>Mass reproduction
-    1920 : Radio broadcasting<br/>Free music era
-    1948 : LP long-playing record<br/>Album format
-    1958 : Stereo sound<br/>Immersive listening
-    1963 : Cassette tape<br/>Portability
-    1982 : CD player<br/>Digital audio
-    1999 : MP3 / Napster<br/>Digital piracy
-    2003 : iTunes Store<br/>Legal digital sales
-    2008 : Spotify launch<br/>Streaming era
-    2015 : Apple Music<br/>Platform competition
-    2020 : AI-generated music<br/>Ethical crisis
+    title Sound recording and music circulation / 錄音與音樂流通
+    1877 : Edison tinfoil phonograph / 愛迪生覆錫紙留聲機
+    1887 : Berliner gramophone patent / 柏林納留聲機專利
+    1890s : Recorded entertainment market develops / 預錄娛樂市場發展
+    1948 : LP introduced by Columbia Records / 哥倫比亞推出LP
+    1982 : Commercial compact disc launch / CD商業推出
+    1999 : Napster founded / Napster成立
+    2001 : Ninth Circuit Napster ruling / 第九巡迴法院裁決
+    2008 : Spotify launches in six European markets / Spotify於六個歐洲市場推出 [10]
 ```
 
----
-
-# 總結
-
-1. **錄音技術的發明不是「中性的」科技進步**: 它是權力轉移的工具——把音樂的控制權從表演者手中轉移到唱片公司手中。1877 年愛迪生發明 phonograph 的那一刻，就決定了音樂與資本主義結合的命運。
-
-2. **唱片工業的商業模式是系統性的創意剝削**: 從 1900 年代的「版税預支」到 2020 年代的「流媒體播放量」，唱片公司和平台持續拿走音樂價值鏈的最大份額。藝術家從「權力中心」變成了「可以被替換的產品」。
-
-3. **流媒體時代對藝術家的報酬實際上低於 CD 時代**: Spotify 每千次播放付 3-5 美元，而 CD 時代藝術家平均獲得約 1-2 美元/張專輯的版税（考慮通脹調整後更高）。要靠 Spotify 謀生，藝術家每月需要約 100 萬次播放——實際上只有約 0.4% 的 Spotify 藝術家能達到這個門檻。
-
-4. **香港流行音樂的黃金時代是技術限制與創意自由的獨特產物**: 在數位複製技術出現之前，現場表演和錄音製品同時存在，這種「雙重存在」催生了獨特的本地流行音樂美學。許冠傑、張國榮、Beyond 等藝術家的遺產，在流媒體時代被重新發現。
-
-5. **AI 生成音樂預示了唱片工業的下一個根本性轉型**: 當技術可以根據用戶口味自動生成「定制音樂」時，「藝術家」這個概念本身可能會被重新定義——但這種「定義」的遊戲規則，由誰來定？
-
-**最後問題**: 如果你是 1902 年的 Enrico Caruso，你會如何利用自己的「百萬銷量」唱片談判更好的合約？
-
----
-
-## 延伸閱讀與補充
-
-### 香港流行音樂史（Cantopop）深度書單
-
-| 書名 | 作者 | 年份 | 核心內容 |
-|---|---|---|---|
-| *Hong Kong Cantopop: A Concise History* | Edward Lee | 2017 | 粵語流行曲的歷史概述 |
-| *Cantopop: The Voice of Hong Kong* | Various | 2019 | Rolling Stone 特刊 |
-| *Music at the Margins* | William Kelson (course instructor) | Various | HKU 課程指定讀物 |
-
-### 全球流媒體市場數據（2023）
-| 平台 | 用戶數 | 市場份額 | 藝術家報酬爭議 |
-|---|---|---|---|
-| Spotify | 5 億 | 31% | 每千次播放 $3-5 |
-| Apple Music | 1 億 | 15% | 比 Spotify 略高 |
-| Amazon Music | 8,200 萬 | 13% | Prime 捆綁銷售 |
-| Tencent Music | 9 億 | 中國市場 | 版權獨家模式 |
-| YouTube Music | 8,000 萬 | 8% | 視頻廣告收入 |
-
-### 粵語流行曲黃金時代（1974-1996）的關鍵年份
-| 年份 | 事件 | 意義 |
-|---|---|---|
-| 1974 | 許冠傑《鬼馬雙星》 | Cantopop 商業化起點 |
-| 1978 | 許冠傑《財神到》 | 粵語流行曲主流化 |
-| 1983 | 張國榮《風繼續吹》 | 「四大天王」時代的開始 |
-| 1986 | Beyond《海闘天空》 | 搖滾樂的突破 |
-| 1990 | 四大天王崛起 | 偶像工業化時代 |
-| 1997 | 回歸，張國榮離世 | 黃金時代的結束信號 |
-
-**自學建議**: 配合 Jacques Attali 的 *Noise* (1977) + David Hesmondhalgh 的 *The Cultural Industries* (2019) + Mark Katz 的 *Capturing Sound* (2004)，輸出音樂工業分析到 `06_Reading_Notes/`。
-
----
-
-## 香港音樂研究的其他 HKU 課程推薦
-
-| 課程 | 授課 | 內容 |
-|---|---|---|
-| MUSI2088 | Music, AI, and the Future of Creativity | AI 與音樂創意的未來 |
-| HIST4039 | William Kelson | 科技、創意與音樂工業 |
-| CCHU9003 | Music and Global Politics | 音樂與全球政治（從貝多芬到 Beyoncé） |
-
-**版權所有 © HKU History Self-Study**
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### MR2 — From performance to a reproducible commodity
+
+```mermaid
+flowchart LR
+    P[Performance / 現場演奏] --> R[Recording process / 錄音過程]
+    R --> M[Master object / 母版]
+    M --> C[Copies or licensed files / 複製品或授權檔案]
+    C --> D[Retail, broadcast, network / 零售、廣播、網絡]
+    D --> L[Listening practice / 聆聽方式]
+    R -. choices shape sound .-> S[Editing, takes, equipment / 剪輯、錄次、器材]
+    M -. ownership .-> O[Rights holders / 權利人]
+    O -. licenses and contracts .-> D
+```
+
+### MR3 — Copyright and Napster: evidence-to-decision chain
+
+```mermaid
+flowchart TD
+    A[Users exchange MP3 files / 使用者交換MP3] --> B[Rights holders allege infringement / 權利人指控侵權]
+    B --> C[District court grants preliminary injunction / 地方法院頒初步禁制令]
+    C --> D[Napster appeals / Napster上訴]
+    D --> E[9th Circuit examines fair use factors / 上訴法院檢視合理使用因素]
+    E --> F[2001: fair-use defense rejected for transfers at issue / 2001：該等傳輸不構成合理使用]
+    E --> G[Historical questions remain: motives, adoption, markets / 歷史問題仍待其他證據回答]
+```
+
+### MR4 — Competing explanations of technological change
+
+```mermaid
+flowchart LR
+    T[New technology / 新技術] --> A[Lower copying or distribution barriers / 降低複製或流通門檻]
+    T --> B[New ownership and gatekeeping / 新的所有權與把關]
+    A --> C[More access? / 接觸機會增加？]
+    B --> D[More concentration? / 權力更集中？]
+    C --> E[Compare actual users, rights, income / 比較實際使用者、權利與收入]
+    D --> E
+```
+
+### MR5 — What to count in a streaming payment claim
+
+```mermaid
+flowchart LR
+    U[Listener streams / 聽眾播放] --> P[Platform revenue pool / 平台收入池]
+    P --> S[Streamshare calculation / 播放份額計算]
+    S --> H[Rights holder payment / 支付予權利人]
+    H --> C[Contract deductions and splits / 合約扣款與分配]
+    C --> A[Artist receipts / 藝人實收]
+    X[Territory, period, subscription/ad mix / 地區、期間、訂閱與廣告比例] --> S
+    Y[Master and composition rights / 母帶與作品權利] --> H
+```
+
+## Assessment and marking guide
+
+**Essay prompt:** Choose two technologies or distribution systems covered here. Explain one change in musical practice and one change in ownership, labor, or access. Use at least two primary sources and three named scholars with publication years. Distinguish what the sources establish from your interpretation.
+
+**Audio essay option:** 8–10 minutes, with transcript and a source list. Include a close reading of at least one recording or legal/technical document; make clear what listeners can hear or read directly and what you infer.
+
+**Marking criteria:** chronology and factual accuracy (25%); close source analysis (25%); engagement with competing interpretations (20%); evidence-led argument (20%); clear bilingual terminology and citations (10%).
+
+## References
+
+[1]: https://www.sof.arts.hku.hk/williamrkelson "William R. Kelson, HKU Society of Fellows"
+[2]: https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/ "History of Edison Sound Recordings, Library of Congress"
+[3]: https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/ "The Gramophone, Emile Berliner Collection, Library of Congress"
+[4]: https://search.worldcat.org/title/Capturing-sound-:-how-technology-has-changed-music/oclc/55147214 "Mark Katz, Capturing Sound: How Technology Has Changed Music, 2004"
+[5]: https://www.upress.umn.edu/9780816612871/noise/ "Jacques Attali, Noise: The Political Economy of Music, University of Minnesota Press, 1985"
+[6]: https://sk.sagepub.com/book/mono/the-cultural-industries-4e/toc "David Hesmondhalgh, The Cultural Industries, Fourth Edition, SAGE, 2019"
+[7]: https://loudandclear.byspotify.com/process/ "Spotify Loud & Clear: The Process"
+[8]: https://www.copyright.gov/policy/musiclicensingstudy/copyright-and-the-music-marketplace.pdf "U.S. Copyright Office, Copyright and the Music Marketplace, 2015"
+[9]: https://www.copyright.gov/fair-use/summaries/a&mrecords-napster-9thcir2001.pdf "A&M Records, Inc. v. Napster, Inc., 239 F.3d 1004, Ninth Circuit, 2001"
+
+[10]: https://newsroom.spotify.com/spotify-timeline/ "Spotify: A Visual History, Spotify Newsroom"

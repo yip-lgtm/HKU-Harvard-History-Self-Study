@@ -1,741 +1,196 @@
-# GenEd 1160
-**Harvard Gets Medieval**
+# GenEd 1160 — Harvard Gets Medieval
 
-優先級：★
+**類別：** Harvard Foundations｜歷史與物質文化  
+**授課教師：** Daniel Lord Smail｜**官方頁所列學期：** Spring 2026  
+**自學範圍：** 約 500 年至約 1500 年的西歐亞與北非；以物件切入，不把「中世紀」當作單一、普世階段。  
+**本文件用途：** 課程自學指南與作品集任務地圖，不是逐週官方 syllabus。官方課程以五個模組、五件哈佛藏品中的物件／圖像／文本為起點，研究其取得史及原生語境，涵蓋技術、經濟、社會關係、信仰、貿易與權力；學期成果包括虛擬展覽與博物館藏品增補提案。[Harvard Gen Ed 課程頁](https://gened.college.harvard.edu/directory/harvard-gets-medieval/)｜[Harvard History 課程頁](https://history.fas.harvard.edu/class/gened-1160-harvard-gets-medieval)
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+## 使用方式｜How to use this guide
 
-- （待填寫）
+選一件可查閱的中世紀物件，以其製造、使用、流通、收藏四段生命史作研究主軸。下列 5MM、3DG、10Q、5DD、10SL、5MR 是可執行的自學架構，不冒稱 Harvard 官方課程週次或指定閱讀。先讀官方館藏紀錄及一件同期文本，再用具名學者的研究檢驗解釋，最後完成虛擬展覽標籤與藏品建議書。
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+Choose one accessible medieval object and trace its making, use, circulation, and collecting. The 5MM, 3DG, 10Q, 5DD, 10SL, and 5MR below form a workable independent-study structure; they are not represented as Harvard’s official weekly syllabus or assigned readings. Begin with a collection record and a contemporary text, test interpretations against named scholarship, and finish with a virtual-exhibition label and an acquisition proposal.
 
-- （待填寫）
+## 5MM｜五個核心心智模型 / Five mental models
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+1. **物件是證據，也是一個問題。** 材料、磨損、尺寸、圖像、銘文和修補痕跡能回答不同問題；保存狀態不等於原始用途。將物件與製作技術、使用者、場景及文本互證。Thomas J. M. Johnson 的研究提醒，對物質文化的分析必須從實物特徵推論，而非把物件當作插圖。  
+   **Objects are evidence and questions.** Material, wear, scale, imagery, inscription, and repair answer different questions; survival does not establish original use. Test an object against techniques, users, settings, and texts.
 
-1. （待填寫）
+2. **物件的生命史跨越中世紀與現代。** 採集、交易、掠取、捐贈、分類、修復與展出，會改變物件意義。Harvard 課程明確把十九世紀以來的蒐藏史納入問題：誰把「中世紀」帶進大學，哪些地區與材料因此可見？  
+   **An object’s biography crosses the medieval and modern.** Acquisition, trade, plunder, donation, cataloguing, conservation, and display change meaning. The course explicitly asks how Harvard’s collecting since the nineteenth century shaped what counts as medieval.
 
-# GenEd1160 中世紀物質文化 / Harvard Gets Medieval: Material Culture
-**學期**：500-1500
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+3. **技術與材料嵌在制度和勞動中。** 羊皮紙、金屬、陶土、顏料、玻璃和石材需要資源、技能、能源與交換網絡。不要由精工直接推斷作者身分或「繁榮」；追問誰出資、誰製作、誰取得使用權。  
+   **Technology and materials are embedded in institutions and labor.** Parchment, metal, pottery, pigment, glass, and stone depend on resources, skill, energy, and exchange. Fine workmanship alone does not identify a maker or prove general prosperity; ask who financed, made, and controlled the object.
 
----
+4. **信仰透過物質實踐，而非只透過教義運作。** 聖物匣、朝聖瓶、祭壇器具與圖像把抽象信念帶入觸摸、觀看、移動與交換。Carolyn Walker Bynum（1987）研究中世紀女性的飲食與身體虔敬；Michael Camille（1992）分析邊緣圖像如何挑戰單一的宗教／世俗分類。  
+   **Belief worked through material practice, not doctrine alone.** Reliquaries, pilgrim flasks, liturgical objects, and images made beliefs tangible through touch, sight, movement, and exchange. Carolyn Walker Bynum (1987) studied food and female bodily devotion; Michael Camille (1998) examined how marginal imagery unsettles simple sacred/secular divisions.
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+5. **「中世紀」既是歷史時段，也是後世製造的標籤。** 約 500–1500 只是研究便利的界線；地中海、北非、伊斯蘭世界、拜占庭及拉丁歐洲並不同步。Daniel Lord Smail（2008）主張把深層時間納入人類史；比較時須說明地理範圍、年代和採用的「中世紀」定義。  
+   **“The Middle Ages” is both a period and a later label.** c. 500–1500 is a useful working frame, not a universal clock. Mediterranean, North African, Islamic, Byzantine, and Latin European histories did not move in lockstep. Daniel Lord Smail (2008) argues for deep time in human history; every comparison should state its geography, dates, and definition.
 
-1. **物質文化作為歷史證據**
-   **物質文化作為歷史證據**
+## 3DG｜三個史學分歧 / Three historiographical disagreements
 
-2. **修道院經濟**
-   **修道院經濟**
+1. **物件能否代表日常生活？ / Can an elite object represent ordinary life?** 一方以精英委託的手稿、金工品作技術與信仰研究的高密度證據；另一方指出倖存物件偏向富裕機構、特殊用途與後世收藏者。以館藏來源、考古脈絡、同類物件及非精英文本檢驗代表性，不能把「保存下來」等同「普遍存在」。
 
-3. **城堡與封建**
-   **城堡與封建**
+2. **宗教物件是虔敬媒介還是權力資產？ / Were devotional objects media of piety or assets of power?** 聖物及其容器可承載禱告、療癒與共同體記憶；同時也能帶來朝聖流量、捐獻、聲望與政治合法性。Bynum（1987）強調身體與物質虔敬；Patrick Geary（1978）研究中世紀聖物的流通、挪移及其社會後果。兩種解釋可同時成立，須由物件、儀式記錄和流通證據判斷。
 
-4. **大學的誕生**
-   **大學的誕生**
+3. **博物館展示是在保存還是在重塑？ / Does museum display preserve or remake the past?** 收藏與保存讓脆弱物件可被研究；但來源不對稱、分類標籤和展櫃也會把多語、多信仰世界縮減成「歐洲中世紀」。Harvard 課程把物件入藏史納入分析。以館方來源記錄與物件原生脈絡對讀，評估歸屬、缺藏和再詮釋，而非把當代展覽視為透明窗口。
 
-5. **中世紀的多元性**
-   **中世紀的多元性**
+## 10Q｜十個深度理解問題 / Ten deep-understanding questions
 
----
+1. 你選的物件由什麼材料製成？哪些可觀察特徵能支援製作地、用途或年代的主張？哪項仍只是推論？
+2. 物件最早的使用場景是什麼？誰能觸摸、觀看、持有或拒絕它？
+3. 哪些技術、能源與勞動使它成為可能？從物件外觀能推知什麼，不能推知什麼？
+4. 物件的圖像或銘文如何安排觀者、信眾、異教者或統治者的位置？
+5. 物件如何參與貿易、朝聖、外交、戰爭或知識傳播？提出一條可查證的路徑。
+6. 保存下來的這件物品代表誰？哪些人及易腐材料在館藏中失聲？
+7. 它在中世紀與現代各經歷哪些轉手、修復、挪用或重新命名？證據是哪一種？
+8. 以一件同期第一手文本對照物件，兩者在哪些地方互相支持，在哪些地方彼此抵觸？
+9. 以 Bynum（1987）、Camille（1998）或 Geary（1978）的一項論點解釋物件；若改採另一位學者的框架，解釋有何改變？
+10. 若只能為今日博物館增藏一件物件或一組相關材料，你會選什麼以修正目前的敘事？說明標準、證據與倫理考量。
 
+## 5DD｜五個深度研讀 / Five deep dives
 
+### DD1｜物件生命史：製作、使用、收藏 / Object biography: making, use, collecting
 
-### Key equations (S.I. units where applicable)
+**中文：** 將分析拆成三個可分辨的層次：物件自身的材料與製作痕跡；它在原生社會中的使用、交換與象徵；以及它被挖掘、購藏、捐贈或展出的現代歷史。Harvard Gen Ed 1160 從哈佛藏品中的物件出發，先問其如何入藏，再回到中世紀脈絡。這個次序避免把現代館藏位置誤當作原始語境。記錄每一段所用證據，並標明推論的不確定程度。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**English:** Separate three layers: material and making; use, exchange, and meaning in the object’s earlier society; and its modern excavation, purchase, donation, or display. Gen Ed 1160 begins with Harvard-held objects, asks how they entered the collection, and then returns to medieval contexts. This sequence prevents a present museum location from masquerading as original context. Record the evidence for each phase and mark the strength of each inference.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### DD2｜工藝、勞動與供應鏈 / Craft, labor, and supply chains
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**中文：** 物件不是孤立的「發明」。羊皮紙手稿牽涉動物皮革處理、書寫材料、抄寫與贊助；金屬器牽涉礦料、冶煉、工匠與交換。追問資源從何而來、技能如何傳承、成品由誰控制。若沒有製作帳簿或工匠署名，勿將風格歸屬寫成確定作者。把實物痕跡、考古出土情境與同期規章或帳目相互核對。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**English:** An object is not an isolated “invention.” A parchment manuscript involves animal-skin processing, writing materials, scribal labor, and patronage; metalwork involves ore, smelting, craft skill, and exchange. Ask where resources came from, how skills were transmitted, and who controlled the finished object. Without workshop records or signatures, do not convert stylistic attribution into certain authorship. Compare physical traces with archaeological context and contemporary rules or accounts.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### DD3｜圖像、信仰與身體 / Images, belief, and the body
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**中文：** 圖像不只是教義的插圖。聖像、聖物容器與朝聖物可組織觀看、觸摸、祈禱和移動。Bynum（1987）的身體史提醒我們，飲食、疾病和身體紀律也構成宗教實踐；Camille（1998）則讓研究者注意手稿邊緣、怪誕圖像與觀看秩序。分析時分開「圖像描繪什麼」和「觀者如何使用它」兩個問題，並尋找儀式文本或使用痕跡作證。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**English:** Images are not merely illustrations of doctrine. Icons, reliquaries, and pilgrimage objects organized looking, touching, prayer, and movement. Bynum’s bodily history (1987) shows how food, illness, and discipline were part of religious practice; Camille (1998) draws attention to manuscript margins, grotesque images, and visual order. Separate what an image depicts from how viewers used it, and seek ritual texts or wear evidence.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+### DD4｜流通、接觸與多重世界 / Circulation, contact, and connected worlds
 
-### 分歧 1：中世紀 — 黑暗 vs 光明 / Middle Ages — Dark or Bright
-**核心問題 / Core question**: 中世紀是黑暗時代還是文化高峰？
+**中文：** 「中世紀」的物件可能跨越語言、宗教和政治邊界。追蹤材質來源、工藝相似性、銘文語言、出土地及後世移動，可提出接觸假說；但相似風格不自動證明直接影響。比較拉丁、希臘、阿拉伯等文獻或館藏脈絡，說明交流者與中介制度。將接觸寫成可檢驗的路徑，而非文明互相隔絕或單向傳播的故事。
 
-- **一方觀點** / **Side A**: A: 黑暗 — 戰亂、宗教蒙昧
-- **另一方觀點** / **Side B**: B: 光明 — 大教堂、托馬斯・阿奎那、巴黎大學
+**English:** Medieval objects could cross linguistic, religious, and political boundaries. Material provenance, shared techniques, inscriptions, findspots, and later movement can support hypotheses of contact, but stylistic resemblance alone does not prove direct influence. Compare Latin, Greek, and Arabic records or collection contexts and identify intermediaries. Describe contact as a testable route, not a story of sealed civilizations or one-way transmission.
 
-### 分歧 2：封建制度 — 真實 vs 神話 / Feudalism — Real or Myth
-**核心問題 / Core question**: 封建制度是歷史真實還是後人神話？
+### DD5｜收藏政治與新策展 / Collection politics and new curation
 
-- **一方觀點** / **Side A**: A: 真實 — 領主、附庸、封地
-- **另一方觀點** / **Side B**: B: 神話 — 1960 年代歷史學家 Marc Bloch 證明複雜得多
+**中文：** 現存館藏受捐贈者興趣、採購市場、殖民權力、保存偏差與機構分類影響。Digital Bodleian 明言，其藏品組成深受藏家與後來入藏史左右，正好示範收藏本身也是史料。策展不是把「正確背景」貼上去即可；須交代物件來源、權利、缺失聲音及如何與今日觀眾對話。提案可建議補入來源地社群觀點、日常材料或多語標籤。
 
-### 分歧 3：大學 — 教會 vs 現代 / Universities — Church or Modern
-**核心問題 / Core question**: 中世紀大學是教會機構還是現代知識殿堂？
+**English:** Surviving collections reflect donor interests, markets, imperial power, preservation bias, and institutional categories. Digital Bodleian notes that collectors and later acquisition histories shaped its holdings, showing that collecting is itself historical evidence. Curation requires more than adding a “correct” label: disclose provenance, rights, missing voices, and the object’s present audience. A proposal might add source-community perspectives, everyday materials, or multilingual interpretation.
 
-- **一方觀點** / **Side A**: A: 教會 — 神學主導、教皇特許
-- **另一方觀點** / **Side B**: B: 現代 — 理性辯論、自然哲學
+## 10SL｜十個史料實作與參考答案 / Ten source labs with model answers
 
----
+每題先描述證據，再作有限度推論。模型答案提供可辯護方向，不是唯一解。Primary sources are read as situated evidence, not transparent statements of fact.
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+1. **Harvard 藏品頁｜Collection record.** 讀官方課程頁，列出課程如何處理物件。**參考答案：** 五模組各以一件館藏物件、圖像或文本開題；課程從取得史轉入原生脈絡，期末包括虛擬展覽和藏品建議。這是課程描述，不是完整逐週大綱。[Harvard Gen Ed](https://gened.college.harvard.edu/directory/harvard-gets-medieval/)  
+   Read the official course description. It specifies five object-led modules, acquisition and medieval contexts, a virtual gallery, and a collection proposal; it is not a week-by-week syllabus.
 
-1. 為什麼 **物質文化作為歷史證據** 是理解 中世紀物質文化 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 修道院經濟 在多大程度上決定了 Harvard Gets Medieval: Material Culture 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 城堡與封建 與 大學的誕生 之間的張力如何形塑了 500-1500 的關鍵轉折？
-4. 如果把 物質文化作為歷史證據 抽離出來，Harvard Gets Medieval: Material Culture 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 500-1500 中，哪個領導人、事件或文本最能代表 中世紀的多元性 的極致展現？
-6. 學者之間關於 修道院經濟 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Harvard Gets Medieval: Material Culture 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 城堡與封建 與 大學的誕生 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Harvard Gets Medieval: Material Culture 的哪些歷史經驗正在重演？哪些已經過時？
+2. **Digital Bodleian 藏品說明｜Collection history.** 檢視其西方中世紀手稿館藏頁。**參考答案：** 頁面稱館藏含逾 2,500 件歐洲中世紀手稿、逾 1,000 件完整數位化；並指出收藏者的取捨影響現有館藏。數字是該頁所述館藏規模，非全世界手稿數。[Digital Bodleian](https://digital.bodleian.ox.ac.uk/collections/western-medieval-manuscripts/)  
+   The page reports more than 2,500 manuscripts and over 1,000 fully digitized; it also says collectors shaped the collection. Those figures describe this collection, not all surviving manuscripts.
 
----
+3. **《大憲章》文本｜Magna Carta, 1215.** 在英國國家檔案館教育材料中讀 1215 文件及 1225 修訂版。**參考答案：** 該館把兩者置於約翰王與亨利三世政治脈絡，並並列 1198、1214 財政與婚姻交易材料。這支持把憲章放入王權、收入與貴族衝突研究；不可直接稱其為現代民主憲法。[The National Archives](https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/)  
+   The archive places the 1215 charter and Henry III’s 1225 revision alongside records of royal finance and baronial conflict. This supports a political-economic reading, not the anachronistic claim that it was a modern democratic constitution.
 
-# 核心心智模型深化（中英對照）
+4. **約翰王 1214 年 7 月 9 日信｜Royal letter, 9 July 1214.** 分辨信件的聲音與用途。**參考答案：** 國王致伯爵、男爵等人，要求未隨軍赴法者前來支援，並以寬恕怨隙作動員。這是君王自我呈現與徵召的證據；不能單憑其「一切順利」的宣稱確認戰況。[National Archives, source 4](https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/)  
+   John addresses earls, barons, and others, urging absent men to join him and promising to remit resentment. It is evidence of royal messaging and mobilization, not independent confirmation of his claim that all was prosperous.
 
-## 1. 物質文化作為歷史證據
+5. **1214 年繼承金帳目｜Inheritance payment, 1214.** 分析威廉·菲茨艾倫記錄。**參考答案：** 檔案說他為承接父親土地欠 10,000 marks；這顯示王室財政要求可與土地持有連結。數額需保留原單位 marks，不可未換算便與英鎊直接比較；單一案例也不能代表一般費率。[National Archives, source 2](https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/)  
+   The record says William FitzAlan owed 10,000 marks for his father’s land. Preserve the unit “marks”; do not compare it directly with pounds without a justified conversion. One case does not establish a general rate.
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 物質文化作為歷史證據 | 物質文化作為歷史證據 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+6. **1214 年婚姻稅記錄｜Marriage payment, 1214.** 追問財產與婚姻如何相連。**參考答案：** 記錄稱 Geoffrey de Mandeville 承諾 20,000 marks 娶 Gloucester 女伯爵 Isabel，分期支付並涉及土地與城堡條件。它揭示王室介入貴族婚姻及財產安排；不等同當事人私人感情的記錄。[National Archives, source 3](https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/)  
+   The record describes a 20,000-mark payment, installments, lands, and castle exceptions. It documents royal involvement in marriage and property, not the couple’s private feelings.
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+7. **1215 與 1225 憲章版本比較｜Compare the 1215 and 1225 texts.** 選一條條文對讀。**參考答案：** 國家檔案館將 1225 版描述為亨利三世時期的修訂文本。比較時應記錄版本、發文者、受眾及條文差異；不能把不同版本合併為一份固定不變的文本。[National Archives](https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/)  
+   The archive identifies 1225 as Henry III’s revised version. Record version, issuer, audience, and textual changes; do not collapse distinct charters into one unchanging document.
 
-### 1.3 犀利觀察 / Sharp observation
-講 物質文化作為歷史證據 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Harvard Gets Medieval: Material Culture 講成偉人故事，忽略了背後的權力結構和物質基礎。
+8. **Bodleian 手稿物件頁｜A digitized manuscript.** 從館藏頁選一件完整數位化手稿，抄錄館藏號、語言、年代和可見材料特徵。**參考答案：** 以目錄欄位作可核對事實；把年代、地點或作者標示為館方編目資訊，不把推測當成物件本身明示。並記下數位影像是否完整，避免將選頁誤稱全本。[Digital Bodleian](https://digital.bodleian.ox.ac.uk/collections/western-medieval-manuscripts/)  
+   Record shelfmark, language, date, and visible features. Attribute dates and places to the catalogue where appropriate, and check whether the digitization is complete before calling selected images a whole manuscript.
 
-### 1.4 Deep test question
-- 請舉出歷史上 物質文化作為歷史證據 的兩個極端案例，並分析其後果
-- 如果抽離 物質文化作為歷史證據，Harvard Gets Medieval: Material Culture 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，物質文化作為歷史證據 怎樣決定了 500-1500 的地緣政治？
+9. **物件與學術論著對讀｜Object against scholarship.** 將手稿圖像或聖物容器與 Bynum（1987）或 Camille（1998）對讀。**參考答案：** 先說明學者論證的範圍，再指出物件支持或不能支持的部分。一本關於身體虔敬的研究不會自動解釋任何宗教物件；需有用途、觀眾或儀式證據。
 
-### 1.5 圖解 / Diagram
+10. **為博物館寫 150 字提案｜A 150-word museum proposal.** 指出一個現有展示的缺口，建議補入物件或材料。**參考答案：** 提案列明缺口、補充材料、可靠來源、來源社群或權利問題，以及觀眾將如何重新理解中世紀。不要只用「增加多樣性」作結論；具體說明增補何種證據與何種敘事。
+
+## 5MR｜五個 Mermaid 圖 / Five course-specific diagrams
+
+### MR1｜本課研究路徑 / Course inquiry path
 ```mermaid
-graph TD
-    A[物質文化作為歷史證據 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[Harvard collection object] --> B[Acquisition history]
+    B --> C[Medieval context]
+    C --> D[Materials, labor, belief, exchange]
+    D --> E[Virtual gallery]
+    E --> F[Collection proposal]
 ```
 
----
-
-## 2. 修道院經濟
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 修道院經濟 | 修道院經濟 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 修道院經濟 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Harvard Gets Medieval: Material Culture 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 修道院經濟 的兩個極端案例，並分析其後果
-- 如果抽離 修道院經濟，Harvard Gets Medieval: Material Culture 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，修道院經濟 怎樣決定了 500-1500 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[修道院經濟 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 城堡與封建
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 城堡與封建 | 城堡與封建 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 城堡與封建 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Harvard Gets Medieval: Material Culture 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 城堡與封建 的兩個極端案例，並分析其後果
-- 如果抽離 城堡與封建，Harvard Gets Medieval: Material Culture 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，城堡與封建 怎樣決定了 500-1500 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[城堡與封建 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 大學的誕生
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 大學的誕生 | 大學的誕生 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 大學的誕生 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Harvard Gets Medieval: Material Culture 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 大學的誕生 的兩個極端案例，並分析其後果
-- 如果抽離 大學的誕生，Harvard Gets Medieval: Material Culture 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，大學的誕生 怎樣決定了 500-1500 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[大學的誕生 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 中世紀的多元性
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 中世紀的多元性 | 中世紀的多元性 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 中世紀的多元性 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Harvard Gets Medieval: Material Culture 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 中世紀的多元性 的兩個極端案例，並分析其後果
-- 如果抽離 中世紀的多元性，Harvard Gets Medieval: Material Culture 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，中世紀的多元性 怎樣決定了 500-1500 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[中世紀的多元性 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Harvard Gets Medieval: Material Culture 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Harvard Gets Medieval: Material Culture 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 中世紀物質文化，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
+### MR2｜物件生命史 / Object biography
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[Raw materials] --> B[Making]
+    B --> C[Use and ritual]
+    C --> D[Exchange or movement]
+    D --> E[Loss, burial, or reuse]
+    E --> F[Modern acquisition]
+    F --> G[Cataloguing and display]
+    G --> H[New meanings]
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Harvard Gets Medieval: Material Culture 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### MR3｜證據推論階梯 / Evidence and inference
+```mermaid
+flowchart LR
+    A[Observe: material, wear, image] --> B[Describe without interpretation]
+    B --> C[Compare contemporary sources]
+    C --> D[Locate social and geographic context]
+    D --> E[State supported claim]
+    E --> F[Name uncertainty and alternatives]
+```
+
+### MR4｜宗教物件的多重作用 / Multiple roles of a devotional object
+```mermaid
+flowchart TD
+    A[Relic or devotional object] --> B[Prayer and memory]
+    A --> C[Touch, sight, movement]
+    A --> D[Pilgrimage and exchange]
+    D --> E[Donations and institutional status]
+    B --> F[Community meaning]
+    C --> F
+    E --> F
+```
+
+### MR5｜入藏與展示的再詮釋 / Acquisition and reinterpretation
+```mermaid
+flowchart LR
+    A[Medieval making and use] --> B[Later movement]
+    B --> C[Purchase, gift, or excavation]
+    C --> D[Institutional classification]
+    D --> E[Display choices]
+    E --> F[Public account of the Middle Ages]
+    G[Provenance research] --> D
+    H[Source-community perspectives] --> E
+```
+
+## 自學交付物 / Self-study deliverables
+
+完成一份虛擬展覽頁：物件基本資料與館藏連結；一段中英展籤；至少一項同期第一手文本；一段物件生命史；一項以具名學者著作為依據的解釋；一個來源或保存倫理問題。另交一頁藏品增補提案，說明展示缺口、建議材料、證據和預期改變的敘事。推薦使用 Digital Bodleian 等公開館藏；確認影像使用條款後再重製。
+
+Produce a virtual-gallery page with object metadata and a collection link, a bilingual label, at least one contemporary primary source, an object biography, an interpretation grounded in named scholarship, and one provenance or conservation issue. Add a one-page acquisition proposal identifying a gap, proposed material, evidence, and the narrative it would change. Public digital collections such as Digital Bodleian are useful; check image-use terms before reuse.
+
+## 研究者與延伸閱讀 / Scholars and further reading
+
+- **Daniel Lord Smail, _On Deep History and the Brain_ (2008).** 將人類史的時間尺度延伸至文字史以前；適合反思「中世紀」作為分期標籤。出版社：[University of California Press](https://www.ucpress.edu/book/9780520255895/on-deep-history-and-the-brain)  
+- **Marc Bloch, _La Société féodale_ (1939–1940); English translation, _Feudal Society_ (1961).** 以比較與社會關係分析西歐封建社會；不是把全世界都套入單一封建制度的通行證。[Internet Archive catalogue](https://archive.org/details/feudalsociety0000bloc)  
+- **Caroline Walker Bynum, _Holy Feast and Holy Fast_ (1987).** 研究中世紀女性宗教實踐、飲食與身體。[University of California Press](https://www.ucpress.edu/book/9780520063297/holy-feast-and-holy-fast)  
+- **Michael Camille, _Image on the Edge: The Margins of Medieval Art_ (1992).** 以手稿邊緣圖像分析中世紀視覺文化與秩序。[Reaktion Books](https://reaktionbooks.co.uk/work/image-on-the-edge)  
+- **Patrick J. Geary, _Furta Sacra: Thefts of Relics in the Central Middle Ages_ (1978).** 研究中世紀聖物移動、盜取與制度權威。以館藏書目查版本與頁碼，不將論點簡化成「宗教只是經濟」。
+
+> 編年提醒：Camille 初版年份為 1992；Bynum 為 1987；Geary 為 1978；Bloch 法文版為 1939–1940，英文版為 1961；Smail 為 2008。上述年份指作品出版資訊，不是所述中世紀事件日期。
+
+## 引用與可用第一手材料 / Sources and primary materials
+
+1. [Harvard Program in General Education, “Harvard Gets Medieval”](https://gened.college.harvard.edu/directory/harvard-gets-medieval/) — 課程範圍、五模組與作品要求；頁面列 Spring 2026。  
+2. [Harvard Department of History, “GENED 1160 Harvard Gets Medieval”](https://history.fas.harvard.edu/class/gened-1160-harvard-gets-medieval) — Spring 2025 課程資料，Daniel Lord Smail。  
+3. [The National Archives, “Magna Carta 1214–1225”](https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/) — 原始檔案影像與轉錄，包括 1214 年王室信件、帳目、1215 與 1225 憲章材料。  
+4. [Digital Bodleian, Western Medieval Manuscripts](https://digital.bodleian.ox.ac.uk/collections/western-medieval-manuscripts/) — 可檢索的中世紀手稿目錄及數位影像；館藏史頁面討論捐贈與收藏偏差。  
+5. [University of Minnesota Law Library, Magna Carta 1215](https://librarycollections.law.umn.edu/magnacarta/mc_english.php) — 1215 年文本與譯文入口。對條文措辭作引用時，註明採用的版本與譯者。
