@@ -1,741 +1,191 @@
-# Hist 21
-**Labor, Liberty, and Conflict in American History**
+# Hist 21 — Labor, Liberty, and Conflict in American History
+# 美國史中的勞動、自由與衝突
 
-優先級：★★
+**Course / 課程：** Harvard History Hist 21；Harvard Department of History 將其列為 Foundations 課程。2026 春季課程表列授課者 Joel Suarez。Foundation 課程旨在訓練歷史研究與寫作；本文件是配套自學指南，不是 Harvard 官方 syllabus。[1] [2]
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**核心問題 / Driving question：** 美國人如何界定自由勞動，又如何透過法律、市場、組織與強制力爭奪它？誰有權拒絕工作、組織工會、保有勞動成果，或把別人的勞動當作財產？
 
-- （待填寫）
+**學習成果 / Learning outcomes：** 完成本指南後，讀者應能區分奴隸勞動、契約勞動、工資勞動與家庭／照護勞動；以原始史料辨識自由的法律承諾與現實限制；比較勞資雙方的集體組織能力；解釋種族、性別、移民身分與公民權如何改變勞動者的選項；並以有來源的因果論證寫出短篇歷史分析。
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+**建議路徑 / Study route：** 先讀五個心智模型，再依年代完成五篇深讀。每次練習先摘錄史料、辨明作者與受眾，再寫自己的解釋；答案只是示範論證，不是唯一標準答案。
 
-- （待填寫）
+## 5MM — 五個核心心智模型 / Five mental models
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+### 1. 自由不是抽象狀態，而是對工作關係的實際控制
+**Freedom is a practical capacity to control work, not an abstract label.** 法律稱某人「自由」，不代表他能選雇主、離開工作、拒絕危險條件或取得工資。獨立宣言以自然權利語言主張平等與自由，但奴隸制仍存在；第十三修正案在 1865 年廢除奴隸制，同時保留對「依法定罪之犯罪」的例外。[3] [4] 因此，閱讀自由勞動史時，要逐項檢查退出權、議價權、工資控制權與免受強制的保障。
 
-1. （待填寫）
+### 2. 勞動市場由法律建構，也由法律排除
+**Law constructs labor markets and defines who is excluded.** 奴隸法、契約、財產法、移民規則、工會法與福利資格共同決定誰可出售勞動、誰可拒絕雇主，以及誰獲得保障。Eric Foner 在 *Free Soil, Free Labor, Free Men*（1970）分析內戰前共和黨的自由勞動意識形態；David R. Roediger 在 *The Wages of Whiteness*（1991；修訂版 1999）則追問白人勞工身分如何透過與黑人及奴隸制的區隔而形成。[5] [6] 兩者提醒我們：勞動市場的「自由」有種族政治史，並非人人以同一條起跑線進場。
 
-# Hist21 美國勞工、自由與衝突 / Labor, Liberty, and Conflict in American History
-**學期**：1607-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+### 3. 集體行動把個人脆弱轉成談判能力
+**Collective action turns individual vulnerability into bargaining power.** 單一工人容易被替換；工會、罷工、互助社與政治聯盟能改變勞資力量平衡。它們也會發生內部排斥、領導權集中或與其他工人競爭。1935 年《國家勞資關係法》承認私營部門員工組織與集體談判權，並建立國家勞資關係委員會；這些權利有法定範圍，也受後續法律修改。[7]
 
----
+### 4. 勞工衝突是制度與強制力的較量
+**Labor conflict is a contest over institutions and coercive power.** 工人可能運用罷工、集體拒工與組織；雇主可能使用解僱、黑名單、私人保安或法院禁令；政府則以警察、軍隊、勞動法或仲裁介入。史家不能只問「誰先動手」，還要問誰能設定規則、封鎖收入來源、動員國家強制力，並控制衝突後的記錄與公共敘事。[7] [8]
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+### 5. 勞工制度變遷並不等於線性進步
+**Labor institutions change unevenly; reform is not a straight march forward.** 新政時期擴大部分工人的集體談判與社會保障，但 1935 年 NLRA 將農業勞工、私人家庭中的家務僱員，以及受《鐵路勞工法》規範的僱員排除在其員工／雇主定義之外；不同群體取得權利的時間與途徑也不相同。[7] Lizabeth Cohen 的 *Making a New Deal*（1990）以芝加哥工人經驗說明，日常社群、消費選擇與經濟危機如何共同形塑工會與新政政治。[10] 衡量變遷要同時看保障擴大、排除延續與權利的可執行性。
 
-1. **勞工運動的雙重性**
-   **勞工運動的雙重性**
+## 3DG — 三個根本史學分歧 / Three historiographical disagreements
 
-2. **奴隸制與自由勞動**
-   **奴隸制與自由勞動**
+### 1. 自由勞動是解放理想，還是建立在排除之上的秩序？
+Foner（1970）把自由勞動理念放進共和黨反奴隸制政治與向上流動承諾的脈絡；Roediger（1991）強調白人工人身分與種族界線如何共同形成。[5] [6] 分歧不是「誰支持自由」，而是自由勞動的理想能否脫離其種族化的歷史條件。判讀時比較政治演說、工人自述與雇傭制度，避免把理念當成人人共享的經驗。
 
-3. **新政與現代福利國家**
-   **新政與現代福利國家**
+### 2. 工會主要是民主參與工具，還是會固化排他性利益？
+工會能讓工人集體談判、降低個人面對雇主的弱勢；但組織也可能只代表特定技術、種族、性別或產業的勞工。Cohen（1990）展示組織如何透過社群與政治參與形成；讀者應進一步問誰被招募、誰被排除，及工會向外擴張或封閉職業入口的證據。[10] 結論應針對具體工會、時段與會員規則，而非宣判所有工會皆民主或皆自利。
 
-4. **里根革命的轉折**
-   **里根革命的轉折**
+### 3. 新政勞動制度是普遍權利的擴張，還是有選擇的福利安排？
+NLRA 將集體談判確立為私營部門的聯邦法定權利，但 1935 年原始法條排除農業勞工與私人家庭中的家務僱員。[7] [12] 一種解讀聚焦工人取得制度性力量，另一種追問排除如何沿著種族與性別分工運作。兩者可同時成立；要以法條、行政紀錄和受影響者經驗衡量制度的覆蓋與差異。
 
-5. **當代零工經濟**
-   **當代零工經濟**
+## 10Q — 十個深度問題 / Ten deep questions
 
----
+1. 1776 年《獨立宣言》的平等與自由語言，如何與當時奴隸制並存？要回答這題，需區分政治宣言的受眾、實際公民範圍與勞動制度。[3]
+2. 以「能否離開雇主」作為自由勞動的測試時，奴隸制、契約勞動與工資勞動的差異和相似處各是什麼？
+3. 1865 年第十三修正案的刑罰例外如何限定其廢奴文字？它本身能否確保解放後的經濟獨立？[4]
+4. 1890 年《謝爾曼反托拉斯法》字面針對限制貿易的組合；它如何成為理解工會與法院關係的入口？還需要哪些判例或個案材料？[8]
+5. 1935 年 NLRA 將「不平等議價能力」寫入法案政策理由。這段文字描述了何種權力差距？法律採取什麼制度工具回應？[7]
+6. 若 NLRA 對農業與家務工作的排除與種族化職業分布重疊，應如何分辨立法者意圖、制度效果與地方執行？需要何種證據？[7] [12]
+7. Cohen（1990）強調芝加哥工人的社群生活如何連到新政政治。這種地方研究補足了哪些全國敘事，又可能漏看哪些群體？[10]
+8. Foner（1970）與 Roediger（1991）都研究自由勞動與種族，但各自把分析焦點放在哪些政治觀念或身分形成過程？[5] [6]
+9. 罷工期間若雇主、工人、警察與報紙各自留下記錄，如何交叉檢驗暴力責任與衝突起因？請指出兩種可能互相矛盾的史料。
+10. 當代平台工作者被稱為獨立承包者時，哪些問題可與十九世紀自由勞動爭論比較？哪些法律與技術條件不同，令類比失效？
 
+## 5DD — 五篇深讀 / Five deep dives
 
+### DD1｜「自由勞動」的測量：控制、退出與收入
+**English.** Treat freedom as a set of observable powers: whether a worker can refuse a task, leave an employer, bargain over terms, retain earnings, and seek legal remedy. The Declaration’s claim to liberty and the Thirteenth Amendment’s abolition clause are different kinds of texts: one states political principles; the other creates an enforceable constitutional prohibition with an express punishment exception.[3] [4] Neither document by itself describes workers’ daily choices. Pair the text with petitions, contracts, court files, or testimony from the people governed by it.
 
-### Key equations (S.I. units where applicable)
+**中文。** 可把自由拆成可觀察的權力：拒絕工作、離開雇主、協商條件、保有收入，以及尋求法律救濟。《獨立宣言》陳述政治原則；第十三修正案則設下憲法禁令，並明文保留刑罰例外。[3] [4] 兩份文件都不能單獨代替工人的日常經驗。應與請願書、契約、法院卷宗或當事人證詞互讀。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+### DD2｜奴隸制與自由勞動的政治界線
+**English.** Foner’s *Free Soil, Free Labor, Free Men* (1970) studies the political meaning of free labor in antebellum Republican thought. Roediger’s *The Wages of Whiteness* (1991) asks how racial identity helped shape the American working class.[5] [6] Read them together: one foregrounds a political ideology and its antislavery claims; the other foregrounds the racial boundaries within working-class identity. The comparison prevents “free labor” from becoming a synonym for equal labor conditions.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**中文。** Foner 的 *Free Soil, Free Labor, Free Men*（1970）研究內戰前共和黨思想中的自由勞動政治意義；Roediger 的 *The Wages of Whiteness*（1991）追問種族身分如何形塑美國工人階級。[5] [6] 對讀可見兩種焦點：前者分析政治理念及其反奴隸制主張，後者分析工人階級身分中的種族邊界。這能避免把「自由勞動」誤當成平等的勞動條件。
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### DD3｜法條是政治干預，也是有邊界的制度
+**English.** Section 1 of the NLRA argues that unequal bargaining power and denial of organization rights contribute to industrial conflict; Section 7 protects employees’ rights to organize and act collectively.[7] The statute therefore defines a diagnosis and a remedy. Its original exclusions show that a federal labor right can be extensive for covered workers and absent for others. Interpret both the text and its jurisdictional boundaries before calling it a universal labor charter.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**中文。** NLRA 第一條認為議價力量不平等及組織權遭否定會助長勞資衝突；第七條則保障員工組織與集體行動的權利。[7] 法案同時提出問題診斷與制度解方。初始排除條款說明，聯邦勞動權可以對受涵蓋者很有力，對其他人卻不適用。稱它為普遍勞工憲章之前，必須同時讀其條文與管轄邊界。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### DD4｜工會、公共秩序與「中立」法律
+**English.** The Sherman Act (1890) prohibited combinations restraining interstate trade.[8] A general antitrust rule can be applied to labor organizations, so the category “public order” is not neutral in effect merely because its wording is general. To study a strike, reconstruct the sequence: organizing, employer response, injunction or police action, workers’ counteraction, and the settlement or defeat. Distinguish the law’s text from the way courts and officials used it in a particular dispute.
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**中文。** 1890 年《謝爾曼反托拉斯法》禁止限制州際貿易的組合。[8] 一般反托拉斯規則可能被用來處理工會，因此法條措辭普遍，不代表實際效果必然中立。研究罷工時，依序重建組織行動、雇主回應、禁制令或警察介入、工人反應，以及和解或失敗。要分清法律文字與法院、官員在個案中的用法。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### DD5｜新政轉變：日常生活如何成為集體政治
+**English.** Cohen’s *Making a New Deal* (first published 1990) explains how Chicago workers’ neighborhood institutions, consumption, depression-era experiences, and collective action converged in new union and political affiliations.[10] This approach shifts attention from presidential policy alone to the social relationships through which workers interpreted it. Test the argument against the NLRA: legislation opened an institutional channel, but workers still had to organize, build solidarity, and decide whether that channel served them.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+**中文。** Cohen 的 *Making a New Deal*（初版 1990）說明芝加哥工人的鄰里組織、消費生活、大蕭條經驗與集體行動如何匯入新的工會與政治歸屬。[10] 這種研究不只看總統政策，也追問工人透過哪些社會關係理解政策。可拿它與 NLRA 對讀：立法打開制度管道，工人仍須組織、建立團結，並判斷這條管道是否符合自身需要。
 
-### 分歧 1：奴隸制 — 必要 vs 邪惡 / Slavery — Necessary or Evil
-**核心問題 / Core question**: 美國奴隸制是經濟必要還是道德邪惡？
+## 10SL — 十個史料實驗室與示範解讀 / Ten source labs with model readings
 
-- **一方觀點** / **Side A**: A: 必要 — 南方經濟依賴
-- **另一方觀點** / **Side B**: B: 邪惡 — 人類尊嚴不可剝奪
+每題先記錄文件種類、作者／機構、日期、受眾、目的、關鍵原文與沉默處，再回答問題。示範解讀提供可辯護的起點，不代替查閱完整原文。
 
-### 分歧 2：工會 — 工人聲音 vs 既得利益 / Labor Unions — Workers' Voice or Special Interest
-**核心問題 / Core question**: 工會是工人階級的聲音還是特殊利益集團？
+### SL1｜《獨立宣言》（1776）
+**Primary source:** National Archives transcript, 4 July 1776。[3] 原文：「all men are created equal」及「Life, Liberty and the pursuit of Happiness」。**任務：** 這段話主張何種政治正當性？**示範解讀：** 它把政府正當性連到自然權利與被治理者同意；它不是勞動法，也沒有在本文中定義普遍公民資格。需把它與奴隸制及後來的政治動員並讀。
 
-- **一方觀點** / **Side A**: A: 工人 — 8 小時工作、福利
-- **另一方觀點** / **Side B**: B: 既得利益 — 養老金、壟斷
+### SL2｜第十三修正案（1865）
+**Primary source:** National Archives transcript。[4] **任務：** 摘錄 Section 1 的禁令與例外，解釋兩者的法律關係。**示範解讀：** 修正案禁止奴隸制及非自願奴役，但保留依法定罪之刑罰例外；Section 2 授權國會執行。它確立憲法改變，卻沒有在條文中保證土地、工資或工作選擇。
 
-### 分歧 3：福利國家 — 權利 vs 施捨 / Welfare State — Right or Handout
-**核心問題 / Core question**: 美國福利國家是公民權利還是政府施捨？
+### SL3｜《謝爾曼反托拉斯法》（1890）
+**Primary source:** National Archives transcript。[8] Section 1 禁止限制州際貿易的契約、組合或共謀。**任務：** 從法條本身能否直接推出「國會意在取締工會」？**示範解讀：** 不能只由 Section 1 推出特定執法意圖；條文先確立一般禁令。需找訴訟、司法意見與執法紀錄，才能分析工會如何被納入或排除於該規則之外。
 
-- **一方觀點** / **Side A**: A: 權利 — 羅斯福四大自由
-- **另一方觀點** / **Side B**: B: 施捨 — 里根『福利女王』
+### SL4｜《國家勞資關係法》（1935）第一條
+**Primary source:** National Archives transcript。[7] **任務：** 找出國會如何描述議價力量不平等與商業受阻的關係。**示範解讀：** 法案把組織權與集體談判連到工資、購買力和工業衝突，將勞動權利說成公共經濟秩序問題；這是立法者的因果主張，還須用勞資衝突材料檢驗其適用情況。
 
----
+### SL5｜NLRA 第七條及適用範圍
+**Primary source:** National Archives 的法案全文與歷史說明。[7] **任務：** 列出第七條的組織權，再找出受法案原始範圍排除的職業。**示範解讀：** 第七條保護組織、加入工會與集體行動；1935 年原始法案第 2 條排除農業勞工、私人家庭中的家務僱員及受《鐵路勞工法》規範的僱員；雇主定義亦排除聯邦、州與地方政府。[12]權利範圍應以法律定義及後續修法分期處理，不把 1935 年原文等同當代版本。
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+### SL6｜NLRA 對「自由契約」的論證
+**Primary source:** NLRA Section 1，法案指出未組織員工缺乏「full freedom of association or actual liberty of contract」。[7] **任務：** 為何立法者認為形式上自願簽約仍可能不自由？**示範解讀：** 法案把雇主與員工的組織力量不平等視為議價問題，主張集體談判可平衡權力。這揭示 1935 年立法者的政策論證；評估成效仍須考察執法與工人經驗。
 
-1. 為什麼 **勞工運動的雙重性** 是理解 美國勞工、自由與衝突 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 奴隸制與自由勞動 在多大程度上決定了 Labor, Liberty, and Conflict in American History 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 新政與現代福利國家 與 里根革命的轉折 之間的張力如何形塑了 1607-present 的關鍵轉折？
-4. 如果把 勞工運動的雙重性 抽離出來，Labor, Liberty, and Conflict in American History 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1607-present 中，哪個領導人、事件或文本最能代表 當代零工經濟 的極致展現？
-6. 學者之間關於 奴隸制與自由勞動 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Labor, Liberty, and Conflict in American History 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 新政與現代福利國家 與 里根革命的轉折 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Labor, Liberty, and Conflict in American History 的哪些歷史經驗正在重演？哪些已經過時？
+### SL7｜NLRA 第十三條：罷工權的保留
+**Primary source:** NLRA Section 13。[7] 條文稱法案不應被解釋為干涉、阻礙或削減罷工權，除非法案另有明文規定。**任務：** 這項保留如何限制「政府以談判制度取代罷工」的解讀？**示範解讀：** 條文表明立法並未一概取消罷工；制度化集體談判與直接拒工並存。具體爭議仍需閱讀相關條款、判例與工會實踐。
 
----
+### SL8｜NLRA 的排除與史學問題
+**Primary source:** NLRA 原始法案第 2 條（1935）。[12] **任務：** 建立「法定排除—職業分布—權利結果」的證據鏈，並標示每一環所需的史料。**示範解讀：** 法案排除農業與家務勞動者是可由法律來源核實的制度事實；要證明它如何沿種族或性別界線造成結果，還須連結人口、雇傭與行政紀錄，不能只由法條推定立法者意圖。
 
-# 核心心智模型深化（中英對照）
+### SL9｜把同一罷工事件做多源互證
+**Primary source set:** 對照同一事件的工會傳單或決議、雇主公告、警察／法院紀錄及報刊報導。Harvard Library 的勞工史研究指南可作資料庫與館藏入口，但頁面明示其為選擇性研究起點。[11] **任務：** 找出兩個互相衝突的敘述，區分可核實時間線與價值判斷。**示範解讀：** 每種來源的作者、讀者與制度目的不同；可用日期、地點、行動順序交叉驗證，不能用「多數來源」代替來源批判。
 
-## 1. 勞工運動的雙重性
+### SL10｜法案、政策與工人經驗的尺度比較
+**Primary source set:** NLRA 原文加上 Cohen 研究的出版者摘要及其所分析的芝加哥材料。[7] [10] **任務：** 寫一段論證，回答法律改革如何與日常社群生活共同促成工人集體行動。**示範解讀：** 法律提供正式組織框架；Cohen 的地方史凸顯社群與日常選擇。這些證據支持制度與社會經驗互動的解釋，不能把一座城市的案例直接當作全國工人經驗。
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 勞工運動的雙重性 | 勞工運動的雙重性 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+## 5MR — 五張歷史專屬圖 / Five history-specific diagrams
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 勞工運動的雙重性 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Labor, Liberty, and Conflict in American History 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 勞工運動的雙重性 的兩個極端案例，並分析其後果
-- 如果抽離 勞工運動的雙重性，Labor, Liberty, and Conflict in American History 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，勞工運動的雙重性 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
+### MR1｜自由勞動的法律時間線
 ```mermaid
-graph TD
-    A[勞工運動的雙重性 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title 美國勞動自由的憲法與法定節點
+    1776 : 《獨立宣言》提出平等與自由權利語言
+    1865 : 第十三修正案廢除奴隸制，保留刑罰例外
+    1890 : 《謝爾曼反托拉斯法》規範限制州際貿易的組合
+    1935 : NLRA 建立私營部門組織與集體談判制度
+    1947 : Taft-Hartley Act 修訂 NLRA
 ```
 
----
-
-## 2. 奴隸制與自由勞動
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 奴隸制與自由勞動 | 奴隸制與自由勞動 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 奴隸制與自由勞動 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Labor, Liberty, and Conflict in American History 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 奴隸制與自由勞動 的兩個極端案例，並分析其後果
-- 如果抽離 奴隸制與自由勞動，Labor, Liberty, and Conflict in American History 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，奴隸制與自由勞動 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[奴隸制與自由勞動 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 新政與現代福利國家
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 新政與現代福利國家 | 新政與現代福利國家 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 新政與現代福利國家 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Labor, Liberty, and Conflict in American History 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 新政與現代福利國家 的兩個極端案例，並分析其後果
-- 如果抽離 新政與現代福利國家，Labor, Liberty, and Conflict in American History 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，新政與現代福利國家 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[新政與現代福利國家 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 里根革命的轉折
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 里根革命的轉折 | 里根革命的轉折 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 里根革命的轉折 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Labor, Liberty, and Conflict in American History 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 里根革命的轉折 的兩個極端案例，並分析其後果
-- 如果抽離 里根革命的轉折，Labor, Liberty, and Conflict in American History 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，里根革命的轉折 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[里根革命的轉折 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代零工經濟
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代零工經濟 | 當代零工經濟 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代零工經濟 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Labor, Liberty, and Conflict in American History 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代零工經濟 的兩個極端案例，並分析其後果
-- 如果抽離 當代零工經濟，Labor, Liberty, and Conflict in American History 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代零工經濟 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代零工經濟 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Labor, Liberty, and Conflict in American History 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Labor, Liberty, and Conflict in American History 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國勞工、自由與衝突，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
+### MR2｜自由工作的分析框架
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[勞動者的法律身分] --> B[能否拒絕工作]
+    A --> C[能否離開雇主]
+    A --> D[能否組織與集體談判]
+    A --> E[能否保有收入與尋求救濟]
+    B --> F[實際勞動自由的程度]
+    C --> F
+    D --> F
+    E --> F
+    G[種族、性別、移民身分與職業] --> A
+    G --> B
+    G --> C
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Labor, Liberty, and Conflict in American History 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### MR3｜NLRA 的制度鏈與邊界
+```mermaid
+flowchart LR
+    A[員工組織權] --> B[工會代表選舉]
+    B --> C[集體談判]
+    C --> D[勞資爭議處理]
+    E[雇主不當勞動行為] --> F[NLRB 調查與救濟]
+    F --> B
+    G[法定職業排除與管轄邊界] -.限制適用.-> A
+```
+
+### MR4｜勞工衝突中的力量與證據
+```mermaid
+flowchart TD
+    A[工人提出要求] --> B{集體組織能力}
+    B -->|罷工或談判| C[雇主回應]
+    C --> D{制度與強制介入}
+    D -->|法律、法院或警察| E[衝突升級或受限]
+    D -->|談判與和解| F[協議或復工]
+    E --> G[結果：權利、工資與組織變化]
+    F --> G
+    G --> H[交叉核對工人、雇主、政府與報刊記錄]
+```
+
+### MR5｜五種史料的來源批判
+```mermaid
+flowchart TD
+    A[史料文本] --> B[誰製作？何時？給誰看？]
+    B --> C[它要主張、記錄或命令什麼？]
+    C --> D[哪些群體或事件沒有出現？]
+    D --> E[與不同立場及不同類型材料互證]
+    E --> F{結論是否超出史料證據？}
+    F -->|是| G[縮小主張或補充來源]
+    F -->|否| H[提出有界線的歷史解釋]
+```
+
+## References
+
+[1]: https://history.fas.harvard.edu/101-courses "Harvard Department of History Foundations Courses"
+[2]: https://history.fas.harvard.edu/node/1893966 "Harvard Department of History Spring 2026 Courses"
+[3]: https://www.archives.gov/founding-docs/declaration-transcript "Declaration of Independence Transcript"
+[4]: https://www.archives.gov/milestone-documents/13th-amendment "Thirteenth Amendment to the U.S. Constitution"
+[5]: https://global.oup.com/academic/product/free-soil-free-labor-free-men-9780195094978 "Eric Foner, Free Soil, Free Labor, Free Men, first published 1970, revised edition 1995"
+[6]: https://books.google.com/books/about/The_Wages_of_Whiteness.html?id=PwyMmV1_0kMC "David R. Roediger, The Wages of Whiteness, first published 1991, revised edition 1999"
+[7]: https://www.archives.gov/milestone-documents/national-labor-relations-act "National Labor Relations Act, 1935, National Archives"
+[8]: https://www.archives.gov/milestone-documents/sherman-anti-trust-act "Sherman Anti-Trust Act, 1890, National Archives"
+[10]: https://www.cambridge.org/core/books/making-a-new-deal/E27B0C6C73EF62AABBDA46D6015AB2CC "Lizabeth Cohen, Making a New Deal, first published 1990"
+[11]: https://guides.library.harvard.edu/laborhistory "Harvard Library Labor History Research Guide"
+[12]: https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg449.pdf "National Labor Relations Act, 1935, Statutes at Large volume 49, page 449"

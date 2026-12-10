@@ -1,741 +1,190 @@
-# Hist 32A
-**The Ottoman Empire and the World**
+# Hist 32A — The Ottoman Empire and the World
+# 鄂圖曼帝國與世界：第一部分（約 1000–1550）
 
-優先級：★
+**課程定位 / Course identity**：Harvard Department of History Foundations course；授課者 Cemal Kafadar。官方課程頁將本課列為 *The Ottoman Empire and the World, Part One: c. 1000–1550*，大問題是「如何把鄂圖曼帝國史理解為全球史？」（How can we understand the history of the Ottoman Empire as a global history?）。課程由南歐與中東視角觀察中世紀世界向近世轉變，涵蓋東羅馬與波斯—伊斯蘭背景、十字軍與蒙古衝擊、遷徙與征服、帝國建構、土地與農民、改宗、城市性別空間、建築及多樣性治理。[Harvard History, “Foundations Courses”](https://history.fas.harvard.edu/101-courses)
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**範圍說明 / Scope**：本指南以約 1000–1550 為主。1299 是常見的鄂圖曼王朝創立傳統年代，並非本課唯一的起點；早期政體形成的年代與性質仍是史學問題。1453 年征服君士坦丁堡、其後的帝國建構與 1500 年前後的全球連結均納入分析。1550 之後及 1922 年帝國終結只作後續課程的銜接，不混作本課範圍。
 
-- （待填寫）
+**學習成果 / Learning outcomes**：完成本指南後，學生應能（1）把安納托利亞及巴爾幹的鄂圖曼形成置於蒙古、拜占庭、伊斯蘭與地中海互動中；（2）用敘事史料、法令及物質遺存提出可檢驗的論點；（3）辨析帝國整合、宗教歸屬、土地權力與地方能動性；（4）解釋 1453 年何以重要而不將其寫成單一文明勝負；（5）清楚指出證據能支持甚麼、不能支持甚麼。
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+## 5MM — 五個核心心智模型 / Five mental models
 
-- （待填寫）
+### MM1. 邊疆不是空白地帶 / Frontiers are negotiated zones
+鄂圖曼興起所在的安納托利亞邊境，並非整齊分隔的「伊斯蘭／基督教」前線。戰爭、聯盟、人口流動、朝貢、傭兵與政治庇護交疊。Kafadar（1995）反對把起源簡化成單一族群或宗教的必然擴張；分析要追問邊境居民如何轉換效忠、誰留下文字、後來的王朝敘事怎樣塑造起源。**English:** The frontier was a negotiated zone of shifting alliances, warfare, migration, tribute, and patronage—not a fixed civilizational line. Kafadar (1995) challenges monocausal origin stories. Ask who moved, who served whom, and how later dynastic accounts made beginnings look inevitable.
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+### MM2. 帝國形成是組織能力，不只是戰場勝利 / Empire-building is institutional, not merely military
+軍事成功須轉化為稅收、土地配置、司法、行政與可持續的地方合作。蒂馬爾（timar）不是簡單的「封建土地所有權」；它牽涉國家授予收入權、騎兵服務及地方生產。制度在不同地區與時期並不完全一致。**English:** Conquest mattered when it could be converted into revenue, land administration, justice, and local cooperation. The timar system should not be casually equated with European feudal ownership: it linked assigned revenues with service, and varied across time and place. See İnalcık (1973) and Barkey (2008).
 
-1. （待填寫）
+### MM3. 帝國的普遍主張靠地方差異運作 / Universal claims operated through local difference
+鄂圖曼統治者以蘇丹、加齊（ghazi）及羅馬皇帝等不同政治語彙主張正當性；實際治理則依地方精英、法學家、宗教網絡與習慣調整。Barkey（2008）稱之為協商型帝國的治理問題。這不是「天然寬容」：權力不平等、強制與談判同時存在。**English:** Ottoman rulers used overlapping claims—sultan, ghazi, and successor to Roman imperial authority—while governing through local elites, jurists, and custom. Barkey (2008) emphasizes negotiated rule. Negotiation did not erase coercion or hierarchy.
 
-# Hist32A 鄂圖曼帝國與世界 / The Ottoman Empire and the World
-**學期**：1299-1922
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+### MM4. 征服改變人口，也改變記錄方式 / Conquest reshaped populations and the archive
+1453 年後君士坦丁堡被重塑為帝國首都，但征服不是人口與制度一夜歸零。人口遷置、教會與清真寺的空間改造、行政重組及城市復興都留下不同類型證據。應將編年史、地籍稅冊、建築、銘文互相校讀；勝利者的敘述不是完整人口普查。Kritovoulos 的記述既提供同時代觀察，也有為征服者作傳的修辭目的。**English:** After 1453, Constantinople was remade as an imperial capital, not emptied and rebuilt from nothing. Resettlement, religious buildings, administration, and urban renewal are visible through distinct records. Read chronicles alongside registers, inscriptions, and buildings; Kritovoulos is both an eyewitness-era source and a crafted account for a ruler.
 
----
+### MM5. 「全球史」從連結與尺度轉換寫起 / Global history begins with connections and shifts of scale
+本課的全球性不是把今日民族國家投射回中世紀，而是追蹤黑海、地中海、巴爾幹、安納托利亞與西亞間的人、貨物、知識及戰爭如何互相牽動。蒙古帝國、拜占庭、威尼斯與鄂圖曼諸政權都是互動網絡中的行動者。每個論點都要能由地方個案轉向區域連結，再說明尺度轉換帶來甚麼新解釋。**English:** “Global” does not mean projecting modern nation-states backward. It means tracing how people, goods, knowledge, and warfare linked the Black Sea, Mediterranean, Balkans, Anatolia, and western Asia. Move from a local case to regional connections and explain what the change of scale reveals.
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+## 3DG — 三個史學分歧 / Three historiographical disagreements
 
-1. **鄂圖曼的多民族治理**
-   **鄂圖曼的多民族治理**
+### DG1. 鄂圖曼政體如何起源？ / How did the Ottoman polity emerge?
+**解釋 A：邊疆—加齊框架。** Paul Wittek（1938）將加齊精神視為擴張動力，強調反拜占庭戰士共同體。此說指出宗教語彙在動員中的作用。**解釋 B：多因、互動及後設敘事。** Rudi Paul Lindner（1983）與 Cemal Kafadar（1995）質疑把早期鄂圖曼寫成單一聖戰國家；部族、庇護、資源、政治機會及後來王朝記憶都必須檢視。**如何裁決：**比較近同時代材料與後出編年史的年代、讀者、用詞及沉默處，不以任何單一標籤取代證據。**English:** Wittek (1938) foregrounded ghazi ideology; Lindner (1983) and Kafadar (1995) stress a more plural frontier setting and the retrospective construction of origins. Test both against the date, genre, audience, and silences of each source.
 
-2. **米利特制度的雙面性**
-   **米利特制度的雙面性**
+### DG2. 鄂圖曼治理多樣性是寬容還是支配？ / Was Ottoman rule of diversity tolerant or coercive?
+**解釋 A：協商與實用治理。** Karen Barkey（2008）分析帝國如何藉地方精英合作及彈性制度延續。**解釋 B：階序與可差別化的強制。** Benjamin Braude（1982）警告「米利特制度」常被後人描繪成一套自帝國初期即固定存在的完整制度；宗教社群管理隨年代、地區而變，不能把相對自治誇大為平等。**如何裁決：**在具體年代核對司法、稅務、社群領袖任命與個人申訴紀錄；避免把 19 世紀制度倒推至 14 世紀。**English:** Barkey (2008) emphasizes negotiated governance; Braude (1982) cautions against projecting a uniform, timeless “millet system” backward. Compare dated local evidence on courts, taxes, appointments, and petitions rather than treating autonomy as equality.
 
-3. **第一次世界大戰的崩潰**
-   **第一次世界大戰的崩潰**
+### DG3. 1453 是斷裂還是延續？ / Was 1453 a rupture or a continuity?
+**解釋 A：帝國秩序的重大重組。** 城市成為新首都，政權象徵與政治地理改變。**解釋 B：城市與制度的選擇性延續。** 重建需倚賴既有地形、工藝、人口與跨帝國實務；征服不會令拜占庭過去消失。**如何裁決：**分開檢視人口、建築用途、行政語彙、財政與象徵政治；每個層面可能有不同節奏。**English:** 1453 transformed sovereignty and capital-city politics, yet urban space, skills, people, and administrative practices could persist. Decide by domain—demography, architecture, administration, fiscal practice, and political symbolism—rather than by a single rupture/continuity verdict.
 
-4. **凱末爾的激進世俗化**
-   **凱末爾的激進世俗化**
+## 10Q — 深度問題 / Deep questions
 
-5. **鄂圖曼的當代遺產**
-   **鄂圖曼的當代遺產**
+1. 為何將鄂圖曼起源放在 1299 年，會令哪些更早的遷徙、政權競爭及拜占庭背景消失？ / What disappears when Ottoman origins are fixed at 1299 rather than set in a longer history of migration and political competition?
+2. 蒙古衝擊如何改變安納托利亞權力格局？用哪些同時代材料能證明，而非只靠後世因果敘事？ / How did Mongol expansion reshape Anatolian politics, and what contemporary evidence tests that claim?
+3. 加齊一詞在不同作者、時代及受眾筆下是否保持同一意思？ / Does “ghazi” mean the same thing across authors, periods, and audiences?
+4. 征服君士坦丁堡後，哪些變化可從城市空間證實，哪些只見於勝利敘事？ / Which changes after 1453 can be demonstrated through urban space, and which are claims in victory narratives?
+5. 蒂馬爾收入權如何把中央權力與農村生產連接？這個模型在哪些地方需要修正？ / How did timar revenues link central authority to rural production, and where does the model need qualification?
+6. 宗教改宗是個人信仰、家族策略、社會流動，還是國家壓力？如何避免將它們混為一談？ / Was conversion driven by belief, family strategy, mobility, or state pressure? How can these be distinguished?
+7. 以拜占庭、阿拉伯語或鄂圖曼語材料閱讀同一事件，視角如何改變？ / How does the account of an event change when read through Byzantine, Arabic, or Ottoman-language evidence?
+8. 地方農民和城市女性如何留下可見痕跡？哪些檔案制度使他們較難被看見？ / How do peasants and urban women become visible in the record, and which archival practices obscure them?
+9. 「寬容」若只以宗教群體存續衡量，會漏掉哪些法律與社會不平等？ / What legal and social inequalities disappear if tolerance is measured only by communal survival?
+10. 以全球史方法研究本課時，如何避免把鄂圖曼帝國寫成歐洲故事的配角？ / How can global history avoid making the Ottoman Empire a supporting actor in a European story?
 
----
+## 5DD — 五個深度研讀 / Five deep dives
 
+### DD1. 起源、邊境與編年史 / Origins, frontier, and chronicle
+**中文：**鄂圖曼起源材料多為事後編纂，無法把後來成熟的國家身份直接套回早期邊境。比較 Ashıkpaşazade（15 世紀後期編年史）與 Kafadar（1995）的分析，先分辨事件、作者記憶與王朝正統論。讀者應為每一項起源主張標示材料年代，並指出它描述的是事件本身還是後世如何記憶事件。
 
+**English:** Much Ottoman origin evidence was compiled retrospectively. Do not project a mature state identity onto the early frontier. Compare the late-fifteenth-century chronicle of Aşıkpaşazade with Kafadar (1995). Label whether each claim concerns an event or its later dynastic memory.
 
-### Key equations (S.I. units where applicable)
+### DD2. 土地、稅收與農民 / Land, revenue, and peasants
+**中文：**帝國擴張仰賴對農業產出與地方人力的管理。蒂馬爾通常指由國家分配的稅收收益與服務義務，不等同可自由買賣的完整土地所有權。İnalcık（1973）與 Quataert（2005）提供制度和社會經濟脈絡。自學者應把規範性法令和實際稅冊分開，追問農民的義務、逃亡與議價空間。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**English:** Imperial expansion depended on managing agricultural production and labor. A timar generally assigned revenue and service obligations; it was not simply unrestricted private ownership. İnalcık (1973) and Quataert (2005) provide institutional and socioeconomic context. Distinguish prescriptive law from fiscal practice and ask what peasants owed and how they negotiated.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### DD3. 君士坦丁堡，1453 / Constantinople, 1453
+**中文：**征服君士坦丁堡改變了帝國中心和統治者的政治語彙。Kritovoulos 的《穆罕默德二世史》以希臘語書寫，向征服者致意，也保留對戰爭、城市及新政權的記載。將其與城市遺址、建築及後來的鄂圖曼敘述並讀，可見政治斷裂與都市延續並存。勿把一位作者的讚頌當成全城居民的共同聲音。
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**English:** The conquest changed the imperial center and the ruler’s political vocabulary. Kritovoulos’s Greek *History of Mehmed the Conqueror* addresses the conqueror while recording war, city, and regime. Read it with urban fabric and later Ottoman accounts to test both political rupture and urban continuity. One author’s praise is not the voice of every inhabitant.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### DD4. 多樣性治理與「米利特」問題 / Governing difference and the “millet” problem
+**中文：**宗教社群的法律地位與自治並非固定不變的單一制度。Braude（1982）指出，把各時代的社群關係統稱為完整「米利特制度」會製造歷史連續性的假象；Barkey（2008）則說明地方協商如何支撐帝國統治。應用時須指定地點、年代及具體權力關係，並區分社群領袖的制度地位與一般居民的經驗。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**English:** Communal legal status and autonomy did not form one unchanging system. Braude (1982) warns that treating all periods as a fully formed “millet system” invents continuity; Barkey (2008) explains how local negotiation could sustain rule. Specify place, date, and relationship, distinguishing communal leadership from ordinary residents’ experience.
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### DD5. 史料尺度與全球史 / Source scale and global history
+**中文：**全球史不靠把地圖畫大，而靠建立可驗證的連結。由一件地方材料出發，確認其地點、語言、製作制度和流通路徑；再連到商業、遷徙、戰爭或知識交流。Ibn Battuta 14 世紀旅行記可作跨區域視角，但旅行者的觀察不代表其停留地的全體居民。把旅行記與地方文書、考古及其他作者互證。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**English:** Global history depends on demonstrable connections, not a larger map. Start with one local source, establish its place, language, producing institution, and circulation, then connect it to trade, migration, war, or knowledge. Ibn Battuta’s fourteenth-century travel account offers a mobile perspective, not a census of the places he visited. Triangulate it with local records and material evidence.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+## 10SL — 十個史料練習與解答 / Ten source labs with model answers
 
-### 分歧 1：米利特制度 — 寬容 vs 控制 / Millet System — Tolerance or Control
-**核心問題 / Core question**: 鄂圖曼米利特制度是宗教寬容還是族群控制？
+每題先用史料本身作答，再指出限制。以下節錄均為短語或文獻標題；閱讀連結中的完整文件時，應記錄版本與譯者。 / Answer from the document first, then state its limits. Short phrases below are document titles or source labels; record edition and translator when consulting the full text.
 
-- **一方觀點** / **Side A**: A: 寬容 — 多元族群、宗教自由
-- **另一方觀點** / **Side B**: B: 控制 — 二等公民、隔離管理
+1. **安娜・科穆寧，《阿萊克修斯傳》（約 1148） / Anna Komnene, *Alexiad* (c. 1148).** 材料：拜占庭宮廷作者敘述父親阿萊克修斯一世、十字軍與帝國政治。問：她如何呈現拉丁十字軍？**示範解答：**她的敘事可用來研究拜占庭宮廷如何評價十字軍與外交，不能當作十字軍的中性行軍日誌。須比較拉丁作者和事件日期。[Fordham Medieval Sourcebook: Alexiad](https://sourcebooks.fordham.edu/basis/AnnaComnena-Alexiad.asp)
+2. **《迪吉尼斯・阿克里提斯》（中世紀拜占庭史詩） / *Digenes Akritas*.** 問：邊境英雄故事能否證明一條穩定的宗教邊界？**示範解答：**不能單靠文學作品確定實際邊界；作品可揭示邊境想像、英雄身份及文化混合。要另找行政或考古材料核實。[Internet Archive: *Digenes Akrites*, Greek text and English translation](https://archive.org/details/DigenesAkritesGreekEnglish)
+3. **伊本・白圖泰，《遊記》（14 世紀） / Ibn Battuta, *Rihla* (14th c.).** 問：移動中的觀察者如何呈現伊斯蘭世界的連結？**示範解答：**旅行路線和接待網絡顯示跨區域流動；其見聞受行程、身份、翻譯與編纂影響，不能推論全體居民。[Fordham Medieval Sourcebook: Ibn Battuta](https://sourcebooks.fordham.edu/source/1354-ibnbattuta.asp)
+4. **Aşıkpaşazade，《鄂圖曼王朝史》（15 世紀後期） / Aşıkpaşazade, *Tevârîh-i Âl-i Osman*.** 問：後出的王朝編年史如何塑造起源？**示範解答：**它保存早期記憶，也將之組織成可理解的王朝故事；凡涉及 13–14 世紀事件，均須標示與事件的時間距離，並與其他材料互證。可從 Kafadar（1995）追查史學背景。[Kafadar, *Between Two Worlds*](https://www.ucpress.edu/books/between-two-worlds/paper)
+5. **穆罕默德二世征服君士坦丁堡及 Kritovoulos 記述（1453–1467） / Mehmed II’s conquest and Kritovoulos (1453–1467).** 問：Kritovoulos 何以同時是史料與政治修辭？**示範解答：**作者以希臘語敘事，將穆罕默德塑成可與古典統治者相比的征服者；作品可用來分析統治者形象和城市變化，不能把頌揚文字直接當作人口經驗。[Kritovoulos, *History of Mehmed the Conqueror*, translated by Charles T. Riggs (1970)](https://macedonia.kroraina.com/en/kmc/index.htm)
+6. **穆罕默德二世《法令集》（kanunname，15 世紀；版本各異） / Mehmed II’s law code (kanunname, fifteenth c.; versions vary).** 問：法令文字能否直接證明政策在地方一致執行？**示範解答：**法令呈現統治者欲規範的秩序，並非執行成效的自動證明。應拿地方法院紀錄、稅冊或申訴材料檢查規範如何落地。[İnalcık, “The Ottoman Methods of Conquest” (1954)](https://www.jstor.org/stable/4204781)
+7. **鄂圖曼征服者編年史與君士坦丁堡建築遺存 / Ottoman conquest chronicles and Constantinople’s built fabric.** 問：如何檢查「城市被完全重造」的說法？**示範解答：**把文字所稱的毀壞、遷置或建造逐項對照建築年代、銘文與城市地形；重建和沿用可同時發生。勿由單一紀念碑推論全城。
+8. **14–15 世紀地籍稅冊（tahrir defterleri） / Fourteenth- and fifteenth-century cadastral registers.** 問：它們如何揭示農村人口與收入？**示範解答：**登記可顯示行政單位、納稅戶及課稅項目，但戶數不必然等於個人人口，且被登記者取決於文書用途。以同地不同期冊籍比較時，先核對分類是否一致。[Quataert, *The Ottoman Empire, 1700–1922* (2005)](https://www.cambridge.org/highereducation/books/the-ottoman-empire-17001922/1C5EA59BC85BD7FE72F4754774DDDA23)
+9. **東羅馬、威尼斯人與鄂圖曼對同一邊境事件的記載 / Byzantine, Venetian, and Ottoman accounts of one frontier event.** 問：如何處理互相矛盾的日期或稱謂？**示範解答：**保留各自原用語與曆法，換算日期時列明規則；比較作者接近事件的程度、訊息來源及政治受眾。矛盾本身可說明情報流通，不應默默抹平。
+10. **1453 年前後的地圖、港口與商品記錄 / Maps, ports, and commodity records around 1453.** 問：如何把個案提升為全球史論點？**示範解答：**先證明一項商品、人員或軍事技術的實際流動，再指出連結的起點、終點與中介者；城市易手不等於所有貿易路線同步改變。以多種來源建立鏈條，而非從一張地圖推出世界體系。
 
-### 分歧 2：亞美尼亞種族滅絕 — 爭議 vs 有據 / Armenian Genocide — Controversy or Documented
-**核心問題 / Core question**: 1915 亞美尼亞種族滅絕是學術爭議還是有據可查？
+## 5MR — 五幅課程專屬圖表 / Five course-specific diagrams
 
-- **一方觀點** / **Side A**: A: 爭議 — 鄂圖曼記錄混亂
-- **另一方觀點** / **Side B**: B: 有據 — 150 萬死亡、Talat 電報、Osmanlı
-
-### 分歧 3：凱末爾 — 現代化者 vs 獨裁者 / Atatürk — Modernizer or Authoritarian
-**核心問題 / Core question**: 凱末爾是現代化者還是獨裁者？
-
-- **一方觀點** / **Side A**: A: 現代化 — 婦女權利、世俗化
-- **另一方觀點** / **Side B**: B: 獨裁 — 一黨專政、庫爾德壓迫
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
-
-1. 為什麼 **鄂圖曼的多民族治理** 是理解 鄂圖曼帝國與世界 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 米利特制度的雙面性 在多大程度上決定了 The Ottoman Empire and the World 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 第一次世界大戰的崩潰 與 凱末爾的激進世俗化 之間的張力如何形塑了 1299-1922 的關鍵轉折？
-4. 如果把 鄂圖曼的多民族治理 抽離出來，The Ottoman Empire and the World 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1299-1922 中，哪個領導人、事件或文本最能代表 鄂圖曼的當代遺產 的極致展現？
-6. 學者之間關於 米利特制度的雙面性 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 The Ottoman Empire and the World 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 第一次世界大戰的崩潰 與 凱末爾的激進世俗化 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，The Ottoman Empire and the World 的哪些歷史經驗正在重演？哪些已經過時？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 鄂圖曼的多民族治理
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 鄂圖曼的多民族治理 | 鄂圖曼的多民族治理 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 鄂圖曼的多民族治理 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Ottoman Empire and the World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 鄂圖曼的多民族治理 的兩個極端案例，並分析其後果
-- 如果抽離 鄂圖曼的多民族治理，The Ottoman Empire and the World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，鄂圖曼的多民族治理 怎樣決定了 1299-1922 的地緣政治？
-
-### 1.5 圖解 / Diagram
+### MR1. 時間與範圍 / Chronology and scope
 ```mermaid
-graph TD
-    A[鄂圖曼的多民族治理 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title Hist 32A — c. 1000–1550
+    c. 1000 : 南歐與中東構成互動的中世紀世界
+    11th–13th c. : 十字軍、拜占庭政治與蒙古擴張重塑區域
+    c. 1300 : 安納托利亞邊境鄂圖曼勢力形成（年代為概略）
+    1453 : 君士坦丁堡被征服
+    15th c. : 帝國制度建構、人口與首都重組
+    c. 1550 : 本課第一部分範圍終點
 ```
 
----
-
-## 2. 米利特制度的雙面性
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 米利特制度的雙面性 | 米利特制度的雙面性 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 米利特制度的雙面性 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Ottoman Empire and the World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 米利特制度的雙面性 的兩個極端案例，並分析其後果
-- 如果抽離 米利特制度的雙面性，The Ottoman Empire and the World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，米利特制度的雙面性 怎樣決定了 1299-1922 的地緣政治？
-
-### 1.5 圖解 / Diagram
+### MR2. 從邊境到帝國 / From frontier to empire
 ```mermaid
-graph TD
-    A[米利特制度的雙面性 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[遷徙與政權競爭<br/>Migration and rival polities] --> B[聯盟與軍事動員<br/>Alliances and mobilization]
+    B --> C[征服與庇護<br/>Conquest and patronage]
+    C --> D[土地、稅收、司法<br/>Land, revenue, justice]
+    D --> E[地方合作與抵抗<br/>Local cooperation and resistance]
+    E --> F[調整中的帝國統治<br/>Adaptive imperial rule]
+    F -->|反饋 / feedback| B
 ```
 
----
-
-## 3. 第一次世界大戰的崩潰
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 第一次世界大戰的崩潰 | 第一次世界大戰的崩潰 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 第一次世界大戰的崩潰 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Ottoman Empire and the World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 第一次世界大戰的崩潰 的兩個極端案例，並分析其後果
-- 如果抽離 第一次世界大戰的崩潰，The Ottoman Empire and the World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，第一次世界大戰的崩潰 怎樣決定了 1299-1922 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[第一次世界大戰的崩潰 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 凱末爾的激進世俗化
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 凱末爾的激進世俗化 | 凱末爾的激進世俗化 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 凱末爾的激進世俗化 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Ottoman Empire and the World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 凱末爾的激進世俗化 的兩個極端案例，並分析其後果
-- 如果抽離 凱末爾的激進世俗化，The Ottoman Empire and the World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，凱末爾的激進世俗化 怎樣決定了 1299-1922 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[凱末爾的激進世俗化 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 鄂圖曼的當代遺產
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 鄂圖曼的當代遺產 | 鄂圖曼的當代遺產 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 鄂圖曼的當代遺產 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 The Ottoman Empire and the World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 鄂圖曼的當代遺產 的兩個極端案例，並分析其後果
-- 如果抽離 鄂圖曼的當代遺產，The Ottoman Empire and the World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，鄂圖曼的當代遺產 怎樣決定了 1299-1922 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[鄂圖曼的當代遺產 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** The Ottoman Empire and the World 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** The Ottoman Empire and the World 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 鄂圖曼帝國與世界，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
+### MR3. 1453 的多層變遷 / Multiple layers of change in 1453
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[1453 政權易手<br/>Change of sovereignty] --> B[首都象徵與政治語彙改變<br/>Capital symbolism changes]
+    A --> C[人口遷置與城市修復<br/>Resettlement and rebuilding]
+    A --> D[宗教空間重新配置<br/>Religious spaces reorganized]
+    C --> E[建築、地籍、編年史互證<br/>Cross-check fabric, registers, chronicles]
+    D --> E
+    B --> F[斷裂與延續分層檢驗<br/>Test rupture and continuity by domain]
+    E --> F
 ```
 
----
+### MR4. 解讀米利特論述 / Reading claims about the millet system
+```mermaid
+flowchart LR
+    A[找到有日期的材料<br/>Dated evidence] --> B{年代與地點明確？<br/>Date and place specified?}
+    B -->|否 / No| C[避免套用固定制度<br/>Do not assume a fixed system]
+    B -->|是 / Yes| D[辨認作者與文書目的<br/>Identify author and purpose]
+    D --> E[檢查權利、稅務、司法與強制<br/>Test rights, tax, courts, coercion]
+    E --> F[比較不同社群及地方<br/>Compare communities and localities]
+    F --> G[限縮結論至證據可支持範圍<br/>Bound claim to evidence]
+```
 
-# 總結 / Closing 5-Point Deep Insights
+### MR5. 史料批判與全球尺度 / Source criticism and global scale
+```mermaid
+flowchart TD
+    A[史料與物件<br/>Text or object] --> B[作者、日期、語言、受眾<br/>Author, date, language, audience]
+    B --> C[來源機構與保存歷程<br/>Institution and survival]
+    C --> D[與獨立材料互證<br/>Cross-check independently]
+    D --> E[地方個案<br/>Local case]
+    E --> F[追蹤人、貨物、知識或戰爭連結<br/>Trace people, goods, knowledge, war]
+    F --> G[區域與全球論點<br/>Regional/global claim]
+```
 
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
+## 學者與閱讀路徑 / Scholars and reading path
 
-**自學建議 / Study tips**: 配合 The Ottoman Empire and the World 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
+- Cemal Kafadar, *Between Two Worlds: The Construction of the Ottoman State* (1995)：鄂圖曼起源、邊境社會與記憶建構。[University of California Press](https://www.ucpress.edu/books/between-two-worlds/paper)
+- Halil İnalcık, *The Ottoman Empire: The Classical Age, 1300–1600* (英譯版 1973)：早期帝國政治與制度的經典綜述。Routledge bibliographic record
+- Rudi Paul Lindner, *Nomads and Ottomans in Medieval Anatolia* (1983)：游牧社會與早期政治形成。[Indiana University Press](https://iupress.org/9780253203024/nomads-and-ottomans-in-medieval-anatolia/)
+- Karen Barkey, *Empire of Difference: The Ottomans in Comparative Perspective* (2008)：帝國比較、協商統治與制度調適。[Cambridge University Press](https://www.cambridge.org/core/books/empire-of-difference/E3DAAF69640A3AF6F3BBC1152508A298)
+- Benjamin Braude, “Foundation Myths of the Millet System” (1982)：質疑把社群治理寫成固定、古老制度的敘事，收入 Braude 與 Bernard Lewis 編，*Christians and Jews in the Ottoman Empire*。[Stanford SearchWorks](https://searchworks.stanford.edu/view/1478319)
+- Donald Quataert, *The Ottoman Empire, 1700–1922* (2005)：本課時段之後的銜接閱讀；不得用它取代 1000–1550 的早期帝國研究。[Cambridge University Press](https://www.cambridge.org/highereducation/books/the-ottoman-empire-17001922/1C5EA59BC85BD7FE72F4754774DDDA23)
 
+**一手材料入口 / Primary-source entry points**：先使用上述安娜・科穆寧、伊本・白圖泰、Aşıkpaşazade 與 Kritovoulos 文本。並查 Harvard 課程所列主題所需的拜占庭、阿拉伯語與鄂圖曼材料；引用原文時記下版本、譯者、章節或頁碼。課程官方頁說明主題範圍，並非公開 syllabus，因此每學期指定閱讀和作業以授課版本為準。[Harvard History course listing](https://history.fas.harvard.edu/101-courses)
 
+## 短期自學安排 / Suggested self-study sequence
 
-## Key References (袁騰飛式 Research-Based)
+**第 1 週：背景與問題設定 / Week 1: Context and question.** 閱讀 Harvard 課程介紹與 Kafadar（1995）導論。畫出拜占庭、蒙古與安納托利亞政權的互動地圖。交付：一頁問題與時間範圍說明。 / Read the Harvard description and Kafadar’s introduction. Map Byzantine, Mongol, and Anatolian polities. Deliver a one-page scope statement.
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+**第 2 週：起源材料 / Week 2: Origins evidence.** 閱讀 Aşıkpaşazade 節選及一項拜占庭材料。交付：兩欄證據表，分列事件證據與後世記憶。 / Read a passage from Aşıkpaşazade and one Byzantine source. Deliver a two-column evidence table distinguishing event evidence from later memory.
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+**第 3 週：征服與制度 / Week 3: Conquest and institutions.** 研讀 1453 年相關記述，配合 İnalcık（1973）制度章節。交付：一張「征服—財政—地方治理」因果圖，標出至少一條證據薄弱的連線。 / Study accounts of 1453 and an institutional chapter in İnalcık (1973). Deliver a conquest–revenue–local-rule diagram and flag one weak causal link.
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+**第 4 週：全球史綜合 / Week 4: Global-history synthesis.** 以一個港口、商品、人口流動或技術作個案，至少比較兩種不同來源。交付：800–1,000 字雙語摘要或 5 分鐘口頭報告，回答課程大問題。 / Choose a port, commodity, migration, or technology and compare two source types. Deliver an 800–1,000-word bilingual abstract or five-minute talk answering the course question.
 
+## 引用資料 / References
 
+Harvard Department of History, “Foundations Courses,” Hist 32A official description, accessed 2026-12-10. [Course page](https://history.fas.harvard.edu/101-courses)
 
-## 中文總結 (Bilingual Summary)
+Braude, Benjamin. “Foundation Myths of the Millet System.” In *Christians and Jews in the Ottoman Empire*, edited by Benjamin Braude and Bernard Lewis. New York: Holmes & Meier, 1982. [Stanford bibliographic record](https://searchworks.stanford.edu/view/1478319)
 
-呢個 course 涵蓋咗以下核心概念：
+Barkey, Karen. *Empire of Difference: The Ottomans in Comparative Perspective*. Cambridge University Press, 2008. [Publisher page](https://www.cambridge.org/core/books/empire-of-difference/E3DAAF69640A3AF6F3BBC1152508A298)
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+İnalcık, Halil. *The Ottoman Empire: The Classical Age, 1300–1600*. English translation, 1973. Routledge bibliographic record
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+Kafadar, Cemal. *Between Two Worlds: The Construction of the Ottoman State*. University of California Press, 1995. [Publisher page](https://www.ucpress.edu/books/between-two-worlds/paper)
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+Lindner, Rudi Paul. *Nomads and Ottomans in Medieval Anatolia*. Indiana University Press, 1983. [Publisher page](https://iupress.org/9780253203024/nomads-and-ottomans-in-medieval-anatolia/)
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+Quataert, Donald. *The Ottoman Empire, 1700–1922*. 2nd ed. Cambridge University Press, 2005. [Publisher page](https://www.cambridge.org/highereducation/books/the-ottoman-empire-17001922/1C5EA59BC85BD7FE72F4754774DDDA23)
 
-### Career Pathways
+Wittek, Paul. *The Rise of the Ottoman Empire*. 1938.（DG1 所列早期加齊論述；與後續修正觀點並讀。）
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*

@@ -1,741 +1,276 @@
-# Hist 57
-**Empire, Nation, Partition: Modern South Asia**
+# HIST 57 — Empire, Nation, Partition: Modern South Asia in Global Perspective
+# 帝國、民族、分治：全球視野下的現代南亞
 
-優先級：★★
+**類別 / Category:** Harvard Foundations course guide  
+**課程代碼 / Course code:** HIST 57（Harvard History Department Foundations list）[1]  
+**開課資料 / Offering:** Spring 2026；Sugata Bose；官方描述涵蓋莫臥兒、英國與晚期奧斯曼帝國、南亞反殖民族主義、印度／愛爾蘭／巴勒斯坦分治比較及其後殖民影響。[2]  
+**本自學範圍 / Study scope:** 1857–當代；以官方課程範圍為核心，再延伸至冷戰與核威懾。此文件是課程指南，不是 Harvard 官方 syllabus。  
+**核心問題 / Driving question:** 帝國如何把人口、疆界與主權轉化為可治理的分類？民族政治又如何重塑、挪用或反抗帝國留下的制度？
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+## 五個核心心智模型 / 5 mental models (5MM)
 
-- （待填寫）
+### 1. 帝國是分類與談判的制度，不只是征服
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+Imperial rule worked through revenue, law, census categories, provincial administration, military recruitment and negotiated alliances. The 1857 uprising and the Crown takeover of 1858 altered the institutional form of British rule; they did not erase local rulers, landlords or political bargaining. Ask who could classify people, collect revenue, command force and appeal a decision. [3]
 
-- （待填寫）
+帝國透過稅收、法律、人口分類、省級行政、軍事招募與地方協商運作，不只是軍隊佔領。1857 年起事及 1858 年英王接管改變了英國統治的制度形式，卻沒有消除地方王公、地主或政治協商。分析時要問：誰能分類人口、徵收稅款、指揮武力，又由誰受理申訴？[3]
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+### 2. 民族不是古老且固定的地圖
 
-1. （待填寫）
+National identities gained political force through associations, newspapers, elections, education, religious reform and mass mobilisation. Benedict Anderson’s *Imagined Communities* (1983) explains how print and shared political time could make a large community imaginable. Partha Chatterjee’s *The Nation and Its Fragments* (1993) asks how anticolonial nationalists adapted and contested European political forms. Use these as arguments to test against evidence, not as universal formulas.
 
-# Hist57 帝國、國家、分割 / Empire, Nation, Partition: Modern South Asia
-**學期**：1857-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+民族認同並非自古固定、自然對應疆界。社團、報刊、選舉、教育、宗教改革與群眾動員，使民族訴求成為政治力量。Benedict Anderson 在 *Imagined Communities*（1983）分析印刷文化與共同政治時間如何使大型共同體變得可想像；Partha Chatterjee 在 *The Nation and Its Fragments*（1993）追問反殖民族主義者如何改造並爭論歐洲政治形式。兩者是待史料檢驗的論點，不是萬用公式。
 
----
+### 3. 代表權是政治爭奪，不等於人口比例
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+Separate electorates, provincial coalitions and claims to speak for religious communities shaped bargaining under late colonial rule. The All-India Muslim League’s 1940 Lahore Resolution demanded “independent States” in Muslim-majority zones; it did not itself specify the exact borders or administrative shape of Pakistan. Ayesha Jalal’s *The Sole Spokesman* (1985) interprets Jinnah’s Pakistan demand partly as a bargaining strategy, while later scholarship stresses provincial variation and mass politics. [4][5]
 
-1. **英帝國的分而治之**
-   **英帝國的分而治之**
+代表權是政治爭奪，不能簡化成宗教人口比例。分立選區、省級聯盟，以及代表宗教群體的主張，左右了殖民末期的政治談判。全印穆斯林聯盟 1940 年《拉合爾決議》要求在穆斯林多數地區建立「獨立國家」，但沒有直接確定巴基斯坦的疆界或行政形態。Ayesha Jalal 的 *The Sole Spokesman*（1985）把真納的巴基斯坦訴求部分解釋為談判策略；後續研究則凸顯省際差異與群眾政治。[4][5]
 
-2. **穆斯林聯盟的崛起**
-   **穆斯林聯盟的崛起**
+### 4. 分治是國家建構，也是家庭與地方社會的斷裂
 
-3. **1947 分治的暴力**
-   **1947 分治的暴力**
+The Indian Independence Act received royal assent on 18 July 1947 and provided for two independent dominions. The Punjab and Bengal were divided; the boundary award became public on 17 August, after independence dates of 14 and 15 August. The hurried transfer of sovereignty intersected with armed attacks, administrative collapse, fear and flight. Yasmin Khan’s *The Great Partition* (2007; revised edition 2017) places ordinary people and implementation alongside elite negotiations. Population-transfer estimates vary; do not turn a contested estimate into an exact count. [6][7]
 
-4. **冷戰中的南亞**
-   **冷戰中的南亞**
+《1947 年印度獨立法》於 1947 年 7 月 18 日獲御准，規定建立兩個自治領。旁遮普與孟加拉遭到分割；邊界裁決在 8 月 17 日公布，晚於 8 月 14、15 日的獨立日期。倉促移交主權與武裝襲擊、行政崩解、恐慌和逃難交疊。Yasmin Khan 的 *The Great Partition*（2007；修訂版 2017）把普通人的經歷與執行過程放回精英談判之外。人口遷徙估算各異，不應把爭議數字寫成精確定值。[6][7]
 
-5. **當代南亞的核武對抗**
-   **當代南亞的核武對抗**
+### 5. 邊界之後，主權仍然未定
 
----
+Partition did not settle Kashmir, citizenship, refugee property, water, or the meaning of national belonging. The 1947–48 Kashmir war and later India–Pakistan wars show how claims to territory and popular consent remained entangled. Since both states conducted nuclear tests in 1998, deterrence and crisis risk form part of the later history; they should not be projected backward as causes of partition. [8]
 
+分治沒有解決克什米爾、國籍、難民財產、水資源或民族歸屬問題。1947–48 年克什米爾戰爭及其後印巴戰爭顯示，領土主張與民意同意持續糾纏。印度與巴基斯坦在 1998 年均進行核試驗，威懾與危機風險因此成為後續歷史的一部分；不能倒過來把核武當成分治的成因。[8]
 
+## 三個根本史學分歧 / 3 historiographical disagreements (3DG)
 
-### Key equations (S.I. units where applicable)
+### 1. 巴基斯坦訴求：策略談判，還是群眾支持的國家理想？
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**A — Negotiation-centred:** Jalal (1985) argues that Jinnah used the Pakistan demand to secure meaningful Muslim representation in an all-India settlement; the final truncated state did not match the leverage he sought. **B — Mass politics and provincial agency:** Muslim League mobilisation and electoral gains cannot be reduced to a bargaining bluff; provincial interests and ordinary supporters shaped what Pakistan came to mean. Compare the 1940 resolution with the 1945–46 election results, provincial records and petitions. [4][5]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**甲方——談判策略論：** Jalal（1985）認為真納以巴基斯坦訴求爭取穆斯林在全印度政治安排中的實質代表權；最後成立的殘缺國家並非他原本想用來取得槓桿的全部方案。**乙方——群眾政治與省級能動性：** 穆斯林聯盟的動員與選舉成果不能化約成虛張聲勢；省級利益和支持者也塑造了巴基斯坦的意義。把 1940 年決議與 1945–46 年選舉、省級檔案和請願書並讀。[4][5]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 2. 分治：長期民族分裂的結果，還是可避免的政治選擇？
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**A — Structural accounts:** competing national projects, constitutional deadlock and communal mobilisation narrowed the space for a united settlement. **B — Contingency and imperial responsibility:** the timing and design of British withdrawal, failed negotiations and the rushed boundary process mattered; partition was not an automatic consequence of religious difference. Joya Chatterji’s *Bengal Divided* (1994) shows that Bengal’s partition politics also involved Hindu political projects and provincial power, complicating a two-community inevitability story. [6][9]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**甲方——結構論：** 互相競逐的民族方案、憲政僵局與宗教群體動員，逐步壓縮統一安排的空間。**乙方——偶然性與帝國責任：** 英國撤離時程與設計、談判失敗和倉促劃界都會改變結果；宗教差異並不自動導致分治。Joya Chatterji 的 *Bengal Divided*（1994）指出，孟加拉分治政治也牽涉印度教政治計畫與省級權力，挑戰「兩個社群必然分裂」的敘事。[6][9]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 3. 分治史應由高層決策，還是由地方經驗來解釋？
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**A — High-politics emphasis:** cabinet plans, party negotiations, boundary commissions and constitutional documents explain how sovereignty was allocated. **B — Social-history emphasis:** local violence, gendered displacement, property loss, refugee routes and memory reveal what formal documents omit. Khan (2007/2017) links policy and lived experience; official telegrams are valuable but record what officials could see and chose to report. [7][10]
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+**甲方——高層政治：** 內閣方案、政黨談判、邊界委員會與憲法文件，說明主權如何分配。**乙方——社會史：** 地方暴力、性別化流離、財產損失、難民路線與記憶，能揭示正式文件忽略的經驗。Khan（2007／2017）連結政策與生活經驗；官方電報雖重要，仍只記錄官員能看到、並選擇上報的事。[7][10]
 
-### 分歧 1：分割 — 必然 vs 人為 / Partition — Inevitable or Made
-**核心問題 / Core question**: 1947 印巴分治是歷史必然還是英國決策？
+## 十個深度問題 / 10 deep questions (10Q)
 
-- **一方觀點** / **Side A**: A: 必然 — 印度教、穆斯林兩元社會
-- **另一方觀點** / **Side B**: B: 人為 — 1946 大選後倉促撤離
+1. How did the 1857 uprising change the governing institutions of British India, and what continuities remained after the 1858 transfer to Crown rule? / 1857 年起事如何改變英屬印度統治制度？1858 年轉為王室統治後，哪些結構仍延續？
+2. What can a colonial census or administrative category tell us about society, and what political work did that category perform? / 殖民人口普查或行政分類能告訴我們什麼？該分類又執行了何種政治功能？
+3. How did print, associations, elections and provincial institutions make national belonging politically actionable? / 印刷媒體、社團、選舉與省級制度如何使民族歸屬成為可動員的政治力量？
+4. Does the 1940 Lahore Resolution describe a settled plan for Pakistan, or a political demand whose meaning remained open? Support your reading from its wording. / 1940 年《拉合爾決議》描述的是已定型的巴基斯坦方案，還是意義仍開放的政治訴求？請以文本用語支持判斷。
+5. How did provincial political interests in Bengal and Punjab alter all-India negotiations? / 孟加拉與旁遮普的省級政治利益如何改變全印度層次的談判？
+6. Which decisions between the 3 June 1947 plan and the 17 August boundary announcement most affected people’s ability to move safely? Separate documented fact from inference. / 1947 年 6 月 3 日方案至 8 月 17 日邊界公布之間，哪些決策最影響民眾安全遷徙？請區分文件明載與推論。
+7. What can the September 1947 telegram in National Archives file DO 142/416 establish about violence, and what does its official vocabulary conceal? / 英國國家檔案館 DO 142/416 的 1947 年 9 月電報可證明哪些暴力情況？其官方詞彙又遮蔽什麼？
+8. How do Joya Chatterji’s regional analysis and Ayesha Jalal’s negotiation-centred account differ in scale, actors and causal emphasis? / Joya Chatterji 的區域分析與 Ayesha Jalal 的談判論在分析尺度、行動者與因果重點上有何不同？
+9. Why did partition fail to resolve sovereignty claims in Kashmir, and how did later wars change the political stakes? / 為何分治未能解決克什米爾主權主張？後續戰爭如何改變政治利害？
+10. Compare India, Ireland and Palestine as cases of British decolonisation: which mechanisms recur, and where do differences in chronology, actors or international setting defeat a simple analogy? / 比較印度、愛爾蘭與巴勒斯坦的英國去殖民案例：哪些機制反覆出現？年代、行動者或國際環境的哪些差異使簡單類比失效？
 
-### 分歧 2：核武器 — 威懾 vs 瘋狂 / Nuclear Weapons — Deterrence or Madness
-**核心問題 / Core question**: 印巴核武是威懾穩定還是瘋狂升級？
+## 五個深度研讀 / 5 deep dives (5DD)
 
-- **一方觀點** / **Side A**: A: 威懾 — 相互保證毀滅
-- **另一方觀點** / **Side B**: B: 瘋狂 — 卡吉爾衝突幾乎核戰
+### DD1 — 1857 與統治制度的重組 / 1857 and the remaking of rule
 
-### 分歧 3：印度民主 — 成功 vs 印度教民族主義 / Democracy in India — Success or Hindutva
-**核心問題 / Core question**: 印度民主是成功還是印度教民族主義威脅？
+**English.** Read the Government of India Act 1858 alongside proclamations and regional accounts of the uprising. The statute transferred the government of India from the East India Company to the Crown; it is direct evidence of institutional change, not proof that colonial power became uniform. Track how the new arrangement represented authority, religion and princely states. Contrast the official language with Indian participants’ accounts, which differ by region and social position.
 
-- **一方觀點** / **Side A**: A: 成功 — 70 年選舉
-- **另一方觀點** / **Side B**: B: 威脅 — 莫迪 RSS、穆斯林邊緣化
+**中文。** 把《1858 年印度政府法》與起事期間的公告、地方敘述並讀。法案把印度統治權由東印度公司移交王室，是制度變化的直接證據，卻不能證明殖民權力從此一體化。追蹤新制度如何描述權威、宗教與王公土邦，再把官方語言與不同地區、階層的印度參與者敘述對讀。
 
----
+### DD2 — 民族主義如何成為群眾政治 / How nationalism became mass politics
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+**English.** Read the Lahore Resolution (23 March 1940) as a political text: identify its speaker, audience, key terms and omissions. Its phrase “independent States” in Muslim-majority zones leaves institutional design open. Put that wording beside Anderson (1983) on imagined community and Chatterjee (1993) on anticolonial appropriation of political forms. The analytical test is whether concepts explain a particular source, not whether a source can be made to illustrate a theory.
 
-1. 為什麼 **英帝國的分而治之** 是理解 帝國、國家、分割 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 穆斯林聯盟的崛起 在多大程度上決定了 Empire, Nation, Partition: Modern South Asia 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 1947 分治的暴力 與 冷戰中的南亞 之間的張力如何形塑了 1857-present 的關鍵轉折？
-4. 如果把 英帝國的分而治之 抽離出來，Empire, Nation, Partition: Modern South Asia 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1857-present 中，哪個領導人、事件或文本最能代表 當代南亞的核武對抗 的極致展現？
-6. 學者之間關於 穆斯林聯盟的崛起 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Empire, Nation, Partition: Modern South Asia 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 1947 分治的暴力 與 冷戰中的南亞 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Empire, Nation, Partition: Modern South Asia 的哪些歷史經驗正在重演？哪些已經過時？
+**中文。** 將 1940 年 3 月 23 日《拉合爾決議》當作政治文本閱讀：辨認發言者、對象、關鍵詞與缺漏。決議所稱穆斯林多數地區的「獨立國家」並未封閉制度設計。再與 Anderson（1983）對想像共同體的分析，以及 Chatterjee（1993）對反殖民政治形式挪用的討論並讀。檢驗理論的方式，是看它能否解釋具體史料，而不是把史料硬塞進理論。
 
----
+### DD3 — 分治安排與時間差 / The plan, the statute and the delayed boundary
 
-# 核心心智模型深化（中英對照）
+**English.** Build a dated sequence from the 3 June Plan, the Indian Independence Act’s royal assent on 18 July, the independence dates of 14–15 August, and publication of the boundary award on 17 August 1947. Compare the plan and statute as prescriptive documents with district reports and refugee testimony as evidence of implementation. The two-day delay between independence and announcement is a documented chronology; its consequences must be demonstrated through records rather than assumed.
 
-## 1. 英帝國的分而治之
+**中文。** 按日期排列 6 月 3 日方案、7 月 18 日《印度獨立法》御准、8 月 14–15 日獨立，以及 8 月 17 日邊界裁決公布。把規範性的方案與法案，對照地方報告和難民證言等執行證據。獨立與邊界公布相隔兩天是可核實的時間線；其後果須以文件證明，不能憑空推定。
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 英帝國的分而治之 | 英帝國的分而治之 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+### DD4 — 暴力記錄與檔案沉默 / Recording violence and archival silence
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+**English.** The National Archives’ September 1947 telegram (DO 142/416) reports attacks on refugee columns, trains and convoys. Read its categories, reported totals and geography as evidence of what officials knew at that moment. It is not a neutral census of all victims. Compare it with Lord Ismay’s confidential note (DO 121/69), oral testimony and local records. Differences between sources may reflect access, audience, bureaucratic purpose or memory rather than a simple contest between truth and falsehood. [10]
 
-### 1.3 犀利觀察 / Sharp observation
-講 英帝國的分而治之 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Empire, Nation, Partition: Modern South Asia 講成偉人故事，忽略了背後的權力結構和物質基礎。
+**中文。** 英國國家檔案館 1947 年 9 月電報（DO 142/416）記錄難民隊伍、列車與車隊遇襲。把分類、所報數字與地理位置視為官員當時掌握的證據；它不是所有死傷者的中立統計。再與 Ismay 的機密備忘錄（DO 121/69）、口述證言和地方檔案比較。來源差異可能來自接觸範圍、讀者、行政目的或記憶，不宜簡化為真偽二分。[10]
 
-### 1.4 Deep test question
-- 請舉出歷史上 英帝國的分而治之 的兩個極端案例，並分析其後果
-- 如果抽離 英帝國的分而治之，Empire, Nation, Partition: Modern South Asia 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，英帝國的分而治之 怎樣決定了 1857-present 的地緣政治？
+### DD5 — 1947 之後：主權、克什米爾與記憶 / After 1947: sovereignty, Kashmir and memory
 
-### 1.5 圖解 / Diagram
+**English.** Follow the unresolved status of princely states into Kashmir’s accession dispute and the 1947–48 war. Then distinguish that conflict from the nuclear tests of 1998 and later crisis politics. Study memorialisation through oral histories and museums alongside diplomatic records. A useful comparison with Ireland and Palestine asks which imperial institutions and partition techniques recur, while preserving each case’s distinct timeline, political actors and international setting—the comparison is part of Harvard’s stated course scope. [2][8]
+
+**中文。** 從土邦未定地位追蹤克什米爾加入爭議與 1947–48 年戰爭，再把該衝突與 1998 年核試及後來的危機政治區分。將口述史、紀念館與外交檔案並讀，研究記憶如何建構。與愛爾蘭、巴勒斯坦比較時，可問帝國制度和分治手法有哪些重複；同時保留各案不同的年代、政治行動者與國際環境。這種比較符合 Harvard 對課程範圍的官方描述。[2][8]
+
+## 十個史料研習與解答 / 10 source labs with model answers (10SL)
+
+每題先讀原件，再寫 150–250 字短析。下列答案是可辯護的示範，不是唯一解。 / Read the original before writing a 150–250-word analysis. Model answers show a defensible reading, not the only possible one.
+
+### SL1 — 1858 年印度政府法 / Government of India Act 1858
+
+**史料 / Source:** [UK legislation, Government of India Act 1858](https://www.legislation.gov.uk/ukpga/Vict/21-22/106/contents/enacted).  
+**任務 / Task:** 指出法案更動了哪項權力關係，並列一項單靠此法案無法判斷的事項。 / Identify a change in authority and one question the Act alone cannot answer.  
+**示範解答 / Model answer:** The Act ended Company rule and vested Indian government in the Crown and Secretary of State. It establishes a formal constitutional transfer. It cannot by itself show how district administration, military practice or Indian political participation changed on the ground. / 法案終止公司統治，把印度政府權力交給王室與印度事務大臣。它證明正式憲制權力移轉，卻不能單獨說明地方行政、軍事實務或印度人的政治參與如何改變。
+
+### SL2 — 1940 年《拉合爾決議》 / Lahore Resolution 1940
+
+**史料 / Source:** [Text and historical context, Pakistan National Archives](https://www.na.gov.pk/en/content.php?id=75).  
+**任務 / Task:** 細讀 “independent States” 和 “autonomous and sovereign” 等用語，解釋它是否界定單一、邊界固定的國家。 / Close-read “independent States” and “autonomous and sovereign”: does it specify one state with fixed borders?  
+**示範解答 / Model answer:** The plural “States” and the emphasis on autonomy and sovereignty leave constitutional form open. The resolution establishes a political demand in Muslim-majority zones, not a complete map or settled administrative blueprint. Later uses of “Pakistan” should not be projected onto every phrase in 1940. / 複數的 “States” 及自治、主權措辭，使憲制形式保持開放。決議提出穆斯林多數地區的政治要求，並未給出完整地圖或定案的行政藍圖。不能把後來定型的「巴基斯坦」含義投射到 1940 年文本的每一句話。
+
+### SL3 — 1947 年 6 月 3 日分治方案 / 3 June Plan
+
+**史料 / Source:** [UK Parliament, 1947 Indian Independence Act page and linked parliamentary record](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/collections1/collections2/1947-indian-independence-act/).  
+**任務 / Task:** 將方案的政治承諾與後來法案的法律效力分開。 / Distinguish a political announcement from the later statute.  
+**示範解答 / Model answer:** The plan announced the intended transfer and partition framework; the Act, which received assent on 18 July 1947, supplied the statutory mechanism for two dominions. The announcement helps reconstruct political choices, while the Act is the legal text. Neither document alone narrates implementation or local consent. / 方案公布預定的權力移交與分治框架；於 1947 年 7 月 18 日獲御准的法案，才提供建立兩個自治領的法律機制。方案可用來重建政治抉擇，法案則是法律文本。兩者都不能單獨敘述執行情況或地方民意。
+
+### SL4 — 1947 年《印度獨立法》 / Indian Independence Act 1947
+
+**史料 / Source:** [UK Parliament, Act summary and catalogue reference HL/PO/PU/1/1947/10&11G6c30](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/collections1/collections2/1947-indian-independence-act/).  
+**任務 / Task:** 法案如何處置旁遮普、孟加拉與土邦？它的時間安排留下什麼疑問？ / How did the Act address Punjab, Bengal and princely states? What timing question remains?  
+**示範解答 / Model answer:** The Act created India and Pakistan as dominions, partitioned Punjab and Bengal, and ended treaty relations with princely states. Its assent date was 18 July; the boundary award was published on 17 August, after independence on 14–15 August. This chronology prompts inquiry into information, security and administration during the interval. / 法案建立印度、巴基斯坦兩個自治領，分割旁遮普與孟加拉，並終止與土邦的條約關係。御准日期為 7 月 18 日；邊界裁決於 8 月 14–15 日獨立後、8 月 17 日才公布。這段時間差引出資訊、安全與行政問題。
+
+### SL5 — 拉德克利夫邊界 / Radcliffe boundary award
+
+**史料 / Source:** [UK National Archives, Partition of British India: maps and original documents](https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/).  
+**任務 / Task:** 從檔案所附地圖讀出一條劃界決定可能如何切開地方生活；再指出地圖的限制。 / Use an archival map to identify how a boundary could divide local life; state the map’s limit.  
+**示範解答 / Model answer:** The boundary map can locate districts, routes and settlements placed on different sides of the new line. It cannot by itself establish who fled, who stayed, how violence unfolded or how residents understood belonging. Pair it with testimony, local records and administrative correspondence. / 邊界圖可定位被新線分置兩側的縣區、路線與聚落；但它不能單獨證明誰逃離、誰留下、暴力如何發生，或居民如何理解歸屬。應與證言、地方記錄和行政通信互證。
+
+### SL6 — 官方電報中的暴力 / Violence in an official telegram
+
+**史料 / Source:** [UK National Archives source 1, telegram DO 142/416, 23–24 September 1947](https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/).  
+**任務 / Task:** 檢查發送者、接收者、日期與一項所報攻擊；說明 “communal disturbances” 的作用。 / Identify sender, recipient, date and one reported attack; assess the label “communal disturbances.”  
+**示範解答 / Model answer:** The telegram from the UK High Commissioner in India to the Secretary of State for Commonwealth Relations was dated 23 September and received 24 September 1947. It reports attacks on refugee movements and gives incident-level figures. The bureaucratic label groups events by communal identity and administrative concern; it does not explain perpetrators’ motives or provide a complete casualty register. / 電報由英國駐印度高級專員發給聯邦關係大臣，日期為 1947 年 9 月 23 日，翌日收件。內容報告難民行動遭襲及個案數字。官僚用語把事件按群體身份和行政關切歸類，卻沒有解釋施暴者動機，也不是完整死傷名冊。
+
+### SL7 — Ismay 機密備忘錄 / Ismay’s confidential note
+
+**史料 / Source:** [UK National Archives source 2, Lord Ismay’s personal note, DO 121/69](https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/).  
+**任務 / Task:** 比較其私人語氣與公開方案文件，判斷它能證明預見到什麼。 / Compare its confidential tone with a public plan: what did the author anticipate?  
+**示範解答 / Model answer:** Ismay’s note says he feared disorder and records anxiety about the Sikhs and boundary expectations before the worst violence. It supports the claim that some officials anticipated serious danger. It also states that the scale and character of the violence were not anticipated, so it cannot establish full foresight or a complete causal account. / Ismay 的備忘錄記錄他對混亂的憂慮，以及暴力高峰前對錫克人和邊界預期的擔心。它支持「部分官員預見嚴重危險」的說法；但文中也說當局未預料暴力規模與性質，故不能證明完全預見或完整因果解釋。
+
+### SL8 — 孟加拉的區域政治 / Bengal’s regional politics
+
+**史料 / Source:** Joya Chatterji, *Bengal Divided: Hindu Communalism and Partition, 1932–1947* (1994), [Cambridge University Press description](https://www.cambridge.org/ug/universitypress/subjects/history/south-asian-history/bengal-divided-hindu-communalism-and-partition-19321947).  
+**任務 / Task:** 用一項可查證的省級因素，檢驗只從全印度領袖談判解釋分治的不足。 / Use one verifiable provincial factor to test the limits of an all-India elite account.  
+**示範解答 / Model answer:** Chatterji’s study centres Bengal’s political and social processes and argues that powerful Hindu groups supported partition partly to regain influence in a Muslim-majority province. This reframes partition as more than a Congress–League–British triangle. Test the thesis against provincial party records and election evidence; a publisher summary identifies the argument but is not a substitute for the book’s evidence. / Chatterji 聚焦孟加拉政治與社會過程，指出當地有勢力的印度教群體支持分治，部分原因是要在穆斯林多數省份重獲影響力。這使分治不再只是國大黨、穆斯林聯盟與英國三方談判。應以省級政黨檔案和選舉資料檢驗；出版社簡介能定位論點，不能代替全書證據。
+
+### SL9 — 談判論與群眾政治 / Negotiation and mass politics
+
+**史料 / Source:** Ayesha Jalal, *The Sole Spokesman* (1985); [review and argument summary, Not Even Past](https://notevenpast.org/sole-spokesman-jinnah-muslim-league-and-demand-pakistan-1985/).  
+**任務 / Task:** 重述 Jalal 對真納策略的論點，然後提出一項能與之競爭的證據。 / State Jalal’s interpretation of Jinnah’s strategy and identify evidence that could challenge it.  
+**示範解答 / Model answer:** Jalal reads the Pakistan demand partly as leverage for Muslim representation in an all-India settlement. Provincial League organisation, election results and supporters’ own statements could show that the demand also acquired independent mass meaning. The disagreement concerns scale and evidence, not simply whether Jinnah was sincere. / Jalal 把巴基斯坦訴求部分解讀為爭取全印度政治安排中穆斯林代表權的槓桿。省級穆斯林聯盟組織、選舉結果和支持者陳述，可能顯示該訴求也取得獨立的群眾意義。分歧在於分析尺度與證據，不只是判定真納是否真誠。
+
+### SL10 — 難民經驗與官方敘事 / Refugee experience and official narrative
+
+**史料 / Source:** Yasmin Khan, *The Great Partition: The Making of India and Pakistan* (2007; revised edition 2017), [JSTOR / Yale University Press book record](https://www.jstor.org/stable/j.ctv1bzfp93).  
+**任務 / Task:** 把精英政策史和受影響者經驗連接起來，提出一個口述史採訪問題。 / Connect elite policy history with affected people’s experience; propose one oral-history question.  
+**示範解答 / Model answer:** Khan’s account places hopes, fears, flight and implementation alongside high politics. An interview question might ask how and when a family learned the boundary decision, then where they travelled and what made them leave or stay. Treat retrospective memory as situated testimony and compare it with contemporaneous records; do not use one story as a population-wide statistic. / Khan 把希望、恐懼、逃難和執行過程置於高層政治之外一併考察。訪談可問受訪者一家何時、如何得知邊界決定，之後去了哪裡，又是什麼促使他們離開或留下。回憶是有位置的證言，須與同時代記錄比較；不能把單一故事當成整體人口統計。
+
+## 五幅課程專屬圖解 / 5 history-specific diagrams (5MR)
+
+### 1. 帝國、民族動員與制度轉型 / Empire, mobilisation and institutional change
 ```mermaid
-graph TD
-    A[英帝國的分而治之 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[1857 uprising 起事] --> B[1858 Crown rule 王室統治]
+    B --> C[Revenue and law 稅制與法律]
+    B --> D[Census and administration 普查與行政]
+    C --> E[Political representation 政治代表權]
+    D --> E
+    E --> F[Associations and print 社團與印刷媒體]
+    F --> G[Mass nationalism 群眾民族主義]
+    G --> H[Negotiation over sovereignty 主權談判]
 ```
 
----
-
-## 2. 穆斯林聯盟的崛起
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 穆斯林聯盟的崛起 | 穆斯林聯盟的崛起 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 穆斯林聯盟的崛起 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Empire, Nation, Partition: Modern South Asia 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 穆斯林聯盟的崛起 的兩個極端案例，並分析其後果
-- 如果抽離 穆斯林聯盟的崛起，Empire, Nation, Partition: Modern South Asia 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，穆斯林聯盟的崛起 怎樣決定了 1857-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
+### 2. 從戰時政治到邊界公布：1945–47 / From wartime politics to the boundary award
 ```mermaid
-graph TD
-    A[穆斯林聯盟的崛起 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title South Asia, 1945–1947
+    1945 : Simla Conference and Wavell Plan
+    1945–1946 : Elections and provincial political mobilisation
+    1946-03 : Cabinet Mission arrives
+    1946-08 : Direct Action Day in Calcutta
+    1947-06-03 : Partition plan announced
+    1947-07-18 : Indian Independence Act receives assent
+    1947-08-14 : Pakistan independence
+    1947-08-15 : India independence
+    1947-08-17 : Boundary award published
 ```
 
----
-
-## 3. 1947 分治的暴力
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 1947 分治的暴力 | 1947 分治的暴力 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 1947 分治的暴力 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Empire, Nation, Partition: Modern South Asia 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 1947 分治的暴力 的兩個極端案例，並分析其後果
-- 如果抽離 1947 分治的暴力，Empire, Nation, Partition: Modern South Asia 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，1947 分治的暴力 怎樣決定了 1857-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[1947 分治的暴力 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 冷戰中的南亞
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 冷戰中的南亞 | 冷戰中的南亞 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 冷戰中的南亞 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Empire, Nation, Partition: Modern South Asia 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 冷戰中的南亞 的兩個極端案例，並分析其後果
-- 如果抽離 冷戰中的南亞，Empire, Nation, Partition: Modern South Asia 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，冷戰中的南亞 怎樣決定了 1857-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[冷戰中的南亞 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代南亞的核武對抗
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代南亞的核武對抗 | 當代南亞的核武對抗 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代南亞的核武對抗 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Empire, Nation, Partition: Modern South Asia 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代南亞的核武對抗 的兩個極端案例，並分析其後果
-- 如果抽離 當代南亞的核武對抗，Empire, Nation, Partition: Modern South Asia 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代南亞的核武對抗 怎樣決定了 1857-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代南亞的核武對抗 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Empire, Nation, Partition: Modern South Asia 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Empire, Nation, Partition: Modern South Asia 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 帝國、國家、分割，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
+### 3. 分治並非單一路徑：決策與地方結果 / Partition’s decision-to-outcome chain
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[Constitutional deadlock 憲政僵局] --> D[3 June Plan 6月3日方案]
+    B[Provincial mobilisation 省級動員] --> D
+    C[British withdrawal timetable 英國撤離時程] --> D
+    D --> E[Independence Act 7月18日法案]
+    E --> F[Boundary award 8月17日邊界裁決]
+    F --> G[Administrative disruption 行政斷裂]
+    F --> H[Migration and violence 遷徙與暴力]
+    G --> H
+    H --> I[Refugee claims and contested citizenship 難民權利與國籍爭議]
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Empire, Nation, Partition: Modern South Asia 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### 4. 史料批判：誰留下什麼記錄？ / Source criticism: who records what?
+```mermaid
+flowchart LR
+    A[Identify source type 辨認史料類型] --> B[Author and audience 作者與讀者]
+    B --> C[Date and institutional setting 日期與制度環境]
+    C --> D[Claims, categories, omissions 主張、分類、缺漏]
+    D --> E[Cross-check with another source 另一史料互證]
+    E --> F{What does it support? 支持何種判斷？}
+    F --> G[Documented fact 文件明載]
+    F --> H[Inference 推論]
+    F --> I[Unresolved question 未決問題]
+```
+
+### 5. 三種解釋尺度 / Three scales of explanation
+```mermaid
+flowchart TB
+    A[Imperial scale 帝國尺度] --> A1[Withdrawal timetable 撤離時程]
+    A --> A2[Constitutional design 憲制設計]
+    B[All-India politics 全印度政治] --> B1[Congress–League bargaining 國大黨與聯盟談判]
+    B --> B2[Claims to representation 代表權主張]
+    C[Provincial and local scale 省級與地方尺度] --> C1[Bengal and Punjab politics 孟加拉與旁遮普政治]
+    C --> C2[Violence, flight, property 暴力、逃難、財產]
+    A1 --> D[Partition outcomes 分治結果]
+    A2 --> D
+    B1 --> D
+    B2 --> D
+    C1 --> D
+    C2 --> D
+```
+
+## 關鍵年代與數字核對 / Chronology and numerical checks
+
+- **1857:** 起事；不是全印度同質、單一指揮的運動。 / Uprising; not a uniform, centrally directed all-India movement.
+- **1858:** 《印度政府法》將統治權移交英王室。 / Government of India Act transfers rule to the Crown. [3]
+- **1940-03-23:** 《拉合爾決議》通過。 / Lahore Resolution adopted. [4]
+- **1947-06-03:** 分治方案公布。 / Partition plan announced. [2][6]
+- **1947-07-18:** 《印度獨立法》獲御准。 / Indian Independence Act receives royal assent. [6]
+- **1947-08-14／15:** 巴基斯坦／印度獨立日。 / Pakistan/India independence dates. [6]
+- **1947-08-17:** 旁遮普與孟加拉邊界裁決公布。 / Punjab and Bengal boundary award published. [7]
+- **1947–48:** 克什米爾第一次印巴戰爭。 / First India–Pakistan war over Kashmir.
+- **1998:** 印度與巴基斯坦均進行核試驗。 / Both India and Pakistan conduct nuclear tests. [8]
+
+## 建議自學次序與交付 / Study sequence and deliverables
+
+1. 先讀 1858 年法案和 1940 年《拉合爾決議》，各寫一頁史料分析。 / Read the 1858 Act and 1940 Lahore Resolution; write one page of source analysis for each.
+2. 閱讀 Jalal（1985）、Chatterji（1994）與 Khan（2007／2017），各用 200 字說明作者的分析尺度和主要證據。 / Read Jalal (1985), Chatterji (1994), and Khan (2007/2017); explain each author’s scale and evidence in 200 words.
+3. 製作 1945–48 年雙欄時間線：政治決策與地方經驗分列，至少用五件第一手材料支撐。 / Build a two-track 1945–48 timeline for political decisions and local experiences, supported by at least five primary sources.
+4. 完成 SL1–SL10；每題標示文件明載、作者解讀與自己的推論。 / Complete SL1–SL10; label documented fact, author interpretation and your inference.
+5. 交付 1,200–1,500 字比較論文：分治是否可避免？須引用至少兩種第一手材料、三位具名學者，並正面處理一項反證。 / Submit a 1,200–1,500-word essay: Was partition avoidable? Cite at least two primary sources and three named scholars, and address one counterargument.
+
+## 參考來源 / References
+
+[1]: https://history.fas.harvard.edu/101-courses "Harvard Department of History Foundations Courses"  
+[2]: https://cjs.fas.harvard.edu/academics/courses/courses-spring-2026/hist-57-empire-nation-partition-modern-south-asia-in-global-perspective/ "HIST 57 course description, Spring 2026"  
+[3]: https://www.legislation.gov.uk/ukpga/Vict/21-22/106/contents/enacted "Government of India Act 1858"  
+[4]: https://www.na.gov.pk/en/content.php?id=75 "Pakistan National Assembly, Lahore Resolution"  
+[5]: https://notevenpast.org/sole-spokesman-jinnah-muslim-league-and-demand-pakistan-1985/ "Ayesha Jalal, The Sole Spokesman: review and argument"  
+[6]: https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/collections1/collections2/1947-indian-independence-act/ "UK Parliament, 1947 Indian Independence Act"  
+[7]: https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/ "UK National Archives, Partition of British India"  
+[8]: https://press.un.org/en/1998/19980529.sc6524.html "UN Security Council, 29 May 1998 statement on Indian and Pakistani nuclear tests"  
+[9]: https://www.cambridge.org/ug/universitypress/subjects/history/south-asian-history/bengal-divided-hindu-communalism-and-partition-19321947 "Joya Chatterji, Bengal Divided, Cambridge University Press"  
+[10]: https://www.jstor.org/stable/j.ctv1bzfp93 "Yasmin Khan, The Great Partition, JSTOR/Yale University Press"

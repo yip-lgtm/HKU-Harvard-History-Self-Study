@@ -1,733 +1,333 @@
-# Hist 38
-**Modern China: 1894–Present**
+# Hist 38 — Modern China: 1894–Present
+# Hist 38 — 現代中國：1894年至今
 
-優先級：★★★★★
+**類別 / Category:** Harvard Foundations History course guide  
+**課程 / Course:** Hist 38, *Modern China: 1894–Present*  
+**課程範圍 / Scope:** 後帝制中國（1912–），以清末危機作前史；核心支點為 1911、1949、1978。  
+**Harvard 課程簡介 / Official description:** [Harvard History Foundations Courses](https://history.fas.harvard.edu/101-courses)；2026 年課程資料列授課者 Arunabh Ghosh，並以共和主義、軍事主義、民族主義、社會主義及國家資本主義探討治理與社會組織。見 [Fairbank Center, Spring 2026 China-related courses](https://fairbank.fas.harvard.edu/news/china-related-courses-at-harvard-spring-2026-semester/)。  
+**配套筆記 / Companion notes:** [`06_Reading_Notes/Hist38_深度問答.md`](../../06_Reading_Notes/Hist38_深度問答.md)
 
-> 中國近代被武器與帝國主義重塑的完整軌跡
+> **核心問題 / Guiding question:** 自帝制崩潰以來，不同政治力量如何在戰爭、革命與改革中重建中國國家？國家能力的擴張，如何改變普通人的生活與對政治共同體的想像？  
+> **Thesis to test:** Modern Chinese history is not a straight road from “tradition” to “modernity.” Competing projects of state-building repeatedly joined institutional change to mass mobilization, coercion, and social transformation. Test this claim against local, social, and transnational evidence rather than treating it as a settled conclusion.
 
-詳細深度問答見：`06_Reading_Notes/Hist38_深度問答.md`
+## 如何使用本指南 / How to use this guide
 
-# Hist38 現代中國 / Modern China, 1894-Present
-**學期**：1894-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+按五個心智模型建立時序框架，再用三組史學分歧比較解釋。每一題以「主張—證據—推理—限制」作答；讀一手史料時，辨認作者、受眾、目的、制度位置及沉默。指南不是 Harvard 原課逐週 syllabus；課程官方說明與自學編排分開標示。
 
----
+Use the five mental models to organize chronology, then compare the three historiographical debates. Answer with a claim, evidence, reasoning, and limitation. For every primary source, identify author, audience, purpose, institutional position, and silences. This is a self-study guide, not a claim to reproduce Harvard’s weekly syllabus.
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+## 5MM — 五個核心心智模型 / Five mental models
 
-1. **帝國主義的衝擊**
-   **帝國主義的衝擊**
+### MM1. 危機不是外力單獨造成：帝國秩序與內部改革互相作用
+### Crisis emerged from the interaction of imperial pressure and domestic reform
 
-2. **革命與改革的循環**
-   **革命與改革的循環**
+1894–95 年甲午戰爭及清廷敗局使軍事改革、財政與政治合法性問題尖銳化；但若把清亡簡化成「西方打敗中國」，便看不見晚清新政如何創造新的組織者，也看不見地方精英、軍人與民眾各自的選擇。Joseph Esherick 在 *Reform and Revolution in China*（1976；新版 1998）將 1911 革命根源放回湖南、湖北的新政與地方動員，反駁只從孫中山等海外革命者解釋革命的敘事。[Michigan Press 書目與摘要](https://press.umich.edu/Books/R/Reform-and-Revolution-in-China)。
 
-3. **毛時代的激進試驗**
-   **毛時代的激進試驗**
+The 1894–95 Sino-Japanese War sharpened debates about military capacity, fiscal strain, and Qing legitimacy. “Foreign pressure caused collapse” is incomplete: late-Qing reforms also created new political actors. Joseph Esherick’s *Reform and Revolution in China* (1976; 1998 edition) locates the 1911 Revolution in Hunan and Hubei’s reform-era social mobilization, challenging accounts centered only on overseas revolutionaries.
 
-4. **改革開放奇蹟**
-   **改革開放奇蹟**
+**分析提示 / Analytical prompt:** 將外部壓力視為條件而非充分原因。比較條約體制、財政改革、軍隊重組與地方社會的因果鏈，說明哪一環節有直接證據。
 
-5. **中國崛起的世界意義**
-   **中國崛起的世界意義**
+### MM2. 革命是聯盟與制度崩解，不是單一英雄的計畫
+### Revolution was a coalition and institutional breakdown, not one hero’s design
 
----
+武昌起義於 1911 年 10 月 10 日爆發；清帝於 1912 年 2 月 12 日退位。國家博物館所藏退位詔書說明其與袁世凱、革命者及優待條件的政治交易相連；退位並未自動建立穩固共和。[中國國家博物館：清帝退位詔書](https://en.chnmuseum.cn/collections_577/collection_highlights_608/objects_of_chinese_revolutionary_history_610/202008/t20200806_246813.html)。Esherick 將地方改革、精英聯盟與秩序焦慮帶回解釋中心。辛亥既終結皇朝，也留下主權、軍隊與地方權力如何整合的未解題。
 
+The Wuchang Uprising began on 10 October 1911; the Qing abdication edict followed on 12 February 1912. The National Museum of China describes the abdication as part of a negotiated settlement involving Yuan Shikai, revolutionaries, and articles of favorable treatment. The end of the dynasty did not by itself create a stable republic. Esherick’s account foregrounds local reforms, elite coalitions, and fears of disorder.
 
+**分析提示 / Analytical prompt:** 分開「推翻舊政權」「建立新制度」「讓新制度在地方落地」三個結果，不要把它們寫成同一事件。
 
-### Key equations (S.I. units where applicable)
+### MM3. 國家建構透過戰爭與社會動員推進
+### State-building advanced through war and mass mobilization
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+民國的軍閥政治、國民黨建國工程、抗日戰爭（1937–45）與國共內戰（1946–49）改變了政黨組織、軍事動員及中央—地方關係。Rana Mitter 的 *China’s War with Japan, 1937–1945*（2013）把抗戰視為中國政治與社會重組的關鍵過程，也將其放回全球戰爭脈絡。此模型要求同時讀國家命令與地方經驗，避免把戰爭只當背景。
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+Warlord politics, Nationalist state-building, the Second Sino-Japanese War (1937–45), and the Chinese Civil War (1946–49) reshaped parties, military mobilization, and center–local relations. Rana Mitter’s *China’s War with Japan, 1937–1945* (2013) treats the war as a process of political and social reordering in a global context. Read state directives alongside local experience; war was not merely background.
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**分析提示 / Analytical prompt:** 追問徵兵、徵糧、難民與宣傳如何改變政權觸及社會的能力；以地方案例測試「動員帶來整合」是否成立。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### MM4. 革命政權把平等承諾轉化為治理，也製造代價
+### Revolutionary promises became governance—and imposed costs
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+1949 年中華人民共和國成立後，土地改革、集體化、大躍進（1958–62）及文化大革命（1966–76）展示群眾政治、行政命令與資訊失真的交互作用。大躍進饑荒研究尤其提醒：傷亡估計與政策責任須回到資料來源及方法。Anthony Garnaut（2013）比較 Yang Jisheng 的 *Tombstone*（中文 2008；英文節本 2012）與 Frank Dikötter 的 *Mao’s Great Famine*（2010），指出兩者對政策與制度的解釋均有說服力，並要求檢視檔案材料的代表性。[Garnaut, “Hard facts and half-truths”](https://doi.org/10.1177/0920203X13485390)。因此本指南不把單一死亡估算當無爭議事實。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+After 1949, land reform, collectivization, the Great Leap Forward (1958–62), and the Cultural Revolution (1966–76) reveal interactions among mass politics, administrative orders, and distorted information. Famine scholarship makes source criticism essential. Anthony Garnaut (2013), reviewing Yang Jisheng’s *Tombstone* (Chinese 2008; abridged English 2012) and Frank Dikötter’s *Mao’s Great Famine* (2010), finds both accounts plausible on policy and institutions while scrutinizing how representative their archival evidence is. Do not present one death estimate as uncontested fact.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**分析提示 / Analytical prompt:** 區分政策目標、地方執行、可上報資訊與實際結果；「領導人意圖」與「制度性誘因」要分別論證。
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+### MM5. 改革是政治控制下的制度重組，結果並非預先注定
+### Reform was institutional change under political control, with contingent outcomes
 
-### 分歧 1：中國道路 — 延續 vs 斷裂 / China's Path — Continuity or Break
-**核心問題 / Core question**: 當代中國是中華文明的延續還是現代國家的斷裂？
+1978 年中共十一屆三中全會成為課程的第三個支點。改革開放不是一次性轉向，而是逐步試驗、地方差異與中央調整交織的過程；市場機制擴大與黨國組織延續並存。改革也改變城鄉、勞動、家庭與國家—社會關係。Arunabh Ghosh 的課程簡介將 1978 與 1911、1949 並列，要求追問國家治理與社會組織如何變化。[Harvard Fairbank Center 課程條目](https://fairbank.fas.harvard.edu/news/china-related-courses-at-harvard-spring-2026-semester/)。
 
-- **一方觀點** / **Side A**: A: 延續 — 大一統傳統
-- **另一方觀點** / **Side B**: B: 斷裂 — 1949 革命、共產主義
+The Third Plenum of the 11th Central Committee in 1978 is the course’s third fulcrum. Reform and opening was a process of experimentation, uneven local change, and central adjustment—not a single switch. Market mechanisms expanded while party-state institutions persisted. Reform also altered urban–rural relations, labor, family life, and state–society relations. Ghosh’s course description pairs 1978 with 1911 and 1949 to ask how governance and social organization changed.
 
-### 分歧 2：毛遺產 — 革命者 vs 暴君 / Mao's Legacy — Revolutionary or Tyrant
-**核心問題 / Core question**: 毛澤東是革命者還是暴君？
+**分析提示 / Analytical prompt:** 比較「經濟市場化」與「政治制度變革」的不同速度，並問誰取得新機會、誰承擔調整成本。
 
-- **一方觀點** / **Side A**: A: 革命者 — 反帝國、反封建
-- **另一方觀點** / **Side B**: B: 暴君 — 大躍進、文革
+## 3DG — 三組史學分歧 / Three historiographical debates
 
-### 分歧 3：中美關係 — 接觸 vs 競爭 / U.S.-China — Engagement or Rivalry
-**核心問題 / Core question**: 中美關係是接觸合作還是結構性競爭？
+### DG1. 辛亥革命：海外革命者主導，還是晚清改革催生地方革命？
+### The 1911 Revolution: overseas revolutionaries or local forces produced by reform?
 
-- **一方觀點** / **Side A**: A: 接觸 — 經濟互利
-- **另一方觀點** / **Side B**: B: 競爭 — 修昔底德陷阱
+**A｜革命組織論：** 孫中山、同盟會及革命宣傳提供共和理念、網絡與象徵領導；不能因革命在地方爆發，就低估跨境政治組織。  
+**B｜地方社會論：** Esherick（1976/1998）認為晚清新政在湖南、湖北創造可動員的學生、士紳、商人、報人與新軍軍官；革命的內部條件不可化約為海外革命者的計畫。  
+**裁決方式 / How to adjudicate:** 以起義前地方組織、軍隊人事、商學團體及革命通信交叉比對。兩種解釋可互補；爭點是因果權重，不是誰「真正」革命。參照退位詔書，辨析革命目標與最後妥協之間的落差。
 
----
+**A｜Revolutionary organization:** Sun Yat-sen, the Tongmenghui, and revolutionary publicity supplied republican language, networks, and symbolic leadership.  
+**B｜Local social forces:** Esherick (1976/1998) argues that New Policies created mobilizable students, gentry, merchants, journalists, and New Army officers in Hunan and Hubei.  
+**Test:** Compare local organizations, military careers, commercial and educational associations, and revolutionary correspondence before the uprising. The disagreement concerns causal weight, not whether one side alone “made” the revolution.
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+### DG2. 大躍進饑荒：領導責任、制度機制與證據代表性
+### The Great Leap famine: leadership, institutions, and representativeness of evidence
 
-1. 為什麼 **帝國主義的衝擊** 是理解 現代中國 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 革命與改革的循環 在多大程度上決定了 Modern China, 1894-Present 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 毛時代的激進試驗 與 改革開放奇蹟 之間的張力如何形塑了 1894-present 的關鍵轉折？
-4. 如果把 帝國主義的衝擊 抽離出來，Modern China, 1894-Present 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1894-present 中，哪個領導人、事件或文本最能代表 中國崛起的世界意義 的極致展現？
-6. 學者之間關於 革命與改革的循環 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Modern China, 1894-Present 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 毛時代的激進試驗 與 改革開放奇蹟 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Modern China, 1894-Present 的哪些歷史經驗正在重演？哪些已經過時？
+**A｜領導責任與政策選擇：** Yang Jisheng（2008/2012）與 Dikötter（2010）均將政策及制度結構置於解釋核心；命令、徵購與壓制壞消息的責任不能被「自然災害」一語抹去。  
+**B｜制度與地方變異：** 研究者可同意高層責任，同時追問地方執行、氣候因素、人口資料品質及各地差異。Garnaut（2013）提醒，檔案和回憶材料是否代表整體，會影響敘述與量化結論。  
+**裁決方式 / How to adjudicate:** 把檔案、人口統計、地方志及口述記憶分列；說明樣本範圍與推估方法，不以精確數字掩蓋方法分歧。
 
----
+**A｜Leadership and policy responsibility:** Yang Jisheng (2008/2012) and Dikötter (2010) foreground policy and institutional structures. “Natural disaster” cannot erase responsibility for procurement, directives, and suppression of bad news.  
+**B｜Institutional mechanisms and local variation:** Scholars can recognize top-level responsibility while investigating local implementation, climatic factors, demographic data quality, and regional differences. Garnaut (2013) stresses that the representativeness of archives and testimony affects both narrative and quantitative conclusions.  
+**Test:** Separate archives, demographic series, local gazetteers, and oral testimony; state the sample and estimation method.
 
-# 核心心智模型深化（中英對照）
+### DG3. 改革開放：市場化導向，還是黨國主導的調適？
+### Reform and opening: market transition or party-state adaptation?
 
-## 1. 帝國主義的衝擊
+**A｜市場轉型解釋：** 農業、企業與外貿制度的變動釋放生產誘因，地方試驗及市場擴大是增長的重要機制。此說需解釋改革如何獲得政治支持、以及哪些制度限制仍在。  
+**B｜黨國調適解釋：** 改革由黨國體制內啟動和管理；地方試驗、幹部考核、漸進調整與政治控制同樣塑造市場。此說需解釋改革如何帶來快速結構轉型及新的社會利益。  
+**裁決方式 / How to adjudicate:** 對照 1978 年政策文本與後續地方實踐，按部門和地區分期；避免把「市場」和「國家」寫成互斥兩極。Harvard 課程將 state capitalism 列為需要考察的治理形式，並不預設單一答案。
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 帝國主義的衝擊 | 帝國主義的衝擊 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+**A｜Market-transition account:** Changes in agriculture, enterprises, and trade altered incentives; local experimentation and expanding markets were important mechanisms. This view must explain political authorization and continuing institutional constraints.  
+**B｜Party-state adaptation:** Reform was initiated and managed within the party-state. Local experiments, cadre incentives, gradual adjustment, and political control shaped markets. This view must explain rapid structural change and new social interests.  
+**Test:** Compare 1978 policy texts with later local practice, disaggregated by sector and region. Harvard’s course description includes state capitalism as an object of inquiry rather than a predetermined answer.
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+## 10Q — 十個深度問題 / Ten deep questions
 
-### 1.3 犀利觀察 / Sharp observation
-講 帝國主義的衝擊 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Modern China, 1894-Present 講成偉人故事，忽略了背後的權力結構和物質基礎。
+1. **1894–95 年戰敗如何轉成政治危機？** 區分軍事敗局、財政壓力與改革正當性，至少用一種同時代文本和一項二手研究。  
+   **How did defeat in 1894–95 become a political crisis?** Separate military, fiscal, and legitimacy mechanisms; use a contemporary text and a scholarly study.
+2. **為何「1911 革命」不等於「共和制度建立」？** 用退位詔書與 1912 年權力交接說明制度延續及斷裂。  
+   **Why is the 1911 Revolution not identical to the establishment of a republic?** Use the abdication edict and 1912 transfer of power to identify continuity and rupture.
+3. **抗日戰爭如何重塑國民政府與中共的社會觸及力？** 找出至少一項地方層面的徵兵、救濟或宣傳證據。  
+   **How did the war against Japan reshape the reach of the Nationalist and Communist parties?** Locate local evidence on recruitment, relief, or propaganda.
+4. **1949 年「新國家」的合法性來自哪些來源？** 比較共同綱領的制度承諾與美國外交官當時對政權交替的觀察。  
+   **What sources of legitimacy did the new state claim in 1949?** Compare the Common Program’s institutional commitments with a contemporary U.S. diplomatic report.
+5. **大躍進期間，中央如何知道地方糧食狀況？** 追蹤數字如何上報、修正或被政治激勵扭曲。  
+   **How could the center know local grain conditions during the Great Leap?** Trace reporting and the incentives that distorted information.
+6. **怎樣評估大躍進饑荒的死亡估計？** 說明基準人口、時段、資料來源與推估假設，並比較至少兩位作者。  
+   **How should estimates of famine mortality be evaluated?** State baselines, period, evidence, and assumptions; compare two authors.
+7. **文化大革命是「群眾賦權」還是政治控制的擴張？** 以同一個地方的命令、派系材料及個人記錄測試兩種解釋。  
+   **Was the Cultural Revolution popular empowerment or expanded political control?** Test both readings against local directives, factional documents, and personal records.
+8. **1978 年後哪些政策變動先於、哪些晚於市場擴張？** 建立政策—地方執行—社會結果的時序。  
+   **Which policy changes preceded or followed market expansion after 1978?** Build a sequence from policy to local implementation to social outcome.
+9. **「國家資本主義」能解釋什麼、又遮蔽什麼？** 用國企、私營經濟與地方政府的案例檢驗其分析力。  
+   **What does “state capitalism” explain, and what does it obscure?** Test the concept against state firms, private enterprise, and local government.
+10. **誰有權界定「現代中國」的起點與終點？** 比較 1894、1911、1912、1949、1978 等分期選擇如何改變因果敘事。  
+    **Who gets to define the beginning and end of “modern China”?** Show how choosing 1894, 1911, 1912, 1949, or 1978 changes causal narratives.
 
-### 1.4 Deep test question
-- 請舉出歷史上 帝國主義的衝擊 的兩個極端案例，並分析其後果
-- 如果抽離 帝國主義的衝擊，Modern China, 1894-Present 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，帝國主義的衝擊 怎樣決定了 1894-present 的地緣政治？
+## 5DD — 五個深度研讀 / Five deep dives
 
-### 1.5 圖解 / Diagram
+### DD1. 1911：新政、地方政治與帝制終結
+### 1911: New Policies, local politics, and the end of empire
+
+**EN.** Esherick’s interpretation shifts the question from “Which revolutionary leader planned the uprising?” to “Which social groups and institutions became capable of coordinated action?” Late-Qing reforms expanded schooling, journalism, commerce, and the New Army, while reform costs and local unrest generated opposition. Read this as a causal argument, not a complete map of every province. Compare it with the abdication edict: the edict’s language of unity and favorable treatment records a negotiated transfer, not a transparent account of all revolutionary aims. The National Museum of China identifies 12 February 1912 as the edict’s date and describes the bargaining around Yuan Shikai and the revolutionaries.
+
+**中文。** Esherick 將問題由「哪位革命領袖策劃起義」轉為「哪些群體與制度具備集體行動能力」。晚清新政擴大教育、報刊、商業和新軍，同時增加部分地方社會的負擔並激發反抗。這是因果論證，不是每省通史。將其與退位詔書並讀：詔書中的統一與優待語言記錄政治協商，不能代表所有革命者的目標。國家博物館將詔書日期列為 1912 年 2 月 12 日，並說明袁世凱與革命者之間的協議。
+
+### DD2. 1949：共同綱領作為建國承諾與政治文本
+### 1949: The Common Program as a founding commitment and political text
+
+**EN.** The Common Program was adopted by the Chinese People’s Political Consultative Conference on 29 September 1949. It addressed state power, military organization, economic policy, education, nationalities, and foreign affairs; a U.S. consular telegram the next day reported those provisions and preparations for the new Central People’s Government. Read both sources against genre and position: the program prescribes an intended order; the telegram is an external observer’s report, not a neutral transcript of all Chinese political experience. The U.S. State Department’s *Foreign Relations of the United States* preserves the telegram and its date.[FRUS 1949, vol. VIII, doc. 618](https://history.state.gov/historicaldocuments/frus1949v08/d618).
+
+**中文。** 《共同綱領》於 1949 年 9 月 29 日由中國人民政治協商會議通過，涉及國家權力、軍事制度、經濟、文化教育、民族與外交政策。美國駐北平總領事翌日的電報報告其主要範圍與中央人民政府籌備情況。兩者須按文類閱讀：綱領是規範性的建國方案；電報則是外國觀察者的報告，不是中國各方經驗的中性全錄。[美國國務院 FRUS 1949，第八卷第 618 號文件](https://history.state.gov/historicaldocuments/frus1949v08/d618)。
+
+### DD3. 大躍進饑荒：政策、資訊與數字的史料批判
+### The Great Leap famine: policy, information, and numerical evidence
+
+**EN.** Yang’s *Tombstone* and Dikötter’s *Mao’s Great Famine* use archival, local, and testimonial materials to reconstruct catastrophe and responsibility. Garnaut (2013) emphasizes the representativeness of evidence: access to a vivid archive does not establish how typical a locality was. A sound comparison records each author’s source base, selection, chronology, and method before quoting any mortality estimate. Keep “what happened in a documented village,” “what can be inferred nationally,” and “how responsibility is assigned” as separate claims.
+
+**中文。** Yang 的 *Tombstone* 與 Dikötter 的 *Mao’s Great Famine* 使用檔案、地方材料及證言重建災難與責任。Garnaut（2013）特別指出材料代表性問題：檔案敘述生動，不等於該地足以代表全國。比較兩書時，先列來源範圍、取樣、時序和推估方法，再引用死亡估計。把「某村發生了什麼」「能否推論全國」與「如何歸責」分成三個主張。
+
+### DD4. 1978：政策語言如何變成地方實踐
+### 1978: How policy language became local practice
+
+**EN.** Treat 1978 as a hinge, not a magical date. A policy declaration can signal a change in priorities, but its effects depend on implementation, local incentives, and later revisions. Follow one sector—agriculture, township enterprise, or foreign trade—through central policy, local records, and household or firm experience. Ask who gained discretion, who bore risk, and when a new practice became durable. This design tests whether “reform” describes one national process or several uneven processes.
+
+**中文。** 把 1978 視為轉折點，而非魔法日期。政策宣示可顯示優先次序改變，但實際效果取決於執行、地方誘因與後續修正。選農業、鄉鎮企業或外貿一項，追蹤中央政策、地方紀錄和家庭或企業經驗。追問誰取得裁量權、誰承擔風險，以及新做法何時穩定。如此可檢驗「改革」是一個全國過程，還是多個不均衡過程。
+
+### DD5. 跨時段比較：政治共同體如何被重新定義
+### Comparison across periods: how political community was redefined
+
+**EN.** Compare the Qing abdication edict (1912) with the Common Program (1949). The first negotiated the end of dynastic sovereignty while promising favorable treatment to the imperial house; the second set out a program for a new people’s state. Neither text alone describes social reality. Ask who is included as a political subject, which institutions are authorized, and what language legitimizes coercive power. Then compare each text’s promises with evidence of implementation.
+
+**中文。** 將清帝退位詔書（1912）與《共同綱領》（1949）並讀。前者協商終結皇權，並承諾優待皇室；後者提出新人民國家的綱領。任何一份文本都不能單獨代表社會現實。分析誰被納入政治主體、哪些機構獲得授權，以及什麼語言使強制權力正當化，再用執行證據檢驗文本承諾。
+
+## 10SL — 十份史料研習與解答 / Ten source labs with model answers
+
+每份練習都要引用具體詞句或段落。以下答案示範推理，不代替自行閱讀原文。
+
+Each lab requires a quotation or pinpoint reference. The model answers demonstrate reasoning; they do not replace reading the document.
+
+### SL1. 甲午戰爭與改革危機 / The Sino-Japanese War and reform crisis
+**史料 / Source:** 1895 年《馬關條約》文本，可由 [Yale Avalon Project 條約集](https://www.jacar.go.jp/english/exhibition/jacarbl-fsjwar-e/smart/main/18950417/index.html) 核對條款。  
+**任務 / Task:** 摘錄割地、賠款或通商條款之一，說明其如何改變清廷的財政或主權處境；指出條約本身不能證明所有中國人的反應。  
+**示範解答 / Model answer:** 賠款與割地可支持「戰敗增加財政和主權壓力」的主張；要論證它如何導致特定改革，還須引用朝廷奏摺或改革文本，不能由條約直接跳到革命。
+
+### SL2. 退位詔書 / The Qing abdication edict
+**史料 / Source:** 1912 年 2 月 12 日詔書；館藏影像與背景見[中國國家博物館](https://en.chnmuseum.cn/collections_577/collection_highlights_608/objects_of_chinese_revolutionary_history_610/202008/t20200806_246813.html)。  
+**任務 / Task:** 分析詔書如何描述權力交接；列出一項它刻意協商的問題，以及一項它未能回答的社會問題。  
+**示範解答 / Model answer:** 優待條件顯示退位涉及制度性交易；詔書無法代表各地民眾對共和、土地或地方權力的看法。館藏說明也記載孫中山 2 月 13 日辭職、袁世凱 2 月 15 日獲選臨時大總統，顯示退位與權力移交有不同日期。
+
+### SL3. 1911 革命的地方組織 / Local organization in 1911
+**史料 / Source:** Joseph Esherick, *Reform and Revolution in China: The 1911 Revolution in Hunan and Hubei*（1976；1998 年版），[University of Michigan Press](https://press.umich.edu/Books/R/Reform-and-Revolution-in-China)；並以[清帝退位詔書](https://en.chnmuseum.cn/collections_577/collection_highlights_608/objects_of_chinese_revolutionary_history_610/202008/t20200806_246813.html)作一手對照。  
+**任務 / Task:** 以書中一個湖南或湖北案例，列出兩種改革後可動員群體，並說明作者如何把新政與革命連結。  
+**示範解答 / Model answer:** 可追學生、商人、士紳、報人或新軍軍官的組織位置；因果鏈需指出改革創造的機會與地方危機，不能只把「新政」和「起義」並列。
+
+### SL4. 1937 年後的戰時國家 / The wartime state after 1937
+**史料 / Source:** 以毛澤東 1938 年《論持久戰》作同時代政治論述，對讀 Rana Mitter, *China’s War with Japan, 1937–1945*（2013）；全文見[《論持久戰》](https://www.marxists.org/reference/archive/mao/selected-works/volume-2/mswv2_09.htm)。  
+**任務 / Task:** 選一項戰時動員措施，分別寫國家目的、地方執行者和受影響群體。  
+**示範解答 / Model answer:** 好答案將動員能力與社會代價並列，例如徵兵如何增加軍隊人力，同時改變家庭勞動與地方秩序；需以具體案例支撐，不能只從戰爭結果倒推政府能力。
+
+### SL5. 1949 年共同綱領 / The 1949 Common Program
+**史料 / Source:** 1949 年 9 月 29 日《共同綱領》全文可由 [Fordham Modern History Sourcebook](https://sourcebooks.fordham.edu/mod/1949-ccp-program.asp) 查閱；採納情況另見[美國國務院 FRUS 文件 618](https://history.state.gov/historicaldocuments/frus1949v08/d618)。  
+**任務 / Task:** 從國家制度、經濟或教育選一條款，判斷它是權利承諾、治理原則還是政策目標；找出可用來檢驗執行的另一種史料。  
+**示範解答 / Model answer:** 綱領條款首先是新政權的規範文本；要判斷落實情況，需與法令、地方檔案或個人經驗比對。FRUS 電報證明美方領事於 9 月 30 日報告通過日期和政策範圍，並不證明政策已全國執行。
+
+### SL6. 1958–62 年饑荒資料 / Evidence on the 1958–62 famine
+**史料 / Source:** 以 Zhou Xun 編 *The Great Famine in China, 1958–1962: A Documentary History*（2012）所收文件作一手材料，再比較 Yang Jisheng, *Tombstone*（中文 2008；英文節本 2012）、Frank Dikötter, *Mao’s Great Famine*（2010）及 Anthony Garnaut（2013）[文獻評論](https://doi.org/10.1177/0920203X13485390)。  
+**任務 / Task:** 製作三欄證據表：來源類型、能支持的主張、代表性限制；另寫一段比較兩位作者的因果解釋。  
+**示範解答 / Model answer:** 地方檔案和證言可呈現具體政策後果；人口序列可用於總量推估，但依賴基準與模型假設。Garnaut 的評論重點是材料代表性，故不能把個案敘述直接外推全國。兩書均討論政策與制度，不代表其估算或敘事完全相同。
+
+### SL7. 文化大革命的口號與經驗 / Cultural Revolution slogans and experience
+**史料 / Source:** 1966 年《十六條》全文可從 [Marxists Internet Archive 文件庫](https://www.marxists.org/subject/china/peking-review/1966/PR1966-33e.htm) 查閱；與地方大字報、回憶或檔案對讀。  
+**任務 / Task:** 挑一條政治動員原則，區分其公開正當化語言與地方行動可能受到的制度限制。  
+**示範解答 / Model answer:** 政策文本能顯示中央如何界定運動目標，不能單獨說明不同派系如何理解或執行。需以不同立場材料互證，並記錄回憶材料的事後敘述位置。
+
+### SL8. 1978 年改革語言 / Reform language in 1978
+**史料 / Source:** 1978 年 12 月中共十一屆三中全會公報，可參照中國共產黨官方資料庫的[歷史文獻入口](https://www.gov.cn/test/2008-06/23/content_1024934.htm)。  
+**任務 / Task:** 找出公報對工作重心或經濟工作的表述，並與 1980 年代一項地方或部門實踐比較。  
+**示範解答 / Model answer:** 公報可證明中央政策語言與方向變化；不能證明地方當日同步改變。以地方政策、統計或企業記錄建立落差和時序，才可判斷改革如何落地。
+
+### SL9. 1989 年政治危機的多重聲音 / Multiple voices in the 1989 crisis
+**史料 / Source:** 可比較 1989 年 4 月 26 日《人民日報》社論、學生請願文本及美國國務院解密材料；FRUS 相關文件可由[官方電子檔案庫](https://history.state.gov/historicaldocuments) 以日期與中國主題檢索。  
+**任務 / Task:** 對照兩種不同立場文本的事件命名、受眾與政治目標；勿把外交報告當成現場全景。  
+**示範解答 / Model answer:** 同一行動可能被官方文本稱為秩序問題、被學生文本稱為政治改革訴求；兩者差異本身是研究對象。外交通訊受觀察位置及報告目的限制，須與中國當事人文本及可靠研究互證。
+
+### SL10. 當代回顧與歷史記憶 / Contemporary retrospection and historical memory
+**史料 / Source:** 對照 1981 年《關於建國以來黨的若干歷史問題的決議》與個人回憶、新聞或紀念文本；英文全文見[決議文本](https://www.marxists.org/subject/china/documents/cpc/history/01.htm)。  
+**任務 / Task:** 標記決議如何評價毛澤東時代與文化大革命；再說明其作為官方歷史評價文件的用途及界限。  
+**示範解答 / Model answer:** 決議能顯示 1981 年黨如何正式界定歷史責任與政治連續性；它不是未經選擇的事件全記錄。與個人回憶和同期材料比較，可研究哪些經驗被納入或排除。引用時註明所用版本及段落。
+
+## 5MR — 五幅專屬歷史圖 / Five history-specific diagrams
+
+### MR1. 課程時間線 / Course timeline
+
 ```mermaid
-graph TD
-    A[帝國主義的衝擊 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title Modern China: course fulcra and context
+    1894-1895 : First Sino-Japanese War
+               : Qing defeat intensifies reform crisis
+    1911-10-10 : Wuchang Uprising
+    1912-02-12 : Qing abdication edict
+    1937-1945 : War of Resistance against Japan
+    1946-1949 : Chinese Civil War's final phase
+    1949-09-29 : Common Program adopted
+    1958-1962 : Great Leap Forward and famine
+    1966-1976 : Cultural Revolution
+    1978-12 : Third Plenum and reform-era turn
 ```
 
----
+### MR2. 從改革到革命：辛亥的因果假說 / From reform to revolution: a causal hypothesis
 
-## 2. 革命與改革的循環
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 革命與改革的循環 | 革命與改革的循環 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 革命與改革的循環 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Modern China, 1894-Present 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 革命與改革的循環 的兩個極端案例，並分析其後果
-- 如果抽離 革命與改革的循環，Modern China, 1894-Present 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，革命與改革的循環 怎樣決定了 1894-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[革命與改革的循環 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[Late Qing New Policies] --> B[New schools, press, commercial networks]
+    A --> C[New Army and administrative change]
+    A --> D[New burdens and local opposition]
+    B --> E[Local collective action]
+    C --> E
+    D --> E
+    F[Overseas revolutionary networks] --> E
+    E --> G[Wuchang uprising, 1911]
+    G --> H[Negotiated abdication, 1912]
+    H --> I[Republican institutions remain contested]
 ```
 
----
+### MR3. 政體變動與制度延續 / Regime change and institutional continuity
 
-## 3. 毛時代的激進試驗
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 毛時代的激進試驗 | 毛時代的激進試驗 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 毛時代的激進試驗 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Modern China, 1894-Present 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 毛時代的激進試驗 的兩個極端案例，並分析其後果
-- 如果抽離 毛時代的激進試驗，Modern China, 1894-Present 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，毛時代的激進試驗 怎樣決定了 1894-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[毛時代的激進試驗 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+stateDiagram-v2
+    [*] --> QingEmpire
+    QingEmpire --> Republic: 1911 revolution / 1912 abdication
+    Republic --> WarlordEra: fragmented military authority
+    WarlordEra --> NationalistState: state-building and uneven consolidation
+    NationalistState --> WartimeMobilization: 1937-1945 war
+    WartimeMobilization --> PRC: 1949 regime change
+    WartimeMobilization --> ROC_Taiwan: Nationalist retreat to Taiwan
+    PRC --> MaoEra: collectivization and mass campaigns
+    MaoEra --> ReformEra: 1978 policy turn
+    ReformEra --> ContemporaryPartyState: market expansion and party-state continuity
 ```
 
----
+### MR4. 史學分歧矩陣：誰行動、靠什麼證據？ / Historiographical matrix: agency and evidence
 
-## 4. 改革開放奇蹟
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 改革開放奇蹟 | 改革開放奇蹟 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 改革開放奇蹟 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Modern China, 1894-Present 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 改革開放奇蹟 的兩個極端案例，並分析其後果
-- 如果抽離 改革開放奇蹟，Modern China, 1894-Present 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，改革開放奇蹟 怎樣決定了 1894-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[改革開放奇蹟 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+quadrantChart
+    title Competing explanations and evidentiary emphasis
+    x-axis Individual leadership --> Institutions and structures
+    y-axis National-level evidence --> Local and social evidence
+    quadrant-1 Local institutional change
+    quadrant-2 Local actors and coalitions
+    quadrant-3 National leadership narrative
+    quadrant-4 National institutional analysis
+    Esherick on 1911: [0.78, 0.82]
+    Sun Yat-sen centered account: [0.24, 0.38]
+    Garnaut on famine evidence: [0.76, 0.72]
+    Leadership-centered famine account: [0.30, 0.38]
 ```
 
----
+### MR5. 一手史料批判流程 / Primary-source criticism workflow
 
-## 5. 中國崛起的世界意義
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 中國崛起的世界意義 | 中國崛起的世界意義 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 中國崛起的世界意義 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Modern China, 1894-Present 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 中國崛起的世界意義 的兩個極端案例，並分析其後果
-- 如果抽離 中國崛起的世界意義，Modern China, 1894-Present 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，中國崛起的世界意義 怎樣決定了 1894-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[中國崛起的世界意義 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Modern China, 1894-Present 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Modern China, 1894-Present 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 現代中國，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[Locate document and edition] --> B[Who created it, when, and for whom?]
+    B --> C[Genre: edict, program, telegram, memoir?]
+    C --> D[What claim does the text make?]
+    D --> E[What institutional interest shaped it?]
+    E --> F[Cross-check with independent source types]
+    F --> G{Does evidence support the claim?}
+    G -->|Yes, within limits| H[Write bounded historical inference]
+    G -->|No or conflicting| I[Revise claim and explain conflict]
 ```
 
----
+## 核心書目與可用史料 / Core scholarship and primary-source links
 
-# 總結 / Closing 5-Point Deep Insights
+### Harvard 課程資料 / Harvard course references
 
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
+- [Harvard Department of History, Foundations Courses](https://history.fas.harvard.edu/101-courses) — 課程類別、課程編號及學習目的。 / Course category, listing, and pedagogical aims.
+- [Fairbank Center, China-related courses, Spring 2026](https://fairbank.fas.harvard.edu/news/china-related-courses-at-harvard-spring-2026-semester/) — Hist 38 課程簡介與 Arunabh Ghosh 授課資訊。 / Hist 38 description and instructor listing.
 
-**自學建議 / Study tips**: 配合 Modern China, 1894-Present 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
+### 史學研究 / Scholarship
 
+- Joseph W. Esherick, *Reform and Revolution in China: The 1911 Revolution in Hunan and Hubei* (1976; University of Michigan Press edition 1998). [Publisher page](https://press.umich.edu/Books/R/Reform-and-Revolution-in-China).
+- Rana Mitter, *China’s War with Japan, 1937–1945: The Struggle for Survival* (2013). Oxford University Press.
+- Yang Jisheng, *Tombstone: The Great Chinese Famine, 1958–1962* (Chinese edition, 2008; abridged English edition, 2012).
+- Frank Dikötter, *Mao’s Great Famine: The History of China’s Most Devastating Catastrophe, 1958–62* (2010).
+- Anthony Garnaut, “Hard facts and half-truths: The new archival history of China’s Great Famine,” *China Information* 27, no. 2 (2013): 223–246. [DOI](https://doi.org/10.1177/0920203X13485390).
 
+### 一手材料入口 / Primary-source collections
 
-## Key References (袁騰飛式 Research-Based)
+- [National Museum of China, Imperial Edict of the Abdication of the Qing Emperor](https://en.chnmuseum.cn/collections_577/collection_highlights_608/objects_of_chinese_revolutionary_history_610/202008/t20200806_246813.html) — 文物說明與退位日期。 / Artifact record and abdication date.
+- [Common Program of the CPPCC, 1949](https://sourcebooks.fordham.edu/mod/1949-ccp-program.asp) — 英譯文本；頁面需與其他版本互校。 / English text; compare editions when quoting.
+- [U.S. Department of State, FRUS 1949, vol. VIII, document 618](https://history.state.gov/historicaldocuments/frus1949v08/d618) — 1949 年 9 月 30 日北平領事電報。 / Peiping consular telegram dated 30 September 1949.
+- [Japan Center for Asian Historical Records, Treaty of Shimonoseki (1895)](https://www.jacar.go.jp/english/exhibition/jacarbl-fsjwar-e/smart/main/18950417/index.html) — 原件影像與檔案說明。 / Original images and archival description.
+- [“Sixteen Points,” 1966, Peking Review archive](https://www.marxists.org/subject/china/peking-review/1966/PR1966-33e.htm) — 文化大革命時期政治文本。 / Cultural Revolution-era political text.
+- [Resolution on Certain Questions in the History of Our Party (1981)](https://www.marxists.org/subject/china/documents/cpc/history/01.htm) — 官方歷史評價文本英譯。 / English text of an official historical assessment.
+- [Chinese government archive: Third Plenum communiqué (1978)](https://www.gov.cn/test/2008-06/23/content_1024934.htm) — 改革時期官方文本入口。 / Official document entry point for the reform-era turn.
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+## 學習產出 / Study outputs
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+完成指南後，交付三項可供複核的成果：
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+1. **史料對照短文 / Source comparison (800–1,000 words):** 將 1912 年退位詔書與 1949 年《共同綱領》並讀，提出一個關於政治共同體或主權的論點；逐句標註引文來源。 / Compare the 1912 edict and 1949 Common Program around sovereignty or political community, with pinpoint citations.
+2. **因果圖與證據表 / Causal diagram and evidence table:** 針對 1911 或 1958–62 年事件，畫出三個以上的因果節點，並為每條箭頭列出支持證據與替代解釋。 / Diagram at least three causal steps and list evidence and rival explanations for each link.
+3. **史學分歧口頭報告 / Historiographical presentation (5 minutes):** 選一項 3DG，公平呈現雙方論點，再判斷哪項證據最可能改變你的結論。 / Present both sides of one debate fairly and identify evidence that could change your judgment.
 
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+**評分檢核 / Self-assessment:** 時序準確；把史料與後世解釋分開；至少三位具名作者及年份；明示反證或材料限制；中英文核心術語一致。  
+**Assessment:** Chronology is accurate; primary evidence is distinguished from later interpretation; at least three named authors and publication years appear; counterevidence or source limits are stated; key Chinese and English terms match.

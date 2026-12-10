@@ -1,537 +1,163 @@
 # Hist 33 大屠殺 / The Holocaust
 
-**Instructor**: Doris L. Bergen
-**Department**: History, Harvard
-**Official source**: history.fas.harvard.edu
-**Note**: This is a course similar to Hist 32A but more focused on the Holocaust specifically
-**Style**: research-based
+**課程定位 / Course identity.** Harvard History Foundations 的 Hist 33: *The Holocaust*；Harvard Center for Jewish Studies 列出的 Spring 2026 新課由 Jules Riegel 授課。官方課程說明涵蓋歷史反猶主義、一戰、魏瑪共和國、納粹崛起、猶太人的回應、盟國態度，以及大屠殺與種族滅絕史的關係。[1] 本檔是依官方課程範圍編寫的雙語自學指南，不是 Harvard 官方課綱，也不假定其他學期教師或安排相同。
 
----
+**學習成果 / Learning outcomes.** 完成本指南後，讀者應能以時間與地區說明迫害如何升級為滅絕；比較國家機關、納粹組織、地方合作者與受害者社群的行動；以第一手文件辨讀官僚語言、證據與沉默；辨析關於加害者動機及比較種族滅絕的史學分歧；以有註明出處的短論證回答一個歷史問題。
 
-## 問題 1：5 個 SPECIFIC 核心心智模型
+## 5MM｜五個心智模型 / Five mental models
 
-### 1. 大屠殺作為「現代性」的極端現象 (Holocaust as Extreme Manifestation of "Modernity")
-**真實學者**: Zygmunt Bauman (利茲大學) —《Modernity and the Holocaust》(1989) 核心論點：現代性不僅是大屠殺的必要條件，更是其充分條件——官僚主義、理性化、科學分類這些「文明」的標誌，正是大屠殺的執行機制。  
-**真實事件**: 1933年達豪集中營建立；1941年12月7日珍珠港事件後，美籍日裔被強制遷移（Executive Order 9066）；1945年4月15日伯根-貝爾森解放。  
-**真實數字**: 600萬猶太人+約500萬羅姆人、同性戀者、殘疾人、政治犯等「其他受害者」。
+### 1. 升級過程，而非預定直線 / Escalation, not a predetermined straight line
+納粹迫害由排斥、剝奪權利與財產、強迫遷徙和隔離，發展至戰時大規模槍殺、驅逐和殺戮中心。這個序列有時間次序，但不能把每一步寫成必然結果；戰爭、領土擴張、領導決策與行政協調都改變了政策選項。US Holocaust Memorial Museum（USHMM）指出，1942年1月20日萬湖會議協調的是已在進行的「最終解決」措施，不是首度決定是否殺害猶太人。[2]
 
-### 2. 大屠殺的官僚制度化 (Bureaucratization of the Holocaust)
-**真實學者**: Raul Hilberg (加州大學) —《The Destruction of the European Jews》(1961, 2003) 首創「大屠殺三元模型」：受害者→決策者→執行者。  
-**真實事件**: 1941年6月22日巴巴羅沙行動後，Einsatzgruppen在蘇聯領土開始大規模槍決行動；1942年1月萬湖會議(Wannsee Conference)協調各部門的滅絕行動；1943年贊克韋爾(Heinrich Himmler at Wannsee)的滅絕營系統化。  
-**真實數字**: Einsatzgruppen在蘇聯領土執行的大規模槍決中，每個「特別行動隊」分隊（A、B、C、D）每天可處決約1,500-2,000人。
+### 2. 種族分類與帝國戰爭 / Racial classification and imperial war
+納粹反猶主義把猶太人建構成種族與政治敵人；東方戰爭又把征服、人口移置、饑餓政策與大規模暴力連結起來。研究者須同時分析意識形態和戰爭情境，不把屠殺簡化為單一原因。Bergen 的 *War and Genocide*（2003；後續版次請按所用版本核對）將大屠殺置於政治、社會、文化與軍事脈絡中。[3]
 
-### 3. 德國民眾的共謀、旁觀與抵抗 (German Population: Complicity, Bystanders, Resistance)
-**真實學者**: Christopher Browning (太平洋路德會大學) —《Ordinary Men》(1992) 分析後備警察101營的普通德國人是如何成為屠殺者的。  
-**真實事件**: 1942年波蘭海烏姆諾(Chelmno)滅絕營投入使用（12月7日）；1944年猶太人在奧斯威辛的比例高達90%的死亡是來自齊克隆B毒氣；1945年1月「死亡行軍」(Death Marches)。  
-**真實數字**: 後備警察101營在1942年7月13-22日的9天裡，在波蘭槍決了約1,500名猶太人，其中大多數是婦女和兒童。
+### 3. 官僚協調與分散責任 / Bureaucratic coordination and dispersed responsibility
+滅絕不是一間會議室或一個機構單獨完成。黨、警察、親衛隊、外交與內政機關、鐵路、占領政府及地方夥伴在不同環節參與。萬湖會議紀錄記下與會機關及委婉語言；將文件和實際殺戮地點、運輸與命令對讀，才能辨認政策協調如何運作。[2][4]
 
-### 4. 歐洲各國對猶太人的不同處置 (Differential Treatment of Jews Across Europe)
-**真實學者**: Jan Gross (普林斯頓) —《Neighbors》(2001) 分析波蘭小鎮Jedwabne在1941年7月10日屠殺猶太鄰居的事件。  
-**真實事件**: 丹麥猶太人幾乎全部被船運到瑞典（1943年）；法國維希政府積極配合逮捕猶太人（Vel' d'Hiv Round-up, 1942年7月16-17日）；荷蘭蓋世太保高效率配合（荷蘭猶太人被送往奧斯威辛的比例歐洲最高：約78%）；匈牙利在1944年「匈牙利猶太人問題最後解決」中約43.7萬人死去。  
-**真實數字**: 荷蘭猶太人登記：約107,000人，被送往奧斯威辛後只有約5,200人存活（約5%）。
+### 4. 受害者能動性、限制與差異 / Agency under coercion and unequal conditions
+猶太人並非只有被動受害者：個人與社群在極端脅迫下尋求藏匿、互助、宗教實踐、記錄、談判或抵抗。但選擇受暴力、匱乏、隔離與資訊限制；不可將倖存或抵抗寫成受害者本可自由選擇的結果。官方課程範圍明列猶太人的回應，並涵蓋多個遭迫害群體。[1]
 
-### 5. 大屠殺記憶與後續政治 (Holocaust Memory and Its Aftermath Politics)
-**真實學者**: Peter Hayes (西北大學) —《Why?》(2017) 探索大屠殺研究的持續緊迫性。  
-**真實事件**: 1979年電視劇《大屠殺》(Holocaust)在西德引發轟動；1985年維斯康蒂報告(Wiesenthal Report)估計仍約50萬納粹戰犯未被起訴；2011年德國漢諾威大學研究發現約10萬名後代仍在從事納粹相關活動。  
-**真實數字**: 2024年全球大屠殺否認/最小化調查：約12%的歐洲人從未聽說過大屠殺（歐盟調查，2022）。
+### 5. 證據拼合與人口史 / Corroboration and demographic reconstruction
+沒有一份納粹文件逐名統計所有遇難者。歷史學家以納粹檔案、人口資料、運輸紀錄、倖存者與目擊者證詞、社群記錄及戰後調查互證。USHMM 將猶太遇難者總數估為約六百萬；其分項估算顯示，約270萬人在殺戮中心遇害、約200萬死於大規模槍殺及相關屠殺，其餘死於隔都、營地、剝奪與其他暴力。[5] 數字是可檢驗的歷史重建，不是脫離來源的口號。
 
----
+## 3DG｜三個史學分歧 / Three historiographical debates
 
+### 1. 政策形成：意圖與累積激進化 / Policy formation: intention and cumulative radicalization
+意圖論取向強調希特勒與納粹領導層的意識形態目標和命令；結構論或功能論取向強調競逐、治理失序、戰爭條件與政策逐步激化。兩者不必被化約成「有意圖／無意圖」二選一：檢查命令、日期、機構競爭與各地殺戮如何互相影響。Kershaw（2000）討論納粹體制中「向元首靠攏」的機制；Browning（2004）研究政策形成與大規模殺戮的時序。[6][7]
 
+### 2. 普通加害者的動機 / The motives of ordinary perpetrators
+Browning 的 *Ordinary Men*（1992）以後備警察營101為案例，分析服從、同儕壓力、職務與個人選擇。Goldhagen 的 *Hitler’s Willing Executioners*（1996）則將排猶文化與加害者的自願性置於中心。兩者對相同歷史問題提出不同解釋；USHMM 於1996年刊出的研討會文本保存了 Goldhagen、Browning 的論辯，可作並讀材料。[8] 閱讀時須分清：哪一方的主張是因果解釋，哪一方用什麼案例推論整體人口。
 
-### Key equations (S.I. units where applicable)
+### 3. 比較與獨特性 / Comparison and specificity
+比較研究可幫助辨認種族分類、國家能力、戰爭與合作者等機制；歷史特殊性研究則提醒讀者，納粹對歐洲猶太人的跨國、種族化滅絕企圖及其具體制度不可被抽象的「暴行」抹平。Bauer（2001）在 *Rethinking the Holocaust* 討論大屠殺的定義與比較。比較的目的應是提出可檢驗問題，而非排列痛苦或稀釋責任。[9]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+## 10Q｜十個深度問題 / Ten probing questions
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+1. 1933至1945年間，哪些政策轉折改變了迫害的形式與規模？以至少三份不同年份文件建立一條有來源的因果時間線。
+2. 1941年德國入侵蘇聯後，大規模槍殺如何與戰爭目標及占領治理互相作用？比較一份 Einsatzgruppen 報告與一份受害者或旁觀者記錄。
+3. 萬湖會議議定書的「東方安置」「自然減員」等措辭如何掩飾暴力？哪些上下文證據能確定其含義？
+4. 集中營、強迫勞動營、隔都與殺戮中心的用途有何不同？為何把它們全部稱為「死亡營」會造成分析錯誤？
+5. Browning（1992）與 Goldhagen（1996）如何由警察營101推論加害者動機？個案樣本能支持哪些結論，又不能支持哪些結論？
+6. 受害者的互助、地下教育、宗教實踐和抵抗，如何在脅迫條件下展現能動性？如何避免把倖存者的行動變成責怪未能倖存者的標準？
+7. 比較丹麥、法國或荷蘭的一項政策與地方行動：占領制度、政府選擇、地理與社會網絡各扮演何種角色？避免只用單一「國家性格」解釋差異。
+8. 如何以人口統計與檔案交叉估算約六百萬猶太人遇難？挑選一個殺戮中心，說明運輸、人口與施害者文件如何互證。[5]
+9. 比較大屠殺與另一場種族滅絕時，哪些分析維度可比？哪些歷史差異必須保留，才能避免錯誤等同？
+10. 面對否認或扭曲史實，如何以來源批判回應？設計一段論證，說明文件來源、互證方法與史學共識，而非只訴諸道德譴責。[10]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+## 5DD｜五個雙語深讀 / Five bilingual deep dives
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### DD1. 從排斥到滅絕 / From exclusion to genocide
+**English.** A chronology of escalating persecution is not a claim that genocide was inevitable from 1933. Track decisions and changing conditions: exclusion and dispossession preceded wartime mass murder; by January 1942, officials were coordinating a policy of annihilation already under way. Distinguish a long-term ideological enemy image from the timing and administrative form of mass murder. The distinction lets historians explain both continuity and change.[2][6]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**中文。** 迫害升級的時間線，不等於宣稱種族滅絕自1933年起已不可避免。應追蹤政策決定及條件變化：排斥與剝奪先於戰時大規模殺戮；到1942年1月，官員協調的已是正在推行的滅絕政策。把長期的敵人想像與殺戮何時發生、如何行政化分開分析，才能同時解釋延續與轉變。[2][6]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### DD2. 萬湖會議：會議紀錄如何作證 / Wannsee: what a protocol can prove
+**English.** The surviving protocol names participating officials and records euphemistic plans, including a projected population of roughly eleven million Jews across Europe. It is evidence of interagency coordination and genocidal intent. It is not a complete operational record, nor proof that mass murder began at the meeting: shootings and killings had already taken place. Read the text alongside the USHMM account and other perpetrator and victim records.[2][4]
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**中文。** 留存的議定書列出官員，記錄以委婉語寫成的計畫，並估列歐洲約一千一百萬猶太人。它能證明跨機關協調及滅絕意圖，卻不是完整的執行紀錄，也不能證明大規模殺戮始於會議當日；槍殺與其他殺戮此前已發生。應將議定書與 USHMM 說明及施害者、受害者的其他紀錄並讀。[2][4]
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+### DD3. 加害者解釋：結構與選擇 / Perpetrators: structures and choices
+**English.** Browning and Goldhagen disagree over how to explain police battalion 101. Compare their treatment of testimony, selection of cases, peer pressure, antisemitism, obedience and refusal. Neither a structural account nor an ideological account removes individual agency; each must show how its proposed mechanism fits the documented behavior. The 1996 USHMM symposium preserves both authors’ arguments in their own words.[8]
 
-### 分歧一：大屠殺的「獨特性」(Uniqueness) vs. 比較歷史框架
-**學者A**: Elie Wiesel (Nobel和平獎得主, 1986)  
-論點：大屠殺是猶太人的獨特災難，不可與其他暴行比較。任何「比較」都是對受害者記憶的褻瀆。
+**中文。** Browning 與 Goldhagen 對警察營101提出不同解釋。比較兩人如何運用證詞、挑選案例，並處理同儕壓力、反猶主義、服從與拒絕。結構解釋和意識形態解釋都不能自動取消個人能動性；各方都須說明其機制如何符合留下的行為紀錄。USHMM 1996年研討會文本保留兩位作者的論點。[8]
 
-**學者B**: David Stannard (夏威夷大學) —《Hiroshima's Shadow》(1997)  
-論點：不能否認大屠殺的恐怖，但也不能否認大屠殺與其他歷史上的種族滅絕（如美洲原住民的滅絕、亞美尼亞種族滅絕）之間存在可比較的結構性特徵。
+### DD4. 受害者的行動與脅迫 / Victim agency under coercion
+**English.** Agency describes action within constraints; it does not imply equal power or meaningful freedom. Diaries, clandestine documents, testimony and community records reveal choices to preserve education, faith, family ties and evidence. Historians should place such acts beside hunger, deportation, collective punishment and lethal violence. This framing recognizes resistance without judging victims by outcomes beyond their control.[1]
 
-### 分歧二：「普通德國人」的責任問題
-**學者A**: Daniel Goldhagen (哈佛) —《Hitler's Willing Executioners》(1996)  
-論點：普通的德國人是自願的執行者，而非被迫——德國文化中根深蒂固的「eliminationist antisemitism」（消除性反猶太主義）使普通德國人成為屠殺者。
+**中文。** 能動性指人在限制中採取行動，不表示雙方權力相等或個人擁有真正自由。日記、地下文件、證詞與社群紀錄呈現人們維持教育、信仰、家庭聯繫及保存證據的選擇。分析這些行動時，也須交代飢餓、驅逐、集體懲罰與致命暴力。如此可承認抵抗，而不以無法控制的結果評判受害者。[1]
 
-**學者B**: Christopher Browning (太平洋路德會大學) —《Ordinary Men》(1992)  
-論點：後備警察101營的成員是普通人，他們服從命令是因為服從權威和避免被邊緣化——這是所有社會都有的服從傾向，大屠殺的教訓是關於人性，而非德國人的特殊性。
+### DD5. 數字、證據與否認 / Numbers, evidence and denial
+**English.** The estimate of six million Jewish victims rests on converging documentary and demographic evidence, not on one master list. USHMM estimates roughly 2.7 million murdered at killing centers and about two million in mass shootings and related massacres; other victims died in camps, ghettos and other violence.[5] Changing estimates for Auschwitz reflect improved historical reconstruction, not a change in the Holocaust’s total. The Auschwitz-Birkenau State Museum explains the shift from postwar estimates to Franciszek Piper’s archive-based estimate of about 1.1 million people murdered there.[11]
 
-### 分歧三：大屠殺記憶政治的道德問題
-**學者A**: 德國記憶文化  
-論點：德國負罪感是德國戰後民主化的道德基礎——德國的道歉文化(W Wiedergutmachung) 和記憶文化(Erinnerungskultur)是西方民主的典範。
+**中文。** 約六百萬猶太遇難者的估算，根據相互吻合的文件與人口資料，而非一份總名冊。USHMM估計約二百七十萬人在殺戮中心遇害，約二百萬人死於大規模槍殺及相關屠殺；其他人死於營地、隔都與其他暴力。[5] 奧斯威辛估算改變反映史料重建改善，不是大屠殺總數改變。奧斯威辛—比克瑙國家博物館說明，戰後估算如何修正至 Franciszek Piper 以檔案研究提出的約一百一十萬名遇難者。[11]
 
-**學者B**: Peter Hayes (西北大學)  
-論點：記憶文化有時成為一種「道德表演」——德國對大屠殺的反思有時成為一種道德「免責」工具，掩蓋了德國社會當前仍然存在的種族主義問題。
+## 10SL｜十個史料實作及參考解答 / Ten source labs with model answers
 
----
+以下每題先讀連結原文，再作答。解答展示可辯護的閱讀方法，不取代逐字細讀。
 
-## 問題 3：10 個 PROBING 深度問題
+1. **萬湖會議議定書 / Wannsee protocol.** 閱讀Yad Vashem所載1942年1月20日文本。[4] **任務：**找出一項行政協調證據及一處委婉語。**參考解答：**文本列出外交部、內政部、司法部及親衛隊代表，顯示跨機關協調；「向東安置」及「自然減員」置於整份文件的政策脈絡中，是掩飾強迫勞動和死亡的官僚語言。與USHHM的脈絡說明對讀，可知會議不是滅絕決策的起點。[2]
+2. **Einsatzgruppe A報告 / Einsatzgruppe A report.** 閱讀Yad Vashem所藏波羅的海地區報告摘錄。[12] **任務：**記錄報告的作者機構、日期範圍與它呈現的殺戮分類。**參考解答：**這是施害者機關向上級呈報行動的記錄；以施害者自行使用的分類辨認槍殺如何行政化。將報告數字與地點及其他來源交叉比對，不能把單一報告直接當作完整遇難者名冊。
+3. **USHMM受害者數字 / Victim estimates.** 閱讀USHMM對統計來源及分類的說明。[5] **任務：**用三種不同證據說明總數如何重建。**參考解答：**可引用納粹報告、戰前與戰後人口研究，以及猶太社群和倖存者紀錄。分項類別要注意彼此定義與地點，不能將不同統計口徑重複相加。
+4. **奧斯威辛數字史 / The changing Auschwitz estimate.** 閱讀博物館對數字修訂的說明。[11] **任務：**解釋戰後數字變動為何不等於整體史實崩解。**參考解答：**早期估算依賴有限證詞及戰後調查；後來 Piper 以檔案和人口資料重建，估出約一百一十萬人遇害。更精確的單一地點估算修訂，與USHMM依多類史料估計全歐約六百萬猶太人死亡，是不同尺度的問題。[5]
+5. **官方課程範圍 / Official course description.** 閱讀Harvard課程介紹。[1] **任務：**將三項課程主題轉成研究問題。**參考解答：**可從魏瑪民主如何崩解、猶太社群如何回應迫害、盟國如何理解及回應逃難者政策切入。每題都須指定時段、行動者及可用史料。
+6. **普通加害者論戰 / Ordinary perpetrators debate.** 閱讀USHMM 1996年研討會中Browning和Goldhagen的文本。[8] **任務：**各用一句話重建兩人的解釋，再指出一項共同承認的史實。**參考解答：**Browning強調情境、群體壓力與多種動機；Goldhagen突出德國反猶文化與殺戮者的意識形態認同。雙方都把普通警察參與殺戮作為待解釋的問題；分歧主要在因果權重及證據推論。
+7. **人口估算的證據分類 / Evidence categories.** 對讀USHMM統計頁的表格及說明。[5] **任務：**把槍殺、殺戮中心、隔都／營地分開記錄。**參考解答：**槍殺及相關屠殺約二百萬；殺戮中心約二百七十萬；隔都、勞動營與集中營約八十萬至一百萬。另有至少二十五萬死於拘禁地點以外的其他暴力；各類共同構成約六百萬總估算，個別數字為約數。[5]
+8. **否認論與來源批判 / Denial and source criticism.** 閱讀USHMM證據頁。[10] **任務：**寫一段由文件、人口證據及證詞互證的回應。**參考解答：**大屠殺證據由納粹行政文件、人口變化、物證與倖存者和目擊者證詞共同構成。否認者常把單一文件缺漏或估算修訂誤作整體證據不存在；應指出多種獨立證據如何互相印證，而不是只重複結論。
+9. **Bergen的綜合史 / Bergen’s synthesis.** 閱讀 *War and Genocide*（2003年初版）指定章節。[3] **任務：**找一處將戰爭與社會脈絡相連的論證，並指出其證據類型。**參考解答：**答案應列明章節、頁碼及實際史料，說明作者如何把軍事與政治變化連到對猶太人的迫害；不可只以書名代替論證。
+10. **比較但不等同 / Compare without flattening.** 對讀Bauer（2001）與官方課程對種族滅絕比較的描述。[1][9] **任務：**為大屠殺與另一場種族滅絕設定兩項共同比較變數及一項不可抹平的差異。**參考解答：**可比較國家行政參與與戰爭／占領的作用；差異則須具體指出各案特有的目標群體、歷史背景和殺戮機制。結論須由指定史料支持，不以「相同」或「不可比」作先驗答案。
 
-1. Bauman在《Modernity and the Holocaust》(1989)中提出「現代性是大屠殺的條件」。用這個框架分析：現代官僚制度、科學分類和理性化如何使600萬人的大規模屠殺成為可能？這個論點是否意味着现代文明本身有内在的暴力傾向？
+## 5MR｜五幅歷史圖解 / Five history diagrams
 
-2. 比較Browning的《Ordinary Men》(1992)和Goldhagen的《Hitler's Willing Executioners》(1996)：這兩本書都用後備警察101營為個案，但得出了關於「普通德國人」責任的不同結論。誰的論點更有說服力？為什麼？
-
-3. 萬湖會議(Wannsee Conference, 1942年1月20日)的15位與會者中大多數是高學歷的專業人士和官僚。如何用Hannah Arendt的「平庸之惡」(banality of evil)概念分析這些人？
-
-4. 比較歐洲各國對猶太人的不同處置：丹麥（幾乎全部成功轉移）和荷蘭（最高滅絕率）之間的差異揭示了什麼關於機構和個人道德選擇的結構性因素？
-
-5. 1944年匈牙利猶太人事務專員艾德蒙·韋斯普倫尼(Adolf Eichmann)在耶路撒冷受審時聲稱自己只是「執行命令」。Arendt在《艾德蒙在耶路撒冷》(Eichmann in Jerusalem, 1963)中批評了這種「平庸」辯護。這個審判對後續國際法中「反人類罪」概念的發展有什麼影響？
-
-6. 大屠殺否認(Holocaust Denial)運動為什麼在互聯網時代特別危險？用認知心理學和社會運動理論分析大屠殺否認話語的傳播機制。
-
-7. 比較德國和以色列的記憶文化：德國的「記憶文化」(Erinnerungskultur)和以色列/美國猶太人社群的「大屠殺記憶政治」在政治功能和道德內涵上有什麼差異？
-
-8. 為什麼大屠殺成為冷戰時期西方世界「道德北極星」？蘇聯時期的共產主義暴行（古拉格、史達林的大清洗）在多大程度上被大屠殺話語邊緣化了？
-
-9. 如果用Snyder的《Black Earth》(2015)框架：大屠殺不僅是納粹意識形態的產物，更是「法律空洞化」(legal nihilism)和環境破壞造成的「法律荒原」(legal wasteland)的結果。這個解釋框架如何改變我們對大屠殺起因的理解？
-
-10. 2023年10月7日哈馬斯對以色列的襲擊和後續的加沙戰爭，如何重新激活了大屠殺記憶政治的當代相關性？這種激活是對現實政治的合理道德框架，還是對大屠殺記憶的扭曲挪用？
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖1：大屠殺的決策與執行鏈
+### 1. 迫害與殺戮的簡化時間線 / A simplified timeline
 ```mermaid
-graph TD
-    subgraph "Hilberg三元模型：受害者→決策者→執行者"
-        A["受害者"]
-        A1["猶太人\n~600萬死亡"]
-        A2["羅姆人\n~30萬死亡"]
-        A3["同性戀者\n數萬"]
-        A4["政治犯\n約數十萬"]
-        A5["殘疾人\n「T4行動」\n7萬死亡"]
-        
-        B["決策者"]
-        B1["1939.9.1\n希姆萊獲最終處決權"]
-        B2["1942.1.20\n萬湖會議\n最終解決"]
-        B3["1943.10.4\n波茲南讲话\n系統化"]
-        
-        C["執行者"]
-        C1["Einsatzgruppen\n特別行動隊\n蘇聯領土槍決"]
-        C2["集中營警衛\n武裝親衛隊\n達豪/布痕瓦爾德等"]
-        C3["滅絕營\n奧斯威辛\n特雷布林卡\n海烏姆諾\n貝爾熱茨"]
-        C4["當地合作者\n警察\n志願者"]
-        
-        C5["「死亡行軍」\n1945.1月\n戰敗前最終屠殺"]
-    end
-    
-    B1 --> C1 --> A1
-    B2 --> C2 --> C3 --> A1
-    B3 --> C4 --> C3
-    A1 --> A2
+flowchart LR
+    A[1933 希特勒出任總理<br/>Hitler becomes chancellor] --> B[1935 紐倫堡法令<br/>Nuremberg Laws]
+    B --> C[1939 入侵波蘭與占領<br/>Invasion and occupation]
+    C --> D[1941 入侵蘇聯；大規模槍殺<br/>Invasion of USSR; mass shootings]
+    D --> E[1942 萬湖會議協調滅絕政策<br/>Wannsee coordinates policy]
+    E --> F[1944 匈牙利猶太人被驅逐至奧斯威辛<br/>Hungarian Jews deported]
+    F --> G[1945 納粹戰敗；營地解放<br/>Defeat and liberation]
 ```
 
-### 圖2：歐洲各國猶太人的滅絕率差異
+### 2. 從迫害到殺戮的因果鏈 / From persecution to mass murder
 ```mermaid
-graph TD
-    subgraph "歐洲各國猶太人的滅絕率（荷蘭最高，德國比例低）"
-        A["荷蘭 🇳🇱\n~78%被滅絕\n登記107,000人\n僅存5,200人"]
-        
-        B["波蘭 🇵🇱\n~300萬戰前人口\n~90%被滅絕\n最高絕對人數"]
-        
-        C["法國 🇫🇷\n~25%被滅絕\n維希政府積極配合"]
-        
-        D["丹麥 🇩🇰\n~99%成功轉移\n猶太人坐船到瑞典\n幾乎全部生還"]
-        
-        E["德國/奧地利\n~25-30%被滅絕\n早期同化程度高"]
-        
-        F["匈牙利 🇭🇺\n1944年43.7萬人\n~70%死亡\n韋斯普倫尼\n親自押送"]
-    end
-    
-    style D fill:#8f8
-    style B fill:#f00
-    style A fill:#f80
+flowchart LR
+    A[種族主義與反猶主義<br/>Racism and antisemitism] --> B[剝奪權利與財產<br/>Dispossession]
+    B --> C[戰爭與占領擴張<br/>War and occupation]
+    C --> D[隔都化、驅逐、強迫遷徙<br/>Ghettos and deportation]
+    C --> E[大規模槍殺<br/>Mass shootings]
+    D --> F[殺戮中心與營地<br/>Killing centers and camps]
+    E --> G[猶太人遭系統性滅絕<br/>Genocide of European Jews]
+    F --> G
+    H[國家機關、黨與警察協調<br/>State, party and police agencies] --> D
+    H --> E
+    H --> F
 ```
 
-### 圖3：奧斯威辛-比爾瑙滅絕營的運作機制
+### 3. 萬湖文件的史料判讀流程 / Reading the Wannsee document
 ```mermaid
-graph TD
-    subgraph "奧斯威辛-比爾瑙：納粹死亡工廠"
-        A["抵達月台\n1942-1944高峰期"]
-        A -->|"Selektion\n挑選"| B1["可工作者"]
-        A -->|"Selektion\n挑選"| B2["老弱病殘\n→毒氣室\n→焚屍爐"]
-        
-        B1 -->|"編號/紋身\n強制勞動"| C1["強制勞動營\n極低存活率"]
-        
-        B2 -->|"「洗浴」\n謊言"| D["齊克隆B\n氫氰酸\n毒氣室"]
-        D -->|"死亡"| E["焚屍爐\n24小時\n日處理\n數千人"]
-        
-        E -->|"個人財物\n金假牙\n首飾衣物"| F["「加拿大」\n倉庫\n物資掠奪"]
-        
-        G["總死亡人數：\n約110-150萬人\n90%是猶太人"]
-        
-        style G fill:#f00
-        style D fill:#f88
-    end
+flowchart TD
+    A[辨識文件：作者、收件者、日期<br/>Identify author, audience, date] --> B[讀原文措辭與名單<br/>Read wording and participants]
+    B --> C[辨認委婉語與政策目標<br/>Identify euphemism and policy]
+    C --> D[與槍殺、驅逐等同期證據互證<br/>Corroborate with contemporaneous evidence]
+    D --> E[陳述文件能證明的範圍<br/>State what it supports]
+    D --> F[指出文件未記錄的執行細節<br/>Identify operational details absent]
 ```
 
-### 圖4：大屠殺記憶政治的全球版圖
+### 4. 大屠殺研究中的證據互證 / Triangulating evidence
 ```mermaid
-graph TD
-    subgraph "大屠殺記憶政治的多元景觀"
-        A["德國 🇩🇪"]
-        A1["Erinnerungskultur\n記憶文化"]
-        A2["Wiedergutmachung\n戰爭賠償\n~$69億"]
-        A3["Schuldfrage\n持續的\n戰爭罪過問題"]
-        
-        B["以色列 🇮🇱"]
-        B1["大屠殺記憶\n建國合法性"]
-        B2["「不可再發生」\n對外政策的道德框架"]
-        B3["Yad Vashem\n猶太大屠殺紀念館\n~10億美元年度預算"]
-        
-        C["美國 🇺🇸"]
-        C1["大屠殺教育\n聯邦支持"]
-        C2["Israel Lobby\n大屠殺記憶\n政治工具化"]
-        C3["大學校園\n猶太學生安全\n争议增加"]
-        
-        D["波蘭 🇵🇱"]
-        D1["受害國敘事\nvs.\n共謀歷史"]
-        D2["2018年爭議：\n「波蘭死亡營」\n立法爭議"]
-        
-        E["全球"]
-        E1["UNESCO記憶文化\n大屠殺否認\n新納粹主義\n數字統計\n~12%歐洲人\n從未聽聞"]
-    end
+flowchart LR
+    A[施害者文件<br/>Perpetrator records] --> E[歷史重建<br/>Historical reconstruction]
+    B[人口統計與運輸資料<br/>Demography and transport] --> E
+    C[受害者日記、社群記錄<br/>Victim diaries and records] --> E
+    D[倖存者與目擊者證詞<br/>Survivor and witness testimony] --> E
+    F[物證與戰後調查<br/>Material evidence and investigations] --> E
+    E --> G[互證、分類、估算<br/>Corroborate, classify, estimate]
+    G --> H[公開檢驗與修訂<br/>Review and revision]
 ```
 
-### 圖5：「普通德國人」的道德選擇光譜
+### 5. 解釋加害者行為的競爭視角 / Competing explanations of perpetrators
 ```mermaid
-graph TD
-    subgraph "德國民眾的道德選擇光譜"
-        A["主動參與屠殺"]
-        A1["後備警察101營\n志願者\n約500人"]
-        A2["納粹黨員\n約870萬人\n(1933-1945)"]
-        
-        B["服從/配合"]
-        B1["服從命令\n不抵抗"]
-        B2["舉報猶太鄰居"]
-        B3["參與掠奪猶太財產"]
-        
-        C["旁觀/沉默"]
-        C1["知情但不反對\n「眼不見為淨」"]
-        C2["不配合也不反抗\n消極服從"]
-        
-        D["抵抗"]
-        D1["白玫瑰團\nSchmor\n團學生1943"]
-        D2["Sophienkirche教堂\n尼莫勒牧師\n反對迫害"]
-        D3["估計整個戰爭中\n~1萬人因\n幫助猶太人\n被判處死刑"]
-    end
-    
-    G["Browning: 普通人的服從是人性問題\nGoldhagen: 德國文化特殊性是關鍵"]
-    
-    style A fill:#f00
-    style D fill:#8f8
+flowchart TB
+    Q[警察營101參與屠殺<br/>Battalion 101 participated in killings] --> B[Browning 1992<br/>情境、同儕與多重動機<br/>Context, peers, mixed motives]
+    Q --> G[Goldhagen 1996<br/>反猶文化與意識形態<br/>Antisemitic culture, ideology]
+    B --> T[比較案例、證詞與解釋力<br/>Compare cases, testimony, explanatory fit]
+    G --> T
+    T --> C[哪些動機由史料支持？<br/>Which motives fit the evidence?]
 ```
 
----
-
-## 總結
-
-**Hist 33** 的核心洞察：大屠殺不僅是人類歷史上一個駭人聽聞的暴行，更是一個關於現代性、官僚主義和人性道德極限的根本性問題。它迫使我們問：這樣的事情為什麼可能？答案是：不是因為德國人是怪物，而是因為人類在特定條件下可以做出怪物的事情。
-
-**三個必須記住的數字**：
-- **600萬**：大屠殺中遇難的猶太人人數
-- **1月20日**：萬湖會議日期（1942年）
-- **78%**：荷蘭猶太人被送往奧斯威辛的比例（歐洲最高之一）
-
-**必須記住的日期**：
-- **1933年1月30日**：希特勒上台
-- **1942年1月20日**：萬湖會議
-- **1944年4月11日**：布痕瓦爾德解放
-- **1945年1月27日**：奧斯威辛解放（蘇軍）
-
-**research-based金句**：「大屠殺教會我們最重要的一件事是：邪惡不是少數怪物的專利。600萬人死在人類自己手裡，而且殺人的不是野蠻人，是歐洲文明培養出來的、受過教育的、納稅的、投票的、參與納粹社會的普通德國人。這個事實比600萬這個數字本身更可怕。」
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## References
+
+[1]: https://cjs.fas.harvard.edu/academics/courses/courses-spring-2026/hist-33-the-holocaust/ "Harvard Center for Jewish Studies, HIST 33 – The Holocaust, Spring 2026"
+[2]: https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution "United States Holocaust Memorial Museum, Wannsee Conference and the Final Solution"
+[3]: https://archive.org/details/wargenocideconci0000berg_i5i2 "Doris L. Bergen, War and Genocide: A Concise History of the Holocaust, 2003"
+[4]: https://www.yadvashem.org/docs/wannsee-conference-protocol.html "Yad Vashem, Protocol of the Wannsee Conference, January 20, 1942"
+[5]: https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution "United States Holocaust Memorial Museum, How Many People did the Nazis Murder?"
+[6]: https://books.google.com/books/about/Hitler_1936_1945.html?id=l5TvVKVZvPoC "Ian Kershaw, Hitler, 1936–1945: Nemesis, 2000"
+[7]: https://www.cambridge.org/core/books/ordinary-men/ "Christopher R. Browning, The Origins of the Final Solution, 2004"
+[8]: https://www.ushmm.org/m/pdfs/Publication_OP_1996-01.pdf "United States Holocaust Memorial Museum, The Willing Executioners / Ordinary Men Debate, 1996"
+[9]: https://yalebooks.yale.edu/book/9780300093001/rethinking-the-holocaust/ "Yehuda Bauer, Rethinking the Holocaust, 2001"
+[10]: https://www.ushmm.org/antisemitism/holocaust-denial-and-distortion/evidence-documentation-holocaust "United States Holocaust Memorial Museum, Evidence and Documentation of the Holocaust"
+[11]: https://www.auschwitz.org/en/stop-denial/number-of-auschwitz-victims/ "Auschwitz-Birkenau State Museum, Number of Auschwitz Victims"
+[12]: https://www.yadvashem.org/docs/einsatzgruppe-report-baltic-countries.html "Yad Vashem, Extracts from a Report by Einsatzgruppe A in the Baltic Countries"
