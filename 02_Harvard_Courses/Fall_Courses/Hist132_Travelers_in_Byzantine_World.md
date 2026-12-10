@@ -1,739 +1,274 @@
-# Hist 132
-**Travelers in the Byzantine World**
+# Hist 132 — Travelers in the Byzantine World
+# 拜占庭世界的旅行者
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**文件用途 / Purpose:** repo 自學課程指南；不是 Harvard 官方 syllabus。 / A repo self-study guide, not a verified Harvard syllabus.
+**範圍 / Scope:** 約 330–1453 年的東羅馬／拜占庭世界，聚焦旅行者、朝聖、外交、貿易與移動知識。 / c. 330–1453, focusing on travelers, pilgrimage, diplomacy, trade, and mobile knowledge.
 
-- （待填寫）
+Harvard’s public course-search portal is the place to verify current offerings; this document does not claim that its title or number is an official Harvard listing. [Harvard Course Search](https://courses.harvard.edu/)
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+## 5MM — 五個核心心智模型 / Five mental models
 
-- （待填寫）
+### 1. Travel was a negotiated practice, not free movement
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+**中文：** 旅行要經過道路、港口、季節、治安、關卡、法律身分與接待網絡。朝聖者、使節、商人、軍人和流亡者雖然都在移動，能走的路、付出的代價及留下的記錄卻不同。分析時要問誰准許通行、誰提供交通與保護、誰承擔風險。
 
-1. （待填寫）
+**English:** Travel depended on roads, ports, seasons, security, checkpoints, legal status, and networks of hospitality. Pilgrims, envoys, merchants, soldiers, and exiles moved under different constraints. Ask who authorized passage, supplied transport and protection, and bore the risks.
 
-# Hist132 拜占庭世界的旅行者 / Travelers in the Byzantine World
-**學期**：330-1453
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+### 2. A travel text is a situated witness
 
----
+**中文：** 旅行記不是透明的地圖。作者會選擇目的地、聽取中介者、運用既有文學慣例，也可能把傳聞寫成親見。Benjamin of Tudela 對君士坦丁堡的繁華與猶太社群描述，既提供社會觀察，也以其自身的宗教與商旅視角組織資訊。應分辨親見、轉述、修辭與編者層次。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+**English:** A travel narrative is not a transparent map. Authors select destinations, rely on intermediaries, inherit literary conventions, and may report hearsay as observation. Benjamin of Tudela’s account of Constantinople’s wealth and Jewish community offers social evidence shaped by his religious and mercantile perspective. Separate eyewitness claims, reported information, rhetoric, and editorial layers. [Benjamin of Tudela, *Itinerary*, trans. Marcus Nathan Adler (1907)](https://www.gutenberg.org/files/14981/14981-h/14981-h.htm)
 
-1. **拜占庭的千年延續**
-   **拜占庭的千年延續**
+### 3. Mobility connected unequal worlds
 
-2. **帝國與教會的關係**
-   **帝國與教會的關係**
+**中文：** 旅行把帝都與邊疆、修院與市場、地中海與黑海連起來，但互通不等於平等。帝國官員、商業團體、宗教機構及地方社群各自控制不同節點。要把路線圖與權力圖並讀，追蹤貨物、消息、禮物、信仰和人身安全如何分配。
 
-3. **與伊斯蘭的對抗**
-   **與伊斯蘭的對抗**
+**English:** Travel linked capital and frontier, monastery and market, Mediterranean and Black Sea, without making those connections equal. Officials, commercial groups, religious institutions, and local communities controlled different nodes. Read route maps alongside power maps, tracing how goods, news, gifts, belief, and personal safety circulated.
 
-4. **旅行者作為文化交流**
-   **旅行者作為文化交流**
+### 4. Descriptions of place make political claims
 
-5. **1453 陷落的多重意義**
-   **1453 陷落的多重意義**
+**中文：** 城市、聖地、邊界與異域的描寫，能宣示帝國秩序，也會暴露作者的期待。Procopius 在《建築》稱述查士丁尼的建設，與《戰史》呈現的戰爭世界互相參照；同一地景在不同文類中有不同用途。地理描寫要連結文類、受眾與政治主張。
 
----
+**English:** Descriptions of cities, holy places, borders, and foreign lands can assert imperial order and reveal a writer’s expectations. Procopius’s *Buildings*, which praises Justinianic construction, should be read alongside the war narrative; genre changes what a place means. Connect geography to genre, audience, and political claim. [Procopius, *Buildings* and *Wars*; UC Berkeley Byzantine primary-source guide](https://guides.lib.berkeley.edu/c.php?g=810896&p=9874429)
 
+### 5. Travel both crossed and reinforced boundaries
 
+**中文：** 旅行可帶來外交、朝聖、商業與知識交換，也會使宗教、族群與法律身分更清晰。拜占庭的旅行者不只是「文化橋樑」：他們也可能是監視對象、戰俘、稅源或政治代表。分析交流時，同時追問互惠、強制與排斥。
 
-### Key equations (S.I. units where applicable)
+**English:** Travel enabled diplomacy, pilgrimage, commerce, and knowledge exchange, while sharpening religious, ethnic, and legal boundaries. Byzantine travelers were not simply “cultural bridges”: they could also be monitored subjects, captives, taxable traders, or political representatives. Ask about reciprocity, coercion, and exclusion as well as exchange.
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+## 3DG — 三個史學分歧 / Three historiographical debates
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### Debate 1: Was Byzantine travel exceptional or part of wider medieval mobility?
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**中文：** 一種研究路徑強調拜占庭的行政道路、帝都與希臘語文書傳統所形成的特殊條件；另一種把拜占庭放回跨宗教、跨帝國的中世紀移動網絡，避免把「拜占庭」當成封閉容器。比較時須說明所比的是制度、路線密度，還是旅行文本，而不能把單一旅行者當整個帝國。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**English:** One approach stresses distinctive Byzantine conditions: imperial administration, Constantinople, and Greek documentary culture. Another embeds Byzantium in wider interreligious and inter-imperial networks, resisting the idea of a sealed civilization. Specify whether the comparison concerns institutions, route density, or travel writing; one traveler cannot stand for an empire.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### Debate 2: How much can travel accounts tell us about lived experience?
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**中文：** 旅行文本提供地點、群體與風俗的線索，但它也是經過選擇與編纂的文學作品。讀者可由細節重建社會生活；批判者則提醒，路線與數字可能受記憶、傳聞、修辭或抄本傳承影響。最好的做法不是全信或全棄，而是與法律文書、銘文、考古和其他敘事互證。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**English:** Travel texts preserve clues about places, groups, and customs, but they are also selective and edited literary works. Some historians reconstruct social life from their detail; source critics stress memory, hearsay, rhetoric, and manuscript transmission. Neither credulity nor wholesale dismissal works: compare narratives with documents, inscriptions, archaeology, and other accounts.
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+### Debate 3: Did pilgrimage primarily integrate or discipline travelers?
 
-### 分歧 1：拜占庭 — 延續 vs 獨特 / Byzantium — Continuation or Distinct
-**核心問題 / Core question**: 拜占庭是羅馬延續還是獨特文明？
+**中文：** 朝聖可以建立跨區域的宗教共同體，帶動住宿、捐獻與聖物流通；它也可能受教會規範、地方治理及社會階序約束。將朝聖只寫成虔誠者的自由旅程，會忽略通行風險與制度；只視作管控，則抹去信仰者的選擇和地方互助。
 
-- **一方觀點** / **Side A**: A: 延續 — 羅馬法、皇帝制度
-- **另一方觀點** / **Side B**: B: 獨特 — 希臘化、基督教化
+**English:** Pilgrimage could create religious communities across regions and support lodging, donations, and the circulation of relics. It could also be shaped by church rules, local governance, and social hierarchy. A story of unbounded devotion misses risk and institutions; a story of control alone erases travelers’ choices and mutual aid. See Robert Ousterhout, ed., *The Blessings of Pilgrimage* (1990).
 
-### 分歧 2：十字軍 1204 — 盟友 vs 背叛 / Crusaders 1204 — Allies or Betrayers
-**核心問題 / Core question**: 1204 十字軍洗劫君士坦丁堡是盟友還是背叛？
+## 10Q — 深度問題 / Ten deep questions
 
-- **一方觀點** / **Side A**: A: 盟友 — 援助拜占庭
-- **另一方觀點** / **Side B**: B: 背叛 — 第四次十字軍轉向
+1. **中文：** 「拜占庭旅行者」涵蓋哪些不同身分？**English:** Which distinct social roles are hidden by the label “Byzantine traveler”?
+2. **中文：** 一條海路何時比陸路更可行？如何證明？**English:** When was a sea route more practical than a land route, and what evidence would demonstrate it?
+3. **中文：** Benjamin of Tudela 如何描繪君士坦丁堡的財富、軍事和猶太社群？他對哪些事可能依賴轉述？**English:** How does Benjamin of Tudela portray Constantinople’s wealth, military, and Jewish community, and where might he rely on hearsay?
+4. **中文：** 朝聖路線如何使聖地的宗教意義與旅程中的商業、接待及風險同時可見？**English:** How can a pilgrimage route reveal both a holy place’s religious meaning and the commerce, hospitality, and risk of the journey?
+5. **中文：** Procopius 描寫君士坦丁堡建築時，哪些細節是目擊描述，哪些承擔頌揚查士丁尼的功能？**English:** In Procopius’s account of Constantinople’s buildings, which details describe material structures and which serve praise of Justinian?
+6. **中文：** 外交使團如何兼具資訊收集、儀式表演與談判功能？**English:** How could an embassy combine intelligence gathering, ceremonial performance, and negotiation?
+7. **中文：** 不同語言的地名與距離單位如何改變旅行者所呈現的地理？**English:** How do translated place-names and measures of distance alter a traveler’s geography?
+8. **中文：** 旅行文本中「異族」的描寫，何時能證明接觸，何時反而揭示作者的分類習慣？**English:** When does a description of “foreign peoples” document contact, and when does it reveal the author’s categories?
+9. **中文：** 如何用文本、考古與地理資訊系統重建路線，同時保留證據的不確定性？**English:** How can texts, archaeology, and GIS reconstruct a route while preserving evidentiary uncertainty?
+10. **中文：** 若把旅行者從帝國史敘事移到中心，拜占庭史的因果解釋會有哪些改變？**English:** How would Byzantine history’s causal explanations change if travelers, rather than emperors, occupied the narrative center?
 
-### 分歧 3：1453 陷落 — 終結 vs 轉化 / Fall of 1453 — End or Transformation
-**核心問題 / Core question**: 1453 君士坦丁堡陷落是終結還是轉化？
+## 5DD — 五個深度研讀 / Five deep dives
 
-- **一方觀點** / **Side A**: A: 終結 — 帝國滅亡
-- **另一方觀點** / **Side B**: B: 轉化 — 希臘學者到西方、俄羅斯繼承
+### DD1. Roads, ports, and the cost of movement
 
----
+**中文：** 把路線視為一串需要資源的節點，而非地圖上的線。季節、船期、關隘、住宿與治安都會決定誰能抵達。比較陸路與海路時，記錄旅行時間的來源與尺度；旅行記所說的「一天」不是固定距離。使用考古港口、法規與旅行敘述交叉判斷。
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+**English:** Treat a route as resource-dependent nodes, not a line on a map. Season, sailing schedules, checkpoints, lodging, and security shaped who could arrive. When comparing land and sea, record the source and unit behind travel time: a “day” is not a fixed distance. Cross-check narratives against port archaeology and regulations.
 
-1. 為什麼 **拜占庭的千年延續** 是理解 拜占庭世界的旅行者 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 帝國與教會的關係 在多大程度上決定了 Travelers in the Byzantine World 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 與伊斯蘭的對抗 與 旅行者作為文化交流 之間的張力如何形塑了 330-1453 的關鍵轉折？
-4. 如果把 拜占庭的千年延續 抽離出來，Travelers in the Byzantine World 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 330-1453 中，哪個領導人、事件或文本最能代表 1453 陷落的多重意義 的極致展現？
-6. 學者之間關於 帝國與教會的關係 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Travelers in the Byzantine World 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 與伊斯蘭的對抗 與 旅行者作為文化交流 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Travelers in the Byzantine World 的哪些歷史經驗正在重演？哪些已經過時？
+### DD2. Benjamin of Tudela at Constantinople
 
----
+**中文：** Benjamin 約於 1160–1173 年旅行；其《行程記》記錄君士坦丁堡的宮殿、貿易財富、軍事僱傭與猶太社群。文本把城市的宏偉與猶太人受限制的描述並置。這使它成為研究城市階序的線索，也要求讀者分辨可觀察細節與誇飾數字。Marcus Nathan Adler 的英譯本於 1907 年出版；該版本是研究入口，不等同作者手稿。
 
-# 核心心智模型深化（中英對照）
+**English:** Benjamin traveled around 1160–1173. His *Itinerary* describes Constantinople’s palaces, commercial wealth, hired troops, and Jewish community. It sets urban magnificence beside restrictions on Jews, offering evidence for social hierarchy while requiring scrutiny of observable detail and rhetorical numbers. Marcus Nathan Adler’s English translation appeared in 1907; it is an access point, not Benjamin’s autograph manuscript. [Fordham source listing](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp) · [Adler translation](https://www.gutenberg.org/files/14981/14981-h/14981-h.htm)
 
-## 1. 拜占庭的千年延續
+### DD3. Procopius: seeing and praising a city
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 拜占庭的千年延續 | 拜占庭的千年延續 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+**中文：** Procopius（六世紀）在《建築》呈現查士丁尼時代的公共工程，在《戰史》則記錄軍事行動；作品文類和政治位置會改變同一空間的意義。Elodie E. Turquois 的牛津博士論文 *Envisioning Byzantium*（2013）分析 Procopius 如何以物質與視覺描寫構造敘事。練習：將一段建築描述分成可核對的物質細節、修辭評價和政治暗示。
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+**English:** Procopius (sixth century) presents Justinianic public works in *Buildings* and military campaigns in *Wars*. Genre and political position alter the meaning of a shared place. Elodie E. Turquois’s Oxford thesis, *Envisioning Byzantium* (2013), studies how material and visual description shapes Procopius’s narrative. Exercise: classify one building passage into verifiable material detail, rhetorical praise, and political implication. [Turquois, Oxford Research Archive](https://ora.ox.ac.uk/objects/uuid:943e33e8-10cd-4f27-8134-60b6f088b5a8/files/mdb13576349b57beb02d90ea959ad99a1)
 
-### 1.3 犀利觀察 / Sharp observation
-講 拜占庭的千年延續 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Travelers in the Byzantine World 講成偉人故事，忽略了背後的權力結構和物質基礎。
+### DD4. Pilgrimage as a network
 
-### 1.4 Deep test question
-- 請舉出歷史上 拜占庭的千年延續 的兩個極端案例，並分析其後果
-- 如果抽離 拜占庭的千年延續，Travelers in the Byzantine World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，拜占庭的千年延續 怎樣決定了 330-1453 的地緣政治？
+**中文：** 朝聖把個人信仰連結到道路、教會、施主、旅舍和聖物。比較朝聖敘述時，記下作者的性別、身分、目的地與接待者；這些條件決定哪些經驗進入記錄。Egeria 的四世紀末朝聖記可與後世朝聖文本對讀。Robert Ousterhout 編 *The Blessings of Pilgrimage*（1990）提供朝聖與建築、禮儀及社會空間的研究入口。
 
-### 1.5 圖解 / Diagram
+**English:** Pilgrimage connected personal devotion to roads, churches, patrons, lodging, and relics. Compare accounts by recording the author’s gender, status, destination, and hosts; these shaped which experiences were written down. Egeria’s late-fourth-century pilgrimage account can be read against later narratives. Robert Ousterhout, ed., *The Blessings of Pilgrimage* (1990), offers a scholarly entry into pilgrimage, architecture, ritual, and social space. [Fordham traveler sources](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp)
+
+### DD5. Contact, translation, and unequal exchange
+
+**中文：** 帝國邊界不只是軍事前線，也是翻譯、外交、貿易、俘虜與人口移動的接觸帶。比較一手記錄時，先辨認作者所用語言、譯者及受眾；再追蹤禮物、情報與商品如何交換，以及誰能拒絕或強迫交換。David Jacoby 的拜占庭經濟與地中海商業研究可作為進一步閱讀入口；使用具體章節前，核對版本與書目資料。
+
+**English:** Imperial borders were not only military frontiers; they were contact zones for translation, diplomacy, trade, captivity, and migration. For each primary account, identify its language, interpreter, and audience. Then trace gifts, intelligence, and commodities, asking who could refuse or compel exchange. David Jacoby’s work on Byzantine economy and Mediterranean commerce is a further-reading path; verify the edition and bibliographic details before citing a specific chapter.
+
+## 10SL — 十個史料研讀與解答 / Ten source labs with model answers
+
+### SL1. Benjamin on Constantinople’s wealth
+
+**史料 / Source:** Benjamin of Tudela, *Itinerary*, Constantinople section; [Adler translation, 1907](https://www.gutenberg.org/files/14981/14981-h/14981-h.htm).
+
+**題目 / Task:** Identify one claim about the city’s wealth and one reason to test its numerical scale.
+
+**解答 / Model answer:** **中文：** Benjamin 把宮殿、絲織品與商貿收入寫成城市富庶的證據；其年收入數字應視為作者所報，而非經核實的帳簿。將它與其他財政或商業材料比較，並檢查英譯者及文本傳承。**English:** Benjamin uses palaces, silk, and commerce to depict wealth. His annual revenue figure is a reported claim, not an audited account. Compare it with fiscal or commercial evidence and consider translation and textual transmission.
+
+### SL2. Benjamin on Jews in Pera
+
+**史料 / Source:** Same account, passage on the Jewish quarter across the inlet.
+
+**題目 / Task:** What can the juxtaposition of community details and restrictions reveal?
+
+**解答 / Model answer:** **中文：** 作者提及猶太社群的規模、行業與限制，呈現社群生活和城市權力關係；但單一旅行記不能代表每位居民的經驗。把群體描述與地方行政及其他猶太材料互證。**English:** The account pairs information about community, occupations, and restrictions, illuminating social life and urban power. A single traveler cannot represent every resident; compare the description with local administrative and other Jewish evidence.
+
+### SL3. Procopius, *Buildings* I
+
+**史料 / Source:** Procopius, *Buildings* I, available through the [UC Berkeley Byzantine sources guide](https://guides.lib.berkeley.edu/c.php?g=810896&p=9874429).
+
+**題目 / Task:** Separate an architectural observation from its praise of Justinian.
+
+**解答 / Model answer:** **中文：** 記下建材、位置、施工或用途等可與遺址比對的陳述，再標出把工程歸功皇帝的評語。文字可以同時保存建築資訊並服務帝王頌揚。**English:** Extract claims about materials, location, construction, or use that can be compared with remains; mark praise crediting the emperor separately. A passage can preserve architectural information while serving imperial encomium.
+
+### SL4. Procopius, *Wars* and *Buildings*
+
+**史料 / Source:** Read parallel descriptions or allusions in the two Procopian works.
+
+**題目 / Task:** Why does the difference in genre matter?
+
+**解答 / Model answer:** **中文：** 戰史與建築頌文有不同敘事任務。兩者對照能顯示作者如何選擇同一城市的戰爭、工程或皇權面向；差異本身是史料，不應硬併成一個「中立」描述。**English:** A war history and an encomiastic building text have different purposes. Their contrast shows how one author selects a city’s military, material, or imperial dimensions; the difference is evidence, not noise to be flattened into a neutral account.
+
+### SL5. Egeria’s pilgrimage
+
+**史料 / Source:** Egeria, *Diary of a Pilgrimage*; translation listed by [Fordham](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp).
+
+**題目 / Task:** What does a pilgrim’s itinerary record beyond destinations?
+
+**解答 / Model answer:** **中文：** 行程、接待、禮儀與地景共同呈現旅程如何被安排。應問誰陪同、誰提供資訊，以及文本是否保存了旅途中女性的行動空間。**English:** Itinerary, hospitality, ritual, and landscape show how a journey was organized. Ask who accompanied the traveler, who supplied information, and what the text reveals about women’s mobility.
+
+### SL6. Anna Komnene, *Alexiad*
+
+**史料 / Source:** Anna Komnene, *Alexiad*; [UC Berkeley guide to available translations](https://guides.lib.berkeley.edu/c.php?g=810896&p=9874429).
+
+**題目 / Task:** How should a reader use an elite author’s account of foreign arrivals and court encounters?
+
+**解答 / Model answer:** **中文：** 先辨認皇室作者的政治立場與敘事目的，再拆分可核對的事件、對人物的評價及修辭。她的宮廷位置帶來資訊，也限制她代表其他旅人的能力。**English:** Identify the imperial author’s political position and narrative purpose. Separate checkable events from judgments and rhetoric. Her court position gives access to information but limits her ability to speak for other travelers.
+
+### SL7. Ibn Fadlan’s embassy account
+
+**史料 / Source:** Ibn Fadlan, *Risala* (921 CE embassy); [Fordham entry](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp).
+
+**題目 / Task:** Why compare an envoy’s observations with his own judgments about unfamiliar customs?
+
+**解答 / Model answer:** **中文：** 使節旅行同時承擔外交任務和文化觀察。把具體行程與作者對他者的評價分開，可見其觀察如何受宗教規範與使節立場塑形。**English:** An embassy combined diplomatic work and cultural observation. Separating itinerary details from judgments about others shows how religious norms and an envoy’s role shaped perception.
+
+### SL8. Benjamin and Ibn Fadlan as witnesses
+
+**史料 / Source:** Compare the two travelers’ descriptions of communities and customs, using Fordham’s [traveler sourcebook](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp).
+
+**題目 / Task:** Name two controls needed before comparing their descriptions.
+
+**解答 / Model answer:** **中文：** 先校準年代、旅程目的、文類與翻譯版本，再比較作者能接觸的群體及其語言中介。不能把不同世紀、不同任務的觀察當成同一時間的民意調查。**English:** Control for date, purpose, genre, and translation, then compare which groups each author could reach and through what interpreters. Accounts from different centuries and missions are not simultaneous opinion surveys.
+
+### SL9. A route reconstruction
+
+**史料 / Source:** Combine a named itinerary with topography and archaeological evidence.
+
+**題目 / Task:** How should the map represent uncertain place identification?
+
+**解答 / Model answer:** **中文：** 以實線標明文本明確記載的連接，以虛線或不同符號標示推定地點；旁註依據及替代解釋。地圖應展示證據強弱，不應把推論畫成確定路線。**English:** Use solid lines for explicit links and dashed lines or distinct symbols for uncertain identifications. Note the evidence and alternatives. A map should show evidentiary strength rather than turn inference into a certain route.
+
+### SL10. Triangulating one claim
+
+**史料 / Source:** Select one claim in a travel narrative and compare it with one independent source type.
+
+**題目 / Task:** State what corroboration can and cannot establish.
+
+**解答 / Model answer:** **中文：** 若考古、銘文或另一份文本支持某地存在特定設施，可提高該細節可信度；它不會自動證明旅人親眼見到、解釋正確或代表普遍經驗。說明兩來源是否獨立及彼此年代關係。**English:** Archaeology, an inscription, or another text may support a claim that a feature existed. It does not automatically prove the traveler saw it, interpreted it correctly, or described a universal experience. Explain whether the sources are independent and how their dates relate.
+
+## 5MR — 五個拜占庭專屬圖解 / Five Byzantine-specific diagrams
+
+### MR1. Mobility through imperial time
+
 ```mermaid
-graph TD
-    A[拜占庭的千年延續 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+timeline
+    title Travel and mobility in the Byzantine world / 拜占庭世界的旅行與流動
+    330 : Constantinople becomes imperial capital / 君士坦丁堡成為帝國首都
+    4th century : Egeria's pilgrimage account / Egeria 朝聖記
+    6th century : Procopius writes Wars and Buildings / Procopius 撰寫《戰史》與《建築》
+    921 : Ibn Fadlan's embassy journey / Ibn Fadlan 使節之旅
+    1160-1173 : Benjamin of Tudela travels / Benjamin of Tudela 旅行
+    1204 : Fourth Crusade captures Constantinople / 第四次十字軍攻陷君士坦丁堡
+    1453 : Ottoman conquest of Constantinople / 鄂圖曼征服君士坦丁堡
 ```
 
----
+### MR2. From traveler to historical claim
 
-## 2. 帝國與教會的關係
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 帝國與教會的關係 | 帝國與教會的關係 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 帝國與教會的關係 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Travelers in the Byzantine World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 帝國與教會的關係 的兩個極端案例，並分析其後果
-- 如果抽離 帝國與教會的關係，Travelers in the Byzantine World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，帝國與教會的關係 怎樣決定了 330-1453 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[帝國與教會的關係 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 與伊斯蘭的對抗
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 與伊斯蘭的對抗 | 與伊斯蘭的對抗 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 與伊斯蘭的對抗 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Travelers in the Byzantine World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 與伊斯蘭的對抗 的兩個極端案例，並分析其後果
-- 如果抽離 與伊斯蘭的對抗，Travelers in the Byzantine World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，與伊斯蘭的對抗 怎樣決定了 330-1453 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[與伊斯蘭的對抗 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 旅行者作為文化交流
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 旅行者作為文化交流 | 旅行者作為文化交流 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 旅行者作為文化交流 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Travelers in the Byzantine World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 旅行者作為文化交流 的兩個極端案例，並分析其後果
-- 如果抽離 旅行者作為文化交流，Travelers in the Byzantine World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，旅行者作為文化交流 怎樣決定了 330-1453 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[旅行者作為文化交流 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 1453 陷落的多重意義
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 1453 陷落的多重意義 | 1453 陷落的多重意義 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 1453 陷落的多重意義 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Travelers in the Byzantine World 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 1453 陷落的多重意義 的兩個極端案例，並分析其後果
-- 如果抽離 1453 陷落的多重意義，Travelers in the Byzantine World 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，1453 陷落的多重意義 怎樣決定了 330-1453 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[1453 陷落的多重意義 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Travelers in the Byzantine World 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Travelers in the Byzantine World 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 拜占庭世界的旅行者，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[Traveler and purpose / 旅行者與目的] --> B[Route, hosts, interpreters / 路線、接待者、譯者]
+    B --> C[Encountered people and places / 接觸的人與地點]
+    C --> D[Selection and memory / 選擇與記憶]
+    D --> E[Written narrative / 書面敘事]
+    E --> F[Copying and translation / 抄寫與翻譯]
+    F --> G[Modern historical claim / 現代歷史主張]
+    H[Independent evidence / 獨立證據] --> G
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Travelers in the Byzantine World 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### MR3. Route as a network, not a line
+
+```mermaid
+flowchart LR
+    C[Constantinople / 君士坦丁堡] --- P[Pera / 佩拉]
+    C --- B[Black Sea ports / 黑海港口]
+    C --- A[Aegean ports / 愛琴海港口]
+    A --- J[Jerusalem routes / 耶路撒冷路線]
+    P --- M[Markets and merchant networks / 市場與商人網絡]
+    C --- E[Embassy and court / 使團與宮廷]
+    J --- H[Hospices and shrines / 旅舍與聖地]
+    S[Season, cost, security / 季節、成本、治安] -. shapes access .-> C
+    S -. shapes access .-> J
+```
+
+### MR4. Contact and control at a frontier
+
+```mermaid
+flowchart TD
+    B[Frontier zone / 邊境接觸帶] --> D[Diplomacy / 外交]
+    B --> T[Trade / 貿易]
+    B --> R[Religious travel / 宗教旅行]
+    B --> C[Captivity and migration / 俘虜與遷徙]
+    D --> X[Translation and gifts / 翻譯與禮物]
+    T --> X
+    R --> X
+    C --> P[Surveillance, taxation, protection / 監控、課稅、保護]
+    X --> P
+```
+
+### MR5. Source criticism for a travel account
+
+```mermaid
+flowchart TD
+    Q[Specific claim / 具體主張] --> A{Who wrote it, when, for whom? / 作者、年代、受眾？}
+    A --> B{Eyewitness, report, or convention? / 親見、轉述或慣例？}
+    B --> C[Check translation and manuscript history / 核對翻譯與抄本傳承]
+    C --> D[Compare independent texts / 比較獨立文本]
+    D --> E[Compare archaeology, documents, geography / 對照考古、文書、地理]
+    E --> F[State claim and confidence / 陳述主張與可信度]
+```
+
+## Selected sources and further reading / 史料與延伸閱讀
+
+### Primary sources / 第一手史料
+
+- Benjamin of Tudela, *The Itinerary of Benjamin of Tudela*, trans. Marcus Nathan Adler (1907). [Full text](https://www.gutenberg.org/files/14981/14981-h/14981-h.htm); traveler-source listing at [Fordham Internet Medieval Sourcebook](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp).
+- Egeria, *Diary of a Pilgrimage* (late fourth century; English translation by G. E. Gingras, 1970). [Fordham traveler sources](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp).
+- Procopius of Caesarea, *Wars* and *Buildings* (sixth century). Find translations through the [UC Berkeley Byzantine primary-source guide](https://guides.lib.berkeley.edu/c.php?g=810896&p=9874429).
+- Anna Komnene, *The Alexiad* (written in the twelfth century). Translation and source links via the [UC Berkeley guide](https://guides.lib.berkeley.edu/c.php?g=810896&p=9874429).
+- Ahmad ibn Fadlan, *Risala* (embassy journey of 921 CE). Entry and context at [Fordham](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp).
+
+### Scholarship and research tools / 研究與工具
+
+- Robert Ousterhout, ed., *The Blessings of Pilgrimage* (1990), on pilgrimage, architecture, and social space. Bibliographic entry in the [Fordham sourcebook](https://sourcebooks.web.fordham.edu/IHSP-travelers.asp).
+- Elodie E. Turquois, *Envisioning Byzantium: Materiality and Visuality in Procopius of Caesarea* (Oxford DPhil thesis, 2013). [Oxford Research Archive](https://ora.ox.ac.uk/objects/uuid:943e33e8-10cd-4f27-8134-60b6f088b5a8/files/mdb13576349b57beb02d90ea959ad99a1).
+- UC Berkeley, [Historical Primary Sources: Byzantine Empire](https://guides.lib.berkeley.edu/c.php?g=810896&p=9874429), including source editions, manuscript resources, and databases.
+- Harvard, [Course Search](https://courses.harvard.edu/), for checking current course offerings; this guide does not assert an official course listing.

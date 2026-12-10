@@ -1,739 +1,223 @@
-# GENED 1034
-**Texts in Transition**
+# GENED 1034 — Texts in Transition
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**Harvard course self-study guide / 哈佛課程自學指南**  
+**Instructors / 授課教師:** Ann Blair and Leah Whittington  
+**Most recent offering listed by Harvard / Harvard 最近列出的開課:** Fall 2025. The Harvard History of the Book page describes the course's 2021 iteration; meeting days have varied by offering, so this guide does not treat an old timetable as current. [1] [2]
 
-- （待填寫）
+Harvard frames the course around a durable question: why do some texts survive while others disappear? Students examine how writing moves through time and across media, how institutions preserve and transform it, and what present-day choices will make cultural records accessible in the future. The 2021 course description specifically connects premodern European transmission with libraries, museums, and archives, and describes weekly preservation exercises leading to a final project on a chosen textual source. [1] [2]
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+本指南依照 Harvard 課程描述，從文本的製作、流通、閱讀、保存與消逝建立自學路徑。核心問題是：哪些材料、制度與讀者行動，使一份文字得以跨越媒介與世代？哈佛 2021 年課程說明還提到每週保存練習，以及以自選文本為對象的期末研究、策展與保存計畫。[1] [2]
 
-- （待填寫）
+## Five mental models / 五個核心心智模型
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+1. **Text is an event, not just wording / 文本是一連串事件，不只是字句。** A text takes shape through authoring, copying, editing, translating, printing, binding, cataloguing, and reading. Compare the surviving object with the work's words: a medieval manuscript and a modern edition can preserve related language while embodying different decisions. Roger Chartier's *Forms and Meanings* (1995) makes the material form and mode of transmission central to interpretation. [3]
 
-1. （待填寫）
+2. **Every medium enables and constrains / 每種媒介都有能力邊界。** Manuscript, print, and digital files differ in reproduction, revision, searchability, access, and vulnerability. A print run can stabilize a version while multiplying errors; a digital copy can be duplicated instantly while depending on software, storage, and metadata. Compare the Gutenberg Bible's printed text with its hand-rubricated headings and initials: mechanical reproduction did not eliminate handwork. [4]
 
-# GENED1034 過渡中的文本 / Texts in Transition
-**學期**：all periods
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+3. **Transmission is a chain of people and institutions / 傳遞依靠人與制度。** Authors, scribes, translators, printers, booksellers, readers, librarians, and archivists make choices that alter a text's reach and meaning. Robert Darnton's communication circuit (1982) is a useful model, but not a universal conveyor belt: oral performance, state censorship, religious communities, and digital platforms can change the sequence or bypass an actor. [5]
 
----
+4. **Survival is selective / 留存本身就是篩選。** What survives depends on durability, repeated use, copying, institutional collecting, political power, and chance. An archive is evidence of preservation and of earlier appraisal decisions. Ask who had the authority and resources to save a record, whose writing was excluded, and whether a gap reflects destruction, neglect, or never having been recorded.
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+5. **A digital copy is not automatically permanent / 數位化不等於永久保存。** Access depends on readable formats, documentation, integrity checks, storage, rights, and migration or emulation. The U.S. Library of Congress lists disclosure, adoption, transparency, self-documentation, external dependencies, patents, and technical protection as factors affecting format sustainability. A scan preserves an image of a page; it does not by itself preserve the original object's scale, texture, provenance, or full context. [6]
 
-1. **文本作為歷史載體**
-   **文本作為歷史載體**
+## Three historiographical disagreements / 三個史學分歧
 
-2. **翻譯的權力**
-   **翻譯的權力**
+### 1. Did print cause a revolution, or did people make print trustworthy?
 
-3. **手抄本到印刷**
-   **手抄本到印刷**
+**Change-centred view:** Elizabeth Eisenstein's *The Printing Press as an Agent of Change* (1979) emphasized how reproducible print supported textual fixity, accumulation, and circulation in early modern Europe. **Practice-centred view:** Adrian Johns's *The Nature of the Book* (1998) shows that trust in print had to be made through social practices, regulation, and credibility work. The debate is not whether printing mattered. It is whether technological capacity explains change without the institutions and labour that made printed claims believable. [7] [8]
 
-4. **數字時代文本**
-   **數字時代文本**
+**中文：** 伊麗莎白・艾森斯坦（Elizabeth Eisenstein，1979）強調印刷促成文本複製、累積與流通；艾德里安・約翰斯（Adrian Johns，1998）則追問讀者如何相信印本，指出可信度仰賴制度、規範與勞動。爭論焦點不是印刷有沒有影響，而是技術本身能否解釋變化，還是必須把建立信任的社會實作納入因果分析。[7] [8]
 
-5. **被禁文本的命運**
-   **被禁文本的命運**
+### 2. Is a text a stable work or a changing set of versions?
 
----
+A bibliographical approach may identify a work across copies and editions; a material-text approach asks how each witness, format, and editorial intervention changes what readers encounter. Chartier (1995) stresses that form and meaning are linked. Neither position makes comparison impossible: the historian must state which features are being tracked—wording, layout, performance, or use—and why. [3]
 
+**中文：** 書目學研究常在不同抄本與版本之間辨認同一「作品」；物質文本研究則追問每一件見證物、版式與編輯介入如何改變讀者所見。Chartier（1995）將形式與意義連結起來。研究者仍可比較，但必須先說清楚追蹤的是字句、版面、演出還是使用方式。[3]
 
+### 3. Does preservation protect heritage or reproduce selection and power?
 
-### Key equations (S.I. units where applicable)
+Preservation can protect fragile evidence and broaden access. It also requires selection: institutions cannot preserve everything equally, and catalogues, copyright, budgets, and digitization priorities shape what is discoverable. The UNESCO 2015 recommendation treats documentary heritage as a shared responsibility; critical archival scholarship asks whose records were collected and described. The useful disagreement is between preservation as public stewardship and preservation as an exercise of authority—not a choice between saving everything and saving nothing. [9]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**中文：** 保存能保護脆弱證據，也能擴大閱覽機會；但資源有限，機構必須選擇保存什麼。目錄、著作權、預算與數位化優先次序都影響哪些材料容易被找到。UNESCO 2015 年建議把文獻遺產視為共同責任；批判檔案研究則追問誰的紀錄曾被收集、分類與描述。分歧在於保存是公共管理，還是權力行使，而非「全部保存」與「完全不保存」二選一。[9]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+## Ten deep questions / 十個深度問題
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+1. What makes two materially different copies instances of the same text? Which features would you require to remain stable? / 兩件物質形式不同的副本，憑什麼仍算同一文本？你要求哪些特徵保持穩定？
+2. How can a copyist's correction be distinguished from an intentional revision? What evidence would change your judgment? / 如何分辨抄寫者的校正與有意改寫？什麼證據會改變你的判斷？
+3. What did movable type make easier, and what did it leave dependent on human labour? Use the Harvard Gutenberg Bible object as evidence. / 活字印刷讓哪些工作更容易，又有哪些仍依賴手工？請以 Harvard 收藏的古騰堡聖經為證。
+4. In Luther's 1517 theses, how do the wording and the later print circulation differ as historical evidence? / 路德 1517 年論綱的字句與其後印刷流通，分別能證明什麼？
+5. Does the print-revolution model explain who trusted a text, or does it mainly explain how copies could multiply? / 「印刷革命」模型能解釋讀者為何信任文本嗎？還是主要解釋副本如何增加？
+6. When is translation preservation, and when does it produce a new text with a new audience? / 翻譯何時是保存，何時又創造面向新讀者的新文本？
+7. What can a catalogue record tell you about a collection's values, and what can it not tell you? / 目錄紀錄能透露收藏機構重視什麼？它又無法告訴你什麼？
+8. If a digital edition is searchable but loses page layout and annotations, what evidence has been gained and lost? / 數位版可搜尋卻失去原頁版式與批註時，哪些證據增加、哪些證據消失？
+9. How would you defend a preservation choice when two communities value different records and resources are limited? / 當兩個社群重視不同紀錄而資源有限，你如何說明保存取捨？
+10. What evidence would persuade you that a text's survival resulted more from chance than from deliberate preservation? / 什麼證據會使你相信，某文本的留存更多出於偶然而非刻意保存？
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+## Five deep dives / 五個深度解析
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### 1. The object and the work / 物件與作品
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**English.** Begin with the object: dimensions, substrate, script or type, binding, marginalia, damage, and provenance. Then distinguish the object from the abstract work readers may recognize across copies. Harvard describes its Gutenberg Bible as a Latin Vulgate printed with movable metal type; chapter headings and capitals were left for hand rubrication. The hybrid object undermines a simple story in which printing instantly replaced manuscript practices. Chartier (1995) provides a method: ask how format and handling organize interpretation. [3] [4]
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**中文。** 先描述物件：尺寸、材料、字體或字模、裝訂、邊註、損傷與來源流傳。再把單一物件與讀者跨版本辨認的抽象作品區分。Harvard 說明其古騰堡聖經以活字印製拉丁《武加大譯本》，章題與首字母仍留待人工描飾。這種混合物件提醒我們，印刷並未立刻取代手抄傳統。Chartier（1995）的分析方法是追問形式與閱讀操作如何組織意義。[3] [4]
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+### 2. Print, trust, and the Reformation / 印刷、信任與宗教改革
 
-### 分歧 1：文本 — 穩定 vs 流動 / Text — Stable or Fluid
-**核心問題 / Core question**: 文本是穩定還是流動？
+**English.** Read Luther's *Disputation on the Power and Efficacy of Indulgences* (1517), commonly called the Ninety-Five Theses, as a document addressed to debate. Oxford's digital edition presents a facsimile, transcription, translation, and explanatory notes. Thesis 1 argues that the whole life of the faithful is penitence; thesis 27 criticizes the claim that a soul leaves purgatory when money clinks in the chest. The evidence supports a critique of indulgence preaching, but the document alone cannot measure its audience or prove the popular legend about nailing it to a church door. Johns (1998) helps ask how printers, sellers, authorities, and readers made printed claims credible. [8] [10]
 
-- **一方觀點** / **Side A**: A: 穩定 — 固定版本
-- **另一方觀點** / **Side B**: B: 流動 — 翻譯、抄寫者修改
+**中文。** 閱讀路德 1517 年《論贖罪券效能辯論》，通稱《九十五條論綱》，並把它當作辯論文獻。Oxford 數位版提供影像、謄錄、翻譯與註釋。第 1 條主張信徒一生都應是悔罪；第 27 條批評「錢幣落入箱中，靈魂便離開煉獄」的說法。這份文本能支持路德批判贖罪券宣講，卻不能單獨量出讀者規模，也不能證實「把論綱釘上教堂門」的流行傳說。配合 Johns（1998），追問印刷者、銷售者、權威與讀者如何建立印本文字的可信度。[8] [10]
 
-### 分歧 2：審查 — 必要 vs 壓迫 / Censorship — Necessary or Oppressive
-**核心問題 / Core question**: 文本審查是社會必要還是壓迫工具？
+### 3. The communication circuit / 傳播迴路
 
-- **一方觀點** / **Side A**: A: 必要 — 國家安全、公共道德
-- **另一方觀點** / **Side B**: B: 壓迫 — 焚書、異見禁止
+**English.** Darnton's 1982 model links authors, publishers, printers, shippers, booksellers, and readers, with feedback to production. Apply it as a question set, not a rigid checklist. For a specific text, identify who paid, who controlled the press, how copies travelled, who could read them, and how authorities responded. A missing stage is itself informative: oral circulation, clandestine printing, or platform recommendation may make the route different. [5]
 
-### 分歧 3：數字文本 — 民主化 vs 損失 / Digital Text — Democratization or Loss
-**核心問題 / Core question**: 數字文本是知識民主化還是損失？
+**中文。** Darnton（1982）的模型把作者、出版者、印刷者、運輸者、書商與讀者連起來，並納入讀者回饋。把它當成一組提問，而不是僵硬流程：誰付錢？誰控制印刷？副本如何移動？誰讀得到？權力機構如何回應？某個環節缺席也有意義，因為口頭傳播、地下印刷或平台推薦可能改變路徑。[5]
 
-- **一方觀點** / **Side A**: A: 民主化 — 自媒體、開放獲取
-- **另一方觀點** / **Side B**: B: 損失 — 版權、注意力碎片化
+### 4. Archives are made, not found / 檔案是形成的，不是自然出現的
 
----
+**English.** An archive is a surviving body of records shaped by creators, custodians, appraisal, description, and access rules. Preservation choices determine future evidence. UNESCO's 2015 recommendation calls for safeguarding documentary heritage, including digital heritage; this public aim does not remove hard choices about cost, privacy, rights, or community consent. In a source analysis, record both the information a document contains and the institutional history that made it available. [9]
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+**中文。** 檔案是由紀錄創作者、保管者、鑑定、描述與閱覽規則共同塑造的存世材料。保存決策會決定未來可用的證據。UNESCO 2015 年建議保護文獻遺產，包括數位遺產；公共目標仍須面對成本、隱私、權利與社群同意等取捨。分析史料時，同時記錄文件提供的資訊，以及使它得以存世與開放的制度歷史。[9]
 
-1. 為什麼 **文本作為歷史載體** 是理解 過渡中的文本 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 翻譯的權力 在多大程度上決定了 Texts in Transition 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 手抄本到印刷 與 數字時代文本 之間的張力如何形塑了 all periods 的關鍵轉折？
-4. 如果把 文本作為歷史載體 抽離出來，Texts in Transition 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 all periods 中，哪個領導人、事件或文本最能代表 被禁文本的命運 的極致展現？
-6. 學者之間關於 翻譯的權力 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 Texts in Transition 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 手抄本到印刷 與 數字時代文本 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，Texts in Transition 的哪些歷史經驗正在重演？哪些已經過時？
+### 5. Digital longevity is institutional work / 數位長存依靠制度工作
 
----
+**English.** A digital file is usable only if future systems can render and interpret it. The Library of Congress evaluates format sustainability through factors including documentation, adoption, transparency, embedded metadata, external dependencies, patents, and technical protection. A preservation plan therefore needs more than a scan: retain a documented master, record provenance and rights, track integrity, keep usable copies in managed storage, and plan for migration or emulation. These are preservation actions, not guarantees of immortality. [6]
 
-# 核心心智模型深化（中英對照）
+**中文。** 數位檔案只有在未來系統能呈現並解讀時才可用。美國國會圖書館評估格式永續性時，考慮文件化程度、使用普及度、透明度、內嵌詮釋資料、外部依賴、專利與技術保護等因素。因此保存計畫不能只有掃描：須保留有文件記錄的母檔、記下來源與權利、追蹤完整性、在受管理的儲存環境保留可用副本，並規劃格式遷移或模擬。這些是保存措施，不是永存保證。[6]
 
-## 1. 文本作為歷史載體
+## Ten source labs with worked solutions / 十個史料實作與解析
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 文本作為歷史載體 | 文本作為歷史載體 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+Each lab uses a source or identifiable object. Separate **observation** (what the source shows) from **inference** (what you argue from it). The model answer is a defensible reading, not the only possible one. / 每題都以可識別的史料或實物為基礎。分析時分開「觀察」（來源直接顯示什麼）與「推論」（你據此主張什麼）。參考答案是一種可辯護的讀法，不是唯一答案。
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+1. **Gutenberg Bible: identify the hybrid process.** Inspect Harvard's collection description and digitized pages. Which visible or catalogued details indicate print, and which indicate handwork? **Model answer:** movable metal type produced the repeated Latin text, while rubricated headings and initials remained hand-finished. The book is evidence of mixed production, not a clean break between manuscript and print. Harvard estimates a print run of 70–270; treat this as a range, not an exact count. [4]
 
-### 1.3 犀利觀察 / Sharp observation
-講 文本作為歷史載體 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Texts in Transition 講成偉人故事，忽略了背後的權力結構和物質基礎。
+   **古騰堡聖經：辨認混合製作。** 查看 Harvard 館藏說明與數位頁面。哪些細節顯示印刷，哪些顯示手工？**參考答案：**活字重複印出拉丁正文，章題與首字母仍由人工描飾。這本書證明製作方式並存，而非手抄與印刷一刀兩斷。Harvard 對印量的估計是 70 至 270 冊，應保留為範圍，不可當作精確總數。[4]
 
-### 1.4 Deep test question
-- 請舉出歷史上 文本作為歷史載體 的兩個極端案例，並分析其後果
-- 如果抽離 文本作為歷史載體，Texts in Transition 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，文本作為歷史載體 怎樣決定了 all periods 的地緣政治？
+2. **Luther, thesis 1: interpret a claim in context.** Oxford's transcription begins, “When our Lord and master Jesus Christ said, ‘Do penance’ … he meant the whole life of the faithful to be penance.” What contrast is Luther making? **Model answer:** he contrasts lifelong penitence with a narrow reading of penance as discrete acts; the editor's note explains the Latin and its translation. Cite the edition and distinguish translation from Luther's Latin wording. [10]
 
-### 1.5 圖解 / Diagram
+   **路德第 1 條：在脈絡中解讀主張。** Oxford 謄錄開頭說，基督說「你們應當悔改」時，是指信徒的一生都應悔罪。路德在對比什麼？**參考答案：**他把一生的悔罪，與把悔罪狹義理解為若干特定行為相對照；版本註釋解釋拉丁原文與譯法。引用時要標明使用的是校訂版及翻譯，而非把英譯當成路德原句。[10]
+
+3. **Luther, thesis 27: quotation and circulation.** The Oxford edition explains the phrase about money clinking in the chest. What does the thesis criticize, and what can it not establish? **Model answer:** it criticizes a preacher's claim that payment immediately releases a soul from purgatory. It does not establish how many people heard the phrase or prove that every preacher used it. Corroborate circulation with print artefacts, correspondence, or contemporary accounts. [10]
+
+   **路德第 27 條：引語與流通。** Oxford 版本註釋解釋錢幣落入箱中的說法。論綱批判什麼？它不能證明什麼？**參考答案：**它批判宣講者聲稱付款可立即使靈魂離開煉獄；但不能證明有多少人聽過，也不能證明每位宣講者都使用此語。應以印本實物、通信或同時代紀錄交叉核對其傳播。[10]
+
+4. **Gutenberg Bible provenance: reconstruct custody.** Harvard records a known owner, Johann Vlyegher, who bequeathed its copy to a Brigittine monastery in 1471; it later passed through several collectors before Harvard received it in 1944. What changes when you study provenance? **Model answer:** ownership history reveals collecting, movement, and changing institutional custody; it also identifies gaps where the chain is undocumented. Provenance does not explain every reader or use. [4]
+
+   **古騰堡聖經來源流傳：重建保管鏈。** Harvard 記載已知藏家 Johann Vlyegher 在 1471 年將此冊遺贈給一所布里吉特修道院，之後經數名藏家轉手，1944 年由捐贈者交給 Harvard。研究來源流傳有何作用？**參考答案：**藏家史揭示收藏、移動與制度保管變遷，也指出來源鏈未記錄之處；但它不能交代每位讀者或每次使用。[4]
+
+5. **Print and trust: test Eisenstein against Johns.** Compare Eisenstein (1979) and Johns (1998). Which evidence would support each account? **Model answer:** repeated, standardized editions and broad circulation support Eisenstein's emphasis on reproducibility; disputes over authenticity, piracy, licensing, and credibility support Johns's emphasis on social trust. A strong essay uses both kinds of evidence rather than treating technology and institutions as mutually exclusive. [7] [8]
+
+   **印刷與信任：以 Johns 檢驗 Eisenstein。** 比較 Eisenstein（1979）與 Johns（1998），哪些證據分別支持兩種解釋？**參考答案：**重複印行、版本標準化與廣泛流通，支持 Eisenstein 對可複製性的重視；真偽爭論、盜印、授權與可信度爭議，支持 Johns 對社會信任的分析。扎實論文應同時處理兩種證據，而非把技術與制度視為互斥解釋。[7] [8]
+
+6. **Chartier: compare format and meaning.** Choose two editions of one text. Record differences in layout, paratext, translation, and intended reader. **Model answer:** these differences show how publishers and editors frame reading; they do not automatically prove that every reader interpreted the text in the same way. Chartier's 1995 work directs attention to the interaction of textual form, production, and reception. [3]
+
+   **Chartier：比較形式與意義。** 選同一文本的兩個版本，記錄版面、附加文本、翻譯與預設讀者的差異。**參考答案：**這些差異顯示出版者與編者如何安排閱讀，但不能直接證明所有讀者都作出相同解讀。Chartier（1995）提醒研究者分析文本形式、生產與接受之間的互動。[3]
+
+7. **Darnton: map a book's circuit.** For a chosen edition, identify author, publisher, printer, distributor, bookseller, reader, and regulator where evidence permits. **Model answer:** annotate each link with a dated source, mark unknown links as unknown rather than inventing them, and show feedback such as reviews or reprints. The circuit becomes a research plan, not a claim that every book followed an identical route. [5]
+
+   **Darnton：繪製一本書的傳播迴路。** 選一個版本，盡可能辨認作者、出版者、印刷者、運輸者、書商、讀者與監管者。**參考答案：**每個環節都附有日期的證據；未知環節就標為未知，不可臆造；另標出書評或再版等回饋。迴路是研究計畫，不代表每本書都循同一條路。[5]
+
+8. **Archive appraisal: document selection.** Compare two records in an archive or digital collection and read their catalogue descriptions. Who created them, who preserved them, and what descriptions make them findable? **Model answer:** distinguish the creator's purpose from the archivist's arrangement; catalogue terms make some subjects searchable and may obscure others. State what the catalogue proves and what must be checked in the item itself.
+
+   **檔案鑑定：記錄選擇過程。** 比較檔案或數位館藏中的兩項紀錄，閱讀目錄描述。誰製作、誰保存？哪些描述詞讓它們可被找到？**參考答案：**把創作者目的與檔案人員的編排分開；目錄詞彙使某些主題可搜尋，也可能遮蔽其他主題。說清楚目錄能證明什麼，以及哪些內容必須回到原件核實。
+
+9. **Library of Congress: assess a digital format.** Apply the LOC factors to a file you own: is its format documented, widely adopted, transparent, self-describing, dependent on external software, restricted by patents, or protected by technical controls? **Model answer:** give evidence for each factor and propose an action, such as retaining metadata and a documented export. A file extension alone does not establish that a file is preserved. [6]
+
+   **美國國會圖書館：評估數位格式。** 以你擁有的一個檔案套用 LOC 因素：格式是否文件化、普及、透明、自我描述？是否依賴外部軟體、受專利限制或有技術保護？**參考答案：**逐項提供證據並提出措施，例如保留詮釋資料及有文件記錄的匯出版本。副檔名本身不能證明檔案已被妥善保存。[6]
+
+10. **Personal artifact project: make an ethical preservation brief.** Select a text, photograph with writing, letter, message thread, or other textual object. Record its creator, date or date range, format, provenance, rights, privacy concerns, and condition. **Model answer:** propose a preservation copy and access copy; document any redactions or format changes; identify community or creator consent requirements; explain one trade-off between access and risk. This follows the course's described final-project logic without assuming access to Harvard's course site. [2]
+
+   **個人文物專題：撰寫合乎倫理的保存簡報。** 選擇文本、附字照片、信件、訊息串或其他文字物件。記錄創作者、日期或日期範圍、格式、來源流傳、權利、隱私風險與保存狀況。**參考答案：**規劃保存母檔與閱覽副本；記錄遮蔽或格式變更；辨認創作者或社群同意要求；說明開放閱覽與風險之間的一項取捨。這延伸 Harvard 課程描述的期末專題形式，但不假設讀者能進入校內課程網站。[2]
+
+## Five diagrams / 五個課程專屬圖表
+
+### 1. Text's transmission chain / 文本傳遞鏈
+
 ```mermaid
-graph TD
-    A[文本作為歷史載體 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[Composition / 寫作] --> B[Copy or edition / 抄寫或版本]
+    B --> C[Material form / 物質形式]
+    C --> D[Distribution / 流通]
+    D --> E[Reading and use / 閱讀與使用]
+    E --> F[Collection or loss / 收藏或消逝]
+    F --> G[Later interpretation / 後世詮釋]
+    G -. new edition .-> B
 ```
 
----
+### 2. The print-trust disagreement / 印刷與信任的史學分歧
 
-## 2. 翻譯的權力
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 翻譯的權力 | 翻譯的權力 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 翻譯的權力 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Texts in Transition 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 翻譯的權力 的兩個極端案例，並分析其後果
-- 如果抽離 翻譯的權力，Texts in Transition 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，翻譯的權力 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[翻譯的權力 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 3. 手抄本到印刷
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 手抄本到印刷 | 手抄本到印刷 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 手抄本到印刷 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Texts in Transition 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 手抄本到印刷 的兩個極端案例，並分析其後果
-- 如果抽離 手抄本到印刷，Texts in Transition 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，手抄本到印刷 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[手抄本到印刷 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 數字時代文本
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 數字時代文本 | 數字時代文本 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 數字時代文本 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Texts in Transition 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 數字時代文本 的兩個極端案例，並分析其後果
-- 如果抽離 數字時代文本，Texts in Transition 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，數字時代文本 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[數字時代文本 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 被禁文本的命運
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 被禁文本的命運 | 被禁文本的命運 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 被禁文本的命運 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 Texts in Transition 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 被禁文本的命運 的兩個極端案例，並分析其後果
-- 如果抽離 被禁文本的命運，Texts in Transition 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，被禁文本的命運 怎樣決定了 all periods 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[被禁文本的命運 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** Texts in Transition 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** Texts in Transition 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 過渡中的文本，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    P[Printing capacity / 印刷能力] --> R[Reproducibility / 可複製性]
+    R --> C[Circulation / 流通]
+    C --> E[Eisenstein 1979: change / 變遷]
+    C --> Q{How is a copy trusted? / 副本如何可信？}
+    Q --> I[Institutions and practices / 制度與實作]
+    I --> J[Johns 1998: credibility / 可信度]
 ```
 
----
-
-# 總結 / Closing 5-Point Deep Insights
-
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
-
-**自學建議 / Study tips**: 配合 Texts in Transition 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### 3. Material object and textual witness / 物件與文本見證
+
+```mermaid
+flowchart LR
+    W[Textual work / 作品] --> M1[Manuscript witness / 手抄見證]
+    W --> M2[Printed edition / 印本]
+    W --> M3[Digital surrogate / 數位替代本]
+    M1 --> E[Compare wording, layout, use / 比較字句版式用途]
+    M2 --> E
+    M3 --> E
+    E --> N[State what each preserves or omits / 說明各自保存與遺漏]
+```
+
+### 4. Appraisal and survival / 鑑定與留存
+
+```mermaid
+flowchart TD
+    R[Records created / 紀錄產生] --> S{Selection and appraisal / 選擇與鑑定}
+    S -->|kept / 保存| A[Archive and description / 檔案與描述]
+    S -->|not kept / 未保存| L[Loss or absence / 遺失或缺席]
+    A --> D[Discovery and access / 發現與閱覽]
+    D --> F[Future evidence / 未來證據]
+    L -. shapes what cannot be studied .-> F
+```
+
+### 5. Digital preservation decision loop / 數位保存決策迴路
+
+```mermaid
+flowchart LR
+    O[Original digital object / 原始數位物件] --> M[Document metadata and rights / 記錄詮釋資料與權利]
+    M --> I[Check integrity and dependencies / 檢查完整性與依賴]
+    I --> A{Usable over time? / 長期可用？}
+    A -->|yes / 是| S[Managed storage and access / 管理儲存與閱覽]
+    A -->|no / 否| T[Migration or emulation / 遷移或模擬]
+    T --> V[Validate and document change / 驗證並記錄變更]
+    V --> S
+    S -. periodic review .-> I
+```
+
+## Self-study sequence / 自學順序
+
+1. **Start with objects.** Examine one page from Harvard's digitized Gutenberg Bible and describe only what you can see before consulting interpretation. [4]
+2. **Read a primary text.** Work through the Oxford edition of Luther's theses. Use its facsimile, translation, and notes to distinguish wording from editorial explanation. [10]
+3. **Read the disagreement.** Set Eisenstein (1979) beside Johns (1998), then use Chartier (1995) to test how material form shapes reading. [3] [7] [8]
+4. **Trace a route.** Use Darnton (1982) to map one text's production and readership, adding evidence and marking unknown links. [5]
+5. **Make a preservation brief.** Apply the Library of Congress format factors to one born-digital item, and produce the ethical artifact plan in lab 10. [6]
+
+1. **從物件開始。** 觀察 Harvard 數位化古騰堡聖經的一頁，先寫可見特徵，再讀解說。[4]
+2. **讀第一手文本。** 使用 Oxford《九十五條論綱》版本，透過影像、譯文與註釋辨別原文和編者說明。[10]
+3. **讀史學分歧。** 並讀 Eisenstein（1979）與 Johns（1998），再用 Chartier（1995）檢驗物質形式如何影響閱讀。[3] [7] [8]
+4. **追蹤傳播路徑。** 用 Darnton（1982）分析一份文本的生產與讀者，為每個環節加上證據，未知處明確標記。[5]
+5. **完成保存簡報。** 對一件原生數位材料套用美國國會圖書館格式因素，並完成實作第 10 題的倫理保存計畫。[6]
+
+## References / 參考資料
+
+[1]: https://gened.college.harvard.edu/courses/ "Harvard Program in General Education, Course Catalog"
+[2]: https://bookhistory.harvard.edu/class/gened-1034-texts-transition-0 "Harvard History of the Book, GENED 1034: Texts in Transition"
+[3]: https://www.pennpress.org/9780812215465/forms-and-meanings/ "Roger Chartier, Forms and Meanings, University of Pennsylvania Press, 1995"
+[4]: https://library.harvard.edu/collections/gutenberg-bible "Harvard Library, The Gutenberg Bible"
+[5]: https://dash.harvard.edu/entities/publication/73120378-8194-6bd4-e053-0100007fdf3b "Robert Darnton, What Is the History of Books?, Harvard DASH, 1982"
+[6]: https://www.loc.gov/preservation/digital/formats/sustain/sustain.shtml "Library of Congress, Sustainability Factors"
+[7]: https://archive.org/details/printingpressas02eise "Elizabeth L. Eisenstein, The Printing Press as an Agent of Change, 1979"
+[8]: https://press.uchicago.edu/ucp/books/book/chicago/N/bo3645773.html "Adrian Johns, The Nature of the Book, University of Chicago Press, 1998"
+[9]: https://www.unesco.org/en/legal-affairs/recommendation-concerning-preservation-and-access-documentary-heritage-including-digital-form "UNESCO, Recommendation concerning the Preservation of, and Access to, Documentary Heritage Including in Digital Form, 2015"
+[10]: https://editions.mml.ox.ac.uk/editions/luther-95-theses/luther-95-theses-eng.shtml "Oxford Taylor Editions, Luther's 95 Theses: Digital Edition"

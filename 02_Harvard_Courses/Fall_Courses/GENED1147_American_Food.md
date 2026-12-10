@@ -1,739 +1,232 @@
-# GENED 1147
-**American Food**
+# GENED 1147 — American Food
 
-### 1. 5個核心心智模型 / 5 Core Mental Models
+**美國食物史：課程自學指南 / A self-study guide to American food history**
 
-- （待填寫）
+> 本檔是課程指南，不是逐週課表。GENED 1147 是索引所用課程代碼與標題；Harvard 公開歷史系 GenEd 頁面目前列出的是其他課程，未能用該頁確認 GENED 1147 的實際開課學期或 syllabus。因此，本指南不虛構週次、授課教師或官方指定讀物。它以早期北美至當代美國為自學範圍，重點是食物如何揭示勞動、帝國、身份、技術與不平等。
+>
+> This is a course guide, not a week-by-week syllabus. GENED 1147 is the course code and title used by this repository. Harvard’s public History GenEd page currently lists other courses and does not verify a term or syllabus for GENED 1147. This guide therefore does not invent an instructor, schedule, or assigned reading list. Its study span runs from early North America to the present, asking how food reveals labor, empire, identity, technology, and inequality.
 
-### 2. 3個根本分歧點 / 3 Fundamental Disagreements
+## 課程問題與學習成果 / Course question and outcomes
 
-- （待填寫）
+**核心問題 / Driving question:** How did people in the lands that became the United States grow, acquire, prepare, sell, and remember food—and how did those practices distribute power? / 在後來成為美國的土地上，人們如何生產、取得、烹調、販售與記憶食物？這些做法又如何分配權力？
 
-### 3. 10個深度理解問題 / 10 Deep Understanding Questions
+完成本指南後，學習者應能：
 
-1. （待填寫）
+1. 把食物同時當作物質必需品、勞動成果、商品與身份標記來分析。 / Analyze food as nourishment, labor, commodity, and marker of identity.
+2. 用原始材料區分生產者、消費者、所有者與記錄者的視角。 / Distinguish the perspectives of producers, consumers, owners, and record-makers through primary sources.
+3. 解釋美洲原住民、非洲裔、歐洲裔及後來移民的知識如何交會，並指出強迫遷徙和土地剝奪的作用。 / Explain encounters among Indigenous, African-descended, European-descended, and later immigrant food knowledge while accounting for coerced migration and dispossession.
+4. 評估種植園、全球貿易、工業加工、冷鏈與零售制度如何改變食物供應及消費。 / Assess how plantations, global trade, industrial processing, refrigeration, and retail reshaped supply and consumption.
+5. 建立有證據、有反證、能說明不確定性的歷史論證。 / Build historical arguments that use evidence, test counterevidence, and state uncertainty precisely.
 
-# GENED1147 美國食物 / American Food
-**學期**：1607-present
-**Style**: research-based — 幽默、犀利、聚焦權力與武器如何塑造歷史
+## 5MM：五個核心心智模型 / Five mental models
 
----
+### 1. 食物是「食物路徑」而不只是菜餚 / Foodways, not just dishes
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+食物路徑包括生產、採集、交易、儲藏、烹調、進食、身體照護與記憶。Michael A. LaCombe（2013）指出，早期美洲研究中的食物可以是研究對象，也可以是身份、性別、階級與族群關係的符號；同一食物在不同場合可兼具多種意義。讀一份菜譜時，問誰寫、誰做、誰吃、誰留下紀錄。
 
-1. **美國食物的多元性**
-   **美國食物的多元性**
+Foodways include growing, gathering, trading, storing, cooking, eating, bodily care, and memory. Michael A. LaCombe (2013) argues that food in early American history can be both a subject in its own right and a signifier of identity, gender, class, and ethnicity. One food may carry several meanings at once. When reading a recipe, ask who wrote it, prepared it, ate it, and preserved the record.
 
-2. **奴隸制與南方菜**
-   **奴隸制與南方菜**
+### 2. 土地、勞動與知識共同生產食物 / Land, labor, and knowledge make food
 
-3. **移民與飲食**
-   **移民與飲食**
+殖民種植園的產出不能只用土地或資本解釋；需追問被奴役者、原住民與自由勞工的技能、強制條件、報酬和抵抗。Judith A. Carney（2001；哈佛大學出版社平裝版資料標示 2002）以稻米史論證非洲農業知識與非洲裔勞動在美洲稻作中的作用。分析時要把知識貢獻寫出來，也要檢查作者如何從植物、地景與檔案推論。
 
-4. **工業化食品**
-   **工業化食品**
+Plantation output cannot be explained by land or capital alone. Ask about the skills, coercion, compensation, and resistance of enslaved people, Indigenous peoples, and free workers. Judith A. Carney (2001; the Harvard University Press paperback page gives a 2002 publication date) argues for the importance of African agricultural knowledge and African-descended labor in American rice cultivation. Name that knowledge, then examine how botanical, landscape, and archival evidence supports the claim.
 
-5. **當代食物政治**
-   **當代食物政治**
+### 3. 供應鏈連接家庭餐桌與帝國 / Supply chains connect tables to empire
 
----
+一種日常商品可能把種植區、港口、強迫勞動、商人、加工者和消費者連在一起。Sidney W. Mintz（1985）以糖說明消費習慣如何嵌入殖民生產、奴隸制與工業化。追蹤商品時，避免把遠方的勞動從本地消費史中刪掉；也不要把單一商品當成整個飲食的代表。
 
+An everyday commodity can connect a growing region, port, coerced labor, merchants, processors, and consumers. Sidney W. Mintz (1985) uses sugar to connect consumption habits with colonial production, slavery, and industrialization. A commodity history should keep distant labor visible without treating one commodity as a proxy for every diet.
 
+### 4. 飲食身份是在權力關係中形成與變動 / Food identity is made and remade through power
 
-### Key equations (S.I. units where applicable)
+「美國菜」不是自然形成的單一熔爐。區域傳統、族群知識、商品市場與國家敘事彼此拉扯；某些群體的烹飪被稱為民族遺產，另一些則被貶低、挪用或商品化。追問標籤由誰命名、在哪種制度中流通，以及當事人是否接受它。
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+“American cuisine” is not a naturally unified melting pot. Regional traditions, ethnic knowledge, markets, and national narratives contend with one another. Some groups’ cooking is celebrated as heritage while other practices are stigmatized, appropriated, or commercialized. Ask who names a food identity, through which institutions it circulates, and whether the people concerned accept the label.
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 5. 食物制度創造選擇，也限定選擇 / Food systems enable and constrain choice
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+加工、運輸、零售、廣告與監管改變食物可得性和日常選擇；選擇並非只由個人口味決定。分析工業食物時，要分開處理便利、價格、工作條件、健康主張及企業權力，並比較不同階級、地區與族群的經驗。不要把當代營養分類直接套回過去。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+Processing, transport, retail, advertising, and regulation change access and everyday choices; taste alone does not determine what people eat. When analyzing industrial food, separate convenience, price, labor conditions, health claims, and corporate power, and compare experiences across class, region, and race. Do not project present-day nutrition categories uncritically onto the past.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+## 3DG：三個根本史學分歧 / Three historiographical disagreements
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 1. 食物是研究主體，還是更大議題的線索？ / Is food a subject or a signifier?
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**A：符號取徑。** 早期研究常藉食物追蹤身份、性別、地位或族群邊界。**B：多重意義取徑。** LaCombe（2013）概述較新的早期美洲研究，主張食物既可承載符號，也應作為物質生活與勞動本身來研究。**裁決方法：** 選一份食譜或餐桌紀錄，分析它揭示的社會關係，也記錄它能否證明食材取得、烹調勞動或實際食用。
 
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
+**A: Food as signifier.** Earlier approaches often used food to trace identity, gender, status, or ethnic boundaries. **B: Food’s multiple meanings.** LaCombe (2013) describes newer early-American scholarship that treats food both as a sign and as material life and labor in its own right. **How to judge:** Analyze what a recipe or dining record says about social relations, then ask whether it proves procurement, cooking labor, or actual consumption.
 
-### 分歧 1：美國食物 — 熔爐 vs 等級 / American Food — Melting Pot or Hierarchy
-**核心問題 / Core question**: 美國食物是文化熔爐還是有等級？
+### 2. 非洲裔食物知識是文化延續，還是新世界創造？ / African American foodways: continuity or creation?
 
-- **一方觀點** / **Side A**: A: 熔爐 — 融合菜
-- **另一方觀點** / **Side B**: B: 等級 — 法餐高級、中餐低級
+**A：延續與移轉。** Carney（2001）追索非洲稻作知識、種子與技能在大西洋世界的作用。**B：接觸與重組。** 食物文化亦在強迫遷徙、地方生態、不同族群互動及奴隸制度下改變，不能把「非洲起源」寫成不變傳統。**裁決方法：** 區分作物來源、栽培知識、烹調實踐與後世記憶的證據，不把彼此相連的問題混為一談。
 
-### 分歧 2：黑人靈魂食物 — 真實 vs 刻板 / Soul Food — Authentic or Stereotype
-**核心問題 / Core question**: 黑人靈魂食物是真實文化還是刻板？
+**A: Continuity and transfer.** Carney (2001) traces African rice knowledge, seeds, and skill in the Atlantic world. **B: Contact and recombination.** Food cultures also changed through forced migration, local ecologies, intergroup encounters, and slavery; “African origins” does not mean an unchanged tradition. **How to judge:** Separate evidence for crop provenance, cultivation knowledge, cooking practice, and later memory rather than collapsing them into one claim.
 
-- **一方觀點** / **Side A**: A: 真實 — 非洲起源、奴隸智慧
-- **另一方觀點** / **Side B**: B: 刻板 — KFC 商業化、肥胖
+### 3. 供應擴張是民主化，還是以剝削支撐的廉價豐裕？ / Did expanding supply democratize food or build cheap abundance on exploitation?
 
-### 分歧 3：轉基因 — 必要 vs 威脅 / GMO — Necessary or Threat
-**核心問題 / Core question**: 轉基因食物是糧食安全還是健康威脅？
+**A：可得性擴大。** 工業化與運輸降低某些商品的價格並讓更多消費者取得。**B：成本被轉嫁。** Mintz（1985）把糖的普及連回殖民種植園、奴隸勞動和工業秩序；便利與低價可能由生產者承擔代價。**裁決方法：** 同時比較消費價格、工人處境、土地用途與商品流通；不要用消費者選擇推定人人受益。
 
-- **一方觀點** / **Side A**: A: 必要 — 抗蟲、氣候適應
-- **另一方觀點** / **Side B**: B: 威脅 — 跨國公司壟斷、健康風險
+**A: Wider access.** Industrialization and transport lowered the price of some goods and expanded access. **B: Externalized costs.** Mintz (1985) links sugar’s mass consumption to colonial plantations, enslaved labor, and industrial order; convenience and low prices could rest on costs borne by producers. **How to judge:** Compare consumer prices with workers’ conditions, land use, and commodity circulation; do not infer universal benefit from consumer choice.
 
----
+## 10Q：深度理解問題 / Ten deep questions
 
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-## 10 deep questions that distinguish real understanding from memorization
+1. 若菜譜保存的是上層女性的手寫文本，它能否代表廚房中的全部知識？缺了哪些聲音？ / If a recipe survives in an elite woman’s manuscript, whose kitchen knowledge does it represent, and whose is missing?
+2. 如何從種子、工具或種植方式推論知識移轉？哪些證據只能證明接觸、不能證明來源？ / How can seeds, tools, or cultivation practices support a claim about knowledge transfer? What proves contact but not origin?
+3. 對稻米種植的分析，如何同時呈現非洲裔能動性與奴隸制度的強制？ / How can a history of rice show African-descended agency without softening the coercion of slavery?
+4. Mintz 如何把糖的消費史連到生產、奴隸制與工業化？這條鏈哪一環最需要更多史料？ / How does Mintz connect sugar consumption to production, slavery, and industrialization? Which link needs the most evidence?
+5. 透過 George Washington 的魚業與奴隸勞動，如何區分所有權、技能、交換與有限協商空間？ / What does George Washington’s fishery reveal about ownership, skill, exchange, and constrained bargaining?
+6. 「美國菜」這個說法何時有分析價值，何時掩蓋區域及族群差異？ / When is “American cuisine” analytically useful, and when does it obscure regional and ethnic difference?
+7. 工業食品更普及之後，哪些家庭勞動消失、轉移或變得不可見？ / As industrial foods became more available, which forms of household labor disappeared, shifted, or became invisible?
+8. 如何判斷一項食品廣告是在反映既有偏見，還是在塑造偏見？ / How can you tell whether a food advertisement reflects existing prejudice or helps produce it?
+9. 若以消費者可負擔性衡量食品制度，以生產者待遇衡量又如何？兩種尺度會否衝突？ / How does a food system look when judged by affordability for consumers versus treatment of producers? Do the standards conflict?
+10. 選一項今日常見食物，寫出可證明的來源鏈，並指出哪個環節的史料最可能保存偏見或沉默。 / Choose a common food today. Map a defensible history of its supply chain and identify where the surviving record is most likely biased or silent.
 
-1. 為什麼 **美國食物的多元性** 是理解 美國食物 的第一前提？這個假設如果不成立，整個分析會如何崩塌？
-2. 奴隸制與南方菜 在多大程度上決定了 American Food 的核心走向？歷史上有哪些反例挑戰這個邏輯？
-3. 移民與飲食 與 工業化食品 之間的張力如何形塑了 1607-present 的關鍵轉折？
-4. 如果把 美國食物的多元性 抽離出來，American Food 會變成什麼樣的歷史？哪些事件其實是 noise？
-5. 在 1607-present 中，哪個領導人、事件或文本最能代表 當代食物政治 的極致展現？
-6. 學者之間關於 奴隸制與南方菜 的爭論，在多大程度上反映了史料解釋的差異 vs 意識形態的對抗？
-7. 對 American Food 而言，『帝國主義』是分析的核心還是後人強加的框架？
-9. 如果你是當時的決策者，面對 移民與飲食 與 工業化食品 的衝突，你會選擇哪個？理由是什麼？
-10. 在當代中美對抗背景下，American Food 的哪些歷史經驗正在重演？哪些已經過時？
+## 5DD：五個深度研讀 / Five deep dives
 
----
+### 1. 殖民地食物路徑與史料偏差 / Colonial foodways and archival bias
 
-# 核心心智模型深化（中英對照）
+**EN.** The National Library of Medicine’s *Fire and Freedom* teaching module uses recipes, diaries, ledgers, account books, and letters to study eighteenth-century foodways. Such sources record different acts: a recipe prescribes; a ledger counts; a diary remembers. None alone gives a full menu for all people. Pair elite household records with evidence about markets, gardens, waterways, and enslaved cooks. Ask whether an item was grown, purchased, served, or merely recommended.
 
-## 1. 美國食物的多元性
+**中。** 美國國家醫學圖書館的 *Fire and Freedom* 教學單元以食譜、日記、帳簿和書信分析十八世紀飲食。不同材料各有功能：食譜規定做法，帳簿記錄數量，日記留下回憶；任何一種都不能代表所有人的完整菜單。把上層家庭紀錄與市場、菜園、水道及被奴役廚師的線索互讀，分辨食材是種植、購買、上桌，還是只出現在建議中。
 
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 美國食物的多元性 | 美國食物的多元性 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
+### 2. 奴隸制、糧食配給與抵抗 / Slavery, rations, and resistance
 
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
+**EN.** Frederick Douglass’s 1845 *Narrative* describes a food allowance on Colonel Lloyd’s plantation and, elsewhere, children eating mush from a trough. The account ties food to labor discipline, age, and humiliation. It is a first-person antislavery narrative written for a public audience, not a neutral plantation ledger; read it as testimony and rhetoric, then compare its details with estate records and other formerly enslaved people’s accounts. The NLM module also treats food gathering, gardening, healing, and refusal as practices of survival and resistance.
 
-### 1.3 犀利觀察 / Sharp observation
-講 美國食物的多元性 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Food 講成偉人故事，忽略了背後的權力結構和物質基礎。
+**中。** Frederick Douglass 在 1845 年出版的自傳，記述 Lloyd 種植園的食物配給，也回憶孩子從槽中吃玉米糊。食物在敘述中連結勞動管理、年齡與羞辱。這是面向公眾的反奴隸制第一人稱敘事，不是中立的種植園帳簿；應同時作為證詞與修辭閱讀，再與莊園檔案及其他曾受奴役者的敘述互證。NLM 單元亦指出採集、菜園、療癒知識與拒絕服從都構成生存和抵抗實踐。
 
-### 1.4 Deep test question
-- 請舉出歷史上 美國食物的多元性 的兩個極端案例，並分析其後果
-- 如果抽離 美國食物的多元性，American Food 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，美國食物的多元性 怎樣決定了 1607-present 的地緣政治？
+### 3. 稻米、大西洋知識與能動性 / Rice, Atlantic knowledge, and agency
 
-### 1.5 圖解 / Diagram
+**EN.** Carney’s *Black Rice* (2001) challenges accounts that credit Europeans alone with introducing rice cultivation to West Africa and the Americas. Her argument links crops to African agricultural knowledge and enslaved people’s expertise. Distinguish the existence of rice cultivation from who carried seeds or skills and from who controlled production. The book is a named scholarly interpretation; test its claims against crop history, plantation records, and the uneven survival of African voices in colonial archives.
+
+**中。** Carney 的 *Black Rice*（2001）質疑把西非及美洲稻作知識單歸功於歐洲人的說法，並將作物史連到非洲農業知識及被奴役者的專業技能。要分開判斷稻作何時存在、誰移轉種子或技術，以及誰控制生產。這是有明確論證的學術著作；可對照作物史、種植園紀錄，並留意殖民檔案中非洲裔聲音保存不均。
+
+### 4. 糖的全球商品鏈 / Sugar’s global commodity chain
+
+**EN.** Mintz’s *Sweetness and Power* (1985) traces sugar from plantation production to expanding consumption. His framework makes an ordinary taste legible as a history of empire, labor, and industrial change. It does not mean every consumer understood or endorsed the conditions of production. Map the chain, identify who controlled each stage, and look for evidence that links changing consumption to changing work and trade.
+
+**中。** Mintz 的 *Sweetness and Power*（1985）追蹤糖從種植園生產到消費擴張的歷史，使日常味覺成為帝國、勞動與工業變化的研究入口。這不表示每位消費者都理解或認同生產條件。把供應鏈逐段畫出，標示各環節的控制者，再尋找消費變化與勞動、貿易變化之間的證據。
+
+### 5. 味道、身份與歷史記憶 / Taste, identity, and historical memory
+
+**EN.** LaCombe (2013) warns against treating food only as a stable symbol of race, class, gender, or ethnicity. A food can be practical nourishment, household work, status display, and memory at once. Compare a recipe, a commercial menu, and a later heritage narrative. Note who gets credited as an inventor, whose labor disappears, and whether later claims project a unified tradition backward.
+
+**中。** LaCombe（2013）提醒研究者不要只把食物當成種族、階級、性別或族群的固定象徵。同一食物可以同時是營養、家務勞動、地位展示與記憶。比較食譜、商業菜單和後來的文化遺產敘述，記錄誰被稱為創始者、誰的勞動消失，以及後人是否把統一傳統投射回過去。
+
+## 10SL：十個史料實作與示範解讀 / Ten source labs with model interpretations
+
+每題先自行標記作者、日期、目的、受眾、保存情況與沉默，再讀示範解讀。引用短句只作定位；應到原文檢視上下文。
+
+For each lab, identify author, date, purpose, audience, preservation, and silences before reading the model interpretation. Short quotations locate a passage; consult the linked source for context.
+
+1. **Douglass, 1845 — 配給與餐食 / Rations and meals.** 原文記述 Lloyd 莊園成年男女每月配給「eight pounds of pork」及「one bushel of corn meal」，並寫到孩童以手或碎片從槽中取食。問：作者為何並置可量化配給與孩童場景？**示範解讀：** 配給數字呈現制度規則，孩童場景呈現實際羞辱與競逐；兩者不能混為同一地點、同一供餐制度。這是一位回憶者對特定經歷的敘述，不足以代表每一莊園。來源：[Documenting the American South, *Narrative of the Life of Frederick Douglass*](https://docsouth.unc.edu/neh/douglass/douglass.html)。
+2. **Douglass, 1845 — 匱乏與鄰里 / Scarcity and neighbors.** 另一段記述家中四名被奴役者每週獲得不足半蒲式耳玉米粉及很少其他食物，並在挨餓時向鄰人乞討或偷取。問：食物如何揭示「家庭供給」和社區互助？**示範解讀：** 記述把配給不足、鄰里關係與抵抗性生存放在一起，也用飢餓與食物腐壞的對照批判奴隸主的虔誠形象。它是修辭性證詞，應比較文本不同段落及其他證據，不把所有家庭概括成同一情形。來源同上。
+3. **NLM / Mount Vernon, 1797 圖像與說明 / Image and caption.** NLM 展示 1852 年 Nathaniel Currier 描繪的 Washington at Mount Vernon（場景標為 1797），並說奴隸 Jack 等人曾被安排為 Washington 捕魚。問：圖像何時製作？它能證明什麼？**示範解讀：** 圖像是十九世紀對十八世紀莊園的再現，不是現場照片；展覽說明將捕魚勞動連到主人餐桌、技藝與有限協商。必須把圖像的製作日期和所描繪時期分開。來源：[NLM, “Producing Food / Negotiating Power”](https://www.nlm.nih.gov/exhibition/fireandfreedom/exhibition2.html)。
+4. **NLM 教案 — 殖民地檔案類型 / Colonial record types.** 教案列出收據／食譜本、日記、帳簿與書信。問：哪一類最能說明「吃了什麼」？**示範解讀：** 沒有一類單獨足夠。食譜記載理想或可操作做法；帳簿記錄交易或配給；日記與書信反映作者選擇書寫的生活。把來源互證並註明作者位置。來源：[NLM Higher Education Module](https://www.nlm.nih.gov/exhibition/fireandfreedom/education/highereducation.html)。
+5. **Washington 魚業與交換 / Fishery and exchange.** NLM 說明 Mount Vernon 的 Potomac 漁業既供食也供商業，魚有時用於交換咖啡等貨品。問：誰的資產、技能與勞動在交換中出現？**示範解讀：** 交換不是自由市場故事的充分證據；Washington 擁有生產與商業利益，奴隸勞動者掌握捕魚技術且有時藉之議價。需尋找莊園帳冊或信件，分辨展覽綜述與當時紀錄。來源：[NLM exhibition](https://www.nlm.nih.gov/exhibition/fireandfreedom/exhibition2.html)。
+6. **Elizabeth Blackwell, 1737 — 植物圖譜 / Botanical illustration.** NLM 展示 Blackwell《A Curious Herbal》（1737）的咖啡圖版。問：植物圖像可否直接證明殖民地家庭如何飲用咖啡？**示範解讀：** 它可以顯示當時植物知識如何整理與傳播，不能單獨證明消費頻率、階級分布或實際沖煮方式。要補上進口帳、家庭帳簿、器具與食譜。
+7. **Benjamin Moseley, 1792 — 咖啡醫學論述 / Medical writing on coffee.** NLM 展示 Moseley 的 *A Treatise Concerning the Properties and Effects of Coffee*（1792）。問：醫學作者的主張等於普遍飲食習慣嗎？**示範解讀：** 不等於。醫學著作提供當時對咖啡的知識與價值判斷，也可能呈現專業權威的建構；需用銷售、家戶及港口材料檢驗其受眾與影響。來源：[NLM exhibition](https://www.nlm.nih.gov/exhibition/fireandfreedom/exhibition2.html)。
+8. **Carney, 2001 — 稻米史的論證鏈 / Argument about rice.** 讀 Harvard University Press 對 *Black Rice* 的出版介紹，列出作者所用的農業與歷史證據及其對歐洲起源論的反駁。問：出版社文案可否替代整本論證？**示範解讀：** 不可。文案能確認出版資訊並概括核心主張；研究作業應讀書中證據及其引用，追問作物史如何支持知識移轉論。來源：[Harvard University Press, *Black Rice*](https://www.hup.harvard.edu/books/9780674008342)。
+9. **Mintz, 1985 — 糖的商品史 / Commodity history of sugar.** 讀作者對其研究問題的自述：糖的普及與茶、殖民奴隸制及機器時代相連。問：如何避免把相關性誤寫成單一因果？**示範解讀：** 逐一追蹤生產、供應、價格、消費習慣與制度變化，並標明各主張所需的中間證據。Mintz 的宏觀解釋是可檢驗的史學論證，不是每個地區經驗的替代品。來源：[Sidney W. Mintz, “Sugar”](https://sidneymintz.net/sugar.php)。
+10. **LaCombe, 2013 — 史學回顧 / Historiographical review.** 閱讀文章摘要對新舊研究取徑的比較。問：什麼情況下食物既是「subject」又是「signifier」？**示範解讀：** 當研究者一面追蹤實際生產和食用，一面分析其身份與地位意義時，兩者並存。此文是史學回顧，適合作為閱讀地圖，不能取代它所討論的個別史料研究。來源：[LaCombe, “Subject or Signifier?” (2013)](https://doi.org/10.1111/hic3.12086)。
+
+## 5MR：五個課程專屬 Mermaid 圖 / Five course-specific diagrams
+
+### 1. 食物路徑與研究視角 / Foodways and points of view
+
 ```mermaid
-graph TD
-    A[美國食物的多元性 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[土地與水 / Land and water] --> B[生產與採集 / Production and gathering]
+    B --> C[交易與運輸 / Trade and transport]
+    C --> D[儲藏與加工 / Storage and processing]
+    D --> E[烹調與進食 / Cooking and eating]
+    E --> F[身體、身份與記憶 / Body, identity, memory]
+    G[勞動者 / Workers] -.經驗與知識.-> B
+    H[商人與所有者 / Merchants and owners] -.控制與收益.-> C
+    I[家庭與消費者 / Households and consumers] -.需求與規範.-> E
 ```
 
----
+### 2. 糖的商品鏈：生產到消費 / Sugar from production to consumption
 
-## 2. 奴隸制與南方菜
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 奴隸制與南方菜 | 奴隸制與南方菜 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 奴隸制與南方菜 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Food 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 奴隸制與南方菜 的兩個極端案例，並分析其後果
-- 如果抽離 奴隸制與南方菜，American Food 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，奴隸制與南方菜 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
 ```mermaid
-graph TD
-    A[奴隸制與南方菜 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
+flowchart LR
+    A[甘蔗產區 / Cane regions] --> B[奴隸制種植園 / Slave plantations]
+    B --> C[港口與跨洋貿易 / Ports and Atlantic trade]
+    C --> D[加工與零售 / Processing and retail]
+    D --> E[茶與日常消費 / Tea and everyday consumption]
+    F[強迫勞動 / Coerced labor] --> B
+    G[商業與帝國權力 / Commercial and imperial power] --> C
+    H[工業化 / Industrialization] --> D
 ```
 
----
+### 3. 證據如何支持稻米知識移轉主張 / Evidence and claims about rice knowledge
 
-## 3. 移民與飲食
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 移民與飲食 | 移民與飲食 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 移民與飲食 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Food 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 移民與飲食 的兩個極端案例，並分析其後果
-- 如果抽離 移民與飲食，American Food 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，移民與飲食 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[移民與飲食 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 4. 工業化食品
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 工業化食品 | 工業化食品 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 工業化食品 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Food 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 工業化食品 的兩個極端案例，並分析其後果
-- 如果抽離 工業化食品，American Food 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，工業化食品 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[工業化食品 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-## 5. 當代食物政治
-
-### 1.1 Bilingual 概念對照
-| 英文概念 | 中英對照 | 歷史含義 | 武器 / 軍事應用 |
-|---|---|---|---|
-| 當代食物政治 | 當代食物政治 | 核心定義 | 武器 / 軍事應用 |
-| Period dynamics | 時代動力 | 時代特徵 | 戰略選擇 |
-| Power relations | 權力關係 | 主導者 | 強制工具 |
-| Historical agency | 歷史能動性 | 誰在塑造 | 自主 vs 結構 |
-
-### 1.2 史料與考據 / Sources and criticism
-- 主要史料：當時官方檔案、報紙、書信、回憶錄
-- 後世研究：歷史學家如錢穆、史景遷、霍布斯鮑姆的觀點
-- 學術爭論：哪些史料可信、哪些被後人建構
-
-### 1.3 犀利觀察 / Sharp observation
-講 當代食物政治 不能只講故事，要看『誰贏了、誰輸了、武器怎麼重塑了這個時代』。
-很多教科書把 American Food 講成偉人故事，忽略了背後的權力結構和物質基礎。
-
-### 1.4 Deep test question
-- 請舉出歷史上 當代食物政治 的兩個極端案例，並分析其後果
-- 如果抽離 當代食物政治，American Food 的核心敘事會怎樣崩塌？
-- 從軍事 / 武器角度，當代食物政治 怎樣決定了 1607-present 的地緣政治？
-
-### 1.5 圖解 / Diagram
-```mermaid
-graph TD
-    A[當代食物政治 1] --> B[Power structure]
-    B --> C[Weapons / resources]
-    C --> D[Outcome 1]
-    C --> E[Outcome 2]
-    C --> F[Outcome 3]
-    D --> G[Historical trajectory]
-    E --> G
-    F --> G
-```
-
----
-
-# 深度自測問題詳解（中英對照）
-
-## 詳解 1: 推導核心論點 / Derive the core argument
-**Q1.** 如何從史料推導出歷史學家的核心論點？
-
-**Answer / 答案**: 閱讀多個學派觀點，識別共同假設與分歧。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 2: 識別偏見與史料批判 / Identify bias and source criticism
-**Q2.** 面對一份檔案，如何識別其偏見？
-
-**Answer / 答案**: 分析作者立場、時代背景、讀者預期、遺漏的內容。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 3: 應用到當代案例 / Apply to contemporary case
-**Q3.** American Food 的歷史經驗如何理解當代中美關係？
-
-**Answer / 答案**: 識別結構相似性：崛起大國 vs 守成大國、技術變革、意識形態對抗。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 4: 比較不同視角 / Compare perspectives
-**Q4.** 西方史學與中國史學對同一事件的不同解讀是什麼？
-
-**Answer / 答案**: 翻譯 / 文化框架 / 史料使用 / 當代政治背景。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 5: 反事實分析 / Counterfactual analysis
-**Q5.** 如果一個關鍵事件沒發生，後續會如何？
-
-**Answer / 答案**: 建構假設場景：替換領導人、改變戰略、引入新技術。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 6: 時代劃分批判 / Periodization critique
-**Q6.** 傳統的時代劃分（古代 / 近代 / 現代）合理嗎？
-
-**Answer / 答案**: 挑戰歐洲中心、識別多元時間性、提問誰的標準。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 7: 能動性 vs 結構 / Agency vs structure
-**Q7.** 歷史是英雄創造還是結構決定？
-
-**Answer / 答案**: 辯證分析：結構限制下的能動性，個人突破結構的瞬間。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 8: 記憶政治 / Memory politics
-**Q8.** 同一事件為什麼在不同國家被記住得不同？
-
-**Answer / 答案**: 教科書、紀念館、電影、政治動員。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 9: 軍事 / 武器維度 / Military / weapons dimension
-**Q9.** American Food 對美軍在亞洲部署有何深遠影響？
-
-**Answer / 答案**: 識別關鍵節點：技術變革、戰略文化、聯盟體系、基地網絡。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-## 詳解 10: 溝通與綜合 / Communication and synthesis
-**Q10.** 如何用 5 分鐘向非專家解釋 {name_zh} 的核心？
-
-**Answer / 答案**: 故事 + 人物 + 衝突 + 當代迴響。
-
-**research-based點評 / Sharp commentary**: 歷史不是死記硬背，是看清楚『誰在什麼時候、用了什麼手段、達到了什麼目的』。把這套方法應用到 美國食物，很多迷思就解開了。
-
----
-
-# 5 個 Mermaid 圖解 / 5 Mermaid Diagrams
-
-## 📊 Diagram 1: 時代地圖 / Period Map
-```mermaid
-graph LR
-    A[Pre-1500] --> B[1500-1800]
-    B --> C[1800-1945]
-    C --> D[1945-1991]
-    D --> E[1991-present]
-    E --> F[Future]
-```
-
-## 📊 Diagram 2: 權力結構 / Power Structure
-```mermaid
-graph TD
-    A[Elite / 精英] --> B[Military / 軍事]
-    A --> C[Capital / 資本]
-    A --> D[Ideology / 意識形態]
-    B --> E[Coercion / 強制]
-    C --> F[Material / 物質]
-    D --> G[Consent / 共識]
-    E --> H[Power]
-    F --> H
-    G --> H
-```
-
-## 📊 Diagram 3: 武器演進 / Weapons Evolution
-```mermaid
-graph TD
-    A[Musket 火槍] --> B[Rifle 步槍]
-    B --> C[Machine gun 機槍]
-    C --> D[Tank 坦克]
-    D --> E[Aircraft 飛機]
-    E --> F[Nuclear 核武]
-    F --> G[Cyber 網絡]
-    G --> H[AI 人工智能]
-```
-
-## 📊 Diagram 4: 美軍亞洲部署 / US Military in Asia
-```mermaid
-graph TD
-    A[1898 Philippines] --> B[1945 Japan/Korea]
-    B --> C[1950s Taiwan/Philippines]
-    C --> D[1965 Vietnam]
-    D --> E[1980s Philippines bases]
-    E --> F[1991 Subic closure]
-    F --> G[2010s Rebalance]
-    G --> H[2020s AUKUS/QUAD]
-```
-
-## 📊 Diagram 5: 史料批判流程 / Source Criticism
 ```mermaid
 flowchart TD
-    A[Source / 史料] --> Q{Authentic? 真實?}
-    Q -->|Yes| B[Author? 作者]
-    Q -->|No| Z[Discard]
-    B --> R{Context? 時代背景}
-    R -->|Known| C[Cross-check 交叉驗證]
-    R -->|Unknown| Y[Mark uncertain]
-    C --> D[Triangulate 三角驗證]
-    D --> E[Conclusion 結論]
+    A[作物與植物證據 / Crop and botanical evidence] --> D[作物來源主張 / Claim about crop provenance]
+    B[栽培方式與景觀 / Cultivation and landscape] --> E[技能移轉主張 / Claim about skill transfer]
+    C[種植園與人口檔案 / Plantation and demographic records] --> F[勞動與控制主張 / Claim about labor and control]
+    D --> G{互證與替代解釋 / Corroboration and alternatives}
+    E --> G
+    F --> G
+    G --> H[有範圍的歷史論證 / Bounded historical argument]
 ```
 
----
+### 4. 奴隸制下食物、控制與能動性 / Food, control, and agency under slavery
 
-# 總結 / Closing 5-Point Deep Insights
+```mermaid
+flowchart LR
+    A[所有者控制土地與配給 / Owner controls land and rations] --> B[強迫勞動 / Coerced labor]
+    B --> C[莊園產出 / Plantation output]
+    C --> D[主人的財富與餐桌 / Owner wealth and table]
+    B --> E[被奴役者技能與知識 / Enslaved expertise]
+    E --> F[菜園、捕魚、交易與照護 / Gardens, fishing, exchange, care]
+    F --> G[生存、協商與抵抗 / Survival, bargaining, resistance]
+    A --> H[匱乏與依賴 / Scarcity and dependence]
+    H --> G
+```
 
-1. **權力結構永遠比意識形態更持久**：{name_en} 真正的驅動力是誰掌握了槍、錢、人。
-2. **帝國的擴張和收縮都有物質基礎**：不只是理念，更是武器、能源、後勤的問題。
-3. **歷史學家的分歧往往反映當代政治**：看史料要理解誰在為誰說話。
-4. **美軍在亞洲的部署有 130 年深層邏輯**：從菲律賓到 AUKUS 不是新現象，是帝國節奏。
-5. **research-based觀點：歷史不是教科書，是看懂『誰在什麼時候、用了什麼手段、達到了什麼目的』的訓練**。
+### 5. 史料判讀流程 / Reading a historical source
 
-**自學建議 / Study tips**: 配合 American Food 教科書 + Harvard 課程視頻 + 中英對照史料，輸出讀書筆記到 `06_Reading_Notes/`。
+```mermaid
+flowchart TD
+    A[史料 / Source] --> B[誰在何時製作？ / Who made it, when?]
+    B --> C[目的、受眾、體裁 / Purpose, audience, genre]
+    C --> D[它直接記錄什麼？ / What does it directly record?]
+    D --> E[它沉默了誰？ / Whose voice is absent?]
+    E --> F[與不同類型材料互證 / Corroborate with other genres]
+    F --> G{主張是否超過證據？ / Does claim exceed evidence?}
+    G -->|否 / No| H[提出有界限的解讀 / Bounded interpretation]
+    G -->|是 / Yes| I[縮小主張或補證 / Narrow claim or add evidence]
+```
 
+## 自學路徑與交付物 / Study sequence and outputs
 
+建議用四個模組完成，而非假稱 Harvard 官方週次：殖民地食物路徑與檔案；奴隸制、稻米與糖；移民、區域飲食及身份；工業化、消費與當代食物政治。每個模組讀一項第一手材料和一項學術研究，再回答一題 10Q。
 
-## Key References (袁騰飛式 Research-Based)
+Use four self-study modules rather than claiming an official Harvard schedule: colonial foodways and archives; slavery, rice, and sugar; immigration, regional food, and identity; industrialization, consumption, and contemporary food politics. For each module, read one primary source and one scholarly work, then answer one question from the 10Q list.
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+**期末交付物 / Final portfolio:** (1) 1,200–1,500 字雙語短論，提出一項可反駁的主張，引用至少兩項第一手材料和兩位具名學者；(2) 一張有來源註記的商品鏈或食物路徑圖；(3) 500 字史料反思，說明來源限制與反證。/ (1) A 1,200–1,500-word bilingual essay with a contestable thesis, at least two primary sources, and two named scholars; (2) a sourced commodity-chain or foodways diagram; (3) a 500-word source reflection addressing limitations and counterevidence.
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 參考資料 / References
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+### 官方課程與教學資源 / Official course and teaching resources
 
+- Harvard Department of History, [General Education (GenEd) Courses](https://history.fas.harvard.edu/course-categories/general-education-gened-courses). 用於核對公開課程目錄；該頁目前未確認 GENED 1147。 / Consulted for the public course listing; it does not currently verify GENED 1147.
+- U.S. National Library of Medicine, [“All the Slaves Ate Together”: African American Foodways and the Colonial Era](https://www.nlm.nih.gov/exhibition/fireandfreedom/education/highereducation.html).
+- U.S. National Library of Medicine, [“Producing Food / Negotiating Power”](https://www.nlm.nih.gov/exhibition/fireandfreedom/exhibition2.html).
 
+### 第一手材料 / Primary sources
 
-## 中文總結 (Bilingual Summary)
+- Frederick Douglass, [*Narrative of the Life of Frederick Douglass, an American Slave* (1845)](https://docsouth.unc.edu/neh/douglass/douglass.html), Documenting the American South, University of North Carolina at Chapel Hill.
+- Elizabeth Blackwell, *A Curious Herbal* (1737), 咖啡圖版由 NLM *Fire and Freedom* 展示。 / Coffee plate reproduced in the NLM *Fire and Freedom* exhibition.
+- Benjamin Moseley, *A Treatise Concerning the Properties and Effects of Coffee* (1792), 由 NLM *Fire and Freedom* 展示。 / Cited and displayed by the NLM *Fire and Freedom* exhibition.
+- Nathaniel Currier, *Washington at Mount Vernon* (1852; depiction associated with 1797), Mount Vernon Ladies’ Association collection, reproduced by NLM.
 
-呢個 course 涵蓋咗以下核心概念：
+### 學術研究 / Scholarship
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+- Carney, Judith A. *Black Rice: The African Origins of Rice Cultivation in the Americas*. Harvard University Press, 2001. 出版社書目頁所列平裝版日期為 2002-03-01。 / HUP’s listed paperback publication date is 2002-03-01. [Publisher record](https://www.hup.harvard.edu/books/9780674008342).
+- LaCombe, Michael A. “Subject or Signifier?: Food and the History of Early North America.” *History Compass* 11, no. 10 (2013): 859–868. [https://doi.org/10.1111/hic3.12086](https://doi.org/10.1111/hic3.12086).
+- Mintz, Sidney W. *Sweetness and Power: The Place of Sugar in Modern History*. New York: Viking-Penguin, 1985. [Author’s publication record and research note](https://sidneymintz.net/sugar.php).
