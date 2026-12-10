@@ -1,665 +1,290 @@
 # HIST2143 愛與忠 / Love and Loyalty: Women and Gender in Chinese History
 
-**Instructor**: Li Ji (2024-25)
-**Department**: History, HKU
-**Non-permissible combination**: SINO2013
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利批判，聚焦中國女性歷史點解從來未被公平書寫
+**課程**：HIST2143；香港大學歷史系。HKU 教師頁列明 Ji Li 任教此課，並列出其研究關注女性與性別。[1] 課程描述指出，本課以女性史和性別研究探討中國歷史中的「愛」與「忠」，追蹤古代至當代女性經驗及其歷史脈絡。[2]
 
----
+**自學用途**：本科課程地圖與史料研讀指南，不是 HKU 官方大綱或評分標準。修讀時以當年課程資料為準。HKU SINO2013「Women and Gender in Chinese History」是相關、但不同的課程代碼；其課程頁明載與 HIST2143 不可同時修讀，不能把 SINO2013 當作 HIST2143 的別名。[3]
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+## 課程問題與方法
 
-### 心智模型 1：中國女性係儒家秩序嘅「內」「外」分隔受害者
-**Chinese Women as Victims of Confucian "Inside/Outside" Separation**
+「愛」與「忠」不是跨時代不變的私人情感或道德美德。它們在親屬制度、婚姻安排、宗教信仰、法律與政治動員中取得不同意義。讀者須問：誰有權界定忠誠的對象？女性的愛與忠被視作德行、危險，還是社會秩序的資源？答案要從具體文本與制度脈絡推論，不能用單一「儒家傳統」解釋兩千年歷史。
 
-學者 **Dorothy Ko**（香港中文大學，*Cinderella's Sisters*, 2005）指出：中國女性唔係單純嘅「受害者」，而係主動喺儒家秩序入面創造生存空間。學者 **Matthew Sommer**（史丹福大學，*Polyandry and Polygamy*, 2010）研究清代法律檔案，發現現實女性行為往往偏離儒家規範。學者 **Susan Mann**（威斯康辛，*The Talented Women of the Ming Dynasty*, 2011）追蹤明代才女，揭示女性知識份子傳統。
+**學習成果 / Learning outcomes**
 
-- **221 BCE** 秦始皇統一——但係女性法律地位從未記載
-- **1247** 《資治通鑑》——司馬光記録唔包括女性
-- **1582** 李贄《焚書》——挑戰儒家女性規範，但被視為異端
-- **1850s-60s** 太平天國——洪秀全宣稱男女平等，但係實踐上仍守父權制
-- **1950** 《婚姻法》——共產黨廢除包辦婚姻——但係法律改革同社會現實之間有巨大鴻溝
+1. 分辨規範文本、法律文件、文學作品與個人記述各自能回答的問題。
+2. 分析女性如何受親屬與國家秩序約束，也如何運用、協商或改寫規範。
+3. 比較不同時期「忠」的對象與「愛」的表達，不把當代情感分類直接套用於前近代材料。
+4. 以至少兩類一手材料及有明確作者、年份的史學研究，寫出有證據的比較論證。
+5. 說明史料沉默、編者介入、階級與地域差異如何限制歷史概括。
 
-### 心智模型 2：「忠」「孝」二元——女性被要求服從但從未被視為主體
-**"Loyalty" and "Filial Piety" Binary: Women Required to Obey but Never as Subjects**
+## 5MM：五個核心心智模型 / Five mental models
 
-學者 **William Theodore de Bary**（哥倫比亞大學）分析儒家倫理——「忠」係臣對君，「孝」係子對父。但係女性從來唔係呢個倫理話語嘅主體——佢哋被期望服從，但係從未獲得同等道德地位。
+### 1. 規範不是生活實況 / Prescription is not lived experience
 
-- **1898** 維新運動——康有為、梁啟超論女性教育，但係從未討論女性政治權利
-- **1902** 梁啟超《新民說》——女性被視為「新民」嘅工具，而非目的
-- **1911** 辛亥革命——女性參與革命，但係民國建立後被要求「回歸家庭」
-- **1930s** 左翼知識份子——開始論述女性解放，但係往往犧牲女性主體性
-- **1949** 共產革命——毛澤東：「女人能頂半邊天」——意識形態承諾同社會現實之間張力
+班昭《女誡》（約一世紀末至二世紀初）教導女性謙讓、勤勞與事夫，也提出「男不教女不學」不合理的問題。它既是規訓文本，也是女性作者介入教育辯論的證據；不能單憑它推論所有漢代女性都照此生活。[4]
 
-### 心智模型 3：中國女性身體從來都係國家資源
-**Chinese Women's Bodies Have Always Been National Resources**
+Ban Zhao’s *Lessons for Women* (late first or early second century) prescribes deference, labor, and service to husbands, while questioning why girls should be excluded from education. It is both a prescriptive text and a woman author’s intervention in debates over learning; it cannot stand for every Han woman’s lived experience.[4]
 
-學者 **Gail Hershatter**（加州大學聖地亞哥分校，*Women in China's Long Twentieth Century*, 2007）提出：中國女性身體從來唔係私人財產，而係國家權力嘅目標。學者 **Frank Dikötter**（倫敦大學，*Sex, Culture and Modernity in China*, 1995）研究：現代中國對女性身體嘅控制經歷三次大轉型。
+### 2. 親密關係嵌在制度內 / Intimacy is embedded in institutions
 
-- **1840s-1940s** 殖民時期——「健康中國女性身體」作為民族强壯象徵
-- **1950s-70s** 毛澤東時期——「鐵姑娘」形象；計劃生育開始
-- **1980s-至今** 改革開放——消費主義 + 「白瘦幼」標準；計劃生育加強
+婚姻涉及家族延續、財產、居住與代際義務。清代法律檔案可見女性透過訴訟、證詞與親屬關係進入制度；Matthew H. Sommer《Sex, Law, and Society in Late Imperial China》（2000）以法律實踐研究性、婚姻與社會秩序。研究個案時要區分法條、司法操作與當事人的利益。[5]
 
-### 心智模型 4：中國女性歷史被雙重邊緣化——被男性歷史學家 + 儒家歷史框架
-**Chinese Women's History Double Marginalized — By Male Historians + Confucian Framework**
+Marriage connected intimacy to lineage, property, residence, and intergenerational duties. Qing legal records show women entering institutions through litigation, testimony, and kinship claims. Matthew H. Sommer’s *Sex, Law, and Society in Late Imperial China* (2000) studies sexuality, marriage, and social order through legal practice. Keep statute, enforcement, and litigants’ interests analytically distinct.[5]
 
-學者 **Wang Zheng**（密芝根大學，*Women in the Chinese Enlightenment*, 1995）揭示：即使係女性主義史學研究，都往往被男性主導嘅學術話語吸收。學者 **Zhao Yueran**（哈佛）提出：當代中國女性主義史學面臨獨特困境——點解要用西方女性主義理論分析中國歷史？
+### 3. 身體與物件是歷史證據 / Bodies and objects are historical evidence
 
-- **1920s** 五四時期——知識份子論述「女性問題」，但係女性聲音往往缺席
-- **1950s-60s** 史學界——女性被納入階級叙事，女性差異被階級分析抹平
-- **1980s-90s** 女性史學興起——但係往往局限於「精英女性」研究
-- **2000s-至今** 數位女性史學——挑戰以男性為中心嘅史學方法
+腳、鞋、衣物與身體規訓不是抽象象徵而已。Dorothy Ko《Cinderella’s Sisters: A Revisionist History of Footbinding》（2005）以物質文化與身體史重看纏足的起源、傳播與消退；她反對把複雜歷史縮成單一原因，也不把女性參與等同自由選擇。[6]
 
-### 心智模型 5：愛情從來都係中國女性嘅「危險奢侈品」
-**Love Was Always a "Dangerous Luxury" for Chinese Women**
+Feet, shoes, clothing, and bodily discipline are historical evidence, not merely symbols. Dorothy Ko’s *Cinderella’s Sisters: A Revisionist History of Footbinding* (2005) reconsiders the origins, spread, and decline of footbinding through material and body history. Her account resists a single-cause story without treating women’s participation as proof of unconstrained choice.[6]
 
-學者 **Ellen Widmer**（衛詩理，*The Beauty and the Book*, 2006）研究明清女性作家——佢哋用文字創造情感空間，但係呢個空間極度危險。學者 **Andrew Jones**（加州大學柏克萊分校，*Developmental Futures*, 2011）研究：中國近當代小說中愛情叙事——從「抗爭」到「和諧」再到「消費」的轉變。
+### 4. 女性能動性受情境限制 / Agency is situated and constrained
 
-- **1700s** 《紅樓夢》——曹雪芹創造咗一個以女性情感為中心嘅文學宇宙
-- **1920s** 廬隱、石評梅——五四時期女性作家，書寫愛情作為自由象徵
-- **1940s** 丁玲——用小說挑戰愛情/革命嘅二元對立
-- **1980s** 鐵凝、張潔——愛情小説中個體欲望同社會規範嘅衝突
-- **2010s** 網絡言情小説——女性用消費主義叙事尋找情感自主
+寫詩、經營宗教社群、訴訟或拒婚都可能展現行動能力，但行動空間受階級、地域、年齡與制度制約。Susan Mann《Precious Records: Women in China’s Long Eighteenth Century》（1997）研究清代女性生活與文化，提醒讀者精英女性留下的文字不能代替無文字者的經驗。[7]
 
----
+Poetry, religious communities, litigation, or refusal of marriage may show agency, but available choices were shaped by class, locality, age, and institutions. Susan Mann’s *Precious Records: Women in China’s Long Eighteenth Century* (1997) studies women’s lives and culture in Qing China and cautions us against treating elite writing as a proxy for people who left no texts.[7]
 
+### 5. 「解放」與「忠」須按歷史脈絡衡量 / Liberation and loyalty must be historicized
 
+革命、民族主義與社會主義運動常邀請女性參與，同時規定何種女性行動才算合宜。Wang Zheng《Women in the Chinese Enlightenment: Oral and Textual Histories》（1999）重建近代中國女性主義者的思想與活動。評估「解放」不能只看法律或口號，也要檢視執行、勞動分配與當事人的聲音。[8]
 
-### Key equations (S.I. units where applicable)
+Revolutionary, nationalist, and socialist movements mobilized women while defining acceptable forms of participation. Wang Zheng’s *Women in the Chinese Enlightenment: Oral and Textual Histories* (1999) reconstructs the ideas and activism of modern Chinese feminists. Assess “liberation” through law, implementation, labor arrangements, and women’s own accounts rather than slogans alone.[8]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+## 3DG：三個史學分歧 / Three historiographical debates
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### A. 規範、壓迫與能動性
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+一端著重父權制度如何約束婚姻、身體與資源；另一端追問女性如何在制度內創造選擇與社群。Ko（2005）對纏足史的重構挑戰簡化的受害者敘事，但不否認身體痛苦或權力不平等。較好的分析不把兩端寫成互斥答案，而問誰在何種條件下擁有何種選項。
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+One approach foregrounds patriarchal constraints on marriage, bodies, and resources; another asks how women made choices and communities within those structures. Ko’s (2005) revision of footbinding history challenges a simple victim narrative without denying bodily pain or unequal power. Ask who had which options under what conditions instead of treating the positions as mutually exclusive.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+### B. 女性教育文本是規訓還是資源？
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+《女誡》常被讀作父權規範的典型；但班昭的作者身份、教育實踐與文本中對女性教育的辯護，令它也可被讀作有限的知識介入。兩種解讀都須逐句引用文本，並交代其受眾、傳本與歷史語境，不能把作者的性別直接當成解放證明。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+*Lessons for Women* is often read as a classic of patriarchal discipline. Ban Zhao’s authorship, teaching, and argument for educating girls also make it a constrained intellectual intervention. Both readings must engage the text’s wording, audience, transmission, and context; the author’s sex alone does not prove emancipation.
 
-## 問題 2：這個領域 3 個 SPECIFIC 根本分歧
+### C. 法律改革等於生活改變嗎？
 
-### 分歧 1：中國女性歷史到底係「持續受壓迫」定係「主動創造生存空間」？
-**Chinese Women's History: Sustained Oppression or Active Survival Spaces?**
+1950年《婚姻法》宣示婚姻自由、一夫一妻與男女平等，改變了國家可援引的法律語言；法律頒布不會自動消除地方權力、家庭阻力或經濟依賴。研究者須分開法律文本、執行資料與個人經驗。法條是改革目標的證據，不是改革成效的直接量度。[9]
 
-- **A 方（受害者框架）**：學者 **Jaschok & Miers**（*Women in the Chinese Foreign Service*, 2006）——儒家性別秩序確實系統性壓迫中國女性；呢個壓迫從帝制時期到今日仍然存在，只係形式改變
-- **B 方（能動性框架）**：學者 **Dorothy Ko**——中國女性唔係被動受害者；佢哋喺儒家秩序入面創造咗「閨房文學」、女性社群、「女性友誼」等生存空間；受害者框架本身係男性史學家嘅建構
+The 1950 Marriage Law proclaimed freedom of marriage, monogamy, and equality between women and men, changing the state’s legal language. Promulgation alone did not remove local power, family resistance, or economic dependence. Separate statutory text, implementation evidence, and personal experience. A law documents reform’s aims, not its outcomes by itself.[9]
 
-### 分歧 2：「五四女性主義」到底係女性解放定係男性知識份子嘅意識形態工具？
-**"May Fourth Feminism": Women's Liberation or Male Intellectuals' Ideological Tool?**
+## 10Q：深度問題 / Ten probing questions
 
-- **A 方（真實解放）**：學者 **Wang Zheng**——五四時期確實出現咗真實嘅女性主義話語；女性知識份子（如陳獨秀妻子高君曼）參與構建呢個話語
-- **B 方（男性主導）**：學者 **Katherine H. Wong**——五四「女性主義」往往係男性知識份子為咗自己反傳統目的而借用女性議題；佢哋從未真正倾听女性聲音；呢個傳統延續到今日共產黨女性政策
+1. 《女誡》同時規定女性行為並談女性教育。這兩個面向如何共存？哪一項原文最能支持你的解讀？
+2. 班昭寫給女兒的訓誡能否代表漢代一般女性？還欠缺哪些社會群體的證據？
+3. 纏足史若只用「壓迫」或「審美選擇」描述，分別會遮蔽哪些因果關係？
+4. 一宗清代婚姻訴訟的判詞可以告訴我們什麼？它又不能直接代表什麼？
+5. 女性文學中的「情」如何與家族義務、名聲及婚姻安排交涉？
+6. 1900年前後女性教育論述如何改變「好女兒／好妻子」的意義？請區分倡議者與受眾。
+7. 女性參加革命後，誰有權將她命名為烈士、妻子、母親或公民？分類會帶來何種政治效果？
+8. 用1950年《婚姻法》分析制度轉變時，怎樣避免把法律頒布等同於普遍解放？
+9. 宗教女性社群如何改變婚姻與家庭義務？Ji Li《God’s Little Daughters》（2015）能提供何種微觀史方法？[10]
+10. 若女性史料多由男性官員、家族編者或傳教士保存，歷史學家如何閱讀其聲音而不把檔案沉默誤當成女性沉默？
 
-### 分歧 3：毛澤東時期到底係中國女性「最解放」定係「最被剝削」時期？
-**Mao Era: Women's "Greatest Liberation" or "Greatest Exploitation"?**
+## 5DD：五個深度研讀 / Five deep dives
 
-- **A 方（解放派）**：學者 **Delia Davin**（里茲大學）——毛澤東時期確實實現咗土地改革、廢除妾侍制度、普及教育——呢啲對女性係真實利好
-- **B 方（批判派）**：學者 **Emily Honig**（史丹福）——毛澤東時期女性被動員去參加集體勞動，但係家務勞動仍然係女性責任；「婦女能頂半邊天」從來就係宣傳工具，唔係現實
+### DD1：班昭、《女誡》與教育
 
----
+**中文**：讀《女誡》〈卑弱〉、〈夫婦〉與〈敬慎〉。把命令句、作者自述及教育主張分別標色。論證時指出這是具體作者對女兒的訓誡，不是人口普查式的生活描述。Nancy Lee Swann 的英譯提供便於比較的文本，但翻譯措辭也須與原文版本對照。[4]
 
-## 問題 3：10 個 PROBING 深度問題
+**English**: Read “Humility,” “Husband and Wife,” and “Respect and Caution.” Mark commands, autobiographical statements, and claims about education separately. This is an author’s instruction to her daughters, not a survey of Han women’s behavior. Nancy Lee Swann’s translation enables comparison, but its wording should be checked against the Chinese text.[4]
 
-1. 如果儒家話語話「女子無才便是德」——但係歷史顯示大量中國女性有才、有作品、有思想——咁到底係邊個嘅歷史被記録低？邊個嘅歷史被抹去？
-2. 纏足——呢個「女性身體改造」到底係女性被動服從定係女性主動參與？點解好多女性自己要求纏足？
-3. 「五四」知識份子——點解佢哋高呼「女性解放」，但係從不讓女性有自己嘅聲音？呢個「解放者」從「被解放者」分離，揭示咗乜嘢？
-4. 如果共產革命真係解放咗中國女性（廢除妾侍、包辦婚姻），咁點解改革開放後中國出現咁嚴重嘅性別比例失衡？計劃生育 + 傳統重男輕女 = 1.15億「消失嘅女性」？
-5. 毛澤東話「婦女能頂半邊天」——呢個口號到底係真實解放承诺定係將女性勞動力納入國家建設嘅工具？
-6. 中國改革開放後女性就業率下降——但係女性教育水平大幅提升。呢個矛盾揭示咗邊個關於中國性別進步嘅局限性？
-7. 如果我哋用底層女性（而非精英女性）視角書寫中國女性歷史——點解呢個係咁難但係又咁重要？
-8. 當代中國「女權運動」——點解被政府打壓？呢個打壓到底係「厭女」定係「政治控制」？
-9. 香港女性史——點解香港女性歷史被中英兩邊歷史書寫雙重忽略？香港女性係點解樣嘅歷史主體？
-10. 如果中國女性主義要用西方理論分析中國歷史——點解呢個框架本身就有問題？點解尋找「中國本土女性主義」咁緊要但係又咁困難？
+### DD2：婚姻、法與社會
 
----
+**中文**：Sommer（2000）提醒我們從法律檔案讀出制度如何運作。判讀個案要辨認當事人身份、訴求、證詞媒介與裁判語言；不能因檔案出現女性，就推論她們普遍有平等司法資源。
 
-# 核心心智模型深化（中英對照）
+**English**: Sommer (2000) shows how legal archives can illuminate institutions in practice. For each case, identify the parties, their claims, how testimony was mediated, and the court’s language. A woman’s presence in a file does not establish equal access to justice.
 
-## 1. 儒家性別秩序 / Confucian Gender Order
+### DD3：纏足與物質文化
 
-### 1.1 Bilingual 概念對照
-- 三從四德 (sān cóng sì dé) = Three Obediences + Four Virtues — 傳統女性道德規範
-- 閨房 (guīfáng) = Inner Chambers — 女性生活空間
-- 內外之分 (nèi wài zhī fēn) = Inside/Outside Division — 男/女公共/私人空間分工
-- 賢妻良母 (xián qī liáng mǔ) = Good Wife, Virtuous Mother — 理想女性形象
+**中文**：Ko（2005）把鞋、身體實踐、文學表述與社會關係一併考察。以物件為證據時，先問物件由誰製作、保存與分類；再判斷它能否證明日常經驗。避免把個別鞋履推成全國統一規範。
 
-### 1.2 史料與考據
-- **法律檔案**：清代巴縣檔案、淡新檔案——包含大量女性法律案件
-- **文學作品**：女性作家詩文集（如《詩經》、《紅樓夢》）
-- **女性寫作**：書信、日記、回憶錄（如《浮生六記》）
+**English**: Ko (2005) reads shoes alongside bodily practice, literary representation, and social relations. For an object, ask who made, kept, and classified it before using it as evidence of everyday experience. A particular shoe cannot establish a uniform national practice.
 
-### 1.3 袁騰飛式犀利觀察
-> 「三從——未嫁從父、嫁後從夫、夫死從子。呢個『從』字，就係中國幾千年女性命運嘅總結。但係你知唔知，女性歷史就係喺呢個『從』字嘅裂縫入面生長出嚟——喺閨房入面寫詩、喺厨房入面組織社會、喺沉默入面發聲。」
+### DD4：女性聲音與近代啟蒙
 
-### 1.4 Deep Test Question
-**考試題**：比較 Dorothy Ko《閨房內外》同 Susan Mann《明代才女》。兩位學者點解用咁唔同嘅框架研究中國女性？邊個框架更能捕捉中國女性嘅能動性？
+**中文**：Wang（1999）將口述與文字史料結合，重構女性知識分子。閱讀時分辨女性自己的政治主張、男性改革者替女性設定的象徵角色，以及後來史家如何重述兩者。避免將「五四」寫成單一且自動擴大的女性解放運動。
 
-### 1.5 圖解
+**English**: Wang (1999) combines oral and textual histories to reconstruct women intellectuals. Distinguish women’s political claims from symbolic roles assigned by male reformers and from later historians’ retellings. Do not treat “May Fourth” as a single movement that automatically expanded women’s freedom.
+
+### DD5：法律改革的宣言與效果
+
+**中文**：將1950年法律的條文與地方執行材料並讀。條文呈現國家希望建立的制度；訴訟、幹部記錄與口述資料則可檢查規範如何落地。若兩類證據不一致，應解釋差異而非抹平差異。Sommer（2000）與 Wang（1999）可作制度與女性政治史的研究對話。[5] [8]
+
+**English**: Read the 1950 statute alongside local implementation records. The statute states the institution the state sought to establish; cases, cadre records, and oral accounts help test how it operated. Explain discrepancies rather than smoothing them away. Sommer (2000) and Wang (1999) offer complementary perspectives on institutions and women’s political history.[5] [8]
+
+## 10SL：史料研讀與完整解答 / Ten source labs with model answers
+
+### SL1｜班昭《女誡》〈卑弱〉
+
+**來源**：Ban Zhao, “Lessons for Women,” trans. Nancy Lee Swann, *Pan Chao: Foremost Woman Scholar of China* (1932), Columbia University PDF。[4]
+
+**史料片語**：「Let a woman modestly yield to others; let her respect others; let her put others first, herself last.」（譯文）
+
+**問題**：此段規定何種行為？是否足以證明女性毫無能動性？
+
+**解答**：片語明確將謙讓與自我退後列為女性德行，支持規範性別階序的讀法。但它不描述所有女性的行為，也不能單獨證明女性沒有策略或權力。要分析班昭的教育介入，須與同篇〈夫婦〉對男女教育的討論合讀。
+
+### SL2｜班昭《女誡》〈夫婦〉
+
+**來源**：同 SL1，〈Husband and Wife〉段落。[4]
+
+**史料片語**：「Yet only to teach men and not to teach women—is that not ignoring the essential relation between them?」（Swann 譯文）
+
+**問題**：這句話能支持何種有限主張？
+
+**解答**：它直接批評只教男子而不教女子，支持班昭認為女性也應受教育的判斷。它沒有主張男女在所有制度中平等，所以不能把它改寫成現代平權宣言。論證應同時呈現教育主張與文本其他層面的服從規訓。
+
+### SL3｜婚姻法：自由選擇與平等
+
+**來源**：1950年《中華人民共和國婚姻法》英文掃描文本（法律於1950年5月1日生效）；另以 CECC 所列1980年法文本核對後法沿革。[9] [11]
+
+**研讀任務**：讀1950年文本第一、二條，並與1980年法第二條比較。分清「自由選擇配偶」「一夫一妻」與「男女平等」在各版的條文位置；不要把後一法條冒充1950年條文。
+
+**解答**：1950年原文第一條禁止包辦、強迫與干涉婚姻自由，第二條規定一夫一妻及男女權利平等。[11] 1980年法第二條也列出婚姻自由、一夫一妻與男女平等，並由 CECC 頁記錄1980年法取代1950年法。[9] 這種文字對讀能比較法規表述，卻不能單憑條文證明地方執行成果。
+
+### SL4｜法律檔案作為被中介的證詞
+
+**來源**：Sommer, *Sex, Law, and Society in Late Imperial China* (2000)。[5]
+
+**問題**：為何訴訟記錄不能當成當事人原聲的透明抄本？
+
+**解答**：訴訟文書由制度程序產生，證詞可能經書吏、親屬或官員轉述，且只有進入法律程序的衝突會留下某類記錄。研究者要標示文本類型與發話位置，再把法律分類與當事人的主張分開分析。
+
+### SL5｜腳與鞋的物質證據
+
+**來源**：Ko, *Cinderella’s Sisters* (2005)。[6]
+
+**問題**：一雙鞋可以證明什麼，不能證明什麼？
+
+**解答**：鞋的尺寸、材料、工藝與保存情況可支持對製作、審美和身體實踐的問題設定。若缺乏來源地、年代、使用者等資訊，它不能證明某地所有女性都纏足，也不能獨自解釋女性為何參與此習俗。Ko以多類證據重構變遷，正好說明物件須放回社會脈絡。
+
+### SL6｜清代女性生活與精英偏差
+
+**來源**：Mann, *Precious Records* (1997)。[7]
+
+**問題**：女性詩文集能否代表清代女性？
+
+**解答**：它能揭示識字女性的寫作、社交及文化實踐，卻較難直接代表貧困、無文字或未留下文集的女性。論文須界定史料所涵蓋的群體，再以不同來源補充，不可將精英文本泛化為全民經驗。
+
+### SL7｜五四女性主義史
+
+**來源**：Wang, *Women in the Chinese Enlightenment* (1999)。[8]
+
+**問題**：如何辨認女性自己的聲音？
+
+**解答**：先確認作者、受眾、文本流傳與發表情境，再比較女性作品、男性改革者論述及後來的回憶。Wang以口述和文字材料重建女性知識分子，示範女性不是男性啟蒙話語中的抽象符號，而是有具體主張的歷史行動者。
+
+### SL8｜傳教士檔案中的女性
+
+**來源**：Ji Li, *God’s Little Daughters: Catholic Women in Nineteenth-Century Manchuria* (2015)。[10]
+
+**問題**：宗教檔案如何揭示女性社群，又有何偏差？
+
+**解答**：傳教士記錄可讓研究者追蹤女性信徒、宗教生活與地方社會的交織；它們也反映傳教機構的分類與目的。分析時要分辨女性活動的痕跡與記錄者對其活動的評價，並將微觀個案放回地方脈絡。
+
+### SL9｜忠誠對象的多重性
+
+**來源**：選讀《女誡》及清代女性書信/詩作，並依課程閱讀指定版本標出篇名、作者與年代。[4] [7]
+
+**問題**：如何比較妻職、母職、宗教與政治忠誠，而不把它們化成同一種道德？
+
+**解答**：比較文本明示的忠誠對象、違背義務的代價與作者可用的表達方式。親屬倫理、信仰實踐和政治忠誠有不同制度後果；只有指出具體語境，才能說明它們如何衝突或互相支援。
+
+### SL10｜法律文本的證據限度
+
+**來源**：1980年《婚姻法》雙語文本及其對1950年法律的沿革說明。[9]
+
+**問題**：若法條寫有平等，能否推論家庭內性別關係已平等？
+
+**解答**：不能只憑法條作此推論。法條可證明國家正式承認的制度原則；家庭實踐要另找離婚案件、地方執行記錄、訪談或統計資料。把規範與實踐分開，是法律史最基本的證據檢查。
+
+## 5MR：五幅歷史圖 / Five history diagrams
+
+### MR1｜規範文本與生活史的證據流程
+
 ```mermaid
-graph TD
-    A["儒家性別秩序"] --> B["女性領域"]
-    A --> C["男性領域"]
-    B --> D["家庭內部"]
-    B --> E["道德教育"]
-    B --> F["手工+農活"]
-    C --> G["公共空間"]
-    C --> H["政治權力"]
-    C --> I["學術+商業"]
-    D --> J["女性生活世界"]
-    style J fill:#90EE90
+flowchart LR
+  A[規範文本] --> B[辨認作者與受眾]
+  B --> C[抽取命令與論證]
+  D[法律檔案] --> E[辨認制度程序]
+  E --> F[追蹤當事人與轉述者]
+  G[物件與個人文字] --> H[考察流傳和保存脈絡]
+  C --> I[有限度的歷史主張]
+  F --> I
+  H --> I
+  I --> J[與其他材料互證]
 ```
 
----
+### MR2｜婚姻制度分析因果鏈
 
-## 2. 愛情作為歷史問題 / Love as a Historical Problem
-
-### 2.1 Bilingual 概念對照
-- 情 (qíng) = Passion/Love — 儒家話語中被批判嘅情感
-- 才子佳人 (cái zǐ jiā rén) = Talented Man and Beautiful Woman — 古典愛情叙事
-- 私奔 (sī bēn) = Elopement — 挑戰家族權威嘅愛情行動
-- 痴情 (chī qíng) = Obsessive Love — 被道德話語邊緣化
-
-### 2.3 袁騰飛式犀利觀察
-> 「《牡丹亭》——湯顯祖寫咗一個女仔（杜麗娘）發夢見到情人，夢到死，然後復活——呢個就係中國女性最深刻嘅愛情想象：愛情可以超越死亡。但係呢個想象從來就係禁忌——因為儒家話語話你知：愛情唔屬於女性，女性屬於家族。」
-
-### 2.4 Deep Test Question
-**考試題**：分析《紅樓夢》入面林黛玉同薛寶釵嘅性別位置。邊個代表「儒家理想女性」？邊個挑戰呢個理想？
-
-### 2.5 圖解
 ```mermaid
-graph LR
-    A["愛情歷史問題"] --> B["儒家框架"]
-    A --> C["女性能動性"]
-    B --> D["愛情服從家族"]
-    B --> E["女性=傳宗接代"]
-    C --> F["私奔+反抗"]
-    C --> G["文學創作空間"]
-    style F fill:#FF6B6B
-    style G fill:#90EE90
+flowchart TD
+  A[法律規範] --> B[地方執行]
+  C[家族與社群權力] --> B
+  D[女性的資源與選擇] --> E[婚姻結果]
+  B --> E
+  E --> F[訴訟與記錄]
+  F --> G[史家重建]
+  G --> H[檢查檔案偏差]
 ```
 
----
+### MR3｜愛、忠與制度場域
 
-## 3. 女性身體政治 / Women's Body Politics
-
-### 3.1 Bilingual 概念對照
-- 纏足 (chán zú) = Foot Binding — 傳統女性身體改造
-- 整容 (zhěngróng) = Cosmetic Surgery — 當代身體改造
-- 計劃生育 (jìhuà shēngyù) = One-Child Policy — 國家控制女性生育
-- 身體政治 (shēntǐ zhèngzhì) = Body Politics — 身體作為國家權力目標
-
-### 3.3 袁騰飛式犀利觀察
-> 「纏足——西方人話呢個係『中國女性壓迫象徵』。但係你知唔知，當時女性自己認為纏足係『美』，係『文明』？壓迫有時係被內化嘅——你自己想被壓迫，呢個就係最恐怖嘅壓迫。」
-
-### 3.4 Deep Test Question
-**考試題**：比較纏足同當代中國女性整容——兩者都係對女性身體嘅「改造」。點解兩者都有咁多人參與？呢個揭示咗女性身體政治點樣隨時代變化但係本質不變？
-
-### 3.5 圖解
 ```mermaid
-graph TD
-    A["中國女性身體政治"] --> B["帝制時期：<br/>纏足+束胸"]
-    A --> C["毛澤東時期：<br/>「鐵姑娘」形象"]
-    A --> D["改革開放：<br/>計劃生育+消費主義"]
-    B --> E["身體作為家族榮譽"]
-    C --> F["身體作為國家資源"]
-    D --> G["身體作為消費對象"]
-    style E fill:#FFE66D
-    style F fill:#90EE90
-    style G fill:#FFD700
+flowchart LR
+  A[情感表述] --> D[歷史語境中的女性經驗]
+  B[親屬義務] --> D
+  C[宗教或政治忠誠] --> D
+  E[階級與地域] --> D
+  F[法律與財產] --> D
+  D --> G[協商、遵循或抵抗]
 ```
 
----
+### MR4｜法律改革的時間定位
 
-## 4. 革命與女性 / Revolution and Women
-
-### 4.1 Bilingual 概念對照
-- 女性解放 (nǚxìng jiěfàng) = Women's Liberation — 共產革命目標
-- 革命女性 (gémìng nǚxìng) = Revolutionary Women — 女性作為革命主體
-- 雙重負荷 (shuāngchóng fùhè) = Double Burden — 革命+家務兩份工作
-- 邊緣女性 (biānyuán nǚxìng) = Marginalized Women — 被革命話語忽略
-
-### 4.3 袁騰飛式犀利觀察
-> 「毛澤東話『婦女能頂半邊天』——但係你知唔知，呢句說話最諷刺嘅地方在於：如果女性真係可以頂半邊天，咁點解要特別強調？強調本身，就係因為現實唔係咁。」
-
-### 4.4 Deep Test Question
-**考試題**：比較秋瑾同宋慶齡——兩位都係革命時期重要女性，但係點解秋瑾被視為「革命烈士」，宋慶齡被視為「國母」？呢個區分揭示咗邊個關於女性在革命中嘅位置？
-
-### 4.5 圖解
 ```mermaid
-graph LR
-    A["革命+女性"] --> B["五四女性主義"]
-    A --> C["共產革命女性"]
-    B --> D["個體解放話語"]
-    B --> E["被男性主導"]
-    C --> F["階級解放話語"]
-    C --> G["國家主義收編"]
-    style D fill:#90EE90
-    style G fill:#FFD700
+timeline
+  title 婚姻法制度脈絡
+  1950 : 中華人民共和國婚姻法頒布
+  1980 : 新婚姻法通過
+  1981 : 1980年法開始施行
+  2001 : 1980年法修正
+  2021 : 民法典施行，婚姻家庭編納入民事法典
 ```
 
----
+### MR5｜史料來源與史家推論
 
-## 5. 當代中國女性主義 / Contemporary Chinese Feminism
-
-### 5.1 Bilingual 概念對照
-- 中國女性主義 (zhōngguó nǚxìng zhǔyì) = Chinese Feminism — 本土女性主義話語
-- 女權運動 (nǚquán yùndòng) = Feminist Movement — 街頭+網絡女性運動
-- 第五季權利 (dì wǔ jì quánlì) = Fifth Vagina Rights — 2018年「#MeToo」運動
-- 國族女性主義 (guózú nǚxìng zhǔyì) = State Feminism — 政府主導女性政策
-
-### 5.3 袁騰飛式犀利觀察
-> 「2018年，五名女性行動者因為準備發起『#MeToo』示威而被拘留——呢個事件揭示咗中國女性主義最大嘅困境：當女性主義威脅到國家權力，國家就會出手。但係當女性主義服從國家，佢就變成『國族女性主義』——呢個就係中國女性主義嘅悲劇。」
-
-### 5.4 Deep Test Question
-**考試題**：分析當代中國「#MeToo」運動——點解運動可以喺社交媒體上快速傳播，但係街頭行動被鎮壓？呢個揭示咗乜嘢關於中國言論空間嘅性別政治？
-
-### 5.5 圖解
 ```mermaid
-graph TD
-    A["當代中國女性主義"] --> B["網絡女性主義"]
-    A --> C["街頭女性主義"]
-    B --> D["#MeToo運動"]
-    B --> E["相對容忍"]
-    C --> F["行動被監控"]
-    C --> G["國家打壓"]
-    style E fill:#90EE90
-    style G fill:#FF6B6B
+flowchart TB
+  S[史料] --> P[生產者與目的]
+  P --> M[媒介：手稿、印本、檔案、物件]
+  M --> C[保存、編輯與分類]
+  C --> H[史家提出問題]
+  H --> T[交叉比較不同材料]
+  T --> R[可檢驗的主張]
+  R --> L[標明證據邊界]
 ```
 
----
-
-## 深度自測問題詳解
-
-**Q1-Q5**：中國女性歷史被邊緣化——呢個係雙重邊緣化：被男性歷史學家忽略，被儒家歷史框架压抑。但係女性從來唔係沉默嘅——佢哋喺文學作品、書信、法律案件、藝術品入面留下咗大量痕跡。
-
-**Q6-Q10**：當代中國女性主義——從網絡運動到街頭行動，從「#MeToo」到「國族女性主義」，中國女性主義面臨住一個根本困境：要自由就要抗争，要安全就要服從。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：中國女性歷史時期
-```mermaid
-gantt
-    title 中國女性歷史時期
-    dateFormat  YYYY
-    axisFormat  %Y
-    section 法律地位
-    儒家性別秩序    :200, 1911
-    五四話語    :1915, 1949
-    共產革命話語    :1949, 1976
-    改革開放    :1978, 2024
-    section 身體政治
-    纏足普遍    :1700, 1900
-    廢除纏足    :1900, 1950
-    計劃生育    :1980, 2016
-```
-
-### 圖解 2：儒家性別分工
-```mermaid
-graph TD
-    A["儒家性別分工"] --> B["男性：公共領域"]
-    A --> C["女性：私人領域"]
-    B --> D["政治"]
-    B --> E["經濟"]
-    B --> F["學術"]
-    C --> G["家務"]
-    C --> H["養育"]
-    C --> I["手工"]
-    D --> J["權力"]
-    G --> K["無權力"]
-    style J fill:#FFD700
-    style K fill:#FFB6C1
-```
-
-### 圖解 3：中國女性運動歷史
-```mermaid
-graph TD
-    A["中國女性運動"] --> B["維新時期<br/>女性教育"]
-    A --> C["五四時期<br/>女性解放話語"]
-    A --> D["共產革命<br/>女性動員"]
-    A --> E["改革開放<br/>市場化女性"]
-    A --> F["當代<br/>#MeToo"]
-    B --> G["精英女性"]
-    C --> H["男性主導"]
-    D --> I["國家主義收編"]
-    E --> J["消費主義"]
-    F --> K["雙重打壓"]
-    style K fill:#FF6B6B
-```
-
-### 圖解 4：女性身體控制歷史
-```mermaid
-graph TD
-    A["女性身體控制"] --> B["家族控制"]
-    A --> C["國家控制"]
-    A --> D["市場控制"]
-    B --> E["纏足+包辦婚姻"]
-    C --> F["計劃生育+鐵姑娘"]
-    D --> G["整容+減肥産業"]
-    style F fill:#FF6B6B
-```
-
-### 圖解 5：女性主義史學框架
-```mermaid
-graph TD
-    A["女性主義史學框架"] --> B["受害者框架"]
-    A --> C["能動性框架"]
-    A --> D["交叉性框架"]
-    B --> E["揭示壓迫結構"]
-    C --> F["揭示女性抵抗"]
-    D --> G["階級+性別+種族"]
-    style G fill:#FFD700
-```
-
----
-
-## 總結
-
-**HIST2143 Love and Loyalty** 係一堂逼你質問「邊個嘅歷史」嘅課程。呢個 course 嘅核心價值：
-
-1. **去中心化**：中國歷史唔單止係帝王將相，都係千千萬萬女性嘅生活、情感、掙扎
-2. **批判性方法論**：點解我哋要用男性史學家嘅框架研究女性歷史？點解我哋要用西方理論分析中國？
-3. **當代相關性**：計劃生育、「#MeToo」、性別比例失衡——歷史問題從來未消失
-
-**research-based金句**：
-> 「中國女性歷史——歷史書話你知帝王征戰，但係唔話你知閨房女性幾千年嚟點解日夜紡紗。歷史就係咁：被記低嘅從來係强者，留低沉默嘅從來係大多數。」
-
----
-
-## 延伸閱讀 / Further Reading
-
-1. Ko, Dorothy. *Cinderella's Sisters: A Revisionist History of Footbinding*. Berkeley: University of California Press, 2005.
-2. Mann, Susan. *The Talented Women of the Ming Dynasty*. Cambridge: Cambridge University Press, 2011.
-3. Hershatter, Gail. *Women in China's Long Twentieth Century*. Berkeley: University of California Press, 2007.
-4. Wang, Zheng. *Women in the Chinese Enlightenment: Oral and Textual Histories*. Berkeley: University of California Press, 1999.
-5. Sommer, Matthew. *Sex, Law, and Society in Late Imperial China*. Stanford: Stanford University Press, 2000.
-6. Barlow, Tani E. *The Question of Women in Chinese Feminism*. Durham: Duke University Press, 2004.
-7. Honig, Emily and Xia Yun. "Maoist Mould." *Modern China* 12, no. 2 (1986): 201-231.
-8. Dikötter, Frank. *Sex, Culture and Modernity in China*. London: Hurst, 1995.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 延伸閱讀 / Further reading
+
+- Ko, Dorothy Y. *Cinderella’s Sisters: A Revisionist History of Footbinding*. Berkeley: University of California Press, 2005.[6]
+- Mann, Susan. *Precious Records: Women in China’s Long Eighteenth Century*. Stanford: Stanford University Press, 1997.[7]
+- Sommer, Matthew H. *Sex, Law, and Society in Late Imperial China*. Stanford: Stanford University Press, 2000.[5]
+- Wang, Zheng. *Women in the Chinese Enlightenment: Oral and Textual Histories*. Berkeley: University of California Press, 1999.[8]
+- Li, Ji. *God’s Little Daughters: Catholic Women in Nineteenth-Century Manchuria*. Seattle: University of Washington Press, 2015.[10]
+- Ban Zhao. “Lessons for Women.” Translated by Nancy Lee Swann. In *Pan Chao: Foremost Woman Scholar of China*. New York: Century, 1932.[4]
+
+## References
+
+[1]: https://www.history.hku.hk/people/li-ji "HKU History Department profile of Ji Li"
+[2]: https://arts.hku.hk/wp-content/uploads/2026/02/BA_syl_2025-26.pdf "HKU Bachelor of Arts syllabuses 2025-26"
+[3]: https://chinast.hku.hk/course/SINO2013.html "HKU China Studies SINO2013 course description"
+[4]: https://ccnmtl.columbia.edu/services/dropoff/china_civ_temp/week03/pdfs/banzha1.pdf "Ban Zhao Lessons for Women translated by Nancy Lee Swann"
+[5]: https://www.sup.org/books/asian-studies/sex-law-and-society-late-imperial-china "Matthew H. Sommer Sex, Law, and Society in Late Imperial China"
+[6]: https://www.chinafile.com/library/books/Cinderellas-Sisters "Dorothy Ko Cinderella’s Sisters book profile"
+[7]: https://books.google.com/books/about/Precious_Records.html?id=3F7qAAAAMAAJ "Susan Mann Precious Records"
+[8]: https://books.google.com/books/about/Women_in_the_Chinese_Enlightenment.html?id=0HKgQgAACAAJ "Wang Zheng Women in the Chinese Enlightenment"
+[9]: https://www.cecc.gov/resources/legal-provisions/marriage-law-of-the-peoples-republic-of-china-amended "Marriage Law of the People’s Republic of China Chinese and English text"
+[10]: https://uwapress.uw.edu/book/9780295741758/gods-little-daughters/ "Ji Li God’s Little Daughters"
+[11]: https://www.bannedthought.net/China/MaoEra/Women-Family/MarriageLawOfThePRC-1950-OCR-sm.pdf "1950 Marriage Law of the People’s Republic of China scan"

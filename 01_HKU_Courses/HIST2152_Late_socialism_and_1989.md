@@ -1,807 +1,209 @@
 # HIST2152 — 晚期社會主義與1989革命 / Late Socialism and the 1989 Revolutions
 
-/** HKU | 6 credits | Instructor: Oscar Sanchez-Sibony */
+**HKU History | Course taught by Oscar Sanchez-Sibony** ([HKU staff and course listing](https://www.history.hku.hk/people/oscar-sanchez-sibony))
 
----
+## 課程定位與學習成果 | Course focus and outcomes
 
-## 問題 1：5 個核心心智模型
+本指南以晚期社會主義的制度、日常生活與跨國關係為背景，追問1989年東歐政權轉型為何發生、何以呈現不同路徑，以及「革命」一詞能否概括談判、群眾動員與暴力並存的經驗。它是自學課程指南，不是官方週次大綱；HKU公開頁面確認課名與授課者，但未列出本指南所設的週次安排。[1]
 
-### 1. 晚期社會主義的定義——共產主義為何走向崩潰？（Late Socialism: Why Did Communism Collapse?）
-**定義**: 「晚期社會主義」（Late Socialism）指1960-1980年代蘇聯和東歐共產主義制度的歷史階段。學者研究這個時期的結構性矛盾——經濟停滯、合法性危機、民族主義復活——如何最終導致了1989年的崩潰。
+This guide treats late socialism through institutions, everyday life, and transnational relations. It asks why Eastern European regimes changed in 1989, why pathways differed, and whether “revolution” can encompass negotiation, mass mobilization, and violence. This is a self-study guide, not an official weekly syllabus; HKU confirms the course title and instructor but does not publish the sequence proposed here.[1]
 
-**學者**:
-- **Martin Malia** — *The Soviet Tragedy: A History of Socialism in Russia* (1994)
-- **Stephen Kotkin** — *Magnetic Mountain: Stalinism as a Civilization* (1995)
-- **Vladimir Tismăneanu** — *Stalinism for All Seasons: Political Culture in Romania* (2003)
-- **Mark Kramer** — "The Collapse of the Soviet Union" *Journal of Cold War Studies* (2003)
-- **Gorbachev** — *Perestroika* (1987)
+完成本課後，學習者應能：分析社會主義經濟與合法性的互動；比較波蘭、匈牙利、東德、捷克斯洛伐克及羅馬尼亞的政治轉型；辨識改革者、反對派、群眾與外部力量的能動性；以第一手材料檢驗事後回憶；並比較1990年代轉型與記憶政治的不同詮釋。
 
-**驗證**: 1985年戈巴契夫上台後，開始推行glasnost（開放）和perestroika（重建）改革。1991年聖誕節，蘇聯正式解體——從戈巴契夫改革到蘇聯解體，只有6年。
+By the end, learners should be able to analyze the relationship between socialist political economy and legitimacy; compare transitions in Poland, Hungary, East Germany, Czechoslovakia, and Romania; assess the agency of reformers, opposition groups, crowds, and external actors; test retrospective accounts against contemporary documents; and compare interpretations of post-1989 transition and memory politics.
 
-**歷史事件**:
-- **1968年8月20日**: 布拉格之春——蘇聯坦克入侵捷克斯洛伐克
-- **1979年12月24日**: 蘇聯入侵阿富汗——陷入10年戰爭泥沼
-- **1985年3月11日**: 戈巴契夫成為蘇聯領導人
-- **1986年2月**: 戈巴契夫提出「公開性」（glasnost）
-- **1987年**: 提出「重建」（perestroika）
+## 5MM：核心心智模型 | Five mental models
 
-### 2. 1989年革命的比較分析——五個國家，五種結局（The 1989 Revolutions: Five Countries, Five Outcomes）
-**定義**: 1989年東歐革命不是單一事件，而是多個國家在不同條件下的群眾運動的集合。波蘭、匈牙利、東德、捷克、羅馬尼亞——每個國家的革命路径、速度和結局都不同。
+### 1. 受管理的稀缺與制度韌性 | Managed scarcity and institutional resilience
 
-**學者**:
-- **Padraig O'Donogue** — research on 1989 revolutions
-- **Tony Judt** — *Postwar: A History of Europe Since 1945* (2005)
-- **Gale Stokes** — research on Eastern European history
-- **Vladimir Tismăneanu** — research on Eastern European communism
+晚期社會主義不能只用「經濟崩潰」概括。計劃與行政配給造成短缺及等待，但非正式交換、家庭網絡與官僚協商也讓制度運作下去。Kornai《The Economics of Shortage》(1980)分析短缺如何成為制度性現象；Verdery《What Was Socialism, and What Comes Next?》(1996)則提醒，社會主義的政治與日常生活不能被簡化成單一經濟模型。[2] [11]
 
-**驗證**: 波蘭團結工會（Solidarność）成立於1980年，是東歐第一個獨立的工會組織；匈牙利在1956年革命失敗後，成為東歐最「自由化」的國家；羅馬尼亞是1989年唯一以暴力方式推翻政權的國家。
+“Economic collapse” alone cannot explain late socialism. Planning and administrative allocation generated shortages and queues, while informal exchange, household networks, and bureaucratic bargaining also helped the system function. Kornai’s *The Economics of Shortage* (1980) analyzes shortage as a systemic phenomenon; Verdery’s *What Was Socialism, and What Comes Next?* (1996) cautions against reducing socialist politics and everyday life to one economic model.[2] [11]
 
-**歷史事件**:
-- **1989年2-6月**: 波蘭圓桌會議——共產黨與團結工會達成協議
-- **1989年8月19日**: 匈牙利開放與奧地利邊界——東德人大量出走
-- **1989年9月4日**: 萊比錫星期一示威——每週持續到柏林牆倒塌
-- **1989年11月9日**: 柏林牆倒塌
-- **1989年12月25日**: 齊奧塞斯庫被處決——羅馬尼亞革命
+### 2. 改革的回饋效應 | Reform’s feedback effects
 
-### 3. 「社會主義新人」——共產主義如何改造人性？（The "New Socialist Person"）
-**定義**: 共產主義政權試圖通過教育、宣傳和群眾運動，建立「社會主義新人」——一個擺脫了資產階級意識形態、自私自利和宗教迷信的「新人類」。這個烏托邦工程的失敗，揭示了共產主義意識形態的根本缺陷。
+改革可能增加治理能力，也可能削弱舊有控制。公開討論讓民眾重新評價歷史與當權者；經濟重組則改變利益分配，卻未必迅速改善供應。戈巴契夫在1988年聯合國演說談及「選擇自由」，而1989年的內部會議文件顯示，蘇聯領導層不願以武力替東歐政權續命；這是政策選擇與情勢限制交會的證據，不是單一原因論。[3][4]
 
-**學者**:
-- **Katherine Hagedorn** — *Divine Utterances* (2000)
-- **Stephen Kotkin** — *Magnetic Mountain* (1995)
-- **Sheila Fitzpatrick** — *The Russian Revolution* (2008)
-- **Katherine B. Eastwood** — research on Soviet education
+Reform could improve governing capacity while weakening established controls. Public debate enabled citizens to reassess history and rulers; economic restructuring altered interests without necessarily improving supplies quickly. Gorbachev’s 1988 UN address spoke of freedom of choice. Internal records from 1989 show Soviet leaders unwilling to preserve East European regimes by force. Together these reveal a meeting of policy choice and constraint, not a single-cause explanation.[3][4]
 
-**驗證**: 蘇聯宣傳中的「蘇聯新人」形象——勤勞、集體主義、無私奉獻。但在現實中，「第二經濟」（黑市）蓬勃發展，普通蘇聯人需要靠腐敗和投機才能維持生計。
+### 3. 談判、群眾動員與非暴力 | Negotiation, mobilization, and nonviolence
 
-### 4. 「第二經濟」——社會主義制度下的影子經濟（The Second Economy）
-**定義**: 計劃經濟無法有效配置資源的結構性缺陷，催生了「第二經濟」（黑市、影子經濟）。這個「影子經濟」既是社會主義制度失敗的證據，也是普通蘇聯人維持生計的必要手段。
+「和平轉型」不是自動發生。波蘭圓桌談判把多年反對運動與政權內部分歧轉成制度協議；東德示威與外流使危機公開化；捷克斯洛伐克的領導層也曾考慮鎮壓，後來認為國際支持不可恃。Kennedy〈Contingencies and the Alternatives of 1989〉(1999)強調偶然性與談判實作；這比把1989說成必然勝利更能解釋脆弱的妥協。[4][5]
 
-**學者**:
-- **Jane Burbank** — *Russian Peasants Go to Court* (2004)
-- **Gerald D. Suttles** — research on Soviet underground economy
-- **Peter J. Stavrakis** — research on Soviet economy
+“Peaceful transition” was not automatic. Poland’s Round Table converted years of opposition and divisions within the regime into an institutional agreement. East German demonstrations and emigration made the crisis visible. Czechoslovak leaders considered repression, then judged that international support could not be counted on. Kennedy’s article “Contingencies and the Alternatives of 1989” (1999) foregrounds contingency and the work of negotiation, explaining fragile compromise better than a story of inevitable victory.[4][5]
 
-**驗證**: 蘇聯的國營商店經常缺貨，但黑市供應充足。一瓶伏特加在國營商店賣3盧布，在黑市可能賣10盧布——這種價格差異揭示了計劃經濟的根本問題。
+### 4. 國家差異：不是一條「東歐道路」 | National variation, not one “Eastern European path”
 
-### 5. 記憶與遺忘——後共產主義社會如何處理共產主義歷史？（Memory and Forgetting）
-**定義**: 1989年後，東歐各國如何處理共產主義歷史？有些國家（如波蘭、捷克）進行了「清算過去」（lustration）運動；有些國家（如德國）選擇了統一和融合；俄羅斯則在普京時代重新肯定了蘇聯的「歷史功績」。
+波蘭先有團結工會與部分自由選舉；匈牙利由黨內改革與邊境政策推進；東德政權面對出走與示威，11月9日邊境規定混亂地宣布開放；捷克斯洛伐克群眾動員迅速擴大；羅馬尼亞則出現致命鎮壓與齊奧塞斯庫夫婦遭處決。Ekiert《The State Against Society》(1996)提供比較制度分析。各案共同受蘇聯不干預影響，卻不能互相替代。[5][6]
 
-**學者**:
-- **Timothy Garton Ash** — *The File: A Personal History* (1999); *The Magic Lantern* (1990)
-- **Milan Kundera** — "The Tragedy of Central Europe" (1984)
-- **István Deák** — research on post-communist memory
+Poland had Solidarity and partially free elections; Hungary changed through party reform and border policy; East Germany faced emigration and protest before travel rules were confusedly announced open on November 9; Czechoslovak mobilization expanded rapidly; Romania saw lethal repression and the execution of Nicolae and Elena Ceaușescu. Ekiert’s *The State Against Society* (1996) offers comparative institutional analysis. The cases shared the impact of Soviet non-intervention but are not interchangeable.[6][13]
 
-**驗證**: 德國統一後，東德公民（"Ossis"）長期被西德公民（"Wessis"）視為「二等公民」——這種身份鴻溝到今天仍然存在，體現在政治投票行為上（東德人更傾向於投票給AfD等極右政黨）。
+### 5. 革命之後：轉型與記憶的政治 | After revolution: transition and the politics of memory
 
----
+1989之後並沒有單一的「回歸正常」。私有化、國家能力、社會保障與檔案開放的路徑各異；當事人亦爭論談判是否寬縱舊菁英、清算是否公平。比較研究需把制度設計和生活經驗並置，避免把後來的政治結果倒推成1989必然的起點。Verdery (1996)及Garton Ash《The File》(1997)可引導這類閱讀。[7]
 
+There was no single “return to normal” after 1989. Privatization, state capacity, social protection, and access to secret-police files took different paths. Participants disputed whether negotiation spared old elites and whether lustration was fair. Compare institutional design with lived experience instead of projecting later political outcomes backward as inevitable in 1989. Verdery (1996) and Garton Ash’s *The File* (1997) help frame this inquiry.[7]
 
+## 3DG：三項史學分歧 | Three historiographical debates
 
-### Key equations (S.I. units where applicable)
+### A. 結構危機還是政治偶然？ | Structural crisis or political contingency?
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+結構取向指出經濟困境、合法性消耗與帝國控制成本限制了政權選擇；偶然性取向則追問領導人的決策、談判破裂風險與群眾策略如何改變結果。Kennedy (1999)以波蘭談判說明和平並非預定；Kornai (1980)有助辨識制度性經濟壓力。較佳解釋須說明兩者如何相互作用，而非只選一邊。[2][5]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+Structural accounts emphasize economic difficulty, depleted legitimacy, and the costs of imperial control. Contingency-centered accounts ask how leaders’ decisions, risks of negotiation failure, and protest strategy altered outcomes. Kennedy (1999) shows why Poland’s peaceful transition was not predetermined; Kornai (1980) helps identify systemic economic pressures. A strong explanation shows how these forces interacted.[2][5]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### B. 「人民革命」還是菁英協商？ | Popular revolution or elite negotiation?
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+談判與選舉協議解釋了制度轉換的形式；罷工、街頭集會、教會與獨立組織則解釋了為何政權面臨談判壓力。將其二分會遮蔽群眾與菁英的相互依賴。讀者可比較圓桌協議條文與6月選舉結果，再以秘密會議紀錄檢視共產黨領導層如何理解失利。[4][8]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+Negotiations and electoral agreements explain the form of institutional change; strikes, demonstrations, churches, and independent organizations explain the pressure to negotiate. Treating these as opposites hides their interdependence. Compare the Round Table provisions with June’s election results, then use confidential party records to study how Communist leaders interpreted defeat.[4][8]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### C. 轉型正義：問責還是政治排除？ | Transitional justice: accountability or political exclusion?
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+支持審查者認為，揭露秘密警察合作可建立信任並保護民主制度；批評者指出，檔案可能不完整，程序也可能把未經充分證明的指控轉成公職禁令。德國聯邦檔案館說明，Stasi檔案保存及查閱由專門檔案機構負責，個人依法可查閱自身檔案；比較時應追問法律標準、申訴程序、檔案可信度與受影響者的聲音，而不把各國政策一概稱為「清算」。[12]
 
-## 問題 2：3 個根本分歧
+Advocates of lustration argue that exposing secret-police collaboration can build trust and protect democracy. Critics note incomplete files and the risk of turning inadequately tested allegations into bans on public employment. The German Federal Archives’ Stasi Records Archive documents the institutional framework for access. Compare legal standards, appeal procedures, reliability of files, and affected people’s voices rather than labeling all national policies “purges.”[12]
 
-### 分歧 1：戈巴契夫改革——加速崩潰 vs 歷史必然？
-**A方（偶然論）**: 如果戈巴契夫不推行glasnost，蘇聯可能繼續存活——他的改革釋放了民族主義和民主運動的洪水猛獸，最終摧毀了帝國。
+## 10Q：深度問題 | Ten deep questions
 
-**B方（結構主義）**: 蘇聯經濟模式根本不可持續，無論戈巴契夫是否改革，蘇聯都會崩潰——glasnost只是加速了不可避免的結局。
+1. 晚期社會主義的短缺如何同時削弱政權、又促成非正式適應？用 Kornai (1980) 與一項日常生活史料回答。 / How did shortage both weaken regimes and encourage informal adaptation? Use Kornai (1980) and one source on everyday life.
+2. 為何1980年團結工會的出現，不能直接等同1989年的政權更替？ / Why should Solidarity’s emergence in 1980 not be equated directly with regime change in 1989?
+3. 戈巴契夫的「不干預」政策如何改變東歐領導層對鎮壓成本的估算？ / How did Gorbachev’s non-intervention policy change East European leaders’ estimates of the costs of repression?
+4. 比較波蘭圓桌談判與匈牙利轉型：談判代表性及制度讓步各有何限制？ / Compare Poland’s Round Table and Hungary’s transition: what constrained representation and institutional concessions?
+5. 柏林牆於1989年11月9日開放，是群眾壓力的結果、行政失誤，還是兩者交互作用？ / Was the opening of the Berlin Wall on 9 November 1989 a result of popular pressure, administrative error, or both?
+6. 羅馬尼亞的暴力是否只因齊奧塞斯庫拒絕改革？還有哪些國家機器與革命後權力競爭因素？ / Was violence in Romania due only to Ceaușescu’s refusal to reform? What roles did state institutions and post-revolutionary power struggles play?
+7. 秘密警察檔案可以證明什麼，又不能單獨證明什麼？ / What can secret-police files establish, and what can they not establish by themselves?
+8. 1989年的反對運動是否有共同綱領？比較工會、教會、知識分子與地方群眾的目標。 / Did opposition movements share a program? Compare the aims of unions, churches, intellectuals, and local crowds.
+9. 私有化與市場改革如何重分配資產、風險與社會保障？選一國用具體政策分析。 / How did privatization and market reform redistribute assets, risks, and social protection? Analyze one country’s policies.
+10. 「1989年革命」這個總稱是否遮蔽了國家差異、未完成的轉型及羅馬尼亞暴力？ / Does the label “1989 revolutions” obscure national differences, unfinished transitions, and violence in Romania?
 
-**核心問題**: 歷史中，結構性力量和個人選擇哪個更重要？
+## 5DD：深度研讀 | Five deep dives
 
-### 分歧 2：1989年革命——人民力量 vs 結構性崩潰？
-**A方（人民力量論）**: 群眾上街推翻政權，代表了人民的意志——1989年是東歐人民的勝利。
+### 1. 波蘭：談判作為革命技術 | Poland: negotiation as a technology of revolution
 
-**B方（結構主義）**: 共產主義制度早就崩潰，群眾只是趁火打劫——沒有戈巴契夫的改革和蘇聯的撤軍，群眾運動不可能成功。
+1989年2月6日，政府與團結工會代表正式展開圓桌會談；4月4日簽署協議，安排部分自由選舉與新設參議院。6月4日選舉中，團結工會候選人在可競逐席位取得壓倒性勝利。美國國務院歷史辦公室的事件敘述可供建立時序；國家安全檔案館公布的6月5日黨內會議紀錄，則呈現共產黨領導人的震驚。用兩種材料互證，能看見協議設計與結果之間的落差。[4][8]
 
-**核心問題**: 歷史是「由人民創造的」，還是「由結構力量決定的」？
+Formal Round Table talks between government and Solidarity representatives began on February 6, 1989. The agreement signed on April 4 provided for partially free elections and a newly created Senate. On June 4, Solidarity candidates won overwhelmingly in the seats open to competition. The State Department historian’s account establishes chronology; the National Security Archive’s June 5 party meeting record reveals Communist leaders’ shock. Reading them together shows the gap between institutional design and outcome.[4][8]
 
-### 分歧 3：共產主義遺產——清算 vs 融合？
-**A方（清算論）**: 共產主義罪行必須被清算——真相委員會、檔案開放、「清算法」（lustration）都是必要的。
+### 2. 匈牙利：改革、邊界與記憶 | Hungary: reform, borders, and memory
 
-**B方（融合論）**: 過去的創傷需要時間愈合——過度的清算會撕裂社會，德國統一模式是更好的選擇。
+匈牙利改革不是單一開放邊界的瞬間。黨內變化、圓桌談判、重新安葬1956年革命領袖納吉，以及1989年邊境政策，共同改寫政權正當性。國家安全檔案館所藏1989年7月戈巴契夫與匈牙利領導人會談紀錄，可用來研究改革者如何評估過去與黨的存續；須將領導層文件與民眾及流亡者記錄對讀。[4][6]
 
-**核心問題**: 後共產主義社會如何處理共產主義的歷史遺產？
+Hungary’s transition was not a single moment of opening the border. Party change, Round Table negotiations, the reburial of 1956 leader Imre Nagy, and 1989 border policy together altered the regime’s legitimacy. A July 1989 record of Gorbachev’s meeting with Hungarian leaders, published by the National Security Archive, helps examine how reformers assessed the past and the party’s survival. Compare elite records with accounts by citizens and exiles.[4][6]
 
----
+### 3. 東德：出走、示威與邊界事件 | East Germany: emigration, protest, and the border moment
 
-## 問題 3：10 個深度問題
+東德危機由出走、街頭示威與領導層失去控制交織而成。11月9日，政府發言人對新旅行規定作出即時而錯誤的公開說明，群眾隨即湧向邊境；此後開放成為政治事實。閱讀當日新聞發布會紀錄或影像，並與Stasi文件及公民口述史比較，辨別事前政策、臨場失誤與事後記憶。[6][9]
 
-1. **1989年東歐革命**：波蘭、匈牙利、東德、捷克、羅馬尼亞——五個國家五種結局。點解差異咁大？用「結構vs能動性」（structure vs agency）框架分析。
+East Germany’s crisis combined emigration, street protest, and the leadership’s loss of control. On November 9, a government spokesperson gave an immediate but mistaken public account of new travel rules, and crowds went to the border. Opening then became a political fact. Read the press conference record or footage alongside Stasi records and oral histories to distinguish prior policy, real-time error, and later memory.[6][9]
 
-2. **柏林牆**：東德人民點解要建牆阻止自己人離開？呢個决定最終係失敗但係點解當時認為係成功？1961年建牆到1989年倒牆，點解同一個制度會有咁截然不同的命運？
+### 4. 捷克斯洛伐克與羅馬尼亞：比較鎮壓選擇 | Czechoslovakia and Romania: comparing choices about repression
 
-3. **布拉格之春（1968年）**：杜布切克提出「有人性的社會主義」——呢種路線與蘇聯模式有乜嘢根本差異？蘇聯點解要坦克鎮壓？呢個决定對東歐各國有乜嘢長期影響？
+捷克斯洛伐克共產黨中央委員會11月24日會議紀錄呈現其不採取大規模暴力鎮壓的理由，包括無法再依賴社會主義盟國支持。羅馬尼亞則於12月發生致命鎮壓，12月25日齊奧塞斯庫夫婦遭處決。比較兩案時，分開分析警軍服從、統治菁英分裂、街頭動員及資訊流動；不要把「和平」或「暴力」當成民族性格。[4][6]
 
-4. **蘇聯入侵阿富汗（1979年）**：點解蘇聯要入侵阿富汗？呢場10年戰爭點解最終以蘇聯撤軍結束？阿富汗點解被稱為「帝國的坟墓」？
+The Czechoslovak Communist Party’s November 24 Central Committee record lists reasons against large-scale violent repression, including the inability to rely on socialist allies. Romania experienced deadly repression in December; Nicolae and Elena Ceaușescu were executed on December 25. Compare military and police compliance, elite division, street mobilization, and information flows. Do not explain “peace” or “violence” as national character.[4][6]
 
-5. **戈巴契夫**：佢係歷史罪人定係悲劇英雄？佢嘅改革最終摧毁咗蘇聯，但係如果唔改革又會點？佢嘅改革路線（glasnost + perestroika）與史太林、赫魯曉夫時期有乜嘢連續性和斷裂？
+### 5. 檔案、記憶與轉型正義 | Archives, memory, and transitional justice
 
-6. **東德日常生活**：在史達林主義體制下，普通東德人嘅日常生活係點嘅？Stasi（國家安全部）嘅監控系統如何影響咗普通人嘅私人生活？呢種監控嘅規模有幾大？
+德國統一後，東德國家安全部（Stasi）檔案的保存與公眾查閱形成獨特制度。Garton Ash《The File》(1997)把個人經驗與檔案材料並置；聯邦檔案館的Stasi檔案制度說明有助理解知識生產。讀者可選一份文件，標出記錄者、被記錄者、制度目的、語境與缺漏，再討論公開檔案是否等於完整真相。[7][9]
 
-7. **「共產主義受害者」**：點解唔同國家對共產主義歷史處理方式差咁遠？波蘭有清算法，匈牙利有博物館，但係俄羅斯有普京。呢啲唔同嘅處理方式如何影響咗各國嘅民主轉型？
+After German unification, preservation and public access to East German Ministry for State Security (Stasi) records developed into a distinctive institutional arrangement. Garton Ash’s *The File* (1997) places personal experience beside documentary evidence; The Federal Archives’ Stasi Records Archive describes the institution and access framework. Select one file and identify recorder, subject, institutional purpose, context, and omissions; then ask whether access to a file equals complete truth.[7][9]
 
-8. **從共產主義到資本主義**：點解俄羅斯/東歐平民大約在90年代生活水平下降？「震療法」（shock therapy）究竟係邊個諗出嚟？Jeffrey Sachs點解最終被俄羅斯精英鄙視？
+## 10SL：史料研讀與解答 | Ten source labs with model answers
 
-9. **1989年對今日的影響**：2014年烏克蘭廣場革命、2022年俄羅斯入侵烏克蘭——呢啲事件與1989年東歐革命有乜嘢歷史聯繫？冷戰結束後歐洲安全格局點解最終走向衝突？
+每題先讀指定史料，再寫一段約150–250字的中英分析。答案是論證方向，不是唯一解釋。 / Read the named source first, then write a 150–250-word bilingual analysis. The model answer gives a line of argument, not the only possible interpretation.
 
-10. **如果你係東德人**：1989年11月9日走過柏林牆——你第一個感覺係乜嘢？解脫？恐懼？失落？定係興奮？呢種「統一後的失落感」點解在東德人中如此普遍？
+1. **波蘭圓桌協議，1989-04-04。** 讀協議條款，指出制度妥協。**示範解答：** 部分自由選舉把反對派納入制度，同時保留執政黨過渡安排；協議既是突破，也是受限的權力分享。 / Identify the institutional compromise. **Model:** Partially free elections incorporated the opposition while preserving transitional arrangements for the ruling party. The agreement was both an opening and constrained power-sharing.[4][8]
+2. **波蘭共產黨中央委員會紀錄，1989-06-05。** 它如何表達選舉失利？**示範解答：** 領導人承認黨與群眾疏離，並震驚於候選人落敗；這是危機當下的內部反應，不可直接當作全體選民動機。 / How does it represent defeat? **Model:** Leaders acknowledged distance from the masses and shock at candidate losses. It records an internal reaction, not voters’ motives as a whole.[8]
+3. **戈巴契夫—格羅斯會談備忘錄，1989-03-23至24日。**「不干預」有何界限？**示範解答：** 文件呈現反對軍事介入與希望維持社會主義穩定並存；政策語言中的矛盾提醒我們，克里姆林宮並非從一開始便支持所有結果。 / What limits accompanied non-intervention? **Model:** Opposition to military intervention coexisted with a desire to preserve socialist stability; the record shows Moscow did not initially endorse every possible outcome.[4]
+4. **匈牙利領導層會談報告，1989-07-24至25日。** 過去如何影響政權正當性？**示範解答：** 領導人擔心1956年記憶會削弱黨的信任；此材料說明精英認知，仍須與紀念活動及民眾材料互證。 / How did the past affect legitimacy? **Model:** Leaders feared that memories of 1956 weakened trust in the party. This reveals elite perceptions and should be compared with public commemorations and citizen accounts.[4]
+5. **Chernyaev日記，1989-11-10。** 分析當下觀察與事後知識的差異。**示範解答：** 日記記錄牆倒翌日的個人感受，價值在於時間接近；作者身為克里姆林宮顧問，視角仍屬精英內部。 / Distinguish contemporary observation from hindsight. **Model:** The entry captures a reaction the day after the Wall opened, but its author’s Kremlin position makes it an elite perspective.[4]
+6. **捷克斯洛伐克中央委員會演說，1989-11-24。** 為何不鎮壓？**示範解答：** 文件提到國際支持不再可靠、強硬手段效果有限及外部反應；它揭示決策者的評估，不能證明所有部隊都拒絕服從。 / Why not repress? **Model:** It cites unreliable international backing, limited efficacy, and likely external reaction. It reveals decision-makers’ assessment, not that every unit would have disobeyed.[4]
+7. **Reagan於柏林演說，1987-06-12。** 如何區分修辭與因果？**示範解答：** 演說是美國政策宣示與冷戰公共語言的一手材料；不能單憑一句口號推論其導致兩年後邊界開放。 / Separate rhetoric from causation. **Model:** The speech is primary evidence for US policy rhetoric, not proof that one slogan caused the border opening two years later.[10]
+8. **Gorbachev聯合國演說，1988-12-07。**「選擇自由」傳達什麼？**示範解答：** 對外演說建立政策訊號，須與蘇軍部署、外交接觸和東歐領導層反應合讀，不能把公開語言等同執行結果。 / What did “freedom of choice” signal? **Model:** The speech signaled policy; compare it with deployments, diplomacy, and East European responses rather than equating words with outcomes.[3]
+9. **1989年11月9日東德記者會紀錄。** 偶發失誤如何變成制度轉折？**示範解答：** 行政公告的模糊性與群眾即時行動相遇，迫使邊防人員應對；解釋須同時包括制度危機與現場互動。 / How did an error become a turning point? **Model:** Ambiguous communication met immediate public action and forced border guards to respond; explanation needs both systemic crisis and interaction on the ground.[6]
+10. **Stasi檔案個案。** 建立來源批判表。**示範解答：** 記錄是監控制度的產物，可能混有線人推測、官僚目的與缺漏；以其他文件、當事人陳述及時間線交叉核對，才可評估可信度。 / Build a source-criticism record. **Model:** A file is produced by surveillance and may mix informant speculation, bureaucratic aims, and omissions. Cross-check with other documents, testimony, and chronology.[7][9]
 
----
+## 5MR：歷史圖表 | Five history diagrams
 
-# 核心心智模型深化（中英對照）
-
-## 1. 共產主義崩潰原因
-
-### 1.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Glasnost | 開放 | 戈巴契夫改革核心 |
-| Perestroika | 重建 | 經濟體制改革 |
-| Decommunization | 去共產主義化 | 後共產主義清算運動 |
-| Lustration | 清算法 | 禁止前共產黨員任公職 |
-
-### 1.2 學者陣容
-- **Martin Malia**（加州大學柏克萊分校）: 蘇聯史專家，「蘇聯悲劇」的經典敘述者
-- **Stephen Kotkin**（普林斯頓大學）: 史達林主義研究權威
-- **Timothy Garton Ash**（牛津大學）: 東歐1989年革命的見證者和研究者
-
-### 1.3 袁騰飛式犀利觀察
-> 共產主義最搞笑嘅地方——就係佢哋成日話要建立「無階級社會」，但係最後建立起嚟嘅係人類歷史上最大嘅階級歧視：黨員 vs 普通人民！而且仲用槍嚟維持呢個「平等」！
-
-蘇聯共產黨員約佔總人口的7%，但享受著普通蘇聯人無法想像的特權：特供商店、特殊醫療、進口汽車、國外度假別墅。
-
-呢個就係共產主義最深刻嘅矛盾：**它承諾平等，但創造了人類歷史上最嚴格的階級制度。**
-
-### 1.4 Deep Q
-**深度問題**: 如果蘇聯沒有戈巴契夫的改革，蘇聯還能存活多久？經濟結構性危機是否必然導致崩潰？
-
-### 1.5 圖解
+### 1. 事件時間線 | Chronology
 ```mermaid
-graph TD
-    A[共產主義崩潰原因<br/>Causes of Communist Collapse] --> B[經濟停滯<br/>計劃經濟無效率]
-    A --> C[合法性危機<br/>宣傳與現實差距]
-    A --> D[民族問題<br/>蘇聯加盟共和國]
-    A --> E[外部壓力<br/>冷戰軍備競賽]
-    A --> F[戈巴契夫改革失控<br/>glasnost釋放洪水猛獸]
-    
-    B --> G[1970s-80s: 經濟增長停滯<br/>Technology gap widens<br/>技術差距擴大]
-    C --> G
-    D --> G
-    E --> G
-    
-    G --> H[1985-91: 改革失敗]
-    H --> I[蘇聯解體 1991年12月25日]
-    
-    style I fill:#c00,color:#fff
-    style A fill:#f96
+timeline
+    title 東歐轉型：1980–1991 / Eastern Europe: 1980–1991
+    1980 : 波蘭團結工會成立 / Solidarity formed in Poland
+    1981 : 波蘭戒嚴 / Martial law in Poland
+    1985 : 戈巴契夫成為蘇共總書記 / Gorbachev becomes CPSU General Secretary
+    1989 : 波蘭談判與選舉、多國政權轉型 / Polish talks and elections, transitions across the region
+    1989-11-09 : 柏林牆開放 / Berlin Wall opens
+    1989-12-25 : 齊奧塞斯庫夫婦遭處決 / Ceaușescus executed
+    1991-12-26 : 蘇聯正式解體 / Soviet Union formally dissolved
 ```
 
----
-
-## 2. 1989年革命的結構
-
-### 2.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Velvet Revolution | 天鵝绒革命 | 捷克斯洛伐克非暴力革命 |
-| Solidarity | 團結工會 | 波蘭獨立工會 |
-| Monday Demonstrations | 星期一示威 | 萊比錫群眾運動 |
-| Fall of the Wall | 柏林牆倒塌 | 1989年11月9日 |
-
-### 2.2 學者陣容
-- **Padraig O'Donogue**（東歐歷史）: 1989年革命比較研究
-- **Tony Judt**（紐約大學）: 《戰後：歐洲歷史》作者
-- **Gale Stokes**（萊斯大學）: 東歐共產主義研究
-
-### 2.3 袁騰飛式犀利觀察
-> 1989年天鵝绒革命最神奇嘅地方——佢竟然係和平的！波蘭、匈牙利、捷克斯洛伐克，數百萬人上街，但係竟然冇流一滴血（除了羅馬尼亞）。
-
-呢種「天鵝绒」式的轉變，點解可能？
-
-答案係：**因為蘇聯唔再願意坦克鎮壓了。**
-
-戈巴契夫明確表示：蘇聯唔會再用軍事手段干預東歐事務。呢個決定改變了一切——東歐共產黨知道，如果群眾上街，他們唔會有蘇聯坦克撐腰了。
-
-所以你看，1989年革命的「和平」唔係因為群眾太善良，而係因為獨裁者知道遊戲已經結束了。
-
-### 2.4 Deep Q
-**深度問題**: 羅馬尼亞1989年革命的暴力——齊奧塞斯庫被處決——點解與其他東歐國家的「天鵝绒」結局如此不同？羅馬尼亞革命背後有沒有外部力量的支持？
-
-### 2.5 圖解
+### 2. 多重因果，而非單因崩潰 | Multiple causes, not monocausal collapse
 ```mermaid
-graph LR
-    A[1989年東歐革命連鎖反應] --> B[波蘭<br/>圓桌會議<br/>Feb-June 1989]
-    B --> C[匈牙利<br/>開放邊境<br/>Aug 19 1989]
-    C --> D[東德人經匈牙利<br/>涌入西德<br/>Aug-Oct 1989]
-    D --> E[萊比錫星期一示威<br/>Sept 4 onwards<br/>1000→300,000人]
-    E --> F[柏林牆倒塌<br/>Nov 9 1989]
-    F --> G[捷克天鵝绒革命<br/>Nov 17 onwards]
-    F --> H[羅馬尼亞暴力革命<br/>Dec 16-25<br/>獨裁者被處決]
-    
-    style F fill:#9f6
-    style H fill:#c00,color:#fff
+flowchart TD
+    A[經濟困境與短缺<br/>Economic strain and shortage] --> E[政權選擇受限<br/>Constrained regime choices]
+    B[合法性與歷史記憶<br/>Legitimacy and historical memory] --> E
+    C[反對組織與群眾動員<br/>Opposition and mobilization] --> F[談判或鎮壓的抉擇<br/>Negotiation or repression]
+    D[蘇聯不再軍事干預<br/>Soviet non-intervention] --> F
+    E --> F
+    F --> G[不同國家路徑<br/>Divergent national outcomes]
+    G --> H[制度轉型與新衝突<br/>Transitions and new conflicts]
 ```
 
----
-
-## 3. 東德日常生活與Stasi監控
-
-### 3.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Stasi | 國家安全部 | 東德秘密警察 |
-| Ossi | 東德人 | 統一後的標籤 |
-| Wessi | 西德人 | 統一後的標籤 |
-| Nomenklatura | 官僚階層 | 共產黨特權階級 |
-
-### 3.2 學者陣容
-- **Timothy Garton Ash**（牛津大學）: 《檔案》作者，東歐秘密警察檔案研究者
-- **Mary Fulbrook**（倫敦大學）: 德國歷史學家
-
-### 3.3 袁騰飛式犀利觀察
-> Stasi（東德國家安全部）最恐怖嘅地方——唔係佢嘅暴力，而係佢嘅效率。
-
-91,000名全職員工，加上189,000名線人，監控著1,600萬人口的東德。呢個比例意味著：每170個東德公民中，就有1人係Stasi全職員工。
-
-而且佢哋嘅檔案加埋有111公里長——可以從香港走到深圳來回幾次了。
-
-但係最恐怖嘅唔係呢個——最恐怖嘅係，當1990年檔案開放時，好多人發現：監視佢哋嘅人，唔係陌生人，而係佢哋最親密嘅朋友、鄰居、甚至家人。
-
-呢種「全民監控」嘅後果係乜嘢？它摧毁了人與人之間嘅信任——在共產主義東德，「點解」唔需要理由，你只需要相信：你的鄰居可能就係線人。
-
-### 3.4 Deep Q
-**深度問題**: Stasi檔案開放後，東德社會點解最終選擇了「寬容」而非「清算」？呢種選擇對東德社會嘅長期影響係乜嘢？
-
-### 3.5 圖解
+### 3. 1989比較矩陣 | Comparative pathways
 ```mermaid
-graph LR
-    A[Stasi監控系統規模] --> B[全職員工<br/>91,000人]
-    A --> C[線人<br/>189,000人]
-    A --> D[檔案長度<br/>111公里]
-    A --> E[總人口<br/>1600萬]
-    
-    B --> F[每175個公民<br/>1名Stasi員工]
-    C --> G[線人網絡<br/>深入社區每個角落]
-    D --> H[記錄了每個公民<br/>的政治可靠性]
-    
-    F -.->|結果| I[人與人之間<br/>信任摧毁]
-    G -.->|結果| I
-    H -.->|結果| I
-    
-    style I fill:#c00,color:#fff
+flowchart LR
+    P[波蘭<br/>談判＋部分自由選舉<br/>Negotiation + partially free elections] --> R[政權轉型<br/>Regime change]
+    H[匈牙利<br/>黨內改革＋邊境開放<br/>Party reform + border opening] --> R
+    E[東德<br/>出走＋示威＋邊境事件<br/>Exit + protest + border events] --> R
+    C[捷克斯洛伐克<br/>群眾動員＋菁英退讓<br/>Mobilization + elite retreat] --> R
+    RO[羅馬尼亞<br/>致命鎮壓＋暴力政權更替<br/>Lethal repression + violent change] --> R
+    R --> X[共同背景不等於相同機制<br/>Shared context does not mean identical mechanisms]
 ```
 
----
-
-## 4. 戈巴契夫改革的成敗
-
-### 4.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Perestroika | 重建 | 經濟結構改革 |
-| Glasnost | 開放 | 政治透明度 |
-| Acceleration | 加速 | 經濟增長目標 |
-| New Thinking | 新思維 | 外交政策轉向 |
-
-### 4.2 學者陣容
-- **Martin Malia**（加州大學柏克萊分校）: 認為戈巴契夫改革加速了蘇聯崩潰
-- **Dimitri Volkogonov**（俄羅斯歷史學家）: 戈巴契夫傳記作者
-
-### 4.3 袁騰飛式犀利觀察
-> 戈巴契夫最悲劇嘅地方——佢想救共產主義，但係佢的改革摧毁了共產主義。
-
-glasnost（開放）釋放了被壓抑多年的民族主義和民主運動；perestroika（重建）無法解决計劃經濟的根本問題。
-
-戈巴契夫相信：只要有更多的透明度和經濟改革，共產主義就可以自我更新。但係佢忘記了一件事：**一旦人們知道真相，就唔會再相信謊言了。**
-
-所以你看，戈巴契夫的悲劇唔係佢個人的悲劇，而係整個意識形態的悲劇——**共產主義意識形態從來就唔能夠承受真相的考驗。**
-
-### 4.4 Deep Q
-**深度問題**: 如果戈巴契夫像中國領導人那樣，只搞經濟改革、不搞政治開放（glasnost），蘇聯會不會有不同的結局？
-
-### 4.5 圖解
+### 4. 史料批判流程 | Source criticism workflow
 ```mermaid
-graph TD
-    A[戈巴契夫改革的兩難] --> B[glasnost<br/>政治開放]
-    A --> C[perestroika<br/>經濟重建]
-    
-    B --> D[釋放民族主義]
-    B --> E[釋放民主運動]
-    B --> F[暴露歷史真相]
-    
-    C --> G[計劃經濟結構不變]
-    C --> H[物資短缺持續]
-    C --> I[人民失望加深]
-    
-    D & E --> J[加盟共和國獨立運動]
-    F --> K[共產黨合法性喪失]
-    
-    J & K --> L[1991年蘇聯解體]
-    
-    style L fill:#c00,color:#fff
+flowchart TD
+    A[辨識作者與日期<br/>Identify author and date] --> B[材料目的與受眾<br/>Purpose and audience]
+    B --> C[語境：當時知道什麼？<br/>Context: what was knowable then?]
+    C --> D[沉默、偏見與制度位置<br/>Silences, bias, institutional position]
+    D --> E[與另一類史料互證<br/>Cross-check another source type]
+    E --> F[提出有限而可證的解釋<br/>Make a bounded, evidence-based claim]
 ```
 
----
-
-## 5. 後共產主義記憶政治
-
-### 5.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Memory politics | 記憶政治 | 歷史記憶的社會建構 |
-| Transitional justice | 轉型正義 | 獨裁到民主的過渡正義 |
-| Lustration | 清算法 | 禁止前秘密警察任公職 |
-| Reconciliation | 和解 | 社會創傷愈合 |
-
-### 5.2 學者陣容
-- **Timothy Garton Ash**（牛津大學）: 東歐記憶政治研究者
-- **István Deák**（哥倫比亞大學）: 歐洲戰爭罪行和記憶研究
-- **Vladimir Tismăneanu**（馬里蘭大學）: 後共產主義記憶政治
-
-### 5.3 袁騰飛式犀利觀察
-> 後共產主義記憶政治最諷刺嘅地方——點解有些國家選擇清算，有些國家選擇遺忘？
-
-波蘭清算得最徹底，因為共產主義政權係「外來政權」（蘇聯扶植），波蘭人有明確的「外敵」可以指責。
-
-俄羅斯選擇遺忘，因為俄羅斯人唔能夠簡單地指責外敵——蘇聯共產主義是俄羅斯自己建立起來的。
-
-呢種選擇嘅差異，解釋了為什麼波蘭和捷克能夠相对順利地民主轉型，而俄羅斯卻走向了普京的威權主義。
-
-### 5.4 Deep Q
-**深度問題**: 普京在2022年俄烏戰爭後重新肯定蘇聯的「歷史功績」——這種對歷史的重新解讀，如何服務於當下的政治需要？
-
-### 5.5 圖解
+### 5. 轉型正義的分析維度 | Dimensions of transitional justice
 ```mermaid
-graph LR
-    A[後共產主義記憶政治<br/>Post-Communist Memory] --> B[波蘭/捷克模式<br/>清算過去]
-    A --> C[德國模式<br/>統一+融合]
-    A --> D[俄羅斯模式<br/>重新肯定蘇聯]
-    A --> E[匈牙利模式<br/>選擇性遺忘]
-    
-    B --> B1[真相委員會<br/>檔案開放<br/>清算法]
-    B1 --> B2[相對順利的<br/>民主轉型]
-    
-    C --> C1[統一條約<br/>东德人獲得西德公民權]
-    C1 --> C2[但：東西身份鴻溝<br/>持續到今日<br/>AfD在東德崛起]
-    
-    D --> D1[普京：蘇聯是<br/>"偉大成就"]
-    D1 --> D2[鎮壓記憶運動<br/>歷史否認主義]
-    D2 --> D3[威權主義復辟<br/>2022年侵烏戰爭]
-    
-    style D3 fill:#c00,color:#fff
+flowchart LR
+    A[檔案公開<br/>Access to records] --> D[可信與公平的問責<br/>Credible and fair accountability]
+    B[法律標準與申訴<br/>Legal tests and appeals] --> D
+    C[受害者與被指控者的聲音<br/>Victims' and accused persons' voices] --> D
+    D --> E[公眾信任與制度正當性<br/>Public trust and institutional legitimacy]
+    E --> F[持續爭論：和解、遺忘、責任<br/>Ongoing disputes: reconciliation, forgetting, responsibility]
 ```
 
----
-
-## 深度自測問題詳解
-
-**Q1**: 五個國家結局不同的原因——(1) 波蘭：團結工會組織完善，有談判傳統；(2) 匈牙利：1956年革命後已有改革基礎；(3) 東德：經濟最發達但政治最僵化；(4) 捷克：天鵝绒革命主要知識分子領導；(5) 羅馬尼亞：齊奧塞斯庫最殘暴，群眾忍無可忍。
-
-**Q2**: 建牆原因——1961年8月13日建牆前，約10,000東德人每月逃往西德。烏布里希擔心人口流失會導致東德經濟崩潰。但牆唔能夠阻擋人心——東德人仍然通過西德電視了解外面世界。
-
-**Q3**: 布拉格之春——杜布切克的「有人性的社會主義」允許更大程度的新聞自由、經濟自主和文化交流。但蘇聯領導人認為呢種路線會瓦解華約組織的團結。蘇聯坦克的鎮壓表明：莫斯科從來唔會允許衛星國偏離莫斯科路線。
-
-**Q4**: 阿富汗戰爭——蘇聯入侵阿富汗的目標係扶持親蘇政權。但游擊隊頑強抵抗，加上美國、中國、巴基斯坦的支援，蘇聯最終在1989年撤軍。阿富汗被稱為「帝國的坟墓」——從英帝國到蘇聯再到美國，每個帝國都在阿富汗折戟。
-
-**Q5**: 戈巴契夫的悲劇——佢的改革釋放了無法控制的民族主義和民主運動。但如果唔改革，蘇聯的經濟危機遲早也會爆發。歷史没有「如果」，只有結果。
-
-**Q6**: 東德日常生活——東德人生活在一個「雙重話語」的世界：官方話語宣傳社會主義的優越性，現實生活卻處處顯示社會主義的失敗。Stasi的監控渗入生活的每個細節，摧毁了人與人之間的基本信任。
-
-**Q7**: 各國處理共產主義遺產——波蘭的lustration法禁止前共產黨員和線人任公職；捷克的「布拉格城堡文件」（Lists of Palace）記錄了共產黨員名單；德國選擇了「寬容和融合」；俄羅斯則選擇了「重新包装蘇聯歷史」。
-
-**Q8**: 震療法——由哈佛經濟學家Jeffrey Sachs設計，在波蘭、捷克、俄羅斯等國實施。核心思想：一次性放開價格和貿易，同時實行私有化。波蘭最成功；俄羅斯最失敗——因為私有化變成了「寡頭掠奪」。
-
-**Q9**: 1989年與2022年的聯繫——1989年後，歐洲安全格局建立在「冷戰結束、自由主義勝利」的假設上。但俄羅斯從未真正接受自己在後冷戰秩序中的地位——北約東擴、顏色革命、能源依賴，都成為了未來衝突的導火線。
-
-**Q10**: 東德人的感受——1990年統一後，東德人經歷了「期望與現實」的巨大落差。他們被告知會有「繁榮的西部」，但現實是：東德工廠倒閉，失業率飆升，東德人成為「二等公民」。呢種失落感解釋了為什麼東德人在2010年代越來越支持極右政黨。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：共產主義崩潰的結構因素
-```mermaid
-graph TD
-    A[共產主義崩潰的結構因素] --> B[經濟停滯<br/>計劃經濟根本缺陷]
-    A --> C[合法性危機<br/>宣傳與現實巨大差距]
-    A --> D[民族主義復活<br/>加盟共和國分離運動]
-    A --> E[軍備競賽<br/>美國壓力]
-    A --> F[領導人失誤<br/>戈巴契夫改革失控]
-    
-    B --> G[1970s停滯期<br/>技術落後加劇]
-    C --> G
-    D --> H[1989-91革命浪潮]
-    E --> G
-    F --> H
-    
-    G --> I[1985-91改革失敗]
-    H --> I
-    
-    I --> J[1991年蘇聯解體<br/>冷戰結束]
-    
-    style J fill:#c00,color:#fff
-```
-
-### 圖解 2：1989年革命的比較
-```mermaid
-graph LR
-    A[1989年東歐革命比較] --> B[波蘭<br/>圓桌會議<br/>半選舉]
-    A --> C[匈牙利<br/>開放邊境<br/>温和談判]
-    A --> D[東德<br/>和平示威<br/>牆倒]
-    A --> E[捷克斯洛伐克<br/>天鵝绒<br/>完全非暴力]
-    A --> F[羅馬尼亞<br/>暴力衝突<br/>處決獨裁者]
-    
-    B --> B1[共產黨變身<br/>為社會民主黨]
-    C --> C1[順利轉型<br/>經濟恢復較快]
-    D --> D1[統一條約<br/>德國重建]
-    E --> E1[兩次天鵝绒<br/>1993分裂為二]
-    F --> F1[延續獨裁傾向<br/>民主化不完整]
-    
-    style F1 fill:#f66
-    style B1 fill:#9f6
-```
-
-### 圖解 3：戈巴契夫改革的兩難
-```mermaid
-graph TD
-    A[戈巴契夫的兩難<br/>Gorbachev's Dilemma] --> B[glasnost<br/>政治開放]
-    A --> C[perestroika<br/>經濟重建]
-    
-    B --> D[歷史真相曝光<br/>蘇共合法性崩潰]
-    B --> E[民族主義釋放<br/>加盟國獨立運動]
-    
-    C --> F[物資短缺加劇<br/>人民不滿加深]
-    C --> G[計劃經濟慣性<br/>改革效果有限]
-    
-    D & E & F & G --> H[1991年八一九事件<br/>保守派政變失敗]
-    H --> I[共和國相繼獨立<br/>蘇聯解體]
-    
-    style I fill:#c00,color:#fff
-```
-
-### 圖解 4：東德統一後的身份鴻溝
-```mermaid
-graph LR
-    A[統一後的德國身份鴻溝] --> B[東德人"Ossi"<br/>被視為落後]
-    A --> C[西德人"Wessi"<br/>被視為傲慢]
-    A --> D[第三代<br/>新德國人?]
-    
-    B --> B1[1990s:<br/>30%失業率<br/>工廠倒閉]
-    B1 --> B2[2000s:<br/>柏林牆倒塌的<br/>失落感]
-    B2 --> B3[2010s-2020s:<br/>AfD崛起<br/>東德票倉]
-    
-    C --> C1[1990s:<br/>Wessi condescension<br/>西德人優越感]
-    
-    D --> D1[年輕一代:<br/>點解仍存在<br/>東西差距?]
-    
-    style B3 fill:#c00,color:#fff
-```
-
-### 圖解 5：後共產主義記憶政治的比較
-```mermaid
-graph LR
-    A[後共產主義記憶政治比較] --> B[波蘭/捷克<br/>積極清算]
-    A --> C[德國<br/>統一+融合]
-    A --> D[俄羅斯<br/>否認+重新包装]
-    A --> E[匈牙利<br/>選擇性記憶]
-    
-    B --> B1[真相委員會<br/>清算法<br/>檔案開放]
-    C --> C1[寬容政策<br/>東德人融入西德]
-    D --> D1[普京否認<br/>史達林迫害<br/>美化蘇聯]
-    E --> E1[共產主義罪行<br/>被淡化或否認]
-    
-    B1 --> B2[民主鞏固較好]
-    D1 --> D2[威權傾向增強<br/>2022年侵烏戰爭]
-    
-    style D2 fill:#c00,color:#fff
-```
-
----
-
-# 總結
-
-1. **1989年是20世紀最重要的事件之一**：東歐人民以非暴力方式推翻了蘇聯帝國——這是冷戰史中最令人驚嘆的歷史事件之一，也是對「歷史是由結構力量決定的」這種宿命論的最有力反駁。
-
-2. **戈巴契夫的悲劇揭示了共產主義意識形態的根本脆弱性**：一旦開放（glasnost），謊言就無法維持；一旦真相曝光，共產主義的合法性就會崩潰。這個教訓對理解今天的中國政治仍然有重要意義。
-
-3. **1989年革命的「天鵝绒」性質掩蓋了深層次的社會創傷**：統一後東德人的失落感、被遺忘感，為極右政黨的興起提供了土壤——這種「統一後的失落」提醒我們：政治變革不能僅僅依靠制度轉型，更需要社會心理的重建。
-
-4. **後共產主義記憶政治決定了民主轉型的質量**：選擇清算的國家（如波蘭、捷克）民主發展較好；選擇遺忘的國家（如俄羅斯）最終走向了威權主義。歷史記憶不是「過去的事情」，而是塑造未來的關鍵力量。
-
-5. **2022年俄烏戰爭是1989年未完成歷史的延續**：冷戰結束後，西方未能將俄羅斯有效整合入歐洲安全架構，北約東擴的歷史爭議——這一切在2022年以戰爭的形式爆發。1989年的「歷史終結」從來沒有真正發生。
-
-**自學建議**: 配合 Martin Malia 的 *The Soviet Tragedy* + Timothy Garton Ash 的 *The File* + Tony Judt 的 *Postwar*，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 自學節奏與交付 | Study sequence and outputs
+
+建議六週完成：第一週讀晚期社會主義與短缺；第二週讀波蘭與團結工會；第三週比較匈牙利、東德；第四週研讀捷克斯洛伐克與羅馬尼亞；第五週做檔案與口述史來源批判；第六週撰寫比較論文。此為建議次序，不是HKU官方週次安排。
+
+A six-week sequence is suggested: week 1, late socialism and shortage; week 2, Poland and Solidarity; week 3, Hungary and East Germany; week 4, Czechoslovakia and Romania; week 5, archives and oral-history criticism; week 6, comparative essay. This is a suggested sequence, not HKU’s official weekly schedule.
+
+**交付物：** (1) 以至少三國比較為核心的1,500–2,000字雙語論文，提出一項可反駁的因果主張；(2) 一頁史料檔案卡，記錄作者、日期、受眾、目的、立場與互證來源；(3) 一張註明史料依據的時間線。評分重點為論點、比較邏輯、第一手材料批判及引文準確度。
+
+**Outputs:** (1) a 1,500–2,000-word bilingual essay comparing at least three countries and advancing a contestable causal claim; (2) a one-page source dossier noting author, date, audience, purpose, position, and corroborating source; and (3) a timeline annotated with evidence. Assess argument, comparative reasoning, primary-source criticism, and citation accuracy.
+
+## 參考資料 | References
+
+[1]: https://www.history.hku.hk/people/oscar-sanchez-sibony "HKU Department of History: Oscar Sanchez-Sibony"
+[2]: https://books.google.com/books/about/Economics_of_Shortage.html?id=zi3sAAAAMAAJ "János Kornai, The Economics of Shortage, 1980"
+[11]: https://www.cornellpress.cornell.edu/book/978080148cz/what-was-socialism-and-what-comes-next/ "Katherine Verdery, What Was Socialism, and What Comes Next?, 1996"
+[3]: https://www.marxists.org/archive/gorbachev/1988/at-the-un.pdf "Mikhail Gorbachev, Address to the United Nations, 7 December 1988"
+[4]: https://nsarchive2.gwu.edu/news/19991105/ "National Security Archive, The Revolutions of 1989: New Documents from Soviet/East Europe Archives, 1999"
+[5]: https://journals.sagepub.com/doi/10.1177/0888325499013002010 "Michael D. Kennedy, Contingencies and the Alternatives of 1989, 1999"
+[13]: https://press.princeton.edu/books/paperback/9780691011134/the-state-against-society "Grzegorz Ekiert, The State Against Society, 1996"
+[6]: https://history.state.gov/milestones/1989-1992/fall-of-communism "U.S. Department of State, Fall of Communism in Eastern Europe, 1989"
+[7]: https://usa.kinokuniya.com/products/9780679777854 "Timothy Garton Ash, The File: A Personal History, 1997"
+[12]: https://www.bundesarchiv.de/en/stasi-records-archive/ "German Federal Archives, Stasi Records Archive"
+[8]: https://quod.lib.umich.edu/j/jii/4750978.0006.301/--1989-polish-round-table-revisited-making-history?rgn=main;view=fulltext "1989 Polish Round Table Revisited: Making History"
+[9]: https://libraries.indiana.edu/revolutions-1989-primary-sources "Indiana University Libraries, Revolutions of 1989 Primary Sources"
+[10]: https://www.reaganlibrary.gov/archives/speech/remarks-east-west-relations-brandenburg-gate-west-berlin "Ronald Reagan, Address at the Brandenburg Gate, 12 June 1987"

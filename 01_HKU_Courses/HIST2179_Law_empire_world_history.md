@@ -1,617 +1,279 @@
-# HIST2179 法律、帝國、世界史 / Law, Empire and World History: From Pirates to Human Rights?
+# HIST2179 法律、帝國、世界史：從海盜到人權？ / Law, Empire and World History: From Pirates to Human Rights?
 
-**Instructor**: Alastair McClure (2024-25)
-**Department**: History, HKU
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利批判，聚焦「法治」到底係文明工具定係帝國主義借口
+**類別 / Category:** History；HKU 歷史系課程自學指南 / HKU History self-study course guide  
+**課程 / Course:** HIST2179  
+**課程資料 / Course record:** HKU 2024–25 課程資料列出此課程，授課者為 Alastair McClure；HKU History 教員頁亦列出 HIST2179，並說明 McClure 研究英帝國、現代南亞及法律史。[1] [2]  
+**定位 / Scope:** 本文依課名建立主題式自學路線，不假稱是教師正式週次表或評核大綱。 / This guide builds a thematic self-study route from the course title; it is not represented as the instructor’s official weekly syllabus or assessment plan.
 
----
+這門課的主問題不是「法律是否等於正義」，而是：不同時代的人如何借法律主張管轄權、組織帝國秩序，又如何用法律語言反抗支配。從海盜、航路和殖民裁判，到主權、國際法與人權，應追問法律何時限制暴力，何時又把暴力變成可管理的制度。Lauren Benton 以海盜和海洋管轄權說明，帝國法律並非整齊覆蓋疆域；它常沿港口、航線和司法論壇呈現斷裂的權力地理。[3]
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+The central question is not whether law simply equals justice. It is how people in different periods used law to claim jurisdiction, organize imperial order, and resist domination. From pirates and maritime routes to colonial courts, sovereignty, international law, and human rights, ask when law constrained violence and when it made violence administratively legible. Lauren Benton’s study of piracy and maritime jurisdiction shows that imperial law did not cover territory evenly; it often worked through discontinuous ports, routes, and forums.[3]
 
-### 心智模型 1：「法治」（Rule of Law）從來就係帝國主義借口
-學者 ** Lauren Benton**（哈佛，*Law and Colonialism*, 2001）指出：英帝國用「法治」話語合理化殖民統治——但係「法治」從來只適用於英國人宗主國，唔適用於殖民地人民。學者 **John G. Phillip** 研究：英帝國法律體系係「雙重標準」——英國人受英國法保護，殖民地人民受「本地法」剝削。
+## 5MM｜五個核心心智模型 / Five mental models
 
-- **1600** 英國東印度公司成立——用「商業契約」掩飾殖民掠奪
-- **1776** 美國獨立——但係美國建國者大部分係奴隸主
-- **1815** 廢除奴隸貿易——但係英帝國繼續控制奴隸種植園經濟
-- **1947** 印度獨立——英國離開時留下「普通法」體系，但係呢個體系從來就係為殖民權力服務
+### MM1｜法律是管轄權的競爭，不是疆界內單一秩序 / Law is a contest over jurisdiction, not one uniform order
 
-### 心智模型 2：國際法（International Law）從來就係强國工具
-學者 **Martti Koskenniemi**（赫爾辛基大學，*The Gentle Civilizer of Nations*, 2001）分析：國際法自19世紀以來就係欧洲强國用嚟合理化自己行為、規範别人行為嘅工具。學者 **Siba N. Grovogui**（加州大學戴維斯分校）研究：當代國際法從來未真正「普遍」——佢由欧洲價值觀構建，對非欧洲文明系統性歧視。
+早期近代海洋世界有多個權力中心。船員、商人、地方統治者和帝國官員會在不同法院、港口與海域提出互相競爭的法律主張。Benton（2005）把海盜史放進大西洋與印度洋法律秩序的互動史，指出海盜並非單純站在「法律之外」；他們也會利用權力競逐，在法律論壇之間周旋。[3]
 
-- **1648** 威斯特伐利亞和約——欧洲主權國家體系誕生，非欧洲地區被排除
-- **1884-85** 柏林會議——欧洲列强用國際法瓜分非洲
-- **1919** 國際聯盟——以「文明標準」決定邊個國家有權加入
-- **1945** 聯合國——安全理事會否決權確保大國霸權
+Early modern maritime worlds contained competing centers of authority. Sailors, merchants, local rulers, and imperial officials advanced rival legal claims across courts, ports, and sea lanes. Benton (2005) places piracy within the interaction of Atlantic and Indian Ocean legal orders. Pirates were not simply outside law; they could exploit rivalry among forums and powers.[3]
 
-### 心智模型 3：英帝國法律遺產——離開後仍然束縛
-學者 **Lauren Benton** 研究：英帝國法律遺產（普通法、衡平法、契約法）被前殖民地保留——但係呢啲法律從來就係為殖民經濟服務。學者 **Saloni K. Chand** 研究：印度獨立後保留英國普通法，但係呢個法體系從來就與印度傳統法律文化格格不入。
+**史料問題 / Source question:** 一份文件如何證明某個法院有權審理某人？它把誰排除在「合法」權限之外？ / What in a document establishes a court’s authority over a person? Who is excluded from its account of lawful jurisdiction?
 
-- **1813** 英國東印度公司喺印度引入普通法——為商業利益服務
-- **1865** 英國喺印度廢除奴隸制——但係種姓歧視繼續
-- **1997** 香港回歸——「一國兩制」保留普通法體系
-- **2000s** 前殖民地（印度、南非、尼日利亞）法律改革運動——要求「去殖民化」法律體系
+### MM2｜帝國法律以差異化治理運作 / Imperial law governed through differentiation
 
-### 心智模型 4：人權話語（Human Rights Discourse）係帝國主義新形式
-學者 ** Costas Douzinas**（倫敦大學，*The End of Human Rights*, 2000）提出：人權話語從1980s興起，但係從來就係西方强國干預他國內政嘅意識形態工具。學者 **Makau W. Mutua**（ SUNY水牛城大學）研究：人權話語將非西方文明建構為「野蠻」，為西方「文明干預」提供理由。
+帝國統治不必讓每個地方適用同一套規則。不同身份、地域和法院可以享有不同權利或受到不同程序。這種法律多元既可能讓地方社群保留談判空間，也可能方便殖民政權分類人口並選擇性施加權力。Benton（2009）研究歐洲帝國如何透過法律和地理共同形成主權主張。[4]
 
-- **1948** 世界人權宣言——但係美國帶頭反對
-- **1975** Helsinki協議——人權作為冷戰工具
-- **1990s** 人道主義干預——科索沃、盧旺達
-- **2003** 伊戰——以「人權」為名侵略伊拉克
+An empire need not apply one uniform rule everywhere. Different statuses, territories, and courts can carry different rights and procedures. Such legal plurality could preserve room for local negotiation, while also allowing colonial regimes to classify people and apply power selectively. Benton (2009) studies how law and geography together shaped sovereignty claims in European empires.[4]
 
-### 心智模型 5：後殖民法律史學挑戰主流法律史
-學者 **Mona B. K. Ofran** 研究：後殖民法律史學挑戰主流法律史——揭示法律史從來就係權力史。學者 **Shane K. Norton** 研究：「普通法帝國主義」（Common Law Imperialism）——普通法點解成為全球法律霸權？
+**分析抓手 / Analytical handle:** 把法律文本的適用對象、司法場所、申訴渠道和執行者分開標記；不要把「有成文法」直接當成「人人受同等保護」。 / Separate a law’s subjects, forum, remedy, and enforcer. Do not equate the existence of written law with equal protection.
 
-- **1900s** 印度法學家挑戰普通法霸權
-- **1950s-60s** 非洲法律民族主義——要求本土法律傳統
-- **1980s-90s** 批判法學（Critical Legal Studies）——揭示法律「中立性」神話
-- **2010s** 後殖民法律理論——要求「去歐洲中心」法律史
+### MM3｜普世國際法的形成史包含殖民遭遇 / The making of universal international law includes colonial encounters
 
----
+Antony Anghie（2005）主張，殖民接觸不是國際法史的邊緣插曲，而是主權概念和國際法學科形成的重要場域。[5] 這是可辯論的史學論旨，不是說所有國際法規則都只有帝國用途。閱讀時要同時查制度文本、受影響群體的反應，以及未被納入規則制定的人。
 
+Antony Anghie (2005) argues that colonial encounters were central to the formation of sovereignty and international law, not peripheral episodes.[5] This is a contestable historiographical argument; it does not mean every rule of international law served only imperial ends. Read institutional texts alongside the responses of affected communities and those excluded from rule-making.
 
+**史料錨點 / Source anchor:** 1885 年《柏林總議定書》一方面宣稱保護原住民、反奴隸貿易，另一方面在第 34、35 條規範歐洲列強對非洲沿岸新占領地的通知和建立「權威」義務。[6] 將承諾與管轄安排並讀。 / The 1885 Berlin General Act invoked protection of Indigenous populations and suppression of the slave trade, while Articles 34–35 set rules for notification of new coastal acquisitions and establishing authority.[6] Read the humanitarian language alongside the machinery of territorial claims.
 
-### Key equations (S.I. units where applicable)
+### MM4｜帝國治理、法律程序與暴力並存 / Imperial governance paired legal procedure with coercion
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+把殖民法簡化成「全是壓迫」會看不見制度內的程序、爭議和權利主張；把程序存在當作統治正當，也會抹去強制背景。McClure（2024）研究 1857–1922 年英屬印度刑法中的赦免、暴力與裁量正義，適合作為本課的實證橋樑：判斷法律如何運作，須看誰有裁量、誰可求助、誰承受刑罰。[2]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+Reducing colonial law to oppression alone hides procedures, disputes, and claims made within institutions. Treating procedure as proof of legitimate rule hides coercion. McClure (2024) studies mercy, violence, and discretionary justice in British India from 1857 to 1922. His work offers an empirical bridge: ask who exercised discretion, who could seek assistance, and who bore punishment.[2]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+**閱讀問題 / Reading question:** 裁量是減輕刑罰的出口，還是讓權力不均更難追責？用案件材料而非抽象口號作答。 / Was discretion an avenue to mercy, or did it make unequal power harder to hold accountable? Answer from case evidence, not slogans.
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+### MM5｜人權既是規範承諾，也是爭奪解釋權的制度語言 / Human rights are both normative commitments and a language whose meaning is contested
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+聯合國大會於 1948 年 12 月 10 日宣告《世界人權宣言》（UDHR）。序言稱它是「所有人民和所有國家共同努力的標準」；第 1、2 條主張平等與不歧視，第 2 條明列領土政治地位不應成為區別理由。[7] 研究不能把宣言的普世語言直接等同於其落實，也不能因強權選擇性援引便抹消受壓迫者運用人權主張的能動性。
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+The UN General Assembly proclaimed the Universal Declaration of Human Rights (UDHR) on 10 December 1948. Its preamble calls it “a common standard of achievement for all peoples and all nations”; Articles 1 and 2 affirm equality and non-discrimination, and Article 2 says territorial political status should not justify distinction.[7] Do not equate universal language with equal enforcement. Nor should selective invocation by powerful states erase the agency of people who use rights claims against oppression.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+## 3DG｜三組根本分歧 / Three grounded disagreements
 
-## 問題 2：3 個 SPECIFIC 根本分歧
+### DG1｜國際法是歐洲擴張的產物，還是跨區互動的共同歷史？ / Is international law a product of European expansion or a shared history of cross-regional interaction?
 
-### 分歧 1：「法治」到底係普世價值定係歐洲霸權話語？
-- **A 方**：學者 **John Rawls**——法治係普世價值，因為佢保障基本人權
-- **B 方**：學者 **Boaventura de Sousa Santos**（*Toward a New Common Sense*, 1995）——法治係歐洲歷史建構，其他文明傳統有自己嘅正義觀念
+**一方：** Anghie（2005）把殖民遭遇放在主權與國際法形成的核心，反對把非歐洲世界寫成被動接受者。[5]  **另一方：** C. H. Alexandrowicz（1967、1973）強調歐洲全球霸權之前，亞洲與非洲政治體已透過條約和外交參與國際法律關係；他反對將國際法史完全等同歐洲史。[8]  **判斷方法：** 比較條約文本的談判者、法律概念的流動方向及權力差距，不要只挑一個「起源年份」。
 
-### 分歧 2：國際法到底係規範定係强國工具？
-- **A 方**：學者 **Hedley Bull**（澳洲國立大學）——國際法係規範性框架，約束大國行為
-- **B 方**：學者 **Koskenniemi**——國際法從來就係强國意識形態工具
+**Position A:** Anghie (2005) places colonial encounters at the center of sovereignty and international law, rejecting histories that cast non-European societies as passive recipients.[5] **Position B:** C. H. Alexandrowicz (1967, 1973) emphasizes treaty-making and diplomatic relations among Asian and African polities before European global hegemony; he resists identifying international law’s history exclusively with Europe.[8] **Test:** Compare who negotiated treaties, how legal ideas travelled, and how power shaped the exchange; do not settle the question by choosing one “date of origin.”
 
-### 分歧 3：人權到底係道德進步定係帝國主義借口？
-- **A 方**：學者 **Michael Ignatieff**——人權係20世紀最重要嘅道德成就
-- **B 方**：學者 **Noam Chomsky**——人權話語從來就係美國外交政策工具
+### DG2｜帝國法律多元是協商空間，還是分層統治？ / Was imperial legal plurality a space for negotiation or a hierarchy of rule?
 
----
+**一方：** Benton（2005、2010）強調帝國法律空間不均、管轄重疊；地方行動者可以跨越論壇運用法律。[3] [4] **另一方：** Lauren Benton 與 Lisa Ford（2017）也分析帝國如何透過任意司法和法律秩序管理支配；程序並不會自動消除統治不平等。[9] **判斷方法：** 在同一個案件追蹤上訴機會、法院選擇、身份分類和結果，辨別「有策略空間」是否等於「有平等權力」。
 
-## 問題 3：10 個深度問題
+**Position A:** Benton (2005, 2010) stresses uneven imperial legal spaces and overlapping jurisdictions in which local actors could maneuver across forums.[3] [4] **Position B:** Benton and Lisa Ford (2017) also analyze how empires governed through arbitrary justice and legal ordering; procedure did not automatically remove hierarchy.[9] **Test:** Track appeals, forum choice, status, and outcome within one case. Ask whether room for maneuver amounted to equal power.
 
-1. 如果普通法係英帝國最成功嘅文化遺產，點解前殖民地對呢個遺產態度咁矛盾？
-2. 香港「普通法」到底係香港法治優勢定係中港法律衝突焦點？
-3. 點解國際法到今日仍然無法約束大國行爲？聯合國安全理事會改革到底有冇可能？
-4. 人權話語到底係西方「道德帝國主義」定係人類道德進步？
-5. 如果法律從來就係階級、種族、性別權力工具，點解我哋仍然要相信法律正義？
-6. 奴隸制到底係「法律問題」定係「道德問題」？點解歷史法律體系從來容許奴隸制？
-7. 點解殖民主義法律史學長期被忽視？呢個忽視到底係學術問題定係政治問題？
-8. 如果「法治」從來就係帝國主義借口，咁點解前殖民地獨立後往往保留宗主國法律？
-9. 點解蘇丹（Colonial Sudan）英國法同伊斯蘭法共存？但係其他前英殖民地就唔同？
-10. 當代中國——到底係「法治」發展定係「以法代治」？呢個區分到底有幾重要？
+### DG3｜人權是可普遍主張的底線，還是可被選擇性挪用的道德權力？ / Are human rights a universal floor or a moral authority open to selective appropriation?
 
----
+**一方：** UDHR（1948）把權利界定為適用於所有人，並明確反對依領土地位區別待遇。[7] Ignatieff（2001）則從政治實踐角度辯護人權作為減少殘酷與保障最低尊嚴的共同語言。[10] **另一方：** Makau Mutua（2001）批判人權話語常以「野蠻者—受害者—救世者」敘事排列世界，可能重製不平等。[11] **判斷方法：** 分別檢驗規範文本、制度執行與干預者的利益；一個層次的失敗不能自動代替其他層次的證據。
 
-# 核心心智模型深化（中英對照）
+**Position A:** The UDHR (1948) frames rights as belonging to all and rejects distinctions based on territorial status.[7] Ignatieff (2001) defends human rights as a practical common language for limiting cruelty and securing minimum dignity.[10] **Position B:** Makau Mutua (2001) criticizes human-rights narratives that arrange the world as “savages–victims–saviors,” potentially reproducing hierarchy.[11] **Test:** Examine normative text, institutional enforcement, and interveners’ interests separately. Evidence of failure at one level cannot substitute for evidence about the others.
 
-## 1. 法治雙重標準 / Rule of Law Double Standards
+## 10Q｜十個深度問題 / Ten deep questions
 
-### 1.1 Bilingual 概念對照
-- 法治 (fǎzhì) = Rule of Law — 主權者必須服從法律
-- 普通法帝國主義 = Common Law Imperialism — 普通法作為全球法律霸權
-- 雙重標準 = Double Standards — 法律對宗主國 vs 殖民地應用唔同標準
-- 法律殖民主義 = Legal Colonialism — 法律作為殖民控制工具
+1. 海盜何以能同時被描述為犯罪者、政治威脅和跨管轄權行動者？哪類檔案能區分這些標籤？ / How could pirates be framed as criminals, political threats, and cross-jurisdictional actors? Which archives can distinguish those labels?
+2. 帝國法律管不到所有地方時，法律的「存在」應如何衡量：成文法、法院可及性、執行能力，還是居民的法律策略？ / When imperial law did not reach every place, how should its presence be measured: statutes, access to courts, enforcement, or residents’ strategies?
+3. 《柏林總議定書》第 6 條的保護語言與第 34–35 條的占領規則，如何共同構成秩序？ / How did Article 6’s language of protection and Articles 34–35’s rules on occupation jointly construct an order?
+4. 19 世紀國際法中的「文明」分類如何分配主權資格？應如何用非歐洲政治體自己的條約或外交記錄修正敘事？ / How did nineteenth-century classifications of “civilization” distribute sovereignty? How can treaties or diplomatic records from non-European polities revise that account?
+5. 裁量和赦免在殖民刑事司法中何時可限制暴力，何時又加深權力不對稱？ / When could discretion and mercy limit violence in colonial criminal justice, and when did they deepen asymmetry?
+6. 法律多元使地方社群更有選擇，還是讓殖民者更方便分類與分治？怎樣設計個案比較？ / Did legal pluralism expand local choice or facilitate colonial classification and divide-and-rule? How would you design a case comparison?
+7. 1948 年 UDHR 的普世措辭如何處理仍處於殖民統治下的人群？第 2 條的領土地位條款有何政治含義？ / How did the UDHR’s universal language address people still under colonial rule? What political work does Article 2’s territorial-status clause do?
+8. 普世權利規範若由國家選擇性執行，應否因此否定規範本身？請區分原則、執行和政治使用。 / If states enforce universal rights selectively, should the norm itself be rejected? Distinguish principle, enforcement, and political use.
+9. 從海盜審判到人權宣言，誰有權把某人命名為「合法」或「違法」？這種命名如何改變其可申訴的場所？ / From pirate trials to human-rights declarations, who could label a person lawful or unlawful, and how did that label shape available forums of appeal?
+10. 若要寫一篇「法律限制帝國」而非「法律服務帝國」的反論文，你會選哪一組反例？它能否推翻整體論點？ / To argue that law constrained rather than served empire, which counterexamples would you choose, and could they overturn the broader claim?
 
-### 1.3 袁騰飛式犀利觀察
-> 「英帝國話自己帶嚟『法治』——但係你知唔知，英帝國離開印度嗰陣，印度有成千上萬條法律，但係大多數印度人完全唔知有呢啲法律存在？『法治』就係咁：制定法律、定義法律、執行法律——但係從來就係為權力服務。」
+## 5DD｜五個深度研讀 / Five deep dives
 
-### 1.4 Deep Test Question
-**考試題**：分析英帝國點解用普通法取代印度傳統法律（Dharma Shastra）。呢個取代到底係「法治進步」定係「法律殖民主義」？
+### DD1｜海盜、海域與法律管轄 / Pirates, oceans, and legal jurisdiction
 
-### 1.5 圖解
+**English.** Benton’s “Legal Spaces of Empire: Piracy and the Origins of Ocean Regionalism” (2005) rejects a simple opposition between law and lawlessness. Her account follows mariners’ legal strategies and the interaction between Atlantic and Indian Ocean political orders. Treat the pirate as a probe into jurisdiction: identify who claimed authority, over which waters or persons, and through what forum. Compare the article’s argument with a trial record before describing a pirate as either rebel or mere criminal.[3]
+
+**中文。** Benton 的〈帝國的法律空間：海盜與海洋區域主義的起源〉（2005）不接受法律／無法的簡單二分。她追蹤水手的法律策略，以及大西洋與印度洋政治秩序的互動。把海盜當作檢查管轄權的切口：誰宣稱有權管誰、在哪片海域、透過哪個司法論壇？先拿論文論點與審判記錄對讀，再判斷海盜是反叛者還是普通罪犯。[3]
+
+### DD2｜主權的疆域與帝國的法律地理 / Sovereignty’s territory and imperial legal geography
+
+**English.** Benton’s *A Search for Sovereignty* (2009) studies European empires from 1400 to 1900 through law and geography.[4] A map of colored territories can hide corridors, enclaves, overlapping jurisdictions, and gaps in enforcement. For each case, map the claimed boundary beside the actual forum and route through which a person could seek remedy. This prevents “sovereignty” from becoming a synonym for complete control.
+
+**中文。** Benton 的《追尋主權：歐洲帝國中的法律與地理，1400–1900》（2009）把法律與地理放在同一分析框架。[4] 把帝國塗成單一顏色的地圖，容易遮住走廊、飛地、管轄重疊和執法空隙。每個案例都把主張的疆界與實際法院、申訴路徑並列，避免把「主權」直接當作全面控制。
+
+### DD3｜殖民遭遇如何形塑國際法 / How colonial encounters shaped international law
+
+**English.** Anghie’s *Imperialism, Sovereignty and the Making of International Law* (2005) argues that colonial confrontation was constitutive of international law’s history.[5] Test this by reading a legal rule alongside the encounter that made it meaningful: who counted as sovereign, what difference was assigned to the other party, and what remedy followed? Balance Anghie against Alexandrowicz’s work on Asian–African treaty relations to avoid treating either Europe or colonialism as a single, unchanging force.[8]
+
+**中文。** Anghie 的《帝國主義、主權與國際法的形成》（2005）主張殖民衝突構成國際法史本身。[5] 可用一條法律規則和促成其意義的接觸場景互相檢驗：誰被承認為主權者？對方被賦予甚麼差異？實際救濟又是甚麼？再與 Alexandrowicz 對亞非條約關係的研究並讀，避免把歐洲或殖民主義寫成單一不變的力量。[8]
+
+### DD4｜英屬印度的裁量、赦免與刑罰 / Discretion, mercy, and punishment in British India
+
+**English.** McClure’s *Trials of Sovereignty* (2024) examines criminal law in British India from 1857 to 1922 through mercy, violence, and discretionary justice.[2] Read “mercy” as a decision made within a power structure, not proof that the structure was benign. In a case file, identify the decision-maker, available evidence, procedural stages, and the person’s chance to contest the decision. Ask whether discretion corrected an injustice or made outcomes dependent on unequal access to officials.
+
+**中文。** McClure 的《主權的審判：英屬印度刑法中的赦免、暴力與形成，1857–1922》（2024）以赦免、暴力和裁量正義研究殖民刑法。[2] 「赦免」是權力結構中的決定，不是制度仁慈的證明。讀案件時標出決策者、證據、程序階段，以及當事人能否反駁；再問裁量究竟修正不公，還是令結果更依賴不平等的官員接觸機會。
+
+### DD5｜人權宣言的普遍承諾與實際政治 / The UDHR’s universal claim and political practice
+
+**English.** The UDHR was proclaimed on 10 December 1948. Article 1 affirms equal dignity and rights; Article 2 bars distinctions including those based on a territory’s international status; Article 29 recognizes duties to the community and legally defined limits.[7] These provisions create questions rather than automatic answers: who interpreted the promise, who could invoke it, and what institution could respond? Put the Declaration beside Mutua’s critique (2001) and Ignatieff’s defense (2001), then evaluate both against a specific historical case.[10] [11]
+
+**中文。** UDHR 於 1948 年 12 月 10 日宣告。第 1 條確認人人享有平等尊嚴與權利；第 2 條禁止按領土國際地位等因素歧視；第 29 條同時承認對社群的義務及依法界定的限制。[7] 這些條文提出問題，並不自動給出答案：誰解釋承諾？誰能援引？哪個機構能回應？把宣言與 Mutua（2001）的批判及 Ignatieff（2001）的辯護並讀，再用具體歷史案例檢驗。[10] [11]
+
+## 10SL｜十項史料閱讀與示範解答 / Ten source readings with model answers
+
+以下示範刻意分開「文件寫了甚麼」與「歷史學者如何解讀」。凡引號內文字均是來源原文短引；中文是對照翻譯。 / Each exercise separates what the document says from a historian’s interpretation. Quoted English wording is taken from the cited source; Chinese is a translation.
+
+### SL1｜柏林總議定書第 6 條：文明使命與保護 / Berlin General Act, Article 6: civilizing language and protection
+
+**史料 / Primary source:** 1885 年《柏林總議定書》第 6 條要求列強「watch over the preservation of the native tribes」，並提及改善其道德與物質福祉。[6]
+
+**示範解讀 / Model reading:** 文件把保護責任交給行使主權或影響力的列強，也把「文明」作為介入的正當語言。此條可支持「人道措辭與帝國權力並存」；單靠此條不能證明所有殖民政策實際落實保護。 / The clause assigns a protective duty to powers exercising sovereignty or influence and uses “civilization” to justify intervention. It supports the claim that humanitarian language and imperial power coexisted; by itself it cannot establish that colonial policy delivered protection.
+
+### SL2｜柏林總議定書第 34 條：通知而非當地同意 / Berlin General Act, Article 34: notification, not local consent
+
+**史料 / Primary source:** 第 34 條規定在非洲沿岸取得新領地或建立保護國的列強，須通知其他簽署國。[6]
+
+**示範解讀 / Model reading:** 條文明列的是列強間通知，沒有把當地居民同意列為取得領地的先決程序。這顯示協議的制度對象首先是簽署國；若要論證當地人的權利或反抗，須另找當地請願、條約、外交往來或抗爭記錄。 / The clause specifies notification among signatory powers, not local consent as a prerequisite to acquisition. The agreement’s institutional subjects were first the signatory states. Claims about local rights or resistance require petitions, treaties, diplomatic exchanges, or records of protest.
+
+### SL3｜柏林總議定書第 35 條：有效權威的條件 / Berlin General Act, Article 35: the requirement of effective authority
+
+**史料 / Primary source:** 第 35 條要求簽署國確保在其占領的非洲沿岸地區建立足以保護既有權利、貿易和交通自由的權威。[6]
+
+**示範解讀 / Model reading:** 條文把「建立權威」與確保貿易、交通秩序連結，將有效控制變成列強相互承認的標準之一。不要把它誤寫成整個非洲一次完成瓜分的單一法律命令；它的明文範圍是沿岸新占領地的通知及建立權威義務。 / The clause links establishing authority to protecting rights, trade, and transit, making effective control one criterion recognized among the powers. It should not be misdescribed as a single legal order that completed the partition of all Africa; its text concerns new coastal acquisitions and the duty to establish authority.
+
+### SL4｜《世界人權宣言》序言：共同標準 / UDHR preamble: a common standard
+
+**史料 / Primary source:** 聯合國大會宣稱宣言是「a common standard of achievement for all peoples and all nations」。[7]
+
+**示範解讀 / Model reading:** “共同標準”是一項規範宣示，說明文本的普遍志向；它本身不是自動執行的世界法院判決。要評估其力量，須追蹤後續條約、國內法、監督機制及行動者如何援引宣言。 / “Common standard” is a normative declaration of universal ambition, not an automatically enforceable judgment of a world court. Assess its force by tracing later treaties, domestic law, monitoring mechanisms, and how actors invoked the Declaration.
+
+### SL5｜UDHR 第 2 條：殖民地位是否可構成例外 / UDHR Article 2: can colonial status be an exception?
+
+**史料 / Primary source:** 第 2 條說權利適用不因一個人所屬國家或領土的政治、司法或國際地位而區別，並明列非自治領土等情況。[7]
+
+**示範解讀 / Model reading:** 這段文字明確把受限制主權的領土居民納入普遍權利主張。它可用來反駁「殖民地居民不在普世權利範圍內」的說法；但仍須另查當時的殖民實踐與宣言的執行情況。 / The text explicitly includes inhabitants of territories under limitations of sovereignty within its universal claim. It rebuts the claim that colonial subjects fell outside universal rights, while implementation must be studied separately.
+
+### SL6｜UDHR 第 4 條：反奴隸制規範 / UDHR Article 4: the prohibition of slavery
+
+**史料 / Primary source:** 第 4 條明言「Slavery and the slave trade shall be prohibited in all their forms」。[7]
+
+**示範解讀 / Model reading:** 條文清楚訂出禁止奴役和奴隸貿易的普遍規範。歷史分析要進一步區分規範形成、既有廢奴制度、強迫勞動的延續，以及執行責任；不能只憑條文推論奴役已告終。 / The clause sets a clear universal prohibition on slavery and the slave trade. Historical analysis should distinguish norm-making, existing abolition regimes, continuing forced labor, and enforcement; the text alone does not show that enslavement ended.
+
+### SL7｜UDHR 第 7 條：法律平等與實際可及性 / UDHR Article 7: equality before law and access in practice
+
+**史料 / Primary source:** 第 7 條宣告人人法律之前平等，並享有平等法律保護。[7]
+
+**示範解讀 / Model reading:** 這是平等保護的規範主張。若要檢驗歷史現實，需比較法院管轄、訴訟成本、法律援助、證言資格與判決結果；形式上適用同一條文不必然代表各群體能平等使用法律。 / This is a normative claim to equal protection. To test historical practice, compare jurisdiction, litigation costs, legal aid, witness eligibility, and outcomes. Formal application of one rule does not prove equal ability to use law.
+
+### SL8｜UDHR 第 29 條：權利與限制 / UDHR Article 29: rights and limitations
+
+**史料 / Primary source:** 第 29 條承認個人對社群負有義務，並容許依法、為尊重他人權利及民主社會公共利益而設定限制。[7]
+
+**示範解讀 / Model reading:** 權利文本同時設想個人、社群和公共秩序；爭點在限制的目的、法律基礎及執行者。分析任何政府援引時，逐項核對條文明示條件，而非只採用「安全」或「人權」標籤。 / The text situates individuals, communities, and public order together. Disputes concern a restriction’s purpose, legal basis, and enforcer. When a government invokes Article 29, test each stated condition instead of relying on labels such as “security” or “human rights.”
+
+### SL9｜Anghie（2005）：學術論旨不是一手史料 / Anghie (2005): a scholarly argument is not a primary source
+
+**材料 / Material:** Cambridge University Press 將該書論旨概括為：殖民遭遇對國際法形成及主權概念具有核心作用。[5]
+
+**示範解讀 / Model reading:** 這是可檢驗的二手學術主張，不是歷史事件當事人的直接文件。用它來提出研究問題，再以條約、外交檔案、判決和法律文本測試其證據鏈。學者的權威不等於論旨免於反證。 / This is a testable secondary argument, not a document produced by historical participants. Use it to frame a question, then test its evidentiary chain against treaties, diplomatic records, judgments, and legal texts. Scholarly authority does not make a thesis immune to counterevidence.
+
+### SL10｜Benton（2005）：由海盜論文重建區域法律秩序 / Benton (2005): reconstructing regional legal orders through piracy
+
+**材料 / Material:** Benton 指出，早期近代海洋法律實踐與帝國政治互動，既連結大西洋和印度洋，也產生不同的區域監管秩序。[3]
+
+**示範解讀 / Model reading:** 這個論點要求比較海域，而不是預設海洋天然促成同一套全球法。選定一個航路或案件，列出行動者、法院、海軍護航或外交安排，再檢查法律如何流動及在哪裏中斷。對照論文本身引用的原始材料，分清作者推論與材料原句。 / The argument calls for comparison across oceans rather than assuming the sea naturally produced one global law. Select a route or case, identify actors, courts, naval convoy or diplomatic arrangements, and test where law travelled or stopped. Check the article’s primary evidence and distinguish the author’s inference from the source’s wording.
+
+## 5MR｜五張專屬圖 / Five course-specific diagrams
+
+### MR1｜海盜、管轄權與海域互動 / Piracy, jurisdiction, and oceanic interaction
+
 ```mermaid
-graph TD
-    A["英帝國法律雙重標準"] --> B["宗主國：<br/>普通法保護"]
-    A --> C["殖民地：<br/>傳統法律邊緣化"]
-    B --> D["權利保障"]
-    C --> E["權力剝削"]
-    style D fill:#90EE90
-    style E fill:#FF6B6B
+flowchart LR
+    M[水手與海盜 Mariners and pirates] --> J[競逐管轄權 Contested jurisdiction]
+    A[大西洋 Atlantic] <--> I[印度洋 Indian Ocean]
+    J --> F[法院與司法論壇 Courts and forums]
+    A --> R[區域監管秩序 Regional regulation]
+    I --> R
+    R --> P[護航、外交、執法 Convoys, diplomacy, enforcement]
+    P --> J
 ```
 
----
+### MR2｜帝國主權的法律地理 / Legal geography of imperial sovereignty
 
-## 2. 國際法歷史批判 / International Law Historical Critique
-
-### 2.1 Bilingual 概念對照
-- 國際法 (guójì fǎ) = International Law — 主權國家之間法律
-- 文明標準 (wénmíng biāozhǔn) = Standard of Civilization — 1880s後歐洲用嘅標準
-- 國際聯盟 (guójì liánméng) = League of Nations — 1919年成立
-- 人道主義干預 = Humanitarian Intervention — 以人權為名軍事干預
-
-### 2.3 袁騰飛式犀利觀察
-> 「國際法——西方話佢係普世規範。但係你知唔知，國際法係19世紀欧洲列强制定嘅？當時非洲、亞洲被定義為『未文明』，唔受國際法保護。——所謂『普世』，就係欧洲霸權。」
-
-### 2.4 Deep Test Question
-**考試題**：分析1884-85年柏林會議點解係國際法歷史轉折點。呢個會議點解建立「文明標準」呢個概念？
-
-### 2.5 圖解
 ```mermaid
-graph TD
-    A["國際法歷史演變"] --> B["1648威斯特伐利亞：<br/>歐洲主權國家"]
-    A --> C["1884柏林會議：<br/>歐洲瓜分非洲"]
-    A --> D["1919國際聯盟：<br/>文明標準門檻"]
-    A --> E["1945聯合國：<br/>大國否決權"]
-    C --> F["殖民合法化"]
-    D --> G["非歐洲排除"]
-    E --> H["强國霸權維持"]
-    style F fill:#FF6B6B
+flowchart TD
+    C[主權主張 Sovereignty claim] --> T[領土 Territory]
+    C --> R[航線與走廊 Routes and corridors]
+    C --> E[飛地與港口 Enclaves and ports]
+    T --> G[法律規則與法院 Rules and courts]
+    R --> G
+    E --> G
+    G --> X[可及性、執行與申訴 Access, enforcement, remedy]
+    X -->|不均勻 uneven| C
 ```
 
----
+### MR3｜柏林總議定書：承諾與權力安排 / Berlin General Act: stated commitments and power arrangements
 
-## 3. 人權話語批判 / Human Rights Discourse Critique
-
-### 3.1 Bilingual 概念對照
-- 人權 (rénquán) = Human Rights — 普世人類權利
-- 道德帝國主義 (dàodé dìguó zhǔyì) = Moral Imperialism — 以道德為名帝國主義
-- 選擇性正義 (xuǎnzéxìng zhèngyì) = Selective Justice — 國際刑事法院選擇性起訴
-- 干預主義 (gànshù zhǔyì) = Interventionism — 以人權為名干預
-
-### 3.3 袁騰飛式犀利觀察
-> 「人權話語——西方話佢係普世道德。但係你知唔知，美國自己從來未批准《兒童權利公約》、《經濟、社會及文化權利國際公約》？——自己都唔批准，點解要别人遵守？」
-
-### 3.4 Deep Test Question
-**考試題**：比較科索沃（1999）同伊拉克（2003）人道主義干預。兩者到底係「正義」定係「强國工具」？
-
-### 3.5 圖解
 ```mermaid
-graph TD
-    A["人權話語兩面性"] --> B["道德話語"]
-    A --> C["政治工具"]
-    B --> D["國際刑事法院"]
-    B --> E["UN人權理事會"]
-    C --> F["選擇性干預"]
-    C --> G["强國例外主義"]
-    style F fill:#FF6B6B
+flowchart LR
+    A[1885 總議定書 General Act] --> B[第6條：保護與反奴隸貿易 Article 6: protection and anti-slave-trade language]
+    A --> C[第34條：向簽署國通知新取得 Article 34: notify signatories of new acquisitions]
+    A --> D[第35條：建立有效權威 Article 35: establish effective authority]
+    B --> E[人道正當性 Humanitarian legitimation]
+    C --> F[列強相互承認 Recognition among powers]
+    D --> G[貿易與交通秩序 Trade and transit order]
+    E --> H[並讀承諾與治理 Read commitments with governance]
+    F --> H
+    G --> H
 ```
 
----
+### MR4｜殖民刑事司法的裁量鏈 / Discretion chain in colonial criminal justice
 
-## 4. 法律去殖民主義 / Legal Decolonization
-
-### 4.1 Bilingual 概念對照
-- 去殖民主義 (qù zhímín zhǔyì) = Decolonization — 前殖民地法律改革
-- 本土法律 (běntǔ fǎlǜ) = Indigenous Law — 前殖民法律傳統
-- 普通法帝國主義 = Common Law Imperialism — 普通法全球霸權
-- 法律多元主義 = Legal Pluralism — 多元法律傳統共存
-
-### 4.3 袁騰飛式犀利觀察
-> 「印度獨立——但係法律體系從英國人手上照單全收。但係呢個法律體系從來就唔係為印度服務。印度到今日仲用住英國人訂嘅法律——獨立到底係真係假？」
-
-### 4.4 Deep Test Question
-**考試題**：分析後殖民主義法律理論點解要求「去殖民化」法律史學。
-
-### 4.5 圖解
 ```mermaid
-graph TD
-    A["法律去殖民主義"] --> B["本土法律傳統恢復"]
-    A --> C["普通法改革"]
-    A --> D["多元法律共存"]
-    B --> E["印度：傳統法復興"]
-    C --> F["香港：普通法保留"]
-    D --> G["南非：混合法體系"]
-    style E fill:#90EE90
+flowchart TD
+    E[事件與逮捕 Event and arrest] --> V[證據與程序 Evidence and procedure]
+    V --> C[法院裁判 Court judgment]
+    C --> P[刑罰 Punishment]
+    C --> M[赦免或裁量 Mercy or discretion]
+    M --> O[結果與責任 Outcome and accountability]
+    P --> O
+    A[身份與權力差異 Status and power] --> V
+    A --> C
+    A --> M
 ```
 
----
+### MR5｜人權規範與政治實踐 / Human-rights norms and political practice
 
-## 5. 香港法治案例 / Hong Kong Rule of Law Case Study
-
-### 5.1 Bilingual 概念對照
-- 一國兩制 (yī guó liǎng zhì) = One Country, Two Systems — 香港特殊地位
-- 普通法 (pǔtōng fǎ) = Common Law — 香港法律基礎
-- 法治危機 = Rule of Law Crisis — 香港法治受到威脅爭議
-- 跨境執法 = Cross-border Enforcement — 中國執法部門喺香港活動
-
-### 5.3 袁騰飛式犀利觀察
-> 「香港普通法——回歸25年，普通法到底係香港法治保障，定係中港法律衝突焦點？如果普通法真係咁犀利，點解北京仲需要實施《國安法》？」
-
-### 5.4 Deep Test Question
-**考試題**：分析香港普通法到底係「兩制」核心，定係北京主權嘅潜在威脅？
-
-### 5.5 圖解
 ```mermaid
-graph TD
-    A["香港普通法地位"] --> B["1997前：<br/>英國普通法"]
-    A --> C["1997後：<br/>普通法延續"]
-    B --> D["法律獨立性"]
-    C --> E["《國安法》挑战"]
-    style D fill:#90EE90
-    style E fill:#FF6B6B
+flowchart LR
+    U[UDHR 1948] --> N[普遍規範 Universal norm]
+    U --> I[制度化 Institutionalization]
+    U --> A[行動者援引 Actor invocation]
+    N --> G[保障與平等 Protection and equality]
+    I --> E[監督與執行 Monitoring and enforcement]
+    A --> C[選擇性援引與批判 Selective invocation and critique]
+    E --> T[成效與落差 Outcomes and gaps]
+    G --> T
+    C --> T
 ```
 
----
+## 史料工作方法 / A method for working with sources
 
-## 深度自測問題詳解
+每份文件先記錄作者或機構、日期、受眾、法律效力和保存脈絡。接著把原文主張與歷史學者的解釋分欄；最後找一份不同類型的材料交叉核對，例如將條約與地方請願、法院紀錄或外交信件對讀。法律文本能說明制度如何宣稱自身，未必能單獨證明制度如何落地。
 
-**Q1-Q5**：法治雙重標準——呢個係帝國主義法律史學最深刻嘅問題。英帝國確實建立咗「法治」話語，但係呢個話語從來就係選擇性應用。
+For each document, record its author or institution, date, audience, legal force, and archival context. Separate the document’s claims from historians’ interpretations. Then triangulate with a different source type, such as petitions, court records, or diplomatic correspondence. A legal text can show how an institution represented itself; it cannot by itself establish how the institution worked in practice.
 
-**Q6-Q10**：人權話語——1980s以來人權運動興起，但係呢個運動從來就係以西方價值觀為基礎。問題唔係「人權本身」，而係「邊個定義人權？」
+## 延伸閱讀 / Further reading
 
----
+建議順序：先讀 Benton（2005）海盜與海洋區域文章，再讀《柏林總議定書》與 UDHR 原文，繼而對照 Anghie（2005）、Alexandrowicz（1967、1973）、Mutua（2001）及 Ignatieff（2001）。 McClure（2024）提供英屬印度的法律史個案。每項學術論旨都配一項一手文件練習，不以二手摘要代替史料。
 
-## 5 個 Mermaid 圖解
+Suggested order: begin with Benton’s 2005 article on piracy and ocean regionalism; read the Berlin General Act and UDHR as primary texts; then compare Anghie (2005), Alexandrowicz (1967, 1973), Mutua (2001), and Ignatieff (2001). McClure (2024) supplies a legal-history case from British India. Pair each scholarly argument with a primary-source exercise rather than substituting summaries for evidence.
 
-### 圖解 1：帝國主義法律雙重標準
-```mermaid
-graph TD
-    A["帝國主義法律"] --> B["宗主國：法律保護"]
-    A --> C["殖民地：法律剝削"]
-    B --> D["財產權保障"]
-    B --> E["契約法執行"]
-    C --> F["土地徵用"]
-    C --> G["強制勞動合法化"]
-    style G fill:#FF6B6B
-```
+## References
 
-### 圖解 2：國際法歷史演變
-```mermaid
-gantt
-    title 國際法歷史
-    dateFormat  YYYY
-    axisFormat  %Y
-    section 主導力量
-    歐洲主權    :1648, 1914
-    美蘇主導    :1945, 1991
-    美國單極    :1991, 2024
-```
-
-### 圖解 3：人權話語歷史
-```mermaid
-graph LR
-    A["人權話語歷史"] --> B["1948：世界人權宣言"]
-    A --> C["1975：Helsinki協議"]
-    A --> D["1990s：人道主義干預"]
-    A --> E["2000s：ICC成立"]
-    B --> F["道德話語建立"]
-    D --> G["選擇性干預"]
-    style G fill:#FF6B6B
-```
-
-### 圖解 4：法律殖民主義形式
-```mermaid
-graph TD
-    A["法律殖民主義"] --> B["引進普通法"]
-    A --> C["廢除本土法"]
-    A --> D["教育殖民主義"]
-    A --> E["法律話語殖民主義"]
-    B --> F["法律繼受"]
-    C --> G["傳統斷裂"]
-    style G fill:#FF6B6B
-```
-
-### 圖解 5：香港法治特殊地位
-```mermaid
-graph TD
-    A["香港法治特殊性"] --> B["普通法延續"]
-    A --> C["一國兩制"]
-    A --> D["司法獨立"]
-    B --> E["全球金融中心"]
-    C --> F["中港法律差異"]
-    D --> G["法治危機"]
-    style G fill:#FF6B6B
-```
-
----
-
-## 總結
-
-**HIST2179 Law, Empire and World History** 係一堂逼你質問「法律到底為邊個服務」嘅課程。呢個 course 嘅核心價值：
-
-1. **批判性法律意識**：法律從來就唔係「中性」，而係權力工具
-2. **後殖民視角**：用非欧洲視角重新審視法律史
-3. **當代相關性**：香港法治、國際人權、中國法治改革——歷史從未消失
-
-**research-based金句**：
-> 「法律——歷史書話你知佢係正義工具。但係法律史話你知：邊個寫法律？邊個執行法律？邊個從法律獲益？——答案往往就係同一批人。」
-
----
-
-## 延伸閱讀
-
-1. Benton, Lauren. *Law and Colonialism*. Princeton: Princeton University Press, 2001.
-2. Koskenniemi, Martti. *The Gentle Civilizer of Nations: The Rise and Fall of International Law, 1870-1960*. Cambridge: Cambridge University Press, 2001.
-3. Douzinas, Costas. *The End of Human Rights*. Oxford: Hart, 2000.
-4. Mutua, Makau W. "The Ideology of Human Rights." *Virginia Journal of International Law* 36 (1996): 589-657.
-5. Santos, Boaventura de Sousa. *Toward a New Common Sense: Law, Science and Politics in the Paradigmatic Transition*. New York: Routledge, 1995.
-6. Pitts, Jennifer. *A Turn to Empire: The Rise of Imperial Liberalism in Britain and France*. Princeton: Princeton University Press, 2005.
-7. Anand, R.P. *Studies in the History of International Law*. Leiden: Nijhoff, 1972.
-8. Anghie, Antony. *Imperialism, Sovereignty and the Making of International Law*. Cambridge: Cambridge University Press, 2005.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+[1]: https://arts.hku.hk/wp-content/uploads/2026/02/0.-BALLB_syll2425_241007.pdf "HKU Faculty of Arts and Law Undergraduate Course List 2024–2025"
+[2]: https://www.history.hku.hk/people/alastair-mcclure "Alastair McClure, HKU Department of History"
+[3]: https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/legal-spaces-of-empire-piracy-and-the-origins-of-ocean-regionalism/26F0412B2C5C6F71341663ED556BFD51 "Lauren Benton, Legal Spaces of Empire: Piracy and the Origins of Ocean Regionalism, 2005"
+[4]: https://www.cambridge.org/core/books/search-for-sovereignty/1FCB3767F56B64879CF13618A139866A "Lauren Benton, A Search for Sovereignty: Law and Geography in European Empires, 1400–1900, 2009"
+[5]: https://www.cambridge.org/core/books/imperialism-sovereignty-and-the-making-of-international-law/8AFA91E6F502B2C4996BB14E1A548E7A "Antony Anghie, Imperialism, Sovereignty and the Making of International Law, 2005"
+[6]: https://worldjpn.net/documents/texts/pw/18850226.T1E.html "General Act of the Berlin Conference, signed 26 February 1885"
+[7]: https://www.un.org/en/about-us/universal-declaration-of-human-rights "United Nations, Universal Declaration of Human Rights, 1948"
+[8]: https://global.oup.com/academic/product/an-introduction-to-the-history-of-the-law-of-nations-in-the-east-indies-9780198253884 "C. H. Alexandrowicz, An Introduction to the History of the Law of Nations in the East Indies, 1967"
+[9]: https://www.cambridge.org/core/books/cambridge-companion-to-the-rule-of-law/empires-and-the-rule-of-law-arbitrary-justice-and-imperial-legal-ordering/DE13B32E382C1640C4E8B796CD59BF82 "Lauren Benton and Lisa Ford, Empires and the Rule of Law, 2017"
+[10]: https://www.cambridge.org/core/journals/ethics-and-international-affairs/article/human-rights-as-politics-and-idolatry-michael-ignatieff-ed-amy-gutmann-princeton-princeton-university-press-2001-208-pp-1995-cloth/586F6CD5D0F34F357725E3175A89DDFA "Michael Ignatieff, Human Rights as Politics and Idolatry, 2001"
+[11]: https://www.jstor.org/stable/797641 "Makau Mutua, Savages, Victims, and Saviors: The Metaphor of Human Rights, 2001"

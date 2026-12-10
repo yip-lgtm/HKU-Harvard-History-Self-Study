@@ -1,675 +1,292 @@
 # HIST2161 種族製造 / Making Race
 
-**Instructor**: Theara Thun (2024-25); previously Michael Rivera
-**Department**: History, HKU
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利批判，聚焦「種族」到底係天然存在定係被歷史製造——並且點解呢個製造仍然影響今日世界
+**類別 / Category:** History — HKU course self-study guide  
+**課程代碼 / Course code:** HIST2161  
+**授課教師 / Instructor:** Theara Thun（HKU 歷史系頁列為曾授課教師）[1]  
+**指南範圍 / Guide scope:** 以「Making Race」為題，透過比較史與原始史料研習種族分類如何形成、制度化及受爭議。本文件是自學指南，不宣稱是正式課程大綱；各學期主題和授課安排以 HKU 當期 syllabus 為準。
 
----
+## 核心問題 / Guiding question
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+種族分類如何在具體歷史情境中被創造、賦予意義並落實於制度？研究者如何區分人的自我認同、國家分類、種族化實踐與種族主義？本指南以美國法律史作為可追索的史料案例，並以柬埔寨族群政治研究提示跨區域比較的必要；美國案例不是種族製造的普遍模式。
 
-### 心智模型 1：種族（Race）係社會建構，唔係生物事實
-**Race is a Social Construction, Not a Biological Fact**
+Race is not a timeless label with one meaning everywhere. This guide asks how racial categories are made consequential through law, political conflict, knowledge, and everyday practice. U.S. legal records provide one traceable case, while research on Cambodia shows why comparison must preserve regional and historical differences.
 
-學者 **Ian Haney-López**（UC Berkeley，*White by Law*, 2006）指出：「種族」唔係客觀存在嘅生物分類，而係通過法律、話語、實踐被不斷「製造」出嚟。學者 **Dorothy Roberts**（西北大學，*Killing the Black Body*, 1997）研究美國種族主義如何通過生育政策延續。學者 **Michael Omi** 同 **Howard Winant**（*Racial Formation in the United States*, 1994）提出「種族形成」（racial formation）理論——種族係社會、經濟、文化過程嘅產品，唔係預先存在嘅實體。
+## 學習成果 / Learning outcomes
 
-- **1700s** 歐洲科學家開始用「科學」方法測量人類顱骨——建立「種族」分類
-- **1776** 美國《獨立宣言》——宣稱「人人生而平等」，但係作者Jefferson本人擁有奴隸
-- **1790** 美國移民法——只允許「自由白人」移民——法律明確製造種族
-- **1924** 美國《種族完整性移民法》——用「科學」理由限制南歐、東歐、亞洲移民
-- **2023** 美國最高法院廢除大學種族平權招生——種族法律地位再次成為焦點
+完成本指南後，學生應能：
 
-### 心智模型 2：種族主義係資本主義全球擴張嘅意識形態工具
-**Racism is an Ideological Tool of Capitalist Global Expansion**
+1. 分辨 race、ethnicity、racialization、racial formation 與 racism，並以歷史材料而非字典定義解釋它們。
+2. 對一手史料說明作者、受眾、制度場景、用詞、法律效果及沉默之處。
+3. 比較法律分類、經濟關係、國家安全論述與政治動員如何交疊，避免把結果化約為單一原因。
+4. 對「種族是社會建構」提出精確論證：分類會變動，但其制度後果與生活經驗仍然真實。
+5. 比較不同學者對種族與階級、國家權力及暴力的解釋，提出有史料支持的判斷。
 
-學者 ** Cedric Robinson**（UC Santa Barbara，*Black Marxism*, 1983）提出「種族資本主義」（racial capitalism）概念——歐洲種族主義唔係源於「偏見」，而係源於殖民擴張、奴隸貿易、資本積累嘅實際需要。學者 **Saul K. S. Padover** 研究納粹德國點解將「種族科學」同經濟剝削結合。學者 **Ibram X. Kendi**（*Stamped from the Beginning*, 2016）追蹤美國種族主義思想史——從殖民時期到今日。
+## 核心概念與心智模型 / Five mental models (5MM)
 
-- **1493** 教皇詔書——用「基督教文明」話語為殖民美洲提供宗教合法性
-- **1681** 英國「奴隸貿易」——用「黑人天生低等」話語合理化奴隸制
-- **1835** 英國廢除奴隸貿易——但係英帝國繼續控制種植園經濟
-- **1884** 柏林會議——歐洲列強用「文明使命」瓜分非洲
-- **2014** Ferguson事件——美國「刑事司法系統」代替奴隸制+種族隔離成為種族控制工具
+### 1. 分類是歷史行動，不是自然標籤 / Classification is historical action
 
-### 心智模型 3：亞洲被「種族化」——從「尊貴」到「黃禍」
-**Asia is "Racialized" — From "Honored" to "Yellow Peril"**
+國家、法院、學者、雇主與社群會提出分類；分類邊界可能隨法律、政治利益和社會衝突改變。Omi 與 Winant 將這種持續變動的過程稱為 racial formation，並強調種族意義會在制度與政治鬥爭中被重塑（Omi and Winant 2015）。「被建構」不是「虛假」：由分類引起的排斥、權利差異和身份政治可以造成可觀察的真實後果。[2]
 
-學者 **John Dower**（MIT，*War Without Mercy*, 1986）分析美日二戰時期點解「種族化」兩國——美國媒體將日本人「種族化」為非人類，呢個係二戰暴行嘅思想前提。學者 **Leonard Liaw** 研究香港/中國人被「種族化」嘅漫長歷史。
+Classification is an action performed in particular settings. Omi and Winant’s account of racial formation helps explain how racial meanings are created and contested through institutions and political struggle. Social construction does not make consequences unreal; it directs historical inquiry toward the actors and practices that make a category matter.[2]
 
-- **1882** 美國《排華法案》——用「種族」理由禁止華人移民——美國第一部明確種族歧視移民法
-- **1900** 「黃禍論」——西方媒體將中國、日本塑造為「對白人文明嘅威脅」
-- **1941-45** 二戰——美國將日裔美國人強制拘禁——「種族」成為政治鎮壓工具
-- **1965** 美國移民法改革——廢除種族配額，但係繼續用「技能」標準歧視亞洲移民
-- **2020** 反亞裔歧視——COVID-19期間「中國病毒」話語触发種族歧視攻擊
+### 2. 制度不只描述群體，也分配權利 / Institutions classify and allocate rights
 
-### 心智模型 4：香港/中國人種族身份——一個複雜嘅歷史產物
-**Hong Kong/Chinese Racial Identity — A Complex Historical Product**
+1790 年美國歸化法把歸化資格限定於「free white person」。1882 年《排華法》則暫停華工入境，並以法定身份限制既有居民的出入境及歸化權。兩份法律文本展示不同制度操作：一份以白人資格界定公民入口，另一份將特定勞工群體排除在移民制度外。[3][4]
 
-學者 **John M. Carroll**（香港大學，*Edge of Empires*, 2005）研究香港華人點解喺英殖民時期發展出獨特嘅「非中非英」身份。學者 **Steve Tsang**（香港大學）分析香港身份認同幾十年演變。學者 **Elaine Ho** 研究「華人離散」（Chinese diaspora）身份認同。
+The Naturalization Act of 1790 and the Chinese Exclusion Act of 1882 used distinct legal mechanisms. The first restricted naturalization to “free white person”; the second suspended Chinese labor immigration and imposed additional controls. Read the provisions closely rather than treating the laws as interchangeable examples of discrimination.[3][4]
 
-- **1842** 香港割讓——華人成為「二等公民」
-- **1949** 中國共產革命——香港華人成為「中國邊緣」群體
-- **1950s-60s** 香港本土意識萌芽——經濟起飛+六七暴動
-- **1997** 回歸——「香港人」身份政治化
-- **2019** 逃犯條例——香港人與中國內地人身份衝突爆發
+### 3. 種族與階級相連，但不能互相取代 / Race and class intersect without collapsing into one another
 
-### 心智模型 5：廢除種族歧視從來唔係「道德進步」，而係階級鬥爭結果
-**Abolishing Racial Discrimination Was Never "Moral Progress" but Result of Class Struggle**
+Barbara J. Fields 在 1990 年論文中反對把美國奴隸制只解釋為「種族關係」；她要求歷史學家分析奴隸制的經濟制度與種族意識形態如何相互作用。這不是說種族無關緊要，而是提醒研究者追問：誰組織勞動、誰獲利、哪些觀念使權力關係看來合理？[5]
 
-學者 **Robin D.G. Kelley**（紐約大學，*Race Insurrections*, 1993）指出：美國種族平權運動從來唔係白人「恩賜」，而係黑人群眾幾百年抗爭嘅結果。學者 **Manning Marable**（哥倫比亞大學，*Race, Reform and Rebellion*, 1992）分析：種族問題永遠同階級問題纏繞——廢除奴隸制、贏得民權，但係經濟不平等持續。
+Barbara J. Fields’s 1990 essay challenges explanations that treat U.S. slavery primarily as a system of race relations. Her intervention asks historians to connect labor and economic organization to racial ideology without reducing either dimension to the other.[5]
 
-- **1865** 奴隸解放——但係南方建立Jim Crow種族隔離
-- **1964** 民權法案——但係1990年代「刑事司法種族主義」取代法律種族歧視
-- **2008** 奧巴馬當選——「後種族美國」幻象，但係警察暴力、金融歧視持續
-- **2020** George Floyd事件——揭示系統性種族主義仍然存在
+### 4. 種族化是關係性的，也可能改變方向 / Racialization is relational and historically variable
 
----
+分類常以對照方式運作：一群人被說成「本地人」，另一群人則被界定為外來者、威脅或不可信任者。Theara Thun 與 Duong Keo 研究柬埔寨民主柬埔寨時期對越南族群的政策，指出階級分類、政治猜疑、對越戰爭及對非高棉者的不信任交織，且不同時段的驅逐與殺戮不能用一個單一意圖概括。此研究提供的是具體柬埔寨案例，不能直接套用為所有種族暴力的模型。[6]
 
+Racialization often works relationally, defining one population against another. Thun and Keo’s study of ethnic Vietnamese under Democratic Kampuchea traces changing interactions among class categorization, political suspicion, war, and anti-Vietnamese policy. Their interpretation is specific to this case and should not be universalized.[6]
 
+### 5. 法律文本須連回執行與生活後果 / Law must be connected to implementation
 
-### Key equations (S.I. units where applicable)
+法條措辭、行政命令與實際執行不是同一層次。1942 年第 9066 號行政命令授權軍方劃定軍事區及限制任何人的出入；命令本身沒有點名日裔，但其後的軍事命令導致日裔美國人被強制遷移與拘禁。讀者應同時追蹤文本授權、執行者選擇及受影響者的經驗。[7]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+Executive Order 9066 authorized military exclusion areas without naming Japanese Americans. Subsequent implementation targeted Japanese American communities for forced removal and incarceration. The gap between the text’s general wording and its selective enforcement is itself historical evidence.[7]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+## 根本史學分歧 / Three historiographical divergences (3DG)
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 1. 奴隸制如何解釋種族秩序？ / Did slavery produce racial ideology, or did racial ideology organize slavery?
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**解釋 A：政治經濟優先。** Fields（1990）主張應從奴隸勞動及其經濟制度出發，研究種族意識形態如何在歷史關係中形成。她反對把奴隸制視作單純的種族敵意表現。[5]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**解釋 B：種族形成與權力共構。** Omi 與 Winant（2015）提供一套分析框架，追蹤種族意義如何在制度、政治衝突與社會生活中持續建構。這個取徑不必否認經濟動機，而是把分類和權力本身列入解釋。[2]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**判斷方法：** 對照奴隸制史料中的勞動、財產與分類語言，再問兩種解釋各自能說明什麼、留下什麼問題。不要把兩方簡化成「經濟」對「觀念」的二選一。
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### 2. 國家安全命令何時成為種族化治理？ / When does a security order become racialized governance?
 
-## 問題 2：這個領域 3 個 SPECIFIC 根本分歧
+**解釋 A：戰時安全脈絡。** 第 9066 號行政命令以戰爭中的間諜與破壞疑慮為由授權軍事區；分析者應考察政府所聲稱的安全目的和當時決策程序。[7]
 
-### 分歧 1：「種族」到底係「生物現實」定係「社會建構」？
-**Is "Race" a Biological Reality or Social Construction?**
+**解釋 B：執行呈現種族化權力。** 國家檔案館記錄指出，命令文字沒有列明族群，西岸實施卻導致約 122,000 人被強制遷移，其中近 70,000 人為美國公民；檔案館亦指出，拘禁未經個別指控或上訴程序。[7] 歷史學者須解釋普遍授權如何落在特定群體身上。
 
-- **A 方（生物論——已被科學否定）**：學者 ** Armand Marie Leroi**（*The Lagoon*, 2005）——人類基因組顯示，無論邊個「種族」，內部基因差異 > 種族之間差異；「種族」冇任何科學基礎
-- **B 方（社會建構論）**：學者 **Michael Omi & Howard Winant**——種族唔單止係「建構」，而係被「形成」（formation）——通過法律、制度、話語、實踐不斷被再造；問題唔係「有冇」種族，而係「點解」有
+**判斷方法：** 將行政命令與執行公告、人口統計、土地損失記錄及個人證言交叉閱讀。法律字面、國家理由和選擇性效果須分開分析。
 
-### 分歧 2：香港「種族問題」到底係中國問題、定係英國殖民遺產？
-**Hong Kong "Racial Problem": Chinese Issue or British Colonial Legacy?**
+### 3. 柬埔寨對越南族群的迫害應如何定性？ / How should persecution of ethnic Vietnamese in Cambodia be interpreted?
 
-- **A 方（中國視角）**：學者 **金耀基**——香港華人身份認同問題係中國內戰+共產革命造成嘅歷史創傷；1997年回歸係「治愈」
-- **B 方（殖民視角）**：學者 **John M. Carroll**——香港華人身份問題係英殖民時期「二分法」（華人vs歐洲人）嘅歷史遺產；回歸唔係治愈，而係另一種權力結構置換
+**解釋 A：種族／族群滅絕框架。** 該框架重視針對群體身份的排斥和暴力，並追問族群分類如何導向群體迫害。相關研究包括 Ben Kiernan（1988）對占族穆斯林及柬埔寨華人的研究。[8]
 
-### 分歧 3：廢除種族歧視運動到底係「道德進步」定係「階級重組」？
-**Anti-Racism Movements: "Moral Progress" or "Class Reorganization"?**
+**解釋 B：政治敵我與階級清洗框架。** Thun 與 Keo（2021）認為，紅色高棉對越南人的政策要放回其政治運動、階級分類、對越南的戰爭關係與清除疑似敵人的脈絡；他們主張，驅逐與其後殺戮的變化不能簡單視為一開始即有的種族滅絕意圖。[6]
 
-- **A 方（道德論）**：學者 **Martin Luther King Jr.**——廢除種族歧視係美國道德進化——從奴隸制到民權，美國終究向正義方向前進
-- **B 方（結構論）**：學者 ** Cedric Robinson**——廢除奴隸制唔係因為白人良心發現，而係因為奴隸制經濟模式已經過時；廢除 Jim Crow 唔係因為白人道德進步，而係因為黑人群眾武裝抗爭令維持種族隔離成本太高
+**判斷方法：** 把法律定義、政策文件、群體經驗與學者對意圖的推論分層。閱讀相反解釋時，標示其證據基礎，不以道德譴責取代因果分析。
 
----
+## 深度問題 / Ten probing questions (10Q)
 
-## 問題 3：10 個 PROBING 深度問題
+1. 1790 年法條的 “free white person” 如何把種族化身份與歸化資格連結？法條沒有明說的群體如何被排除？
+2. 1882 年《排華法》前言以「危及地方良好秩序」說明禁令。這種措辭把誰建構成問題？它如何把經濟和種族論述連接起來？
+3. 兩項法案對「公民」、「勞工」及「外國人」使用的法律類別有何差別？比較時哪些制度功能不能混為一談？
+4. 第 9066 號行政命令未指明族群，為何仍能導向對日裔美國人的選擇性拘禁？哪些後續文件最能證明執行過程？
+5. Fields 對美國奴隸制的分析如何挑戰「偏見自然導致奴隸制」的直線因果？哪些史料可支持或限制她的解釋？
+6. Omi 與 Winant 的 racial formation 概念如何幫助解釋法條、司法分類與社會認同之間的互動？
+7. Thun 與 Keo 的柬埔寨研究中，階級、民族身份、戰爭和猜疑何時彼此加強？何時不能互相替代？
+8. 研究者如何從政策結果推論國家意圖？至少需要哪些不同類型的材料？
+9. 「種族是社會建構」這句話如何同時承認分類的歷史可變性及其對生命、財產和權利的真實影響？
+10. 比較美國排華與柬埔寨對越南族群政策時，哪些比較維度有效？哪些歷史差異使直接類比失效？
 
-1. 如果「種族」冇任何科學基礎，點解佢仍然係世界上最具影響力嘅社會分類？邊個喺邊度獲益，令「種族」話語持續存在？
-2. 美國奴隸制——有啲奴隸主真誠相信黑人「天生低等」，有啲奴隸主知道係呃人但係繼續奴役。邊個更罪惡？點解？
-3. 香港華人——從殖民時期「二等公民」到回歸後「中國人」身份，呢個轉變到底係「解放」定係「置換」？香港人點解對呢個身份轉變咁抗拒？
-4. 「黃禍論」——19世紀末西方恐懼中國、日本崛起。今日中國崛起再次触發「黃禍」恐懼——點解歷史有時重複到咁明顯？
-5. 如果你係一個法官，要判决一宗涉及種族歧視嘅案件，但係你知道法律條文並未明確禁止——你點解點解？呢個揭示咗司法系統點解永遠唔能夠完全「中立」？
-6. 排華法案——1882年美國國會用「中國人威脅」理由禁止華人移民。但係同一時期，大量華人修築咗美國鐵路。點解「功」同「罪」可以並存？
-7. 當代中國對新疆維吾爾族政策——西方話「種族滅絕」，中國話「反恐」。兩套話語都聲稱自己係「真實」。歷史學家點解選擇？點解？
-8. 香港身份問題——點解香港人可以話自己「唔係中國人」但係同時享受中國護照？呢個「身份模糊性」到底係歷史資產定係歷史負債？
-9. 如果廢除奴隸制係因為「經濟效益下降」，咁奴隸制道德上就從來冇問題——因為道德從來就唔係歷史動力？呢個結論點解令道德進步論者不安？
-10. AI 時代——演算法歧視（algorithm racism）出現：當電腦決策系統繼承歷史種族偏見，我哋點解可以話電腦「歧視」？歧視到底係邊個嘅問題？
+## 深度研讀 / Five deep dives (5DD)
 
----
+### DD1｜法律創造公民邊界：1790 年歸化法 / Law and the boundary of citizenship
 
-# 核心心智模型深化（中英對照）
+**English.** The Naturalization Act of 1790, signed on March 26, limited naturalization to a “free white person” who met residence and character requirements. The phrase is a primary-source trace of how federal citizenship was bounded by racialized eligibility. Read it alongside the document’s procedural requirements: racial eligibility did not replace residence, petition, or oath; it set an additional threshold. The act does not by itself describe every person’s lived identity or every later citizenship rule.[3]
 
-## 1. 種族作為社會建構 / Race as Social Construction
+**中文。** 1790 年 3 月 26 日簽署的歸化法，將歸化資格限於符合居住與品格條件的「自由白人」。這個短語是聯邦公民資格被種族化界定的一項直接史料。細讀時也要注意居住、申請及宣誓等程序；種族資格是額外門檻，而不是全部制度。單靠此法不能概括每個人的身份經驗或後續公民法變遷。[3]
 
-### 1.1 Bilingual 概念對照
-- 種族形成 (zhǒngzú xíngchéng) = Racial Formation — Omi & Winant 理論
-- 種族化 (zhǒngzúhuà) = Racialization — 將某群體「種族化」
-- 系統性種族主義 (xìtǒngxìng zhǒngzú zhǔyì) = Systemic Racism — 制度性歧視
-- 後種族 (hòu zhǒngzú) = Post-Racial — 聲稱種族問題已經解決
+### DD2｜以秩序之名排除華工：1882 年《排華法》 / Exclusion framed as public order
 
-### 1.2 史料與考據
-- **核心史料**：種族歧視法律文本（排華法案、Jim Crow法）、法庭裁決
-- **量化證據**：FBI犯罪統計、收入數據、健康差距數據
-- **口述歷史**：種族歧視受害者敘事
+**English.** The act approved May 6, 1882, announced that Chinese laborers’ arrival endangered the “good order” of certain localities and suspended their entry for ten years. The National Archives explains that the law also restricted re-entry and naturalization. A source analysis should separate the statute’s stated justification from its legal mechanisms, then ask why the law targeted a named ethnic labor group.[4]
 
-### 1.3 袁騰飛式犀利觀察
-> 「Ian Haney-López話種族係法律製造出嚟嘅——但係我話你知：法律只係製造業製造工廠，真正製造業係日常話語、工廠規章、房產歧視、教育資源不均等——法律只係出面，工廠先至係真相。」
+**中文。** 1882 年 5 月 6 日通過的法案宣稱，華工到來危及若干地方的「良好秩序」，並暫停其入境十年。國家檔案館指出，法律亦限制離境後重返美國及歸化。分析時先區分法案宣稱的理由與實際法律機制，再追問為何規範明確指向特定族群勞工。[4]
 
-### 1.4 Deep Test Question
-**考試題**：用 Omi & Winant「種族形成」理論，分析香港1997年前後華人身份認同點解經歷「再形成」（re-formation）。
+### DD3｜種族、勞動與意識形態：Barbara J. Fields / Race, labor, and ideology
 
-### 1.5 圖解
+**English.** In “Slavery, Race and Ideology in the United States of America” (1990), Fields criticizes accounts that make slavery chiefly a matter of race relations. Her argument asks historians to explain slavery as an economic and political institution and to investigate how racial ideology emerged within historical relations. Use her essay as an argument to test against records of labor, law, property, and resistance—not as a universal formula for every society.[5]
+
+**中文。** Fields 在 1990 年〈美國的奴隸制、種族與意識形態〉一文中，批評把奴隸制主要描述為種族關係的解釋。她要求歷史學家分析奴隸制作為經濟與政治制度的運作，並追查種族意識形態如何在具體關係中形成。應以勞動、法律、財產與抵抗史料檢驗她的論點，不要把它當成適用所有社會的公式。[5]
+
+### DD4｜一般命令與特定執行：第 9066 號行政命令 / General authorization, targeted implementation
+
+**English.** Signed on February 19, 1942, Executive Order 9066 authorized the Secretary of War and designated commanders to establish military areas and exclude “any or all persons.” The text itself does not name Japanese Americans. The National Archives records that implementation led to the forced removal of about 122,000 people, nearly 70,000 of whom were U.S. citizens. Read the order together with implementation records to trace how apparently general authority became selective policy.[7]
+
+**中文。** 第 9066 號行政命令於 1942 年 2 月 19 日簽署，授權戰爭部長及指定軍事指揮官劃設軍事區，並排除「任何或所有人」。命令沒有點名日裔美國人。國家檔案館記載，執行導致約 122,000 人被強制遷移，其中近 70,000 人是美國公民。將命令與執行文件並讀，才能追蹤一般性授權如何轉為選擇性政策。[7]
+
+### DD5｜柬埔寨的種族與階級爭論：Thun and Keo / Race and class in Cambodia
+
+**English.** Thun and Keo’s 2021 article follows the changing treatment of ethnic Vietnamese in Cambodia during Democratic Kampuchea (1975–1979). Their abstract distinguishes the 1975 expulsion of most Vietnamese from killings of many remaining Vietnamese and mixed-parentage children from mid-1977 onward. They argue that class categories, internal suspicion, and war with Vietnam matter to interpreting policy, and reject an uncomplicated inference of genocidal intent. Compare this claim with other scholarship and documentary evidence; the article is an interpretation, not a substitute for source criticism.[6]
+
+**中文。** Thun 與 Keo 於 2021 年發表的研究，追蹤民主柬埔寨時期（1975–1979）對越南族群政策的變化。摘要區分 1975 年多數越南人的驅逐，以及 1977 年年中以後對部分留下者與混血子女的殺戮。他們認為，階級分類、內部猜疑和對越戰爭是理解政策的重要脈絡，並反對未經論證便推定單一滅絕意圖。應把此論點與其他研究及文件互相比較；論文不能取代史料批判。[6]
+
+## 原始史料實驗與解答 / Source labs and solutions (10SL)
+
+每題先辨認文件類型、作者／機構、日期和語境，再找出核心用詞與制度效果。下列答案是示範性的史料推理，並非唯一解讀。
+
+### SL1｜1790 年歸化法的資格用語 / Eligibility language in 1790
+
+**史料：** 美國國家檔案館 DocsTeach 所藏參議院法案，日期 1790-03-04；該頁說明最終法律於 1790-03-26 簽署。[3]
+
+**任務：** 找出誰可申請歸化，並區分種族資格與程序條件。
+
+**示範解答：** 條文以 “free white person” 限定資格，另要求居住、品格證明及宣誓。種族身份決定誰可進入申請程序；程序條件則規範合資格者如何完成申請。該法顯示法律分類，不足以單獨證明所有居民如何理解自身身份。
+
+### SL2｜《排華法》前言如何建構威脅 / Constructing a threat in the Exclusion Act
+
+**史料：** 1882-05-06 法案原文及國家檔案館背景說明。[4]
+
+**任務：** 分析 “endangers the good order of certain localities” 這句話的政治作用。
+
+**示範解答：** 前言將華工到來描述為地方秩序威脅，把移民流動轉化為治安問題。法案接著以十年禁入及身分證明等方式落實排除。此處能證明國會如何表述理由，不能單靠前言斷定每位議員的個人動機。
+
+### SL3｜第 9066 號行政命令的授權範圍 / Scope of EO 9066
+
+**史料：** 羅斯福總統簽署的 Executive Order 9066，1942-02-19。[7]
+
+**任務：** 找出誰獲授權、授權做什麼，並指出命令是否點名日裔。
+
+**示範解答：** 命令授權戰爭部長及軍事指揮官劃定軍事區並限制出入，文字提及 “any or all persons”，沒有指名日裔。要解釋日裔受影響，必須再用執行公告和拘禁記錄；不能把後來的執行細節誤寫成命令原文。
+
+### SL4｜檔案館的拘禁人口數字 / Reading archival counts
+
+**史料：** 國家檔案館對第 9066 號命令的背景說明：估計約 122,000 人遭強制遷移，近 70,000 人為美國公民。[7]
+
+**任務：** 說明數字測量什麼，以及數字本身回答不了什麼。
+
+**示範解答：** 這些是檔案館對受遷移人口及公民人數的概述，不是行政命令條文，也不代表個體遭遇完全一致。回答拘禁的法律流程、家庭財產損失或不同地點條件，需另找登記、聽證、個人證言和財產記錄。
+
+### SL5｜同一文件如何同時成為法律與歷史證據 / Law as legal and historical evidence
+
+**史料：** 比較 1790 年歸化法與 1882 年《排華法》。[3][4]
+
+**任務：** 各寫一句說明兩者共同點與制度差異。
+
+**示範解答：** 共同點是聯邦法律都以分類語言界定身份與權利。差異在於 1790 年法處理歸化資格，1882 年法集中限制華工入境及相關流動。比較必須指出法律功能，不可因兩者皆含排斥而視為相同政策。
+
+### SL6｜政策與意圖的推論界線 / Inferring policy intent
+
+**史料：** Thun 與 Keo（2021）對柬埔寨越南族群政策的研究及其引證文獻。[6]
+
+**任務：** 區分事件敘述、作者解釋與可再檢驗的證據。
+
+**示範解答：** 1975 年驅逐及 1977 年後殺戮是作者摘要中的事件序列；階級政治、戰爭及清除疑似越南敵人的說法是其解釋。檢驗意圖需比對政策文件、命令、受害者證言和不同學者的解讀，不能把摘要中的因果判斷當成原始文件的直接陳述。
+
+### SL7｜用 Fields 讀奴隸制 / Reading slavery with Fields
+
+**史料：** Barbara J. Fields, 1990，〈Slavery, Race and Ideology in the United States of America〉。[5]
+
+**任務：** 以一個問題檢驗「奴隸制主要是種族關係」的說法。
+
+**示範解答：** 問：奴隸制度如何組織勞動與財產，種族論述又如何使這種安排看似合理？Fields 要求將生產制度放回分析，而非把種族意識形態當作充分原因。應再以奴隸法、帳冊及被奴役者證言測試論點。
+
+### SL8｜從措辭到制度效果 / From wording to institutional effect
+
+**史料：** 比較 “free white person” 與 “Chinese laborer” 在 1790、1882 年文件中的用法。[3][4]
+
+**任務：** 分析兩個名詞如何產生不同的行政效果。
+
+**示範解答：** “free white person” 是歸化申請的資格門檻；“Chinese laborer” 是入境禁令的指向對象。前者按一種資格界定誰可申請，後者以族裔與職業交疊的類別禁止入境。比較顯示分類在不同法律領域有不同功能。
+
+### SL9｜從一般文字追蹤選擇性執行 / Tracking selective enforcement
+
+**史料：** EO 9066 原文與國家檔案館的執行史。[7]
+
+**任務：** 建立「授權文字—執行者—受影響群體」三步證據鏈。
+
+**示範解答：** 命令授權軍方劃區；西岸軍事指揮官發布排除與遷移措施；日裔美國人因此被拘禁，當中包含大量公民。證據鏈把制度授權與具體後果連接，同時揭示僅讀命令不足以解釋受影響者為何特定。
+
+### SL10｜建立比較而不抹平差異 / Comparison without flattening difference
+
+**史料：** 美國 1882 年《排華法》及 Thun、Keo 對 1970 年代柬埔寨的研究。[4][6]
+
+**任務：** 用兩個可比維度和兩個不可直接等同之處寫比較提綱。
+
+**示範解答：** 可比維度包括國家如何分類少數群體，以及分類如何與安全或秩序論述相連。不可直接等同之處包括制度目的和暴力形式：一者是美國移民排除法，另一者是革命政權中的驅逐、戰爭及殺戮。比較應提出問題，而不是宣稱兩者是同一事件。
+
+## 歷史圖表 / Five course-specific diagrams (5MR)
+
+### 1. 美國法律分類時間線 / U.S. legal classification timeline
+
 ```mermaid
-graph TD
-    A["種族形成過程"] --> B["法律框架"]
-    A --> C["經濟結構"]
-    A --> D["文化話語"]
-    A --> E["日常實踐"]
-    B --> F["移民法+刑法"]
-    C --> G["勞動力市場分隔"]
-    D --> H["媒體+教育"]
-    E --> I["住房+學校歧視"]
-    style I fill:#FF6B6B
+timeline
+    title 美國聯邦法律中的種族化資格與排除 / Racialized eligibility and exclusion in U.S. federal law
+    1790 : 歸化法以「自由白人」限定歸化資格
+    1882 : 《排華法》暫停華工入境十年
+    1942 : EO 9066 授權劃設軍事區
+    1943 : 國會廢除排華法並開放歸化，但保留低額配額
+    1965 : 新移民法取代國籍配額制度
 ```
 
----
+### 2. 種族形成分析流程 / Analytical sequence for racial formation
 
-## 2. 種族資本主義 / Racial Capitalism
-
-### 2.1 Bilingual 概念對照
-- 種族資本主義 (zhǒngzú zīběn zhǔyì) = Racial Capitalism — Robinson理論
-- 原始積累 (yuánshǐ jīlěi) = Primitive Accumulation — Marx：資本主義起點
-- 白人特權 (bái rén tèquán) = White Privilege — 白人享受嘅制度性優勢
-- 勞動力商品化 = Commodification of Labor — 奴隸將人變成商品
-
-### 2.3 袁騰飛式犀利觀察
-> 「Cedric Robinson話種族主義係資本主義核心，唔係外加——但係我話你知：如果呢個係真，咁廢除奴隸制就唔係道德進步，而係資本主義升級！歷史就係咁残酷。」
-
-### 2.4 Deep Test Question
-**考試題**：用「種族資本主義」理論，分析美國今日種族財富差距（白人家庭財富中位數係黑人家庭10倍）。
-
-### 2.5 圖解
 ```mermaid
-graph TD
-    A["種族資本主義"] --> B["奴隸貿易"]
-    A --> C["種族隔離"]
-    A --> D["刑事司法歧視"]
-    B --> E["原始積累"]
-    C --> F["Jim Crow法律"]
-    D --> G["大規模監禁"]
-    E --> H["工業革命資金"]
-    F --> G
-    G --> H
-    style H fill:#FFD700
+flowchart LR
+    A[歷史情境與政治衝突] --> B[提出分類與邊界]
+    B --> C[法律或行政制度採用分類]
+    C --> D[執行、協商與抵抗]
+    D --> E[權利與生活後果]
+    E --> F[新政治主張與重新分類]
+    F --> B
 ```
 
----
+### 3. 第 9066 號命令：授權與實施 / EO 9066: authorization and implementation
 
-## 3. 科學種族主義 / Scientific Racism
-
-### 3.1 Bilingual 概念對照
-- 科學種族主義 (kēxué zhǒngzú zhǔyì) = Scientific Racism — 偽科學支持種族歧視
-- 顱骨測量 (lúgǔ cèliáng) = Craniometry — 測量顱骨「證明」種族差異
-- 智商測試 (zhìshāng cèshì) = IQ Testing — 測試結果被種族化
-- 基因決定論 (jīyīn juédìng lùn) = Genetic Determinism — 基因決定社會地位
-
-### 3.3 袁騰飛式犀利觀察
-> 「智商測試——Stephen Jay Gould話呢啲測試從來就係為咗證明白人優越設計，而非『發現』白人有優越。問題在於：如果你預設咗結論，你永遠可以設計一個『科學』實驗去支持你。」
-
-### 3.4 Deep Test Question
-**考試題**：Stephen Jay Gould《人的錯誤測量》揭露智商測試被種族主義者點樣利用。呢個揭露對今日「種族基因研究」有乜嘢警示作用？
-
-### 3.5 圖解
 ```mermaid
-graph TD
-    A["科學種族主義史"] --> B["1700s：顱骨測量"]
-    A --> C["1850s：高爾登智商論"]
-    A --> D["1920s：移民限制科學"]
-    A --> E["1960s：智商vs環境"]
-    A --> F["2000s：基因決定論"]
-    B --> G["殖民合法性"]
-    C --> H["奴隸制合理性"]
-    D --> I["白人至上移民法"]
-    E --> J["民權運動失敗借口"]
-    F --> K["新種族歧視形式"]
-    style G fill:#FF6B6B
+flowchart TD
+    A[1942-02-19 總統簽署 EO 9066] --> B[授權設軍事區與排除任何或所有人]
+    B --> C[軍事指揮官發布西岸限制與遷移措施]
+    C --> D[日裔美國人被強制遷移與拘禁]
+    D --> E[公民權、居所與財產受影響]
+    F[閱讀原命令] --> G[補讀執行公告與個人記錄]
+    G --> D
 ```
 
----
+### 4. 學術解釋的證據對話 / Evidence dialogue among interpretations
 
-## 4. 亞洲種族化 / Asian Racialization
-
-### 4.1 Bilingual 概念對照
-- 黃禍論 (huáng huò lùn) = Yellow Peril — 西方恐懼亞洲崛起
-- 排華法案 (pái huá fǎàn) = Chinese Exclusion Act — 1882年美國種族歧視移民法
-- 日裔拘禁 (rì yì jū jìn) = Japanese Internment — 1942年美國強制拘留日裔
-- 模範少數族 (mó fàn shǎo shù zú) = Model Minority — 亞裔被塑造為「成功少數」
-
-### 4.3 袁騰飛式犀利觀察
-> 「模範少數族的神話——西方話『華人係最勤力、最成功嘅少數族』。但係你知唔知，呢個『成功』係建立喺幾代華人被迫從事低薪工作、種族歧視、語言障礙上面？『模範』唔係讚美，係控制工具。」
-
-### 4.4 Deep Test Question
-**考試題**：比較美國排華法案（1882）同日本裔美國人拘禁（1942）——兩者都係基於「種族恐懼」。點解美國可以喺40年內從歧視華人變成歧視日裔？但係華裔同其他亞裔到底係「模範」定係「永遠外國人」？
-
-### 4.5 圖解
 ```mermaid
-graph TD
-    A["亞裔美國人種族化"] --> B["排華時期<br/>華人=廉價勞工威脅"]
-    A --> C["二戰時期<br/>日裔=外敵威脅"]
-    A --> D["1965後<br/>亞裔=模範少數"]
-    A --> E["COVID期間<br/>亞裔=疾病源頭"]
-    B --> F["1882-1943"]
-    C --> G["1942-1945"]
-    D --> H["1965-2020"]
-    E --> I["2020-2023"]
-    style I fill:#FF6B6B
+flowchart LR
+    S[奴隸法、帳冊、移民法、行政命令、證言] --> F[Fields 1990：生產制度與種族意識形態]
+    S --> O[Omi 與 Winant 2015：制度與政治中的種族形成]
+    S --> T[Thun 與 Keo 2021：階級、政治猜疑、戰爭與族群政策]
+    F --> Q[哪些證據支持各自的因果解釋？]
+    O --> Q
+    T --> Q
+    Q --> R[比較解釋力及其適用範圍]
 ```
 
----
+### 5. 柬埔寨政策的時序與解釋問題 / Cambodia: chronology and interpretive questions
 
-## 5. 香港種族/身份問題 / Hong Kong Racial/Identity Issues
-
-### 5.1 Bilingual 概念對照
-- 香港人身份 (xiānggǎng rén shēnfèn) = Hong Kong Identity — 1990s後覺醒
-- 殖民身份 (zhímín shēnfèn) = Colonial Identity — 英殖民時期華人身份
-- 華人離散 (huá rén lísàn) = Chinese Diaspora — 海外華人身份
-- 港漂 (gǎng piāo) = Mainland Chinese in Hong Kong — 新移居者
-
-### 5.3 袁騰飛式犀利觀察
-> 「香港華人身份——殖民時期，『華人』係二等公民；回歸後，『華人』變成政治正確。香港人到底係邊個？——呢個問題從來未解決。英國人話你知：你係British Subject；中國人話你知：你係Chinese；但係香港人自己——從來未被允許話自己係乜。」
-
-### 5.4 Deep Test Question
-**考試題**：分析香港1997年前後身份政治演變——點解1997年係「分水嶺」但係唔係「終點」？
-
-### 5.5 圖解
 ```mermaid
-graph TD
-    A["香港身份政治演變"] --> B["1842-1949：華人=殖民二等"]
-    A --> C["1950s-1970s：經濟起飛+本土意識"]
-    A --> D["1980s-1997：回歸焦慮"]
-    A --> E["1997-2019：中港磨合"]
-    A --> F["2019：香港人vs中國人衝突"]
-    B --> G["英殖法律界定"]
-    C --> H["香港華人共同體"]
-    E --> I["經濟一體化"]
-    F --> J["政治撕裂"]
-    style J fill:#FF6B6B
+timeline
+    title Thun 與 Keo 對民主柬埔寨越南族群政策的分析焦點
+    1970s : 內戰期間，越南人在柬埔寨的處境與政治關係變動
+    1975 : 多數越南人遭驅逐
+    1975-1979 : 民主柬埔寨統治
+    1977年年中以後 : 許多仍在境內的越南人及混血子女遭殺害
+    解釋問題 : 階級分類、內部猜疑、對越戰爭與族群迫害如何交織？
 ```
 
----
-
-## 深度自測問題詳解
-
-**Q1-Q5**：種族形成——呢個概念之所以重要，因為佢揭示咗「種族」唔係「自然存在」，而係被權力不斷製造、維持、改變。呢個揭示唔係話「種族唔存在」，而係話「種族問題」係歷史問題，可以通過歷史行動改變。
-
-**Q6-Q10**：香港身份——香港華人身份問題係一個完美嘅「種族形成」個案。從英殖民時期「華人=二等」，到回歸後「香港人=特殊中國人」，身份從來唔係固定，而係權力話語嘅產品。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：種族歧視法律歷史（美國）
-```mermaid
-gantt
-    title 美國種族歧視法律
-    dateFormat  YYYY
-    axisFormat  %Y
-    section 奴隸制時期
-    奴隸法    :1776, 1865
-    Jim Crow    :1865, 1965
-    section 移民法
-    排華法案    :1882, 1943
-    種族配額法    :1924, 1965
-    section 民權時期
-    民權法案    :1964, 2024
-    廢除平權    :2023, 2024
-```
-
-### 圖解 2：種族形成過程
-```mermaid
-graph TD
-    A["種族形成"] --> B["法律製造"]
-    A --> C["經濟剝削"]
-    A --> D["話語建構"]
-    A --> E["日常實踐"]
-    B --> F["移民法+就業法"]
-    C --> G["工資差距"]
-    D --> H["媒體形象"]
-    E --> I["住房+學校"]
-    I --> J["世代相傳"]
-    J --> B
-    style J fill:#FF6B6B
-```
-
-### 圖解 3：種族+階級不平等結構
-```mermaid
-graph LR
-    A["種族+階級不平等"] --> B["奴隸制時期"]
-    A --> C["Jim Crow時期"]
-    A --> D["後民權時期"]
-    B --> E["奴隸=財產"]
-    C --> F["種族隔離+低薪"]
-    D --> G["刑事司法+貧窮"]
-    E --> H["種族財富差距起源"]
-    F --> H
-    G --> H
-    style H fill:#FF6B6B
-```
-
-### 圖解 4：亞裔美國人歷史
-```mermaid
-graph TD
-    A["亞裔美國人"] --> B["華人：排華時期"]
-    A --> C["日本人：拘禁時期"]
-    A --> D["韓國人：戰爭+歧視"]
-    A --> E["越南人：戰爭移民"]
-    A --> F["印度人：H1B時代"]
-    B --> G["1882-1943：種族歧視"]
-    F --> H["1990s-：職業+技術"]
-    style H fill:#90EE90
-```
-
-### 圖解 5：香港種族/身份形成
-```mermaid
-graph TD
-    A["香港身份形成"] --> B["1842-1945"]
-    A --> C["1950s-70s"]
-    A --> D["1980s-1997"]
-    A --> E["1997-2019"]
-    A --> F["2019-"]
-    B --> G["英殖華人身份"]
-    C --> H["本土香港人"]
-    D --> I["中英談判主體"]
-    E --> J["中港磨合"]
-    F --> K["香港人政治化"]
-    style K fill:#FF6B6B
-```
-
----
-
-## 總結
-
-**HIST2161 Making Race** 係一堂逼你質問「種族」到底係天然定係歷史製造嘅課程。呢個 course 嘅核心價值：
-
-1. **去自然化**：種族唔係「自然」，而係被製造——呢個揭示打開歷史改變可能性
-2. **批判性方法**：點解我哋要用邊個嘅視角研究種族問題？底層視角從來比精英視角更能揭示真相
-3. **當代相關性**：COVID期間反亞裔歧視、Black Lives Matter——種族問題從未消失
-
-**research-based金句**：
-> 「種族歧視最恐怖之處在於：佢令被歧視者相信歧視係自然——你就係咁，你永遠都係咁。——歷史學家嘅任務，就係話你知：從來就冇『自然』呢回事，只有製造。」
-
----
-
-## 延伸閱讀 / Further Reading
-
-1. Omi, Michael and Howard Winant. *Racial Formation in the United States*. New York: Routledge, 2015.
-2. Haney-López, Ian. *White by Law: The Legal Construction of Race*. New York: NYU Press, 2006.
-3. Kendi, Ibram X. *Stamped from the Beginning: The Definitive History of Racist Ideas in America*. New York: Nation Books, 2016.
-4. Robinson, Cedric J. *Black Marxism: The Making of the Black Radical Tradition*. Chapel Hill: University of North Carolina Press, 1983.
-5. Roberts, Dorothy. *Killing the Black Body: Race, Reproduction, and the Meaning of Liberty*. New York: Vintage, 1997.
-6. Dower, John. *War Without Mercy: Race and Power in the Pacific War*. New York: Pantheon, 1986.
-7. Gould, Stephen Jay. *The Mismeasure of Man*. New York: W.W. Norton, 1981.
-8. Kelley, Robin D.G. *Yo' Mama's Disfunktional!: Fighting the Culture Wars in Urban America*. Boston: Beacon Press, 1997.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 延伸閱讀 / Further reading
+
+- Fields, Barbara J. “Slavery, Race and Ideology in the United States of America.” *New Left Review* I/181 (1990). [全文][5]
+- Omi, Michael, and Howard Winant. *Racial Formation in the United States*. 3rd ed. Routledge, 2015. [出版社及書目資訊][2]
+- Thun, Theara, and Duong Keo. “Ethnic Vietnamese and the Khmer Rouge: the genocide and race debate.” *Critical Asian Studies* 53, no. 3 (2021): 325–341. [期刊摘要與書目][6]
+- U.S. National Archives. “Chinese Exclusion Act (1882).” 法案影像、逐字稿與背景說明。[4]
+- U.S. National Archives. “Executive Order 9066: Resulting in Japanese-American Incarceration (1942).” 命令影像、逐字稿與背景說明。[7]
+- National Archives DocsTeach. “Naturalization Act of 1790.” 原始文件說明與檔案識別碼。[3]
+
+## References
+
+[1]: https://www.history.hku.hk/people/theara-thun "HKU History: Theara Thun"
+[2]: https://www.routledge.com/Racial-Formation-in-the-United-States/Omi-Winant/p/book/9780415520317 "Racial Formation in the United States, third edition"
+[3]: https://docsteach.org/document/naturalization-act-of-1790/ "National Archives DocsTeach: Naturalization Act of 1790"
+[4]: https://www.archives.gov/milestone-documents/chinese-exclusion-act "U.S. National Archives: Chinese Exclusion Act"
+[5]: https://newleftreview.org/issues/i181/articles/barbara-jeanne-fields-slavery-race-and-ideology-in-the-united-states-of-america "Barbara J. Fields, Slavery, Race and Ideology in the United States of America"
+[6]: https://doi.org/10.1080/14672715.2021.1894959 "Theara Thun and Duong Keo, Ethnic Vietnamese and the Khmer Rouge"
+[7]: https://www.archives.gov/milestone-documents/executive-order-9066 "U.S. National Archives: Executive Order 9066"
+[8]: https://doi.org/10.1080/14672715.1988.10412580 "Ben Kiernan, Orphans of genocide: The Cham Muslims of Kampuchea under Pol Pot"

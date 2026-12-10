@@ -1,678 +1,243 @@
 # HIST2079 早期現代歐洲 / Early Modern Europe, 1648–1789
 
-**Instructor**: Måns Ahlstedt Åberg (2024-25)
-**Department**: History, HKU
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利批判，聚焦早期現代歐洲點解奠定現代世界基礎——但係呢個「基礎」充滿暴力、掠奪、同不平等
+**類別 / Category:** History（HKU course file，自學課程指南 / self-study course guide）  
+**官方課程定位 / Official course reference:** HKU History Department 現列 HIST2079 為 *Early Modern Europe, 1500–1800*；本 repo 索引標題採用 1648–1789，因此本指南以該範圍作核心，並在開端交代其與官方課名的差異。[1]  
+**授課者資訊 / Instructor information:** HKU 個人頁列 Måns Ahlstedt Åberg 任教 HIST2079；本文件不是其課程大綱或講義。[1]
 
----
+## 課程問題與學習成果 / Course question and outcomes
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+本課問：1648 至 1789 年的歐洲秩序如何由宗教和解、王朝競爭、財政軍事能力、商業與殖民網絡，以及公共政治共同改變？「現代國家」「科學革命」「啟蒙」等名稱能解釋變化，也可能把複雜、跨區域的歷史壓成一條歐洲進步線。
 
-### 心智模型 1：1648年威斯特伐利亞和會係「現代世界」起點
-**1648 Treaty of Westphalia as the Birth of the Modern World**
+The course asks how Europe’s order changed between 1648 and 1789 through confessional settlement, dynastic rivalry, fiscal-military capacity, commerce and empire, and public politics. Terms such as “modern state,” “Scientific Revolution,” and “Enlightenment” can explain change, but can also compress a complex, connected past into a single European progress story.
 
-學者 **Benno Teschke**（曼徹斯特大學，*The Myth of 1648*, 2003）尖銳質疑：威斯特伐利亞神話——話1648年建立「主權國家體系」——係19世紀德國民族主義歷史學家發明嘅神話。學者 **Hendrik Spruyt**（哥倫比亞，*The Sovereign State and Its Competitors*, 1994）則認為：主權國家確實係威斯特伐利亞後逐漸成為國際體系主導形式。
+完成後，學習者應能：辨析威斯特伐利亞和約的具體制度條款；用戰爭、稅收、信用和談判比較國家能力；分析大西洋與亞洲貿易中的強制勞動及帝國競爭；解讀啟蒙文本如何界定權利和排除對象；以第一手材料提出有證據、可反駁的歷史論證。
 
-- **1648** 威斯特伐利亞和會——結束三十年戰爭，確立「主權」原則
-- **1688** 光榮革命——英國建立議會主權 vs 君主專制嘅爭論
-- **1713** 烏得勒支條約——歐洲列強調整殖民貿易規則
-- **1756-63** 七年戰爭——第一場「世界戰爭」，歐洲+殖民地+印度同時作戰
-- **1789** 法國大革命——早期現代結束，現代世界開始
+By the end, learners should be able to interpret the clauses of the Westphalian peace; compare state capacity through war, taxation, credit, and negotiation; analyze coercion and imperial competition in Atlantic and Asian commerce; examine how Enlightenment texts defined rights and exclusions; and build an evidence-based, contestable argument from primary sources.
 
-### 心智模型 2：「科學革命」= 歐洲崛起嘅「知識基礎」
-**The "Scientific Revolution" as the "Knowledge Foundation" of European Rise**
+## 5 個核心心智模型 / Five mental models (5MM)
 
-學者 **Steven Shapin**（哈佛，*The Scientific Revolution*, 1996）指出：「科學革命」呢個概念係19世紀末歷史學家發明嘅——當時嘅科學家從來冇覺得自己經歷緊一場「革命」。學者 **Paolo Rossi**（*The Birth of Modern Science*, 2001）補充：科學革命唔係單純知識進步，而係與宗教改革、殖民掠奪同時發生。
+### 1. 和平條約是制度妥協，不是主權國家的瞬間誕生 / Peace treaties are institutional settlements, not a single birth of sovereignty
 
-- **1543** 哥白尼《天體運行論》——日心說挑戰托勒密宇宙觀
-- **1620** 培根《新工具》——科學方法論
-- **1687** 牛頓《自然哲學的數學原理》——經典力學體系完成
-- **1700s** 科學院成立——科學知識被國家體制化
-- **1760s** 瓦特蒸汽機改良——科學應用於工業
+1648 年的「威斯特伐利亞和約」實為明斯特與奧斯納布呂克兩項和約。奧斯納布呂克文本確認帝國等級會議成員的權利，並容許其在特定限制下締結聯盟；和約亦處理帝國內宗教安排、土地與權利。這些條款描繪的是神聖羅馬帝國內多層權力協商，而非簡單宣告互不干涉的民族國家體系。[2]
 
-### 心智模型 3：早期現代國家形成係暴力建構過程
-**State Formation is a Process of Violent Construction**
+The “Peace of Westphalia” in 1648 comprised the treaties of Münster and Osnabrück. The Osnabrück text confirmed rights of the Imperial Estates, including a qualified right to make alliances, and addressed confessional arrangements, territory, and rights within the Empire. It describes negotiated, layered authority inside the Holy Roman Empire, not a simple declaration of a non-intervention system of nation-states.[2]
 
-學者 **Charles Tilly**（哥倫比亞，*Coercion, Capital, and European States*, 1992）名言：「戰爭創造國家，國家發動戰爭」——歐洲國家形成係一場持續數百年嘅暴力過程。學者 **Michael Mann**（劍橋，*The Sources of Social Power*, 1986）分析：歐洲國家靠戰爭、借貸、官僚制度三種工具構築權力。
+閱讀 Benno Teschke（2003）對「1648 起源論」的批判時，先分清條文內容與後世國際關係理論的系譜敘事。Derek Croxton（1999）則具體討論和約與主權起源的關係；兩者可作辯論起點，不能用一句「神話」代替條文分析。[3][4]
 
-- **1600s** 歐洲各國興建常備軍——軍隊人數從1648年100萬增至1789年300萬
-- **1660s-1700s** 徵兵制度——國家權力深入每個村莊
-- **1690s** 國家稅收制度——稅收係戰爭基礎
-- **1700s** 人口登記——國家開始追蹤每個公民
-- **1780s** 歐洲各國人口普查——國家統計系統形成
+When reading Benno Teschke’s (2003) critique of the “1648 origins” story, distinguish treaty language from later genealogies of international relations theory. Derek Croxton (1999) addresses the treaty and sovereignty question directly. These works establish a debate; the word “myth” cannot substitute for reading the clauses.[3][4]
 
-### 心智模型 4：歐洲崛起=奴隸貿易+殖民掠奪
-**European Rise = Slave Trade + Colonial Plunder**
+### 2. 國家能力來自財政、信用與協商 / State capacity rests on finance, credit, and bargaining
 
-學者 **C.L.R. James**（*The Black Jacobins*, 1938）指出：法國大革命嘅資金，部分來自聖多明尼克（今日海地）蔗糖種植園奴隸勞動。學者 **Joseph Inikori**（羅切斯特，*Africans and the Industrial Revolution*, 2002）提出：大西洋奴隸貿易其實係歐洲工業化嘅關鍵——奴隸種植園提供原材料+市場。
+戰爭需要稅收、借款、供應和行政執行；統治者能否取得資源，取決於制度與社會談判，不只是軍隊規模。John Brewer（1989）以英國財政軍事國家為例，展示戰爭財政、國債及行政發展的連繫。Charles Tilly（1990）提出比較性的國家形成框架，但其模型應與不同地區的制度證據對讀，而不是當作歐洲各國一致經歷的定律。[5][6]
 
-- **1441** 葡萄牙人開始非洲奴隸貿易
-- **1500s** 西班牙喺美洲建立奴隸種植園
-- **1650s-1750s** 大西洋奴隸貿易高峰期——1200萬非洲人被強制運往美洲
-- **1750** 英國利物浦——奴隸貿易中心，利潤佔全市收入40%
-- **1807** 英國廢除奴隸貿易——但係廢除原因係經濟转型，唔係道德進步
+War required taxation, borrowing, supplies, and administrative enforcement. A ruler’s access to resources depended on institutions and social bargaining, not merely army size. John Brewer (1989) links war finance, public credit, and administration in Britain. Charles Tilly (1990) offers a comparative framework for state formation, best tested against regional evidence rather than treated as a universal European sequence.[5][6]
 
-### 心智模型 5：「啟蒙運動」係歐洲內部批評，但係對外掠奪
-**"Enlightenment" is Internal European Criticism, External Plunder Continues**
+### 3. 帝國史把歐洲政治放回全球交換與強制勞動 / Imperial history reconnects European politics to global exchange and coerced labor
 
-學者 **Dipesh Chakraborty**（芝加哥，*Provincializing Europe*, 2000）尖銳指出：歐洲啟蒙運動嘅「普世理性」話語——其實係建立喺殖民主義基礎上面。學者 **Sanjay Subrahmanyam**（加州大學，*Three Ways to be Alien*, 1995）分析：啟蒙思想家（康德、伏爾泰）大部分從未质疑殖民掠奪——「理性」只適用於歐洲內部。
+七年戰爭（1756–1763）是多個戰區彼此相連的帝國戰爭。北美衝突早於歐洲正式開戰；英法在印度、加勒比海及歐洲競逐，戰後領土安排又改變英屬北美與英國財政政治。英國國務院史家將北美戰事置於更廣的英法戰爭中，並指出戰費與殖民政策爭端促成北美殖民地不滿。[7]
 
-- **1685** 伏爾泰《哲學通信》——批評法國君主專制，但係支持法國殖民擴張
-- **1750s** 康德「理性」概念——但係康德認為黑人「天生低等」
-- **1760s** 狄德羅《百科全書》——推廣知識，但係忽視非歐洲知識傳統
-- **1776** 亞當斯密《國富論》——自由貿易理論，但係支持英帝國殖民貿易
-- **1789** 法國大革命——人權宣言，但係法國仍保有奴隸殖民帝國
+The Seven Years’ War (1756–1763) connected several imperial theatres. Fighting in North America preceded the formal European war; Britain and France competed in India, the Caribbean, and Europe. The post-war settlement reshaped British North America and British fiscal politics. The U.S. Office of the Historian situates the North American conflict within the wider Anglo-French war and links wartime costs and colonial policy disputes to colonial discontent.[7]
 
----
+大西洋奴隸貿易與種植園商品是理解帝國財富及暴力的重要部分，但不能把「歐洲崛起」化約成單一因果式。Kenneth Pomeranz（2000）強調煤炭與新大陸資源對歐亞大分流的作用；Joseph Inikori（2002）分析非洲與大西洋經濟對英國工業發展的貢獻。兩者的論證尺度及因果權重不同，應比較而非拼成口號。[8][9]
 
+The Atlantic slave trade and plantation commodities are central to the histories of imperial wealth and violence, but “European rise” should not be reduced to a single causal formula. Kenneth Pomeranz (2000) emphasizes coal and New World resources in the Great Divergence; Joseph Inikori (2002) analyzes African and Atlantic economies in British industrial development. Their scales and causal weights differ and should be compared, not merged into a slogan.[8][9]
 
+### 4. 知識變化依賴制度、媒介與信任 / Knowledge change depends on institutions, media, and trust
 
-### Key equations (S.I. units where applicable)
+「科學革命」是後世史學概念，不是每位十七世紀自然哲學家共享的自我稱號。Steven Shapin（1996）用這個概念引導讀者追問知識如何成立、誰被相信，以及實驗如何成為可公開驗證的實踐。皇家學會、印刷出版、通信網絡與宮廷贊助，各自構成知識流通條件；避免把科學寫成脫離社會的單線勝利史。[10]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+“Scientific Revolution” is a later historiographical term, not a self-description shared by every seventeenth-century natural philosopher. Steven Shapin (1996) uses it to ask how knowledge was established, whose testimony was trusted, and how experiment became a publicly assessable practice. Learned societies, print, correspondence, and courtly patronage shaped circulation; avoid narrating science as a linear triumph detached from society.[10]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+### 5. 啟蒙普遍主張與政治邊界並存 / Universal claims of the Enlightenment coexisted with political boundaries
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+啟蒙思想並非單一學說。Lynn Hunt（1996）編錄的 1789 年《人權和公民權宣言》以自由、平等、民族主權與財產權重寫政治正當性；文本中的「人」與「公民」究竟涵蓋誰，必須與婦女、奴隸及殖民地的政治經驗並讀。Mary Wollstonecraft（1792）對女性權利的論證，以及海地革命（1791–1804）的歷史，揭示普遍原則的爭議性實踐。[11][12]
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+The Enlightenment was not a single doctrine. The 1789 Declaration of the Rights of Man and Citizen, reproduced in Lynn Hunt’s (1996) documentary collection, recast political legitimacy through liberty, equality, national sovereignty, and property. Who counted as “man” and “citizen” must be examined alongside women’s, enslaved people’s, and colonial experiences. Mary Wollstonecraft’s (1792) argument for women’s rights and the Haitian Revolution (1791–1804) expose the contested practice of universal principles.[11][12]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+## 三個史學分歧 / Three historiographical divergences (3DG)
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### A. 1648 是國際秩序斷點，還是被後世放大的標誌？ / Was 1648 a rupture or an over-amplified marker?
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+一方以條約後帝國政治與外交變化為重，將 1648 視為重要制度轉折；另一方指出，帝國等級秩序並未消失，條約也沒有創造完整的現代主權原則。用 Croxton（1999）檢視條款與外交背景，再用 Teschke（2003）追問起源論如何形成。判準是各自解釋哪些制度變化、又留下哪些延續性未解。[3][4]
 
-## 問題 2：這個領域 3 個 SPECIFIC 根本分歧
+One interpretation stresses changes in imperial politics and diplomacy after 1648 and treats the peace as an institutional turning point. Another notes that the Empire’s ranked order persisted and that the treaties did not create a complete modern doctrine of sovereignty. Use Croxton (1999) to examine clauses and context, then Teschke (2003) to ask how origin stories formed. Assess what each explains and what continuity it leaves unresolved.[3][4]
 
-### 分歧 1：1648年到底係「現代世界」起點定係歐洲中心主義神話？
-**1648: Birth of Modern World or Eurocentric Myth?**
+### B. 國家形成由戰爭推動，還是由協商及制度限制塑造？ / Did war drive state formation, or did bargaining and institutions shape it?
 
-- **A 方（傳統派）**：學者 **Heinz Duchhardt**（明斯特大學）——威斯特伐利亞確實確立咗主權國家原則，呢個係現代國際關係嘅起點；呢個原則至今仍適用
-- **B 方（批判派）**：學者 **Benno Teschke**——威斯特伐利亞神話係19世紀德國民族主義者發明嘅；呢個神話為歐洲主權國家提供歷史合法性，但係忽視咗殖民主義、奴隸貿易喺「現代世界」形成入面嘅關鍵角色
+Tilly（1990）的比較框架突出戰爭與資源汲取；Brewer（1989）細看英國的國債、稅務及議會政治。競爭性解釋強調統治者必須與議會、地方精英及債權人協商，且各地制度路徑不同。以英國與法國為比較案例時，需比較可動員資源、徵稅合法性、信用制度及行政能力，不要用「議會／專制」標籤替代分析。[5][6]
 
-### 分歧 2：「科學革命」到底係知識進步定係歐洲帝國主義工具？
-**Scientific Revolution: Knowledge Progress or European Imperialist Tool?**
+Tilly’s (1990) comparative framework emphasizes war and resource extraction; Brewer (1989) examines British public debt, taxation, and parliamentary politics. A competing account stresses rulers’ bargaining with parliaments, local elites, and creditors, and the diversity of institutional paths. In comparing Britain and France, examine mobilized resources, tax legitimacy, credit, and administrative capacity rather than substituting “parliamentary” and “absolutist” labels for analysis.[5][6]
 
-- **A 方（內部論）**：學者 **Steven Shapin**——科學革命係歐洲內部知識傳統（文藝復興+宗教改革）嘅延續；哥白尼、伽利略、牛頓代表人類理性最高成就
-- **B 方（外部論）**：學者 **Roma S. Singh**——科學革命同殖民擴張同步發展；航海技術、天文導航、槍炮製造——全部都係殖民工具；「純粹科學」從來都唔存在
+### C. 革命是階級轉型，還是政治文化與多重危機的結合？ / Was revolution a class transition, or a conjunction of political culture and crises?
 
-### 分歧 3：法國大革命到底係「資產階級革命」定係歐洲階級結構重組？
-**French Revolution: Bourgeois Revolution or European Class Restructuring?**
+George V. Taylor（1967）質疑以資產階級革命概括法國革命的社會結構；William H. Sewell Jr.（1980）研究工匠與城市政治語言，將階級形成、制度衝突與政治文化放在一起。分析時把 1789 年文本、財政危機及群眾行動分開檢驗，避免預先假定任何單一階級代表整場革命。[13][14]
 
-- **A 方（傳統馬克思主義）**：學者 **Albert Soboul**——法國大革命係資產階級推翻封建貴族嘅階級革命；呢個係歐洲從封建主義走向資本主義嘅關鍵一步
-- **B 方（修正派）**：學者 **William Sewell**（芝加哥，*Work and Revolution in France*, 1980）——革命唔單止係階級鬥爭，而係法國舊制度（Ancien Régime）所有矛盾嘅總爆發；工匠、工人、農民——全部參與，但係利益完全不同
+George V. Taylor (1967) challenged the social model of the French Revolution as a bourgeois revolution. William H. Sewell Jr. (1980) studied artisans and urban political language, connecting class formation, institutional conflict, and political culture. Test the 1789 texts, fiscal crisis, and popular action separately; do not assume in advance that one class represented the entire revolution.[13][14]
 
----
+## 十個深度問題 / Ten probing questions (10Q)
 
-## 問題 3：10 個 PROBING 深度問題
+1. 奧斯納布呂克和約第 VIII 條確認哪些帝國等級權利？為何這與「1648 創造中央集權主權國家」的說法有張力？  
+   Which rights did Article VIII of the Osnabrück treaty confirm for the Imperial Estates, and why does that complicate the claim that 1648 created centralized sovereign states?
+2. 「威斯特伐利亞體系」一詞把哪些差異很大的條約條款與後世理論放在一起？  
+   What distinct treaty provisions and later theories are bundled into the phrase “Westphalian system”?
+3. 英國如何把戰爭支出轉成持續徵稅與借貸能力？議會協商的代價和效果是甚麼？  
+   How did Britain convert wartime expenditure into durable taxation and borrowing capacity? What were the costs and effects of parliamentary bargaining?
+4. 七年戰爭不同戰區如何互相牽動？誰的盟友、士兵與平民在歐洲敘事中容易消失？  
+   How did the theatres of the Seven Years’ War connect? Which allies, soldiers, and civilians disappear easily from Europe-centred accounts?
+5. 以 Pomeranz（2000）和 Inikori（2002）比較，大西洋資源、煤炭與非洲經濟分別如何解釋工業發展？  
+   Comparing Pomeranz (2000) and Inikori (2002), how do Atlantic resources, coal, and African economies explain industrial development?
+6. 實驗知識如何透過出版、社團與見證建立可信度？Shapin 的問題如何改變「科學革命」敘事？  
+   How did print, learned societies, and testimony establish experimental knowledge as credible? How does Shapin’s question alter the Scientific Revolution narrative?
+7. 1789 年宣言的第 1、3、6、13 條如何界定自由、主權、公民參與與稅負？它們留下甚麼未回答問題？  
+   How do Articles 1, 3, 6, and 13 of the 1789 Declaration define liberty, sovereignty, civic participation, and taxation? What questions remain unanswered?
+8. Wollstonecraft（1792）如何批評權利論述中的性別界線？以何種方式回應 1789 年宣言？  
+   How did Wollstonecraft (1792) challenge gender boundaries in rights discourse, and how did her argument engage with the 1789 Declaration?
+9. 比較 Tilly 與 Brewer：戰爭造成的國家能力是否必須靠政治協商才能持續？  
+   Compare Tilly and Brewer: did state capacity generated by war depend on political bargaining to endure?
+10. 選一項「進步」敘事，提出一個能推翻或修正它的第一手史料；說明史料作者、受眾與沉默。  
+    Choose a narrative of “progress” and identify a primary source that could overturn or revise it. Explain its author, audience, and silences.
 
-1. 如果歐洲國家形成係靠戰爭、徵兵、徵稅——咁「歐洲文明」呢個話語到底係建立喺乜嘢基礎上面？
-2. 哥白尼日心說——點解要等60年先至被接受？呢個「延遲」揭示咗科學接受嘅乜嘢社會條件？
-3. 大西洋奴隸貿易——如果冇奴隸貿易，英國工業革命仲會發生嗎？Kenneth Pomeranz 點解話美洲係關鍵？
-4. 伏爾泰、康德——呢啲「理性啟蒙」大師點解從未质疑歐洲殖民掠奪？「普世理性」到底係真普世定係歐洲霸權話語？
-5. 早期現代歐洲女人到底點解被完全排除喺公共知識空間外面？點解科學革命冇一個女性科學家？
-6. 七年戰爭（1756-1763）——呢場「第一次世界戰爭」到底點解在歷史上被低估？佢對日後殖民帝國命運有乜嘢影響？
-7. 如果「現代性」係建立喺殖民主義+奴隸貿易+暴力國家形成上面，咁我哋點解仲要慶祝「現代化」？
-8. 東印度公司——英國東印度公司控制印度嘅經濟總量超過英國GDP總量。點解私營公司可以做到殖民主義國家都做不到嘅事？
-9. 「啟蒙運動」究竟係解放人類定係為歐洲帝國主義提供意識形態基礎？法國大革命人權宣言同奴隸制度共存——呢個矛盾點解咁重要？
-10. 如果我哋用非洲、亞洲、拉美視角重寫早期現代歐洲歷史——點解呢個「替代視角」係咁重要但係又咁難做到？
+## 五個深度研讀 / Five deep dives (5DD)
 
----
+### 1. 條約、宗教與帝國政治 / Treaties, religion, and imperial politics
 
-# 核心心智模型深化（中英對照）
+**中文：**先讀 1648 年奧斯納布呂克和約的前言、第二條及第 VIII 條。條文呈現和平、宗教秩序和等級權利如何相互交織。練習時把「條約明文」與「後世主權理論」分成兩欄；再問，哪一方權力獲得保障，哪一方的選擇仍受限制？GHDI 的編者說明指出，帝國等級享有有限對外結盟權，並非獲得無條件獨立。[2]
 
-## 1. 威斯特伐利亞神話 / The Westphalian Myth
+**English:** Read the preamble and Articles II and VIII of the 1648 Osnabrück treaty. The text interweaves peace, confessional order, and ranked rights. In your notes, separate “what the treaty says” from “later theories of sovereignty.” Then ask whose authority was protected and whose choices remained constrained. GHDI’s editorial account notes that the Estates gained a qualified right to external alliances, not unconditional independence.[2]
 
-### 1.1 Bilingual 概念對照
-- 主權 (zhǔquán) = Sovereignty — 國家最高權力
-- 威斯特伐利亞體系 = Westphalian System — 以主權國家為基礎嘅國際秩序
-- 1648神話 = 1648 Myth — 將威斯特伐利亞等同於現代世界起源
-- 後殖民批判 = Postcolonial Critique — 挑战欧洲中心主义歷史叙事
+### 2. 財政軍事國家與信用 / Fiscal-military state and credit
 
-### 1.2 史料與考據
-- **核心史料**：威斯特伐利亞和約原文、歐洲各國外交檔案、殖民公司記錄
-- **批判史料**：奴隸貿易記錄、殖民地投訴、非洲人視角文獻
-- **方法論**：世界體系分析、比較歷史學、帝國主義研究
+**中文：**以 Brewer（1989）為主，追蹤戰爭開支如何透過稅收、公共信用與行政制度取得。將制度能力與社會成本並列：誰繳稅，誰借款，誰可阻止政策？比較 Tilly（1990）的宏觀模型，評估「戰爭創造國家」何時成立，何時忽略議會、債權人與地方協商。[5][6]
 
-### 1.3 袁騰飛式犀利觀察
-> 「威斯特伐利亞神話——你知唔知，呢個神話係19世紀德國歷史學家發明嘅？佢哋需要一個歴史起點，去證明歐洲主權國家係歷史必然。發明完之後，全世界都信咗——包括亞洲、非洲——然後我哋就忘記咗殖民主義呢個『現代世界』真正基礎。」
+**English:** Use Brewer (1989) to trace how taxation, public credit, and administration financed war. Place institutional capacity beside social costs: who paid, who lent, and who could block policy? Compare Tilly’s (1990) broader model and assess when “war made the state” works and when it overlooks parliaments, creditors, and local bargaining.[5][6]
 
-### 1.4 Deep Test Question
-**考試題**：Benno Teschke 話威斯特伐利亞神話係歐洲中心主義歷史建構。呢個批判點解重要？呢個神話點解到今日仲有咁大影響力？
+### 3. 七年戰爭作全球史 / The Seven Years’ War as global history
 
-### 1.5 圖解
+**中文：**把 1754 年北美衝突、1756 年歐洲戰爭擴大、印度戰場及 1763 年巴黎和約連成一條但不混同的時間線。美國國務院史家指出，英國勝利帶來北美領土收益，也帶來戰費與殖民治理爭端。延伸問題：對原住民政治共同體而言，歐洲列強的「和平」是否等於和平？[7]
+
+**English:** Connect, without conflating, the 1754 North American conflict, the widening European war in 1756, the Indian theatre, and the 1763 Treaty of Paris. The U.S. Office of the Historian notes that British territorial gains in North America came with disputes over war costs and colonial governance. Extension: did European “peace” mean peace for Indigenous political communities?[7]
+
+### 4. 大西洋經濟與因果尺度 / Atlantic economies and causal scale
+
+**中文：**Pomeranz（2000）比較歐亞核心區，突出煤炭與美洲資源；Inikori（2002）追問非洲及大西洋貿易對英國發展的影響。以同一問題比較兩書：作者的地理單位、時間尺度與因果機制各是甚麼？把奴隸制寫成「資源」時，必須同時指出被奴役者遭受的強制、暴力與家庭分離，不能讓抽象經濟語言抹去人的經驗。[8][9]
+
+**English:** Pomeranz (2000) compares Eurasian core regions and emphasizes coal and American resources; Inikori (2002) asks how African and Atlantic commerce shaped British development. Compare their geographic units, time scales, and causal mechanisms. When discussing slavery as an economic input, name the coercion, violence, and family separation imposed on enslaved people; abstract economic language must not erase human experience.[8][9]
+
+### 5. 權利宣言與排除 / Rights declarations and exclusion
+
+**中文：**逐條讀《人權和公民權宣言》，特別比較第 1 條（人生而自由平等）、第 3 條（主權屬於民族）與第 13–14 條（公共稅收與同意）。再讀 Wollstonecraft（1792），分析「普遍」語言如何面對女性教育與公民資格。將文本當作政治行動，而非社會現況的透明描述。[11][12]
+
+**English:** Read the Declaration closely, especially Article 1 (free and equal birth), Article 3 (sovereignty resides in the nation), and Articles 13–14 (public taxation and consent). Then read Wollstonecraft (1792) on women’s education and civic standing. Treat the text as a political intervention, not a transparent description of social reality.[11][12]
+
+## 十個史料研習與解答 / Ten source labs and solutions (10SL)
+
+以下每題先讀指定第一手文本，再按「作者／機構—受眾—主張—沉默」作分析。解答是可檢驗的示範，不取代以原文作證。
+
+For each exercise, read the specified primary text and analyze author or institution, audience, claim, and silence. The answer sketches model reasoning; it does not replace evidence from the source.
+
+1. **Osnabrück treaty, Article VIII（1648）**：[原文及編者說明 / text and editorial note][2]。問：帝國等級成員可做甚麼？有何限制？  
+   **解答 / Solution:** 條文確認等級成員參與帝國事務的權利及有限結盟權，並要求聯盟不得違背皇帝、帝國、公共和平或和約。這是帝國內權力分配，不是各成員獲完全主權。/ It confirms Estates’ participation and a qualified alliance right, constrained by obligations to emperor, Empire, public peace, and treaty. It distributes authority within the Empire; it does not grant complete sovereignty.
+2. **Osnabrück treaty, Article II（1648）**：[條文 / text][2]。問：和解以何種宗教範圍為界？  
+   **解答 / Solution:** 編者說明指出，和約將改革宗納入既有安排，但並未容許所有宗教；文本明言不承認所列宗教以外的信仰。和平與宗教寬容因此皆有邊界。/ The settlement included the Reformed confession within its arrangements but did not accept every religion. Peace and toleration both had defined boundaries.
+3. **美國獨立宣言（1776）**：[美國國家檔案館原文 / U.S. National Archives text](https://www.archives.gov/founding-docs/declaration-transcript)。問：宣言如何同時訴諸自然權利與殖民者的政治分離？  
+   **解答 / Solution:** 讀者應辨認其自然權利主張、列舉對英王的控訴及宣布獨立的表演性行動；也應追問「人民」在當時的政治實踐中不包括哪些群體。/ Identify its natural-rights claims, indictment of the Crown, and performative declaration of independence; then ask which groups were excluded from the political practice of “the people.”
+4. **巴黎和約（1763）**：[美國國務院史家介紹與條約連結 / U.S. Office of the Historian overview][7]。問：勝利者如何重畫領土？  
+   **解答 / Solution:** 先從條約條款找出英、法、西班牙的領土調整，再區分外交文本與原住民土地使用及主權。美國國務院頁面概述英國取得密西西比河以東法國領土及西屬佛羅里達；原住民立場須另找原住民請願、條約或社群記錄補足。/ Trace territorial transfers, then distinguish diplomatic text from Indigenous land use and sovereignty. The U.S. account summarizes Britain’s acquisition of French territory east of the Mississippi and Spanish Florida; Indigenous perspectives require separate petitions, treaties, or community records.
+5. **《人權和公民權宣言》第 1、3 條（1789）**：[全文 / full text][11]。問：「人」與「民族」如何構成政治主體？  
+   **解答 / Solution:** 第 1 條提出權利平等，第 3 條把主權置於民族；兩條沒有自行解決性別、財產及殖民地公民資格問題。以此指出普遍原則與適用範圍之間的張力。/ Article 1 asserts equal rights and Article 3 locates sovereignty in the nation; neither resolves gender, property, or colonial citizenship. This reveals tension between a universal principle and its application.
+6. **《人權和公民權宣言》第 13–14 條（1789）**：[全文 / full text][11]。問：納稅義務如何連結政治同意？  
+   **解答 / Solution:** 第 13 條稱公共稅收不可或缺並要求按能力分攤；第 14 條主張公民或代表可確認稅收必要、同意並監察用途。這把財政義務轉化成問責要求。/ Article 13 makes common taxation necessary and apportions it by capacity; Article 14 gives citizens or representatives a role in consent and oversight. Fiscal obligation becomes a claim to accountability.
+7. **Wollstonecraft, *A Vindication of the Rights of Woman*（1792）**：[Project Gutenberg 全文](https://www.gutenberg.org/ebooks/3420)。問：她把女性受限歸因於甚麼？  
+   **解答 / Solution:** 閱讀她對教育、依附與德性的論述，說明制度化教育如何製造被稱為「天性」的差異。其論證擴展而非簡單重複 1789 年宣言的權利語言。/ Analyze her account of education, dependence, and virtue: institutions can produce differences then called “natural.” Her argument extends rather than simply repeats the Declaration’s rights language.
+8. **英國《奴隸貿易法》（1807）**：[英國國會法案原文 / UK Parliament Act text](https://www.legislation.gov.uk/ukpga/Geo3/47/36/contents)。問：它禁止了甚麼，又未禁止甚麼？  
+   **解答 / Solution:** 法案標題與條文針對奴隸貿易，不等同即時廢除英國殖民地奴隸制度；先辨認法律對象及生效範圍，再比較 1833 年廢奴法。此材料屬 1789 以後，適合作為課程邊界的延伸，而非 1648–1789 內事件。/ It targets the trade, not immediate abolition of slavery in British colonies. Identify its legal scope and compare it with the 1833 abolition statute. This post-1789 source is an epilogue, not an event within the core period.
+9. **法國《人權和公民權宣言》序言（1789）**：[全文 / full text][11]。問：宣言聲稱何種制度失敗導致公共不幸？  
+   **解答 / Solution:** 序言將權利遭忽視或蔑視連結到公共不幸與政府腐敗，並宣稱以權利文本作為衡量政治制度的標準。分析時指出這是議會的正當化語言，不是對舊制度的中立描述。/ The preamble links neglect or contempt of rights to public misfortune and corruption, presenting the declaration as a standard for judging institutions. This is the Assembly’s legitimating language, not a neutral description of the old regime.
+10. **《英國權利法案》（1689）**：[英國國會原文 / UK Parliament text](https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/collections1/collections-glorious-revolution/billofrights/)。問：哪些君權被限制，哪些制度群體掌握政治權力？  
+    **解答 / Solution:** 以原文辨認議會對徵稅、法律及軍隊的主張，並留意文本保護的是特定憲政安排和政治共同體，不是現代普選民主。/ Identify Parliament’s claims over taxation, law, and the army; note that the text protected a particular constitutional settlement, not modern universal democracy.
+
+## 五個歷史圖表 / Five history diagrams (5MR)
+
+### 1. 時間軸：和約至革命 / Timeline: treaties to revolution
+
 ```mermaid
-graph TD
-    A["威斯特伐利亞神話"] --> B["1648=現代世界起點"]
-    A --> C["主權國家=歷史必然"]
-    A --> D["殖民主義=歷史偶然"]
-    B --> E["歐洲主權國家合法性"]
+timeline
+    title 歐洲秩序、戰爭與革命 / European order, war, and revolution
+    1648 : 明斯特與奧斯納布呂克和約 / Treaties of Münster and Osnabrück
+    1688 : 英格蘭革命與政權更替 / Revolution and regime change in England
+    1713 : 烏得勒支和約 / Treaty of Utrecht
+    1756 : 七年戰爭在歐洲擴大 / Seven Years’ War widens in Europe
+    1763 : 巴黎和約 / Treaty of Paris
+    1776 : 美國獨立宣言 / U.S. Declaration of Independence
+    1789 : 法國人權宣言；革命開始 / French Declaration of Rights and Revolution begins
+```
+
+### 2. 條約條款：多層權力 / Treaty clauses: layered authority
+
+```mermaid
+flowchart TD
+    A[1648和平安排 / 1648 peace settlement] --> B[帝國內宗教秩序 / Confessional order]
+    A --> C[領土與賠償 / Territory and compensation]
+    A --> D[帝國等級權利 / Rights of Imperial Estates]
+    D --> E[帝國事務參與 / Participation in imperial affairs]
+    D --> F[有限對外結盟 / Qualified external alliances]
+    F --> G[仍受帝國與和約義務約束 / Bound by Empire and treaty]
+```
+
+### 3. 財政軍事循環與協商 / Fiscal-military cycle and bargaining
+
+```mermaid
+flowchart LR
+    A[戰爭支出 / War expenditure] --> B[徵稅與借款 / Taxation and borrowing]
+    B --> C[行政與軍事能力 / Administrative and military capacity]
+    C --> D[統治者與納稅者協商 / Bargaining with taxpayers]
+    D --> B
+    D --> E[合法性與制度限制 / Legitimacy and institutional constraints]
+```
+
+### 4. 七年戰爭的跨區域連結 / Interregional connections of the Seven Years’ War
+
+```mermaid
+flowchart TD
+    A[帝國競爭 / Imperial rivalry] --> B[北美 / North America]
+    A --> C[歐洲 / Europe]
+    A --> D[印度 / India]
+    A --> E[加勒比海 / Caribbean]
+    B --> F[1763巴黎和約 / Treaty of Paris 1763]
+    C --> F
+    D --> F
+    E --> F
+    F --> G[領土重分配與財政壓力 / Territorial redistribution and fiscal pressure]
+    G --> H[北美殖民地政治衝突 / Political conflict in North American colonies]
+```
+
+### 5. 權利文本與史學讀法 / Rights texts and historiographical reading
+
+```mermaid
+flowchart LR
+    A[1789宣言 / 1789 Declaration] --> B[自由與平等 / Liberty and equality]
+    A --> C[民族主權 / National sovereignty]
+    A --> D[財產與稅收 / Property and taxation]
+    B --> E[誰被包括？ / Who is included?]
     C --> E
-    D -->|"被忽視"| F["奴隸貿易+殖民掠奪"]
-    style E fill:#FFD700
-    style F fill:#FF6B6B
+    D --> E
+    E --> F[女性、奴隸與殖民地經驗 / Women, enslaved people, and colonial experiences]
+    F --> G[比較1792沃斯通克拉夫特等回應 / Compare Wollstonecraft and other responses]
 ```
 
----
-
-## 2. 科學革命 / Scientific Revolution
-
-### 2.1 Bilingual 概念對照
-- 科學革命 (kēxué gémìng) = Scientific Revolution — 16-17世紀歐洲知識轉型
-- 實驗方法 (shíyàn fāngfǎ) = Experimental Method — 培根科學方法
-- 知識體制化 (zhīshí tǐzhì huà) = Institutionalization of Knowledge — 科學院成立
-- 科學殖民工具 = Science as Colonial Tool — 科學知識服務殖民擴張
-
-### 2.3 袁騰飛式犀利觀察
-> 「科學革命——你知唔知，培根（Francis Bacon）同時係科學方法論之父，同時係英國東印度公司嘅律師？佢嘅科學方法——觀察、實驗、归纳——喺佢自己嘅應用入面，就係為殖民公司提供『科學』管理工具。純粹科學從來都唔存在。」
-
-### 2.4 Deep Test Question
-**考試題**：Steven Shapin話「科學革命」呢個概念係19世紀發明嘅——當時科學家從未用「革命」呢個詞形容自己。呢個揭示咗乜嘢關於歷史概念嘅建構性？
-
-### 2.5 圖解
-```mermaid
-graph TD
-    A["科學革命"] --> B["天文學改革<br/>哥白尼-伽利略"]
-    A --> C["力學系統<br/>牛頓"]
-    A --> D["實驗方法<br/>培根"]
-    B --> E["航海技術提升"]
-    C --> F["機械化哲學"]
-    D --> G["科學院成立"]
-    E --> H["殖民擴張工具"]
-    F --> I["工業革命基礎"]
-    G --> J["國家權力工具"]
-    style H fill:#FF6B6B
-    style I fill:#90EE90
-```
-
----
-
-## 3. 國家形成暴力 / State Formation Violence
-
-### 3.1 Bilingual 概念對照
-- 軍事革命 = Military Revolution — 16-18世紀歐洲軍事技術+組織創新
-- 國家權力下沉 = State Penetration — 國家權力深入基層
-- 稅收-軍事國家 = Tax-Military State — 稅收支撐戰爭
-- 徵兵制度 = Conscription — 強制兵役制度
-
-### 3.3 袁騰飛式犀利觀察
-> 「Charles Tilly 話『戰爭創造國家，國家發動戰爭』——但係我話你知：戰爭仲摧毁埋人民。三十年戰爭（1618-48）——德意志人口減少30%！歐洲『文明』嘅基礎，就係大批農民被徵兵、被徵稅、被屠殺。」
-
-### 3.4 Deep Test Question
-**考試題**：比較英國同法國早期現代國家形成——點解英國走向議會主權、法國走向君主專制？呢個差異點解影響兩國日後命運？
-
-### 3.5 圖解
-```mermaid
-graph LR
-    A["國家形成"] --> B["戰爭"]
-    B --> C["徵兵"]
-    B --> D["徵稅"]
-    B --> E["官僚制度"]
-    C --> F["軍隊擴張"]
-    D --> G["國家權力下沉"]
-    E --> H["統計系統"]
-    F --> I["領土擴張"]
-    G --> I
-    H --> I
-    style I fill:#FFE66D
-```
-
----
-
-## 4. 奴隸貿易與歐洲崛起 / Slave Trade and European Rise
-
-### 4.1 Bilingual 概念對照
-- 大西洋奴隸貿易 = Atlantic Slave Trade — 非洲人被強制運往美洲
-- 三角貿易 = Triangular Trade — 歐洲-非洲-美洲之間嘅奴隸+商品貿易
-- 種植園經濟 = Plantation Economy — 奴隸種植園係歐洲工業化關鍵
-- 廢奴運動 = Abolition Movement — 19世紀廢除奴隸貿易/制度
-
-### 4.3 袁騰飛式犀利觀察
-> 「大西洋奴隸貿易——你知唔知，1750年英國利物浦全部收入嘅40%來自奴隸貿易？呢個城市——今日以足球、音樂、藝術聞名——就係靠奴隸血汗建成嘅。文明從來唔係乾乾淨淨。」
-
-### 4.4 Deep Test Question
-**考試題**：分析 Kenneth Pomeranz「大分流」論點——點解佢認為美洲（奴隸種植園+白銀）係歐洲工業化嘅關鍵條件？呢個論點點解被批評為「還原主義」？
-
-### 4.5 圖解
-```mermaid
-graph TD
-    A["三角貿易"] --> B["英國：<br/>工業品出口"]
-    A --> C["西非：<br/>奴隸出口"]
-    A --> D["美洲：<br/>蔗糖+棉花進口"]
-    B -->|"布料+酒"| C
-    C -->|"奴隸"| D
-    D -->|"蔗糖+利潤"| B
-    style B fill:#90EE90
-    style C fill:#FF6B6B
-```
-
----
-
-## 5. 啟蒙運動矛盾 / Enlightenment Contradictions
-
-### 5.1 Bilingual 概念對照
-- 啟蒙運動 = Enlightenment — 17-18世紀歐洲理性話語運動
-- 普遍理性 = Universal Reason — 啟蒙思想家假設存在普遍人性
-- 歐洲中心理性 = Eurocentric Reason — 「理性」被等同於歐洲文化
-- 話語權力 = Discourse/Power — Foucault：話語本身就係權力工具
-
-### 5.3 袁騰飛式犀利觀察
-> 「康德話『勇於認知』（Sapere aude）——但係康德自己認為黑人天生低等，唔配拥有理性。呢個就係『普遍理性』最深刻嘅矛盾：當你話某啲人『冇理性』，你就可以剝削佢——因為你替佢哋做決定。」
-
-### 5.4 Deep Test Question
-**考試題**：比較伏爾泰同康德點解支持歐洲殖民擴張。呢個支持揭示咗啟蒙運動「普世主義」話語嘅乜嘢內在矛盾？
-
-### 5.5 圖解
-```mermaid
-graph TD
-    A["啟蒙話語"] --> B["普世理性<br/>所有人都有理性"]
-    A --> C["歐洲例外<br/>歐洲率先『覺醒』"]
-    B --> D["人權宣言"]
-    C --> E["殖民擴張合法性"]
-    D --> F["法國大革命"]
-    E --> G["奴隸制+殖民"]
-    style D fill:#90EE90
-    style G fill:#FF6B6B
-```
-
----
-
-## 深度自測問題詳解
-
-**Q1-Q5**：Tilly「戰爭創造國家」——呢個命題揭示咗歐洲國家形成嘅暴力本質。從三十年戰爭到七年戰爭，歐洲國家靠不斷嘅戰爭維持軍隊、徵收稅收、建立官僚——呢個過程摧毀咗大批農民生命，但係同時建立咗「現代」國家機器。
-
-**Q6-Q10**：法國大革命——呢個係早期現代歐洲史學最複雜嘅問題之一。革命唔單止係階級鬥爭，而係舊制度所有矛盾——財政危機、貴族特權、教會權力、農民困境、城市工匠——嘅總爆發。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：早期現代歐洲時間線
-```mermaid
-gantt
-    title 早期現代歐洲（1648-1789）
-    dateFormat  YYYY
-    axisFormat  %Y
-    section 政治
-    威斯特伐利亞和約    :1648, 1648
-    絕對君主制高峰    :1660, 1789
-    光榮革命    :1688, 1688
-    美國獨立革命    :1776, 1783
-    法國大革命    :1789, 1789
-    section 經濟
-    奴隸貿易高峰期    :1650, 1800
-    商業革命    :1650, 1780
-    工業革命起點    :1760, 1800
-    section 知識
-    科學革命    :1543, 1700
-    啟蒙運動    :1680, 1800
-```
-
-### 圖解 2：早期現代國家形成
-```mermaid
-graph TD
-    A["早期現代國家形成"] --> B["軍事革命"]
-    A --> C["稅收制度"]
-    A --> D["官僚制度"]
-    A --> E["人口統計"]
-    B --> F["常備軍"]
-    C --> G["國家權力下沉"]
-    D --> G
-    E --> G
-    F --> H["戰爭"]
-    G --> H
-    H --> A
-    style H fill:#FF6B6B
-```
-
-### 圖解 3：科學革命與殖民擴張
-```mermaid
-graph LR
-    A["科學革命"] --> B["航海技術"]
-    A --> C["武器製造"]
-    A --> D["醫學"]
-    B --> E["殖民擴張"]
-    C --> E
-    D -->|"降低死亡率"| F["殖民者數量增加"]
-    E --> G["更多資源"]
-    F --> G
-    G --> H["科學需求增加"]
-    H --> A
-```
-
-### 圖解 4：三角奴隸貿易
-```mermaid
-graph TD
-    A["三角奴隸貿易"] --> B["歐洲->非洲<br/>工業品"]
-    A --> C["非洲->美洲<br/>奴隸"]
-    A --> D["美洲->歐洲<br/>蔗糖+棉花"]
-    B --> E["奴隸商人利潤"]
-    C --> F["種植園經濟"]
-    D --> G["歐洲工業原料"]
-    E --> H["英國工業化資金"]
-    F --> H
-    style H fill:#FFD700
-```
-
-### 圖解 5：啟蒙運動話語矛盾
-```mermaid
-graph TD
-    A["啟蒙話語"] --> B["理性=普世"]
-    A --> C["自由=歐洲"]
-    B --> D["人權宣言"]
-    B --> E["自然權利"]
-    C --> F["殖民擴張"]
-    C --> G["奴隸制延續"]
-    D --> H["法國大革命"]
-    G --> I["法國1794年短暫廢奴<br/>1802年拿破崙恢復"]
-    style H fill:#90EE90
-    style I fill:#FF6B6B
-```
-
----
-
-## 總結
-
-**HIST2079 Early Modern Europe** 係一堂逼你質問「現代性」到底係乜嘢嘅課程。呢個 course 嘅核心價值：
-
-1. **去神話化**：威斯特伐利亞神話、科學革命神話、啟蒙運動神話——全部都係19世紀歐洲民族主義者發明嘅，需要被批判性檢視
-2. **全球史視角**：歐洲崛起從來唔係「自我文明化」，而係靠奴隸貿易、殖民掠奪、暴力國家形成
-3. **替代視角**：用非洲、亞洲、拉美視角重讀早期現代歐洲——呢個係後殖民主義歷史學最大嘅貢献
-
-**research-based金句**：
-> 「早期現代歐洲——歷史書話你知科學革命、啟蒙運動、理性時代。但係歷史書唔話你知：呢啲『理性』係建立喺1200萬非洲奴隸血汗上面。文明從來唔係免費。」
-
----
-
-## 延伸閱讀 / Further Reading
-
-1. Tilly, Charles. *Coercion, Capital, and European States, AD 990-1992*. Oxford: Blackwell, 1992.
-2. Shapin, Steven. *The Scientific Revolution*. Chicago: University of Chicago Press, 1996.
-3. Pomeranz, Kenneth. *The Great Divergence: China, Europe, and the Making of the Modern World Economy*. Princeton: Princeton University Press, 2000.
-4. Wallerstein, Immanuel. *The Modern World-System I: Capitalist Agriculture and the Origins of the European World-Economy in the Sixteenth Century*. New York: Academic Press, 1974.
-5. Subrahmanyam, Sanjay. *Three Ways to be Alien: Travails and Encounters in the Early Modern World*. Cambridge: Harvard University Press, 2011.
-6. Teschke, Benno. *The Myth of 1648: Class, Geopolitics, and the Making of Modern International Relations*. London: Verso, 2003.
-7. Inikori, Joseph E. *Africans and the Industrial Revolution: England's Development in the Atlantic Slave Trade*. Cambridge: Cambridge University Press, 2002.
-8. Chakraborty, Dipesh. *Provincializing Europe: Postcolonial Thought and Historical Difference*. Princeton: Princeton University Press, 2000.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 參考書目與來源 / References
+
+[1]: https://www.history.hku.hk/people/m%C3%A5ns-ahlstedt-%C3%A5berg "HKU Department of History, Måns Ahlstedt Åberg"
+[2]: https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/peace-treaties-of-westphalia-october-14-24-1648 "German History in Documents and Images, Peace Treaties of Westphalia"
+[3]: https://doi.org/10.1080/07075332.1999.9640869 "Derek Croxton, The Peace of Westphalia of 1648 and the Origins of Sovereignty"
+[4]: https://www.versobooks.com/products/2182-the-myth-of-1648 "Benno Teschke, The Myth of 1648"
+[5]: https://books.google.com/books?vid=ISBN9780044451645 "John Brewer, The Sinews of Power"
+[6]: https://www.wiley.com/en-us/Coercion%2C+Capital%2C+and+European+States%2C+AD+990+1992-p-9781557863683 "Charles Tilly, Coercion, Capital, and European States"
+[7]: https://history.state.gov/milestones/1750-1775/french-indian-war "U.S. Department of State, French and Indian War/Seven Years’ War, 1754–63"
+[8]: https://press.princeton.edu/books/paperback/9780691090108/the-great-divergence "Kenneth Pomeranz, The Great Divergence"
+[9]: https://www.cambridge.org/core/books/africans-and-the-industrial-revolution-in-england/0C139772DA7F0C2B1E0753393A5E9E1B "Joseph E. Inikori, Africans and the Industrial Revolution"
+[10]: https://press.uchicago.edu/ucp/books/book/chicago/S/bo29143181.html "Steven Shapin, The Scientific Revolution"
+[11]: https://revolution.chnm.org/d/295/ "Liberty, Equality, Fraternity, Declaration of the Rights of Man and Citizen, 26 August 1789"
+[12]: https://www.gutenberg.org/ebooks/3420 "Mary Wollstonecraft, A Vindication of the Rights of Woman"
+[13]: https://www.jstor.org/stable/285179 "George V. Taylor, Noncapitalist Wealth and the Origins of the French Revolution"
+[14]: https://www.cambridge.org/core/books/work-and-revolution-in-france/1B1F0E4BB79CC433A22519AB60D1E72B "William H. Sewell Jr., Work and Revolution in France"

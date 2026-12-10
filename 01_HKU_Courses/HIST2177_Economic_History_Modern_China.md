@@ -1,820 +1,349 @@
 # HIST2177 — 近代中國經濟史 / The Economic History of Modern China, 1800 to the Present
 
-/** HKU | 6 credits | Instructor: Ghassan Moazzin */
+> HKU Department of History | Course taught by Associate Professor Ghassan Moazzin. The title and instructor are confirmed by HKU and the instructor's teaching page. This is an independent self-study guide, not an official syllabus; consult HKU's current course page for semester-specific assessment and weekly topics. [1] [2]
 
----
+## 課程問題與學習成果 | Course questions and outcomes
 
-## 問題 1：5 個核心心智模型
+本指南把「經濟史」當作制度、資源、企業、勞動與國際連結如何共同改變的研究。核心問題不是中國何時「現代化」，而是不同政權和社會群體如何組織生產、籌集資本、配置風險，並承受其代價。
 
-### 1. 李約瑟之謎與大分流（The Needham Question and the Great Divergence）
-**定義**: 為什麼工業革命發生在英國而非中國？學者Kenneth Pomeranz在*The Great Divergence* (2000)中論證：1750年前的中國（長江三角洲）和英國（蘭開郡）在經濟發展水平上並無顯著差異——「大分流」是1800年後才出現的。學者Mark Elvin的「高水平均衡陷阱」（*The Pattern of the Chinese Past*, 1973）認為：中國的農業和手工業已達到資源配置的最高效率，缺乏發展機械化技術的動力。
+This guide treats economic history as the study of changing institutions, resources, firms, labour, and global connections. It asks how different regimes and social groups organized production, mobilized capital, allocated risk, and bore the costs of change.
 
-**學者**:
-- **Kenneth Pomeranz** — *The Great Divergence: China, Europe, and the Making of the Modern World Economy* (2000)
-- **Mark Elvin** — *The Pattern of the Chinese Past* (1973)
-- **Philip Huang** — *The Great Divergence: China, Europe, and Economic Growth in World History* (2002)
-- **Avner Greif** — *Institutions and the Path to the Modern Economy* (2006)
-- **Kenneth Pomeranz & Steven Topik** — *The World That Trade Created* (1999)
+完成自學後，學習者應能：比較大分流的競爭解釋；以貿易、金融和企業檔案分析晚清與民國經濟；解釋國家主導工業化和農業集體化的機制；評估改革開放中市場誘因、地方試驗與國家能力的互動；並用一手材料和有界限的量化數據寫出可檢驗的歷史論證。
 
-**驗證數據**: 1750年：英國人均GDP約1,400美元（1990 Int. GK$），長江三角洲人均GDP約1,200美元；1800年：英國升至1,700美元，長江三角洲降至1,050美元。
+By the end, learners should be able to compare explanations of the Great Divergence; analyse late Qing and Republican economies through trade, finance, and business records; explain state-led industrialization and collectivization; assess the interaction of market incentives, local experimentation, and state capacity after 1978; and make testable historical arguments from primary evidence and bounded quantitative data.
 
-**歷史事件**:
-- **1769年**: 瓦特改良蒸汽機——英國工業革命的標誌
-- **1789年**: 法國大革命——歐洲政治的結構性轉變
-- **1800年**: 大分流起點——英國開始領先中國
-- **1840年**: 鴉片戰爭——中國經濟開始深度嵌入世界體系
+**範圍提示 | Scope.** 課名涵蓋約1800年至今；本指南按主題而非假定的官方週次編排。課程教師研究聚焦近代中國經濟、商業、全球史與技術史，並出版外國銀行與國際金融研究（Moazzin 2022）。[1]
 
-### 2. 帝國主義與中國經濟——剝削與現代化（Imperialism and Chinese Economy）
-**定義**: 關於帝國主義對中國經濟的影響，學者之間存在根本分歧：外國資本主義的進入破壞了中國的傳統手工業者（導致大量農民破產），但同時也帶來了新技術和新觀念；它在掠奪中國資源的同時，也促進了部分領域的現代化。
+## 5MM：五個核心心智模型 | Five mental models
 
-**學者**:
-- **John K. Fairbank** — *The United States and China* (1948); *Trade and Diplomacy on the China Coast* (1953)
-- **Ruth Rogaski** — *Hygienic Modernity in China* (2004)
-- **Man-houng Lin** — *China Upside Down* (2006)
-- **Albert Feuerwerker** — *China's Early Industrialization* (1958)
+### MM1 — 大分流是比較尺度與資源約束的問題
 
-**驗證**: 1890-1910年間，外國公司在中國的鐵路建設投資約3億美元——但這些鐵路主要服務於外國商品的進出口運輸，而非中國國內經濟的需求。
+Kenneth Pomeranz《The Great Divergence》（2000）比較英格蘭與中國長江三角洲等經濟核心，主張兩地在十八世紀晚期仍有重要相似處；英國取得煤炭和美洲土地、原料等「生態鬆綁」，有助於持續工業增長。這不是「1750年兩地人均GDP完全相等」的證明，也不是單因地理決定論。要追問比較的是家庭消費、工資、土地生產力、能源還是總產出，以及資料能否跨區比較。[3] Ma、Brandt與Rawski（2014）回顧中國長期增長估算，指出基準、地區和指標選擇會改變比較結果。[4]
 
-**歷史事件**:
-- **1842年**: 《南京條約》——五口通商，外國商品湧入
-- **1850年代**: 太平天國起義——摧毁長江下游經濟
-- **1860年代**: 洋務運動——引進西方技術
-- **1895年**: 《馬關條約》——允許外國在華設廠
-- **1911年**: 辛亥革命——結束帝制，開啟共和
+Pomeranz's *The Great Divergence* (2000) compares core regions including England and the Lower Yangzi. He argues that important similarities persisted into the late eighteenth century, while coal and access to land and resources in the Americas helped Britain escape ecological constraints. This is not proof of identical per-capita GDP in 1750, nor a single-factor geographical explanation. Ask whether the comparison concerns household consumption, wages, land productivity, energy, or aggregate output, and whether the evidence is comparable.[3] Ma, Brandt, and Rawski (2014) show that benchmarks, regions, and measures shape long-run growth estimates.[4]
 
-### 3. 洋務運動與早期工業化（Self-Strengthening Movement and Early Industrialization）
-**定義**: 1861-1895年的自強運動（洋務運動）是中國最早的工業化嘗試。曾國藩、左宗棠、李鴻章等官員推動了軍事和民用工業（如江南製造總局、福州船政局）。雖然在技術上有所引進，但未能帶動中國整體的工業化。
+**使用方法 | Use it:** 先界定比較單位，再列出解釋機制，最後找出每種機制可被什麼證據推翻。不要把「中國」或「歐洲」當作內部一致的單一經濟體。
 
-**學者**:
-- **Albert Feuerwerker** — *China's Early Industrialization* (1958)
-- **Kwang-ching Liu** — *American Diplomats in China* (1988)
-- **Thomas Kennedy** — research on 19th century Chinese industrialization
+### MM2 — 帝國秩序改變交易成本，也重新分配主權
 
-**驗證**: 1894年，江南製造總局雇用約3,000名工人，生產步槍、火炮和彈藥——但這些產品主要服務於清政府的軍事需要，而非商業市場。
+《南京條約》（1842）規定開放廣州、福州、廈門、寧波、上海五港，並割讓香港島；條文可直接讀出戰敗後的制度變動。[5] 條約港既不是全中國的縮影，也不只是一條掠奪故事。關鍵是追蹤關稅、航運、金融、法律管轄權與中國商人如何共同形塑交易。Moazzin（2022）以1870–1919年外國銀行、國際金融及中國金融邊疆為例，呈現外資銀行與中國金融機構相互連結的歷史。[1]
 
-**歷史事件**:
-- **1861年**: 恭親王奕訢奏請學習外國利器
-- **1865年**: 江南製造總局在上海成立
-- **1872年**: 輪船招商局——中國第一家中外合資企業
-- **1883年**: 上海金融恐慌——洋務運動的金融瓶頸
-- **1894年**: 甲午戰爭——洋務運動失敗的標誌
+The 1842 Treaty of Nanjing opened five ports—Guangzhou, Fuzhou, Xiamen, Ningbo, and Shanghai—and ceded Hong Kong Island. Its clauses provide direct evidence of institutional change after Qing defeat.[5] Treaty ports are neither a miniature of all China nor reducible to a single story of extraction. Trace how tariffs, shipping, finance, jurisdiction, and Chinese merchants shaped exchange together. Moazzin (2022) studies foreign banks and international finance from 1870 to 1919, showing connections between foreign and Chinese financial institutions.[1]
 
-### 4. 毛澤東的經濟實驗——農業集體化（Maoist Economic Experiments: Agricultural Collectivization）
-**定義**: 1953-1978年間，毛澤東推行了農業集體化運動。學者研究：農業集體化雖然在某些方面（如水利灌溉、鄉村醫療）有所成就，但最終導致了農業生產效率的下降和農民生活水平的停滯。大躍進期間，農業產量下降約30%，導致約1,500-5,500萬人死於飢荒。
+### MM3 — 國家能力與企業網絡共同塑造工業化
 
-**學者**:
-- **Dali Yang** — *Regulating the Poor: Paternalism and Rural Relief in China* (1996)
-- **Jasper Becker** — *Hungry Ghosts: China's Secret Famine* (1996)
-- **Yang Jisheng** — *Tombstone: The Great Chinese Famine* (2008)
-- **Frederick Teiwes** — *The Politics of Agricultural Mechanization in China* (1977)
+洋務企業、商辦企業、外國企業和地方金融網絡並非彼此隔絕的部門。問「國家」時要拆開中央財政、地方官員、軍事採購、特許權與企業管理；問「市場」時要追查信貸來源、股權、採購者和產品去向。Albert Feuerwerker（1958）研究晚清早期工業化；中國經濟史劍橋專著將1800–1950與1950年至今分卷處理，提供長時段研究入口。[6]
 
-**驗證**: 1958年，毛澤東提出「超英趕美」計劃，要求在15年內在主要工業品產量上超過英國。現實是：農業集體化導致農業產量急劇下降，工業化目標完全落空。
+Self-Strengthening enterprises, Chinese-managed firms, foreign businesses, and local financial networks were not sealed sectors. Unpack central finance, provincial officials, military procurement, concessions, and management when discussing the state. For markets, trace credit, ownership, buyers, and destinations. Feuerwerker (1958) studied early industrialization; the *Cambridge Economic History of China* treats 1800–1950 and 1950 to the present in separate volumes, a useful research map.[6]
 
-**歷史事件**:
-- **1953年**: 第一個五年計劃——優先發展重工業
-- **1954年**: 農業合作化——從互助組到初級社
-- **1958年**: 大躍進——人民公社運動
-- **1959-1961年**: 三年困難時期——大躍進失敗
-- **1966年**: 文化大革命——經濟再次陷入混亂
+### MM4 — 計劃與集體化的結果取決於資訊、誘因和徵購
 
-### 5. 改革開放——市場化轉型（Reform and Opening: Marketization）
-**定義**: 1978年後的改革開放是中國經濟史上最戲劇性的轉型。學者研究：鄧小平的改革並非有完整藍圖的「計劃」，而是一系列「摸着石頭過河」的實驗——家庭聯產承包責任制、私有化、外資引進分別在不同時期、以不同速度推行。
+制度名稱不能代替因果解釋。分析合作化、人民公社與大躍進時，分辨政策目標、地方執行、產量報告、國家徵購及家庭取得糧食的渠道。大躍進飢荒的死亡估計因人口基準與方法而異，不應把有爭議的單一數字當作精確計數。毛時代文件、地方志、人口研究和回憶材料各有不同觀察位置；交叉比對才可解釋政策如何轉為家庭後果。哥倫比亞大學「Asia for Educators」提供土地改革、農業社會化及大躍進一手材料入口。[7]
 
-**學者**:
-- **Sebastian Heilmann** — *Economic Policy Experiments in China* (2019)
-- **Yuen Yuen Ang** — *China's Gilded Age* (2020)
-- **David Shambaugh** — *China's Economy: What Everyone Needs to Know* (2020)
-- **Andrew Nathan** — research on Chinese political economy
+Institutional labels do not explain outcomes by themselves. For cooperativization, communes, and the Great Leap Forward, distinguish policy targets, local implementation, output reporting, state procurement, and household access to food. Estimates of famine mortality vary with demographic baselines and methods; do not present a contested estimate as an exact count. Policy documents, local gazetteers, demographic studies, and testimony have different vantage points. Compare them to explain how policy reached households. Columbia's Asia for Educators offers primary-source materials on land reform, collectivized agriculture, and the Great Leap Forward.[7]
 
-**驗證**: 1978-2020年：中國GDP年均增長率約9.5%；按PPP計算，2020年中國GDP約24.3萬億美元，超過美國的20.9萬億美元。
+### MM5 — 改革是制度混合與地方試驗的漸進重組
 
-**歷史事件**:
-- **1978年12月**: 十一屆三中全會——改革開放路線確定
-- **1979年**: 家庭聯產承包責任制試點
-- **1992年**: 鄧小平南巡——加速市場改革
-- **2001年12月**: 加入世貿組織（WTO）
-- **2013年**: 「一帶一路」倡議啟動
-- **2020年**: 消除絕對貧困——官方宣稱
+1978年後的變化並非單一「市場化」開關。家庭承包、鄉鎮企業、經濟特區、外資和國企改革的先後次序不同，地方執行也不一致。評估改革時把生產率、收入分配、遷移、財政和企業治理分開衡量。不要把後來的高速增長倒推成改革必然成功；應追蹤政策在何時、何地、對哪些人有效，以及新風險如何形成。Naughton（2006）提供1949年後經濟、改革與市場轉型的系統性分析；Brandt等（2014）總結增長史量化研究。[4] [8]
 
----
+Reform after 1978 was not a single switch to markets. Household contracting, township and village enterprises, special economic zones, foreign investment, and state-enterprise reform unfolded at different times and unevenly across places. Assess productivity, distribution, migration, public finance, and corporate governance separately. Do not infer that reform had to succeed because rapid growth later occurred. Trace when and where a policy worked, for whom, and what new risks followed. Naughton (2006) offers a systematic account of the post-1949 economy and reform; Brandt et al. (2014) review quantitative growth history.[4] [8]
 
+## 3DG：三場史學分歧 | Three historiographical debates
 
+### DG1 — 何時、為何出現大分流？
 
-### Key equations (S.I. units where applicable)
+**Pomeranz（2000）**強調英國煤炭與美洲資源帶來的生態空間，並要求把亞洲核心納入比較。[3] **反方研究路徑**更重視工資、能源價格、制度與知識條件，或主張歐洲優勢形成早於工業革命。Ma、Brandt與Rawski（2014）提醒讀者，長期GDP估算必須檢視基準與範圍。[4]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**Pomeranz (2000)** emphasizes ecological relief from British coal and American resources, while insisting that Asian cores belong in the comparison.[3] **Competing approaches** give more weight to wages, energy prices, institutions, and knowledge, or locate European advantages earlier. Ma, Brandt, and Rawski (2014) stress the need to inspect benchmarks and coverage in long-run GDP estimates.[4]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**判準 | Test:** 用同一地區與年份比較薪資、燃料價格及能源消耗；指出哪些數據能支持因果順序，而不只是並存。
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### DG2 — 條約港是剝奪的節點，還是商業轉型的場所？
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**帝國主義批判**指出軍事強制、不平等條約與治外法權限制中國主權；《南京條約》可直接證明戰後條款。[5] **商業史研究**則追查中國企業、銀行與商人如何在不對稱制度中籌資、競爭和適應；Moazzin（2022）研究外國銀行與中國金融的互動。[1] 兩種觀點可同時成立，爭議在於誰控制制度、誰獲利、誰承擔成本，以及哪些地區與階層被納入分析。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**Imperial critique** emphasizes military coercion, unequal treaties, and extraterritoriality as limits on Chinese sovereignty; the Treaty of Nanjing documents postwar terms directly.[5] **Business history** traces how Chinese firms, banks, and merchants financed, competed, and adapted within asymmetric institutions; Moazzin (2022) studies interaction between foreign banks and Chinese finance.[1] Both can be true. The questions are who controlled institutions, who gained, who paid, and which regions and groups enter the analysis.
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### DG3 — 毛時期的國家動員與改革後市場化如何評價？
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+一種解釋強調計劃工業化建立的重工業、基礎建設及行政能力；另一種強調資源錯配、消費受抑與集體化造成的嚴重人道代價。改革史也有分歧：漸進試驗論強調地方創新與政策學習；批判者追問權利保障、分配不均和國家控制。分析時將成長、分配、消費、健康與政治責任分列，避免用單一GDP敘事裁決。
 
-## 問題 2：3 個根本分歧
+One interpretation emphasizes heavy industry, infrastructure, and administrative capacity built through planned mobilization. Another stresses misallocation, constrained consumption, and the grave human cost of collectivization. Reform historiography also diverges: accounts of gradual experimentation stress local innovation and policy learning; critics examine rights, inequality, and state control. Assess growth, distribution, consumption, health, and political responsibility separately rather than using GDP alone as a verdict.
 
-### 分歧 1：李約瑟之謎——中國落後於歐洲的真正原因？
-**A方（Pomeranz地理決定論）**: 1800年前後，英國有美洲殖民地的煤炭和棉花，大西洋奴隸貿易帶來了原始積累——這是「大分流」的關鍵原因。
+## 10Q：十個深度問題 | Ten questions
 
-**B方（Elvin技術內卷論）**: 中國農業和手工業的「高水平均衡陷阱」——技術已達到資源配置的極限，缺乏突破的動力。
+1. 大分流研究中的「相似」要用什麼指標衡量？不同指標會如何改變起點判斷？
+2. 煤炭、殖民地資源和奴隸勞動如何進入英國工業化解釋？證據能否區分必要條件與促成因素？
+3. 《南京條約》哪些條文改變貿易制度與主權？條文之外還需要哪些地方材料？
+4. 如何從銀行資產負債、股東、匯兌和貸款檔案，重建中國銀行與外資銀行的互動？
+5. 洋務企業究竟是軍事組織、官僚機構還是商業企業？不同身份如何影響成效判斷？
+6. 民國時期的金融改革、戰爭融資與通貨膨脹如何影響城鄉家庭？選擇一種可追蹤的物價或貨幣材料。
+7. 大躍進時產量上報、徵購制度和家庭糧食供應之間有何因果鏈？哪些證據可以驗證？
+8. 集體化政策如何改變農業投入、勞動誘因及風險分擔？不同地區是否有不同結果？
+9. 家庭承包制及地方試驗如何擴散為國家政策？中央文件與村級契約各能證明什麼？
+10. 改革後增長的收益與成本如何分配？如何用地區、性別、職業或城鄉資料檢驗「奇蹟」敘事？
 
-**C方（Huang階級結構論）**: 中國沒有歐洲式的資產階級和契約法律制度，無法產生市場驅動的技術創新。
+1. What measures define similarity in Great Divergence studies? How do different measures alter the proposed starting point?
+2. How do coal, colonial resources, and enslaved labour enter explanations of British industrialization? Can the evidence distinguish necessary conditions from contributing factors?
+3. Which clauses of the Treaty of Nanjing changed trade and sovereignty? What local evidence is needed beyond the treaty text?
+4. How can balance sheets, shareholders, exchange operations, and loan files reconstruct interaction between Chinese and foreign banks?
+5. Were Self-Strengthening enterprises military organizations, bureaucratic bodies, or commercial firms? How does classification shape judgments of performance?
+6. How did Republican-era financial reforms, war finance, and inflation affect urban and rural households? Identify a traceable price or monetary source.
+7. What causal chain linked output reporting, procurement, and household food supply during the Great Leap Forward? What evidence could test it?
+8. How did collectivization alter agricultural inputs, work incentives, and risk-sharing? Did outcomes differ by region?
+9. How did household contracting and local experiments spread into national policy? What can central directives and village contracts each establish?
+10. How were the gains and costs of post-reform growth distributed? How could regional, gender, occupational, or urban-rural evidence test the “miracle” narrative?
 
-### 分歧 2：帝國主義——經濟剝削 vs 被動受益者？
-**A方（受害者論）**: 帝國主義對中國進行了系統性的經濟剝奪——條約港經濟體系將中國變成了西方資本主義的原料供應地和商品傾銷市場。
+## 5DD：五個深度研讀 | Five deep dives
 
-**B方（被動受益者論）**: 外國投資和技術轉移在某些領域促進了中國經濟的現代化——香港、上海、天津等城市的發展是「被動現代化」的案例。
+### DD1 — 比較史與尺度選擇 | Comparative history and scale
 
-### 分歧 3：改革開放——中國模式 vs 威權發展主義？
-**A方（中國特色論）**: 中國的經濟奇蹟是「中國特色」的市場社會主義——政府主導的市場經濟，發揮了「集中力量辦大事」的優勢。
+**中文。** 閱讀Pomeranz（2000）時，先畫出其比較對象，再標記每一個證據的尺度：家庭、區域、國家或帝國。長江三角洲不等於全中國，蘭開郡也不等於全英國。作者的核心機制是生態限制與美洲資源如何影響英國可持續擴張；批判閱讀要檢查區域代表性、資料可比性，以及「資源取得」如何經由價格、交通和企業投資轉為工業能力。[3]
 
-**B方（威權發展主義論）**: 中國模式與亞洲四小龍（韓國、台灣、新加坡）的發展模式並無根本差異——都是威權政治+出口導向+產業政策的組合。
+**English.** As you read Pomeranz (2000), map the regions compared and label each piece of evidence by scale: household, region, state, or empire. The Lower Yangzi is not all China; Lancashire is not all Britain. His mechanism concerns ecological limits and the way access to American resources enabled British expansion. Test regional representativeness, comparability, and the channels—prices, transport, and investment—through which resources became industrial capacity.[3]
 
----
+### DD2 — 條約文本與商業實踐 | Treaty text and business practice
 
-## 問題 3：10 個深度問題
+**中文。** 對讀《南京條約》原文與Moazzin（2022）的銀行史。條約提供正式條款，卻不會自行說明交易如何運作。追查匯票、貸款、代理行、股東與地方商人的記錄，才能分析外資如何進入中國金融市場，也能避免把「外國」與「中國」想成兩個內部一致的行動者。[1] [5]
 
-1. **Kenneth Pomeranz的「大分流」論證**：他認為1800年前中國和歐洲經濟發展水平相若，「大分流」是1800年後美洲殖民地（煤炭和棉花）與大西洋奴隸貿易共同作用的結果。你是否同意這種論證？這種「地理決定論」的局限性是什麼？
+**English.** Read the Treaty of Nanjing alongside Moazzin's (2022) banking history. The treaty establishes formal terms but cannot by itself show how transactions worked. Trace bills of exchange, loans, correspondent banks, shareholders, and local merchants to analyse foreign participation in Chinese finance without treating “foreign” and “Chinese” actors as internally uniform.[1] [5]
 
-2. **中國共產革命的經濟邏輯**：1920-1930年代中國共產主義運動的經濟基礎是什麼？為什麼革命的根據地是湘贛邊區（經濟落後的內陸山區）而非上海（經濟發達的沿海城市）？
+### DD3 — 國家企業與晚清工業化 | State enterprise and late Qing industrialization
 
-3. **1935年法幣改革**：蔣介石政府的法幣改革（廢除銀本位，實行紙幣制度）如何為抗日戰爭提供了财政基礎？這種通貨膨脹的貨幣實驗對普通民眾的生活有什麼影響？
+**中文。** 用Feuerwerker（1958）及《劍橋中國經濟史》（2022）建立研究脈絡。把企業按資金來源、管理權、採購者與收益用途拆解，而不是用「官辦」或「商辦」標籤直接判定成功或失敗。比較江南製造總局等軍工企業與民用企業時，提出可測量的產量、成本、技術轉移和財政負擔指標。[6]
 
-4. **共產革命的土地改革（1949-1952）**：土地改革徹底消滅了地主階級——這種激進的財產重新分配在經濟上的代價和收益是什麼？
+**English.** Use Feuerwerker (1958) and the *Cambridge Economic History of China* (2022) to orient research. Classify firms by funding, managerial control, buyers, and use of returns rather than treating “official” or “merchant-run” as verdicts. When comparing an arsenal such as the Jiangnan Arsenal with civilian firms, specify measurable indicators for output, cost, technology transfer, and fiscal burden.[6]
 
-5. **大躍進的經濟學**：毛澤東的「超英趕美」計劃為什麼最終導致了災難性的失敗？農業集體化在理論上的「優越性」為什麼在實踐中失敗了？
+### DD4 — 大躍進：從政策目標到家庭經驗 | Great Leap: from policy to household experience
 
-6. **1978年家庭聯產承包責任制**：為什麼「分田到戶」比人民公社的集體農業更能提高農業產量？這種改革的政治經濟學是什麼？
+**中文。** 從1958年政策文件入手，再讀地方材料、人口研究與倖存者證言。哥倫比亞大學收錄土地改革、農業社會化及大躍進文本，適合作為起點。[7] 將官方宣示視為政策意圖的證據，不要直接當作執行成果。追問指標如何上報、徵購如何執行、家庭如何取得口糧；死亡率估計需說明基準年、反事實人口及計算方法。
 
-7. **中國製造業的「低端切入」策略**：為什麼中國從玩具、紡織品和電子装配等「低端」製造業開始，逐步升級到機電產品和高鐵等「高端」製造業？
+**English.** Begin with policy texts from 1958, then compare local records, demographic studies, and survivor testimony. Columbia's collection includes documents on land reform, collectivized agriculture, and the Great Leap Forward.[7] Treat official statements as evidence of stated intent, not proof of implementation. Ask how indicators were reported, procurement enforced, and household rations allocated. Any mortality estimate should state its baseline, counterfactual population, and method.
 
-8. **中國民營企業的「玻璃天花板」**：為什麼中國的私營企業在快速發展的同時，始終無法在關鍵行業（如金融、能源、電信）與國有企業平等競爭？
+### DD5 — 改革的次序、地方試驗與制度延續 | Reform sequence, local experimentation, and institutional continuity
 
-9. **中國的金融抑制（financial repression）**：為什麼中國的存款利率長期低於通脹率？這種「金融抑制」如何讓儲戶補貼國有企業和地方政府？
+**中文。** 用Naughton（2006）梳理改革次序，再以同期中央文件和村級契約檢驗地方試驗如何制度化。[8] 對每項政策記錄時間、地點、受益者、財政承擔者和被保留的舊制度。家庭承包制不等於土地私有；市場化也不代表國家退出。這種拆解可解釋政策為何能漸進擴張，也能指出其權利和分配限制。
 
-10. **「中國經濟奇蹟」的可持續性**：中國經濟在2020年代面臨的結構性挑戰（人口老齡化、房地產泡沫、地方政府債務）是否預示著「奇蹟」的終結？
+**English.** Use Naughton (2006) to map reform sequencing, then test how local experiments became institutionalized through central directives and village contracts.[8] For each policy, record timing, location, beneficiaries, fiscal bearers, and inherited institutions. Household contracting did not make land privately owned, and marketization did not mean state withdrawal. This distinction helps explain gradual diffusion as well as limits on rights and distribution.
 
----
+## 建議自學路徑 | Suggested self-study sequence
 
-# 核心心智模型深化（中英對照）
+以下十二個單元是供自學者安排閱讀的建議順序，並非HKU正式週次。每單元完成一頁雙語札記：提出問題、摘錄一項史料、記錄一個可核實事實，再寫出證據限制。
 
-## 1. 李約瑟之謎
+These twelve modules are a suggested reading sequence, not official HKU teaching weeks. For each, write a one-page bilingual note with a question, one source excerpt, one verifiable fact, and one limitation of the evidence.
 
-### 1.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Great Divergence | 大分流 | 1800年前後中西經濟分叉 |
-| High-level equilibrium trap | 高水平均衡陷阱 | 中國技術創新停滯 |
-| Industrial Revolution | 工業革命 | 18世紀英國經濟結構轉型 |
-| Coal deposits | 煤礦分布 | 地理決定論的關鍵 |
+1. **比較經濟史的尺度 | Scale in comparative economic history.** 閱讀Pomeranz（2000）導論。界定比較區域與時間。輸出：一張比較尺度表。
+2. **人口、農業與家庭生產 | Population, agriculture, and household production.** 追讀Pomeranz的家庭經濟論證。輸出：列出工資、產出及消費三種指標的差異。
+3. **煤炭、殖民地與工業增長 | Coal, colonies, and industrial growth.** 比較能源與資源機制。輸出：一個能區分必要條件與促成條件的因果圖。
+4. **條約港與主權 | Treaty ports and sovereignty.** 精讀《南京條約》第二、三、五、七、十條。輸出：條文—制度影響矩陣。
+5. **銀行與跨境金融 | Banking and transnational finance.** 閱讀Moazzin（2022）。輸出：以借貸、匯兌或代理行交易畫出關係圖。
+6. **晚清企業與技術轉移 | Late Qing firms and technology transfer.** 以Feuerwerker（1958）為起點。輸出：定義兩項衡量企業能力的指標。
+7. **民國經濟與戰時金融 | Republican economy and wartime finance.** 從《劍橋中國經濟史》尋找貨幣、價格或企業材料。輸出：註明單位、地區和基期的資料卡。
+8. **土地改革與農村制度 | Land reform and rural institutions.** 選讀哥倫比亞大學土地改革史料。輸出：對照政策分類與村級經驗的問題清單。
+9. **集體化與人民公社 | Collectivization and communes.** 讀農業社會化文本。輸出：制度規則如何改變勞動和風險分配的短論證。
+10. **大躍進與饑荒證據 | Great Leap and famine evidence.** 對讀政策文件、人口研究與證言。輸出：解釋一個死亡估計的基準和方法。
+11. **改革、家庭承包與地方試驗 | Reform, household contracting, local experiments.** 以Naughton（2006）及同期村級材料並讀。輸出：政策擴散的時間線。
+12. **增長、分配與歷史判斷 | Growth, distribution, and historical judgment.** 閱讀Brandt、Ma與Rawski（2014）。輸出：一篇約1,000字雙語短文，明示數據口徑並提出可反駁論點。
 
-### 1.2 學者陣容
-- **Kenneth Pomeranz**（加州大學爾灣分校）: 「大分流」論的提出者
-- **Mark Elvin**（澳洲國立大學）: 「高水平均衡陷阱」理論
-- **Philip Huang**（普林斯頓大學）: 比較經濟史研究
+**最終交付 | Final portfolio.** 保存十二頁札記、一份經來源檢查的時間線、五張圖、三篇史料分析及一篇比較論文至`06_Reading_Notes/`。每份札記將作者、年份、頁碼或條款寫清楚；引文使用來源原語，另附自己的中譯，不把譯文冒充原文。
 
-### 1.3 袁騰飛式犀利觀察
-> 李約瑟之謎最諷刺的地方——中國在明朝就已經有了資本主義萌芽，但係最後係英國而非中國爆發工業革命。
+**Final portfolio.** Save the twelve notes, a sourced timeline, five diagrams, three document analyses, and one comparative essay in `06_Reading_Notes/`. Record author, year, and page or article. Quote in the source language and label your translation as your own.
 
-点解？
+## 10SL：十項史料實驗與示範解答 | Ten source labs with model answers
 
-Pomeranz話：因为英国有美洲殖民地。美洲的棉花供給了英國紡織業，美洲的白銀支撐了英國的貨幣系統，美洲的市場容納了英國的工業產品。
+每項練習都要分清「來源說了什麼」與「它能證明什麼」。以下示範答案提供分析方向，不取代逐字閱讀原件。
 
-换句话说：**英國的工業革命唔係英國人自己搞出嚟的，而係用美洲殖民地的資源和奴隸勞動堆出嚟的。**
+For each exercise, separate what a source says from what it can establish. Model answers indicate an analytical route; they do not replace reading the document itself.
 
-咁中國呢？中國沒有美洲殖民地，所以中國的「資本主義萌芽」永遠只能停留在「萌芽」階段。
+### SL1 — 《南京條約》（1842）
 
-呢個就係「大分流」的真正秘密：**工業革命唔係文明的勝利，而係帝國主義的勝利。**
+**史料 | Source:** [條約摘錄，哥倫比亞大學 Asia for Educators](https://afe.easia.columbia.edu/main_pop/ps/ps_china-nanjing.htm)；原條約日期為1842年8月29日。[5] **任務 | Task:** 找出通商口岸、賠款和香港條款。**示範分析 | Model:** 條文直接證明清廷承諾開放五港及割讓香港島，也顯示戰後權力不對稱；它不能單獨量化條約對全國貿易或家庭收入的影響。需以海關、港口和地方商業材料補足。
 
-### 1.4 Deep Q
-**深度問題**: 如果工業革命的發生需要美洲殖民地作為條件，那麼今天的中國是否能夠在沒有殖民地的情況下實現真正的技術創新？
+### SL2 — 鴉片戰爭前後的比較證據
 
-### 1.5 圖解
+**史料 | Source:** 用Pomeranz（2000）附錄所列長江三角洲農村紡織估算，配合其章節論證。[3] **任務 | Task:** 摘出作者如何估計家庭紡織收入，標明地區與年份。**示範分析 | Model:** 區域工資與家庭生產資料可測試「低生活水平」假說；估算不能直接代表全中國，也不能在口徑不同時與英國名目收入對照。先核對價格、工時和家庭成員分工。
+
+### SL3 — 晚清金融與外資銀行
+
+**史料 | Source:** Moazzin（2022）的外國銀行研究及其所引銀行檔案。[1] **任務 | Task:** 從一筆匯兌或貸款交易辨認貸方、借方、幣種和用途。**示範分析 | Model:** 外資銀行的活動需放在中國商業與金融機構網絡中理解。單筆交易能呈現機制，不能代表整個銀行體系；比較多家銀行、城市和年份才能判斷普遍性。
+
+### SL4 — 洋務工業化的成效衡量
+
+**史料 | Source:** Feuerwerker（1958）對晚清工業化的研究；《劍橋中國經濟史》1800–1950卷（2022）。[6] **任務 | Task:** 為一間企業選兩項產出指標和兩項財政指標。**示範分析 | Model:** 軍品產量衡量軍事供應，不能單獨證明商業競爭力。以成本、設備維修、技術人員、財政補助和採購者組成企業評估，並區分短期戰略用途與長期生產率。
+
+### SL5 — 1930年代金融與貨幣政策
+
+**史料 | Source:** 查閱劍橋《中國經濟史》卷內民國經濟、金融研究及其列出的原始材料。[6] **任務 | Task:** 找一份貨幣政策文件或同期價格序列，記下單位、城市和基期。**示範分析 | Model:** 價格上升只有在貨幣單位及基期一致時才可比較；戰時價格資料要考慮地區市場分割與商品短缺。不要把不同指數拼成單一全國通脹率。
+
+### SL6 — 土地改革與農村財產關係
+
+**史料 | Source:** 哥倫比亞大學提供的中國土地改革一手材料。[7] **任務 | Task:** 分辨政策文本對地主、農民及土地分配的分類。**示範分析 | Model:** 文件揭示國家如何界定階級與重新分配土地，但不能單獨說明農戶實際獲地、後續互助合作或地區差異。用村級檔案、土地證和家庭口述互證。
+
+### SL7 — 合作化與集體農業
+
+**史料 | Source:** 哥倫比亞大學農業社會化和合作化材料。[7] **任務 | Task:** 從一份文件提取集體勞動或分配原則，並列出可能的農戶誘因。**示範分析 | Model:** 規則可以顯示制度設計，不能直接證明成員遵守或產量變化。要追查勞動記分、投入品、集體福利和家庭副業等實際運作資料。
+
+### SL8 — 大躍進政策話語與執行
+
+**史料 | Source:** 哥倫比亞大學大躍進材料；可並讀美國國務院《Foreign Relations of the United States》1958–1960中國卷中的同期分析。[7] [9] **任務 | Task:** 比較中國公開政策話語與外部觀察的證據種類。**示範分析 | Model:** 官方文件可揭示目標與動員方式；外交報告是外部觀察，可能依賴不完整情報。兩者都不是中立的全景記錄。用地方產量、徵購與人口材料檢驗其主張。
+
+### SL9 — 家庭承包與改革政策
+
+**史料 | Source:** 搜尋中央政策文件及村級承包契約；哥倫比亞大學歷史材料頁可作為中國史料入口。[7] **任務 | Task:** 把契約條款與後續國家規定逐條對讀。**示範分析 | Model:** 契約呈現村民如何配置勞動和產出責任，國家文件則說明政策承認與推廣。單一村莊不足以代表所有農村；要說明地方條件和時間差異。
+
+### SL10 — 改革後增長的數據檢驗
+
+**史料 | Source:** Brandt、Ma與Rawski（2014）量化回顧及Naughton（2006）改革史。[4] [8] **任務 | Task:** 選一個增長或生產率序列，報告基期、價格口徑、地理範圍和估算不確定性。**示範分析 | Model:** 長期增長率取決於國民帳修訂、人口估算與基期選擇。說明來源版本與時間區間，並將總量增長與家庭分配結果分開。
+
+## 5MR：五張歷史圖 | Five history diagrams
+
+### MR1 — 1800年至今的經濟制度時間軸 | Economic institutions, c. 1800–present
+
 ```mermaid
-graph LR
-    A[大分流的經濟學<br/>Economics of Great Divergence] --> B[Pomeranz: 地理決定論]
-    A --> C[Elvin: 技術內卷]
-    A --> D[Huang: 階級結構]
-    
-    B --> B1[英格蘭煤礦分布<br/>Industrial revolution]
-    B1 --> B2[美洲殖民地資源<br/>奴隸勞動]
-    B2 --> B3[大西洋貿易網絡<br/>Industrial capitalism]
-    
-    C --> C1[中國農業太高效<br/>No incentive for mechanization]
-    C1 --> C2[技術創新停滯<br/>高水平均衡陷阱]
-    
-    D --> D1[沒有歐洲式資產階級<br/>No European bourgeoisie]
-    D1 --> D2[沒有市場驅動的增長<br/>Market-driven growth]
-    
-    style A fill:#f96
-    style B3 fill:#9f6
+timeline
+    title 近代中國經濟史：制度與市場的變遷 / Modern China: institutions and markets
+    1842 : 《南京條約》開放五港 / Treaty of Nanjing opens five ports
+    1860s : 洋務企業與軍事工業擴張 / Self-Strengthening enterprises expand
+    1895 : 《馬關條約》准許外人在通商口岸設廠 / Treaty of Shimonoseki permits factories in treaty ports
+    1912 : 中華民國成立 / Republic established
+    1935 : 國民政府推行法幣改革 / Nationalist currency reform
+    1949 : 中華人民共和國成立 / People's Republic established
+    1953 : 第一個五年計劃開始 / First Five-Year Plan begins
+    1958 : 大躍進與人民公社化 / Great Leap Forward and communes
+    1978 : 改革開放起步 / Reform era begins
+    2001 : 中國加入世界貿易組織 / China joins the WTO
 ```
 
----
+### MR2 — 大分流的因果假說與證據 | Great Divergence: hypotheses and evidence
 
-## 2. 帝國主義與中國經濟
-
-### 2.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Treaty port economy | 條約港經濟 | 不平等條約下的開放 |
-| Gunboat diplomacy | 炮艦外交 | 武力威脅下的談判 |
-| Unequal treaties | 不平等條約 | 掠奪性的國際條款 |
-| Semicolonization | 半殖民化 | 中國的特殊處境 |
-
-### 2.2 學者陣容
-- **John K. Fairbank**（哈佛大學）: 美國中國學之父
-- **Man-houng Lin**（加州大學爾灣分校）: 中國經濟史研究
-- **Ruth Rogaski**（杜克大學）: 天津現代化研究
-
-### 2.3 袁騰飛式犀利觀察
-> 帝國主義對中國經濟的影響，最諷刺的地方——它破壞了中國的手工業者，同時也為中國的現代化工業提供了資金和技術。
-
-英國的紡織品摧毁了長江三角洲的家庭紡織業，但係這些失業的農民後來成為了上海工廠的工人。
-
-所以你看，帝國主義的「罪惡」和「功勞」往往係同一件事——**它摧毁了舊秩序，也催生了新秩序。**
-
-問題在於：這種「摧毁+催生」的過程中，受苦最深的是普通中國農民——他們被摧毁了舊生計，但未必能够從新秩序中獲益。
-
-### 2.4 Deep Q
-**深度問題**: 如果沒有外國帝國主義的入侵，中國是否能够自己發展出工業化和現代化？「自主現代化」的路徑會是什麼樣子？
-
-### 2.5 圖解
 ```mermaid
-graph LR
-    A[條約港經濟體系<br/>Treaty Port Economy] --> B[外國租界城市<br/>上海、天津、廣州]
-    B --> C[進口：工業製品<br/>Manchester textiles]
-    B --> D[出口：原材料<br/>茶葉、絲綢、棉花]
-    
-    C --> C1[中國手工紡織業崩溃<br/>Thousands ruined]
-    D --> D1[種植結構改變<br/>專業化出口作物]
-    C1 & D1 --> E[農民破產<br/>大量失業]
-    
-    E --> F[部分成為工廠工人<br/>上海、廣州工廠]
-    F --> G[但：工資低廉<br/>條件惡劣]
-    
-    style A fill:#f96
-    style G fill:#c00,color:#fff
+flowchart LR
+    Q[比較區域與指標<br/>Regions and measures] --> P[資源與生態限制<br/>Resources and ecology]
+    Q --> W[工資與能源價格<br/>Wages and energy prices]
+    Q --> I[制度與市場組織<br/>Institutions and markets]
+    P --> H[持續工業增長假說<br/>Sustained industrial growth]
+    W --> H
+    I --> H
+    H --> T[檢驗：區域、年份、口徑<br/>Test region, date, measure]
 ```
 
----
+### MR3 — 條約港金融與企業網絡 | Treaty-port finance and business networks
 
-## 3. 毛澤東的經濟實驗
-
-### 3.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Collectivization | 集體化 | 農業合作化運動 |
-| People's commune | 人民公社 | 1958年大規模建立 |
-| Great Leap Forward | 大躍進 | 1958-1962 |
-| Three-year difficulty | 三年困難時期 | 大躍進失敗後的飢荒 |
-
-### 3.2 學者陣容
-- **Yang Jisheng**（中國歷史學家）: 大躍進研究，《墓碑》作者
-- **Jasper Becker**（香港記者）: 大躍進飢荒研究
-- **Dali Yang**（芝加哥大學）: 中國農業政策研究
-
-### 3.3 袁騰飛式犀利觀察
-> 大躍進最可笑的地方——毛澤東相信群眾的熱情可以超越自然規律。
-
-他相信，只要群眾足夠努力，稻米就可以畝產萬斤；他相信，只要群眾足夠團結，鋼鐵就可以超英趕美。
-
-結果呢？農業產量下降了約30%，約1,500-5,500萬人死於飢荒。
-
-但係毛澤東從來沒有公開承認錯誤。他把責任推給了「自然災害」和「蘇聯撕毀合同」。
-
-真正的「人禍」——**對群眾力量的盲目信任，對自然規律的徹底無視**——永遠被埋在了歷史的灰燼之下。
-
-### 3.4 Deep Q
-**深度問題**: 大躍進的失敗與今天的「碳中和」運動有什麼結構性相似？當政治目標超越了技術和自然條件的限制時，會發生什麼？
-
-### 3.5 圖解
 ```mermaid
-graph LR
-    A[毛澤東時代的經濟實驗] --> B[1949-52:<br/>土地改革]
-    A --> C[1953-57:<br/>集體化]
-    A --> D[1958-62:<br/>大躍進]
-    A --> E[1966-76:<br/>文革]
-    A --> F[1978:<br/>改革開放]
-    
-    D --> D1[農業產量: -30%]
-    D --> D2[死亡人數: 15-55 million]
-    D1 & D2 --> D3[三年困難時期]
-    
-    F --> F1[GDP增長: 9.5%/年<br/>1978-2020]
-    
-    style D2 fill:#c00,color:#fff
-    style F1 fill:#9f6
+flowchart TD
+    A[條約與港口制度<br/>Treaty and port institutions] --> B[外國銀行與商號<br/>Foreign banks and firms]
+    A --> C[中國銀行、錢莊與商人<br/>Chinese banks, native banks, merchants]
+    B --> D[匯兌、貸款、貿易融資<br/>Exchange, loans, trade finance]
+    C --> D
+    D --> E[企業與港口交易<br/>Firms and port commerce]
+    E --> F[地方收益、風險與不平等<br/>Local gains, risks, inequality]
 ```
 
----
+### MR4 — 大躍進的資訊與糧食機制 | Great Leap: information and food allocation
 
-## 4. 改革開放
-
-### 4.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Reform and Opening | 改革開放 | 1978年後政策 |
-| Household Responsibility System | 家庭聯產承包責任制 | 農業改革核心 |
-| Special Economic Zones | 經濟特區 | 1979年深圳等 |
-| WTO accession | 加入世貿組織 | 2001年 |
-
-### 4.2 學者陣容
-- **Sebastian Heilmann**（德國學術交流中心）: 中國政策實驗研究
-- **Yuen Yuen Ang**（密歇根大學）: 中國官僚體制研究
-- **David Shambaugh**（喬治·華盛頓大學）: 中國政治經濟
-
-### 4.3 袁騰飛式犀利觀察
-> 改革開放最成功的地方——它不是一場意識形態運動，而係一場「摸着石頭過河」的實驗。
-
-鄧小平從來沒有告訴你「社會主義市場經濟」的定義係乜嘢。他只是話：「不管黑貓白貓，能捉老鼠的就是好貓。」
-
-呢種「實用主義」的智慧，允許了各种矛盾並存：國有企業和私營企業並存；計劃經濟部門和市場經濟部門並存；意識形態話語和實際政策並存。
-
-但係呢種「實用主義」的問題係：它沒有為未來的改革提供方向。當經濟增長放緩，當結構性矛盾爆發，沒有「意識形態工具箱」可以指導下一步點行。
-
-### 4.4 Deep Q
-**深度問題**: 改革開放的「實用主義」路徑，與習近平時代的「頂層設計」路徑有什麼根本差異？這種轉變對中國經濟的未來有什麼影響？
-
-### 4.5 圖解
 ```mermaid
-graph LR
-    A[中國經濟奇蹟的數據] --> B[1978 GDP: $218B<br/>1978年人均GDP: $200]
-    A --> C[2023 GDP: $17.7T<br/>2023年人均GDP: $12,500]
-    A --> D[1978-2020:<br/>年均增長9.5%]
-    
-    C --> E[世界第二大經濟體<br/>PPP計算: 世界第一]
-    E --> F[但：收入不平等加劇<br/>城鄉差距持續]
-    
-    style A fill:#f96
-    style F fill:#f90
+flowchart TD
+    A[政治產量目標<br/>Political output targets] --> B[基層上報與指標壓力<br/>Local reporting and target pressure]
+    B --> C[徵購與資源配置<br/>Procurement and allocation]
+    C --> D[集體與家庭可得糧食<br/>Food available to collectives and households]
+    D --> E[營養、健康與人口後果<br/>Nutrition, health, demographic effects]
+    B -. 以地方檔案與人口資料檢驗 .-> F[史料互證<br/>Cross-check evidence]
+    C -. 以徵購記錄檢驗 .-> F
 ```
 
----
+### MR5 — 改革的政策擴散與持續性 | Reform diffusion and institutional continuity
 
-## 5. 當代挑戰
-
-### 5.1 Bilingual 概念對照
-| 英文 | 中文 | 歷史含義 |
-|---|---|---|
-| Demographic crisis | 人口危機 | 老齡化+少子化 |
-| Property bubble | 房地產泡沫 | 恒大等地產危機 |
-| Local government debt | 地方政府債務 | 隱性債務風險 |
-| Tech decoupling | 科技脫鉤 | 中美科技戰 |
-
-### 5.2 學者陣容
-- **Yuen Yuen Ang**（密歇根大學）: 中國政治經濟研究
-- **Arthur Kroeber**（經濟學人）: 中國經濟研究
-
-### 5.3 袁騰飛式犀利觀察
-> 中國經濟奇蹟最脆弱的地方——它建立在三個不可持續的條件之上：人口紅利、土地財政、出口導向。
-
-人口紅利：工作年齡人口在2015年達峰，之後持續下降。2040年，預計中國65歲以上人口將超過3億——這將是是人類歷史上最大規模的老齡化。
-
-土地財政：房地產佔GDP的25%，恒大等地產商的隱性債務估計達7-10萬億美元。2021年恒大危機只是冰山一角。
-
-出口導向：中美貿易戰和科技脫鉤，正在摧毁中國的出口增長模式。
-
-三個支柱同時搖晃——**你話，呢個經濟奇蹟仲可以維持幾耐？**
-
-### 5.4 Deep Q
-**深度問題**: 中國政府能否在不放棄政治控制的情況下實現真正的經濟轉型？「國家資本主義」的制度天花板在哪裡？
-
-### 5.5 圖解
 ```mermaid
-graph TD
-    A[當代中國經濟的結構性挑戰] --> B[人口危機<br/>老齡化+少子化]
-    A --> C[房地產泡沫<br/>恒大等危機]
-    A --> D[地方政府債務<br/>隱性債務估計7-10萬億美元]
-    A --> E[科技脫鉤<br/>中美貿易戰]
-    
-    B --> B1[工作人口2015年達峰<br/>65歲+人口持續增加]
-    B1 --> B2[2040年: 3億+老人<br/>人類史上最大老齡化]
-    
-    C --> C1[恒大危機2021<br/>地產佔GDP 25%]
-    
-    D --> D1[土地財政依賴<br/>樓市下行風險]
-    
-    E --> E1[半導體禁令<br/>華為等被制裁]
-    
-    style A fill:#f96
-    style B2 fill:#c00,color:#fff
+flowchart LR
+    A[地方試驗<br/>Local experiments] --> B[中央承認與制度化<br/>Central recognition]
+    B --> C[家庭承包與企業改革<br/>Household contracts and enterprise reform]
+    C --> D[市場交易與外部連結<br/>Market exchange and global links]
+    D --> E[生產率及收入變化<br/>Productivity and income change]
+    C --> F[國家所有權與行政監督延續<br/>State ownership and oversight persist]
+    F --> E
 ```
 
----
+## 參考資料 | References
 
-## 深度自測問題詳解
+[1]: https://www.history.hku.hk/people/ghassan-moazzin "HKU Department of History: Ghassan Moazzin"
+[2]: https://ghassan-moazzin.com/teaching/ "Ghassan Moazzin: Teaching"
+[3]: http://piketty.pse.ens.fr/files/Pomeranz2000.pdf "Kenneth Pomeranz, The Great Divergence, 2000"
+[4]: https://www.cambridge.org/core/books/cambridge-economic-history-of-china/18001950/3D88F4D3A2D145374EFA10FCE25C4CBC "The Cambridge Economic History of China, Part I: 1800–1950, 2022; Further reading includes Brandt, Ma, and Rawski, 2014"
+[5]: https://afe.easia.columbia.edu/main_pop/ps/ps_china-nanjing.htm "Columbia University Asia for Educators: Excerpts from the Treaty of Nanjing, August 1842"
+[6]: https://www.cambridge.org/core/books/cambridge-economic-history-of-china/0903A27D6C7D556544CE5110F987A6AC "Debin Ma and Richard von Glahn, eds., The Cambridge Economic History of China, 2022"
+[7]: https://afe.easia.columbia.edu/main_pop/ps/ps_china.htm "Columbia University Asia for Educators: Primary Sources with DBQs—China"
+[8]: https://mitpress.mit.edu/9780262640640/the-chinese-economy/ "Barry J. Naughton, The Chinese Economy: Transitions and Growth, 2006"
+[9]: https://history.state.gov/historicaldocuments/frus1958-60v19/d258 "US Department of State, Foreign Relations of the United States, 1958–1960, China, Volume XIX, Document 258"
 
-**Q1**: 大分流的爭議——Pomeranz的論點有幾個問題：(1) 他忽視了制度因素（普通法、契約法）的長期影響；(2) 他的數據主要來自英國和荷蘭，沒有充分考慮西班牙、葡萄牙等沒有殖民地的歐洲國家；(3) 他的「地理決定論」容易被批評為環境決定論的迴光返照。
+## 分析工具箱：術語與證據 | Analytical toolkit: terms and evidence
 
-**Q2**: 共產革命的經濟基礎——毛澤東選擇湘贛邊區的原因：(1) 遠離國民黨的政治中心；(2) 地形複雜，適宜游擊戰；(3) 農民人口多，階級矛盾尖銳。但經濟落後也意味著：共產黨無法從根據地獲得足夠的财政收入，只能靠打土豪和掠奪來維持。
+下列術語不是答案，而是把問題變得可檢驗的工具。每次使用時，寫出適用時期與可觀察的證據。
 
-**Q3**: 法幣改革的影響——1935年廢除銀本位後，法幣成為紙幣。這使政府在抗日戰爭期間能够通過印鈔籌集軍費，但同時也導致了惡性通貨膨脹。1948年，物價指數是1937年的700萬倍。
+These terms are tools for making questions testable, not answers in themselves. State the period to which each applies and identify observable evidence.
 
-**Q4**: 土地改革的代價——土改確實提高了農民積極性（因為是自己耕自己的地），但它消滅了地主階級（舊的鄉村精英），為後來的人民公社運動掃清了障礙。
+### 經濟史核心詞彙 | Core economic-history vocabulary
 
-**Q5**: 大躍進失敗的經濟學——農業集體化失敗的原因：(1) 農民失去了土地所有權的激勵；(2) 人民公社的大鍋飯制度養懶人；(3) 基層幹部虛報產量，上級徵購過多；(4) 自然災害加劇了危機。
+- **大分流 | Great Divergence.** 歐洲部分地區與亞洲部分地區在工業化和持續增長上的分化。先說明所指區域、時間與指標，再提出成因；避免把概念當成一個固定年份。
+- **生態限制 | Ecological constraint.** 土地、燃料、肥料、森林或運輸能力對產出的限制。史料線索可包括能源價格、土地利用和農業投入，不可只用「資源匱乏」概括。
+- **生產力 | Productivity.** 產出相對於投入的比率。若沒有明確投入、產出和計量期間，不能從產量增加直接推斷生產力提升。
+- **交易成本 | Transaction costs.** 搜尋交易對象、訂約、運送、付款和執行契約所付出的成本。制度變動可能降低部分成本，同時提高另一些群體的成本。
+- **制度能力 | Institutional capacity.** 政府或組織取得資訊、徵收收入、執行規則和提供公共品的能力。政策命令的存在不等於地方有效執行。
+- **企業治理 | Corporate governance.** 所有權、控制權、風險和收益在企業內如何分配。判斷官督商辦或國家企業，要查資金來源、任命權、董事責任與剩餘收益。
+- **金融中介 | Financial intermediation.** 儲蓄經由銀行、錢莊或其他機構轉為信貸。貸款總額之外，追蹤借款人、抵押、利率、期限和違約風險。
+- **實質工資 | Real wages.** 名目收入相對於生活成本的購買力。比較時需保持城市、年份、貨幣和消費籃子一致。
+- **徵購 | State procurement.** 國家按政策規則取得農產品或其他資源。需分辨法定價格、實際交付量、地方執行和家庭留糧。
+- **集體化 | Collectivization.** 生產資料和勞動組織由家庭單位轉向集體安排的制度變化。要區分互助組、初級社、高級社和人民公社等不同形態與年份。
+- **制度轉型 | Institutional transition.** 規則、所有權和資源配置方式的變化。轉型可以分部門、分地區、分階段進行，不能只用政策名稱代替過程。
+- **路徑依賴 | Path dependence.** 既有投資、技能、組織或規則影響後續選項的機制。指出延續的載體，並說明什麼證據可顯示制度已改變。
 
-**Q6**: 家庭聯產承包責任制的政治經濟學——1978年的改革並非純粹的經濟決策，而是政治談判的結果：安徽、四川等省的基層幹部在農民壓力下開始試點，鄧小平在中央確認了這些地方實驗。改革的政治邏輯是：承認現實錯誤，但不否定毛澤東的意識形態遺產。
+### 讀取經濟史數據 | Reading economic-history data
 
-**Q7**: 中國製造業升級——從「低端切入」到「高端升級」的路径依賴效應明顯：低成本製造建立的供應鏈網絡和技術能力，為後來的產業升級提供了基礎。但這種升級也面臨了「中等收入陷阱」的風險。
+1. **記錄原始口徑 | Record the original measure.** 抄下變量名稱、單位、價格年份、地理範圍與資料來源。不要先換算再忘記原始口徑。
+2. **區分名目與實質 | Separate nominal and real values.** 名目金額受價格變化影響；跨年份比較需有合適價格指數或明確的實質估算方法。
+3. **區分總量與人均 | Separate aggregate and per-capita totals.** 人口增長可使總產出上升而人均產出停滯。比較兩者時註明人口估算來源。
+4. **確認地域代表性 | Check regional coverage.** 港口城市、長江三角洲或單一村莊的資料，不能未經論證就代表全國。
+5. **追查缺失與選擇 | Investigate missingness and selection.** 企業帳簿、官方報告和家庭訪談各自偏向可記錄或可回憶的事件。說明材料形成的目的。
+6. **不把相關寫成因果 | Do not turn correlation into causation.** 如某政策與產量變化同時出現，提出中間機制並搜尋替代解釋。
+7. **保留估算區間 | Preserve ranges.** 若人口、死亡或GDP估算存在區間，報告各估算方法和範圍，不自行挑一個看似精確的數字。
+8. **把計算寫出來 | Show the calculation.** 報告分母、基期、換算和公式。讀者應能用相同輸入重現結果。
 
-**Q8**: 國有企業的「玻璃天花板」——私營企業在金融、電信、能源等行業受到限制的原因：(1) 這些行業涉及國家安全和戰略資源；(2) 國有企業是政府調控經濟的主要工具；(3) 國企高管往往是退休官員，國企是政治權力的經濟基礎。
+### 一手史料解讀卡 | Primary-source reading card
 
-**Q9**: 金融抑制——中國存款利率長期低於通脹率的後果：(1) 實際存款利率為負，儲戶被變相徵稅；(2) 國有企業以低利率獲得銀行贷款，私營企業被迫依靠高利率民間借貸；(3) 這種「抑私濟公」的金融體制是中國獨特的發展模式。
+每讀一份文件，回答以下問題，並把答案連到具體頁碼或條款。
 
-**Q10**: 可持續性問題——2020年代的結構性挑戰：人口老齡化減少了勞動力供應；房地產泡沫威脅金融穩定；地方政府債務拖累經濟增長；中美科技脫鉤削弱了技術引進渠道。四個挑戰同時出現，是改革開放以來最嚴峻的考驗。
+For each document, answer these questions and connect every answer to a page or article.
 
----
+- **作者與機構 | Author and institution:** 誰寫、代表誰、對誰負責？
+- **日期與地點 | Date and place:** 何時何地製作？它記錄的事件是否同時發生？
+- **目的與受眾 | Purpose and audience:** 要說服、命令、報告、記帳還是回憶？
+- **關鍵詞 | Key terms:** 哪些用語有當時特定含義？翻譯是否改變意思？
+- **可觀察事實 | Observable facts:** 直接看到的金額、條款、行為或分類是什麼？
+- **缺席的聲音 | Absent voices:** 哪些人未能留下書面記錄？是否有其他材料可以補足？
+- **主張與證據 | Claim and evidence:** 文件明說什麼？哪些結論是研究者推論？
+- **交叉核實 | Cross-check:** 哪一種獨立材料能支持或反駁這項解釋？
+- **引文紀律 | Quotation discipline:** 原文逐字引用並標頁碼；翻譯標示為自譯或注明出版譯本。
+- **論證限制 | Limits:** 這一份文件不能證明什麼？用一句具體界限而非籠統免責語。
 
-## 5 個 Mermaid 圖解
+### 史料札記樣式 | Source-note format
 
-### 圖解 1：李約瑟之謎的解釋爭議
-```mermaid
-graph LR
-    A[李約瑟之謎解釋爭議] --> B[Pomeranz: 地理決定論<br/>Coal + colonies]
-    A --> C[Elvin: 技術內卷<br/>High-level trap]
-    A --> D[Huang: 階級結構<br/>No bourgeoisie]
-    A --> E[其他學者: 制度因素<br/>普通法、契約法]
-    
-    B --> B1[英國煤礦+美洲殖民地]
-    B1 --> B2[Industrial revolution]
-    
-    C --> C1[中國農業太高效]
-    C1 --> C2[機械化沒有動力]
-    
-    style A fill:#f96
+每張史料札記可用下列欄位整理：
+
+A source note can use these fields:
+
+```text
+來源 / Source:
+作者、機構、日期 / Author, institution, date:
+檔案或頁碼 / Archive reference or page:
+史料類型 / Genre:
+原文引句 / Original quotation:
+自譯 / My translation:
+可直接確認的事實 / Directly observable fact:
+可能的因果機制 / Possible causal mechanism:
+待比較的另一來源 / Corroborating or contrasting source:
+限制 / Limitation:
+對本課問題的貢獻 / Contribution to course question:
 ```
 
-### 圖解 2：帝國主義對中國經濟的雙重影響
-```mermaid
-graph LR
-    A[帝國主義對中國經濟的影響] --> B[負面影響<br/>Negative impacts]
-    A --> C[正面影響<br/>Positive impacts]
-    
-    B --> B1[手工紡織業崩溃<br/>Million bankrupt]
-    B --> B2[白銀外流<br/>Silver outflow]
-    B --> C1[引進新技術<br/>Western technology]
-    B --> C2[上海天津等城市<br/>Modernization]
-    
-    style B fill:#f66
-    style C fill:#9f6
-```
+此札記欄位屬於分析工具，不應以空白表單交付。每次實際研究都要填入具體文件、原句及頁碼。
 
-### 圖解 3：毛澤東時代的經濟週期
-```mermaid
-gantt
-    title 毛澤東時代的經濟實驗
-    dateFormat YYYY
-    axisFormat %Y
-    
-    section 農業
-    土地改革 1949-52 :active1, 1949, 3年
-    集體化 1953-57 :active2, 1953, 4年
-    大躍進 1958-62 :active3, 1958, 4年
-    恢復期 1962-65 :active4, 1962, 3年
-    
-    section 工業
-    一五計劃 1953-57 :active5, 1953, 4年
-    大躍進工業 1958-61 :active6, 1958, 3年
-    
-    style active3 fill:#f66
-    style active1 fill:#9f6
-```
-
-### 圖解 4：中國經濟奇蹟的數據
-```mermaid
-graph LR
-    A[中國經濟奇蹟數據] --> B[1978: GDP $218B<br/>人均: $200]
-    A --> C[2001: 加入WTO<br/>出口爆發]
-    A --> D[2010: GDP超越日本<br/>世界第二]
-    A --> E[2020: 消除絕對貧困<br/>PPP超越美國]
-    A --> F[2023: GDP $17.7T<br/>人均: $12,500]
-    
-    C --> C1[出口導向製造業<br/>World's factory]
-    
-    F --> F1[但：結構性挑戰<br/>老齡化+地產+債務+脫鉤]
-    
-    style A fill:#f96
-    style F1 fill:#f90
-```
-
-### 圖解 5：當代中國經濟的結構性挑戰
-```mermaid
-graph TD
-    A[當代中國經濟結構性挑戰] --> B[人口老齡化<br/>人口危機]
-    A --> C[房地產泡沫<br/>恒大等危機]
-    A --> D[地方政府隱性債務<br/>估計7-10萬億美元]
-    A --> E[中美科技脫鉤<br/>半導體禁令]
-    
-    B --> B1[工作人口2015年達峰]
-    B1 --> B2[2040年: 3億+老人]
-    
-    C --> C1[地產佔GDP 25%]
-    C1 --> C2[爛尾樓風暴<br/>購房者維權]
-    
-    D --> D1[土地財政依賴<br/>樓市下行->税收減少]
-    
-    style B2 fill:#c00,color:#fff
-    style C2 fill:#c00,color:#fff
-```
-
----
-
-# 總結
-
-1. **「李約瑟之謎」沒有簡單答案**：Pomeranz、Elvin、Huang等學者的解釋各有優劣——這個問題本身的存在價值在於迫使我們不斷重新思考中國歷史的獨特性和世界經濟史的多元路徑。
-
-2. **帝國主義對中國經濟的影響是雙面的**：它破壞了傳統手工業者，也帶來了新技術和新觀念；它掠奪了中國的資源，也促進了部分領域的現代化。簡單的「受害者」或「受益者」敘事都是對歷史的過度簡化。
-
-3. **毛澤東的經濟實驗是人類歷史上最大規模的社會實驗之一**：大躍進的失敗不是因為「理想主義的錯誤」，而是因為對群眾力量的盲目信任超越了自然規律和經濟現實。
-
-4. **中國的經濟奇蹟是政府與市場互動的獨特模式**：這種模式在經濟增長方面有顯著成效，但在結構調整和可持續性方面面臨嚴峻挑戰——人口老齡化、房地產泡沫、債務風險和科技脫鉤，四個挑戰同時爆發。
-
-5. **中國經濟的未來不是「奇蹟」的延續，而是結構調整的過程**：技術創新瓶頸和國際脫鉤壓力將共同塑造中國經濟的下一個十年——這個過程將檢驗「中國模式」的真正韌性。
-
-**自學建議**: 配合 Kenneth Pomeranz 的 *The Great Divergence* + Sebastian Heilmann 的 *Economic Policy Experiments in China*，輸出讀書筆記到 `06_Reading_Notes/`。
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+This note format is an analytical tool, not a blank deliverable. In actual research, fill it with a specific document, quotation, and page reference.

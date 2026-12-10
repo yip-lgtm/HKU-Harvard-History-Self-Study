@@ -1,676 +1,293 @@
 # HIST2076 德國與冷戰 / Germany and the Cold War
 
-**Instructor**: (varies by year — see HKU course schedule)
-**Department**: History, HKU
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利批判，聚焦德國點解成為人類歷史上最大意識形態實驗嘅犧牲品
+**類型 / Type:** HKU Survey course（官方課程目錄列為 6 學分、第一學期）
+**講師 / Instructor:** Thomas Soden（HKU 官方目錄所列；講師及開課安排以當年度課表為準）
+**學系 / Department:** HKU History
+**課程範圍 / Scope:** 冷戰時期德國分裂為西向的德意志聯邦共和國（FRG／西德）與東向的德意志民主共和國（GDR／東德），兩國政治、經濟、社會與外交體制的發展，以及德國問題在冷戰終結時的重新安排。[1]
 
----
+本文件是自學課程指南，不是 HKU 正式週次大綱。它保留課程代碼與官方課程性質，並以史料閱讀、史學爭論和比較分析組織自學；當年度授課週次與評核以 HKU 公布資料為準。[1]
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+## 課程問題 / Guiding question
 
-### 心智模型 1：德國問題（Deutsche Frage）係歐洲歷史嘅永久傷口
-**The "German Question" as Europe's Permanent Wound**
+德國分裂如何由戰後佔領安排，轉變為兩個國家的制度競爭？又為何到 1989–90 年，東德政權的統治危機能在蘇聯政策轉變、鄰國邊境開放與東德群眾行動交會時，迅速演變成統一談判？讀者應能區分結構條件、行動者選擇與偶發事件，而非把柏林牆倒塌寫成必然或單一人物的功勞。[2] [3]
 
-學者 **Herfried Münkler**（柏林洪堡大學，*The Germans and Their Nation*, 2017）系統分析「德國問題」——點解德國一次又一次成為歐洲戰爭根源？學者 **Ian Kershaw**（牛津，*The German History Podcast*, 2020）指出：德國問題唔係歷史問題，而係當代問題——今日歐盟危機、俄烏戰爭，德國問題再次浮現。
+## 5 個核心心智模型 / Five mental models (5MM)
 
-- **1815** 維也納會議後德意志邦聯形成——德國問題嘅起點
-- **1848** 革命失敗——自由主義統一運動失敗
-- **1871** 俾斯麥統一德國——但係係「小德意志」（排除奧地利）——永久分裂
-- **1918-19** 威瑪共和——民主實驗失敗
-- **1945-90** 東西德分裂——冷戰最大象徵
-- **1990** 統一——但係「德國問題」並未消失
+### 1. 德國問題是主權與安全安排，不是民族性宿命
 
-### 心智模型 2：德國分裂係冷戰嘅「世界歷史」意義
-**German Division as the "World Historical" Meaning of the Cold War**
+**中文。** 1945 年德國無條件投降後，四個盟國取得最高權力；德國和柏林分區佔領。分歧逐漸把臨時治理安排轉成兩個國家：西德於 1949 年 5 月 23 日公布《基本法》，東德於同年 10 月 7 日成立。理解分裂，要追蹤盟國政策、戰後重建、貨幣改革與安全疑慮，不能由「德國人天生好戰」推導。Volker Berghahn 與 Uta Poiger 編寫的 1945–61 文件導讀，將戰後重建、兩國出現和冷戰交纏並置。[2]
 
-學者 **Odd Arne Westad**（哈佛，*The Cold War: A World History*, 2017）提出：冷戰唔係單純嘅美蘇對抗，而係一場關於「邊種現代性先至係正確」嘅全球辯論。學者 **John Lewis Gaddis**（耶魯，*The Cold War*, 2005）補充：柏林牆（1961-1989）係冷戰最有力嘅象徵——兩個意識形態用一面牆分開同一個民族。
+**English.** After Germany’s unconditional surrender in 1945, the four occupying powers exercised supreme authority and divided Germany and Berlin into occupation zones and sectors. Rival policies turned occupation into two states: the Federal Republic’s Basic Law took effect on 23 May 1949; the GDR was founded on 7 October. Explain division through policy, reconstruction and security conflict, not national character. Volker Berghahn and Uta Poiger’s documentary introduction treats reconstruction, state formation and Cold War entanglement together.[2]
 
-- **1945** 雅爾塔會議——德國被四大國分割佔領
-- **1948-49** 柏林封鎖——第一次東西方直接對抗
-- **1961** 柏林牆建成——社會主義宣稱「人民選擇」，但係人民用腳投票
-- **1989** 柏林牆倒塌——群眾用肉身摧毁意識形態
-- **1990** 德國統一——冷戰象徵性結束
+### 2. 合法性要同時檢視制度承諾、日常生活與強制
 
-### 心智模型 3：兩個德國係兩個「現代性實驗室」
-**Two Germanys as Two "Modernity Laboratories"**
+**中文。** 西德以議會民主、法治與社會市場經濟建立合法性；東德以反法西斯、社會平等、就業保障及社會主義建設自我辯護。兩邊都要從政策如何落地來評估：選舉是否有競爭、工人能否抗議、消費與遷徙選擇如何、國家以何種強制維持秩序。1953 年政府聲明把抗議描述成西方「法西斯」挑釁，卻也承認工作定額爭議；官方語言本身是政治行動，不能當作群眾動機的透明記錄。[3]
 
-學者 **Mary Fulbrook**（UCL，*A History of Germany, 1918-2020*, 2020）提出：東德同西德係兩個完全隔離嘅社會實驗室——蘇聯型社會主義同美國型資本主義，邊個可以為普通人帶來更好嘅生活？學者 **Konrad Jarausch**（北卡羅萊納大學）分析：東德「社會主義」到底係工人階級理想定係蘇聯帝國主義複製？
+**English.** The FRG grounded legitimacy in parliamentary democracy, rule of law and a social market economy. The GDR invoked antifascism, social equality, employment and socialist construction. Test these claims against practice: political competition, labour protest, consumption, mobility and coercion. The GDR’s 1953 statement blamed “fascist” provocation while acknowledging the work-quota dispute; official language is evidence of political framing, not a transparent account of popular motives.[3]
 
-- **1949** 東德（DDR）成立——蘇聯佔領區
-- **1949** 西德（BRD）成立——美英法佔領區，1951年經濟奇蹟開始
-- **1953** 東德工人起義——社會主義内部矛盾第一次大規模爆發
-- **1971** 昂納克上臺——東德進入相對穩定期
-- **1989** 東德人民用腳投票——社會主義「吸引力」最終破產
+### 3. 柏林是局部遷徙與四強權利交會的國際危機節點
 
-### 心智模型 4：納粹大屠殺令「德國人」成為歷史問題
-**The Holocaust Made "Being German" a Historical Problem**
+**中文。** 柏林位於蘇占區內，卻由四強分區管理。1948–49 年封鎖與空運把貨幣及通行爭端推成危機；1961 年 8 月 13 日東德封鎖柏林部門邊界，阻止人口外流，也改變了四強管理下的城市生活。1961 年瑞士《新蘇黎世報》記者的現場報導同時反映封鎖措施、通勤者受影響與記者的冷戰立場；把它與東德公告及地圖交叉讀，才能區分觀察、推測和宣傳。[4]
 
-學者 **Saul Friedländer**（加州大學，*Nazi Germany and the Jews*, 1997）提出「集成歷史」（integrated history）——大屠殺唔可以分開「普通德國歷史」同「猶太人大屠殺」。學者 **Alon Confino**（麻省理工，*Foundational Crimes*, 2013）指出：德國人至今仍為「大屠殺責任」掙扎——呢個掙扎本身塑造咗戰後德國身份。
+**English.** Berlin lay inside the Soviet zone but remained under four-power administration. The 1948–49 blockade and airlift escalated disputes over currency and access. On 13 August 1961, the GDR sealed the sector border, sharply restricting movement and reshaping city life. A Swiss correspondent’s report of 14 August records barriers and disrupted commuters, but also carries the reporter’s Cold War interpretation. Read it against GDR statements and maps to distinguish observation from inference and propaganda.[4]
 
-- **1945** 紐倫堡審判——國際法庭首次以「危害人類罪」起訴
-- **1952** 西德與以色列賠償協議——德國開始承擔經濟責任
-- **1968** 學生運動——西德年輕一代質問父母：「你喺納粹時期做過乜嘢？」
-- **1985** 德國電視劇《家園》（Heimat）——大屠殺記憶開始融入德國文化
-- **2021** 德國承認在納米比亞進行種族滅絕——殖民時期大屠殺責任
+### 4. 民眾行動與國家能力共同構成政權危機
 
-### 心智模型 5：統一後德國仍未解决「德國身份」問題
-**Post-Unification Germany Still Hasn't Resolved the "German Identity" Problem**
+**中文。** 1953 年 6 月 17 日抗議由工作定額與生活條件爭議擴大，並出現要求政府辭職及自由選舉的訴求；蘇軍介入鎮壓。1989 年的抗議則發生於經濟停滯、出走、改革受阻和蘇聯不再以武力支撐盟國政權的脈絡中。兩次事件可比較動員規模、訴求、國際環境與鎮壓選項，但不可把 1953、1989 當成同一場革命的重演。[3] [5]
 
-學者 **Helmut Dubiel**（*Germany After the Goldhagen Affair*, 1999）分析：統一後德國出现「新德國問題」——東德西德經濟整合導致大規模失業、民族主義情緒上升、種族主義暴力（1990年代）。學者 **Mary Fulbrook** 分析：統一30年，但係東西部德國人仍然有顯著價值差異。
+**English.** The 17 June 1953 protests grew from disputes over work norms and living conditions and included demands for the government’s resignation and free elections; Soviet forces suppressed the uprising. The 1989 protests unfolded amid economic stagnation, emigration, blocked reform and the Soviet Union’s retreat from enforcing allied rule by force. Compare mobilisation, demands, international setting and coercive options without treating 1953 and 1989 as repetitions of one revolution.[3] [5]
 
-- **1991** 東部新納粹暴力——統一後種族主義首次大規模爆發
-- **2006** 世界盃——德國第一次以「多元文化」身份展示自己
-- **2015** 歐洲移民危機——德國接收100萬难民——歷史責任與現實政治嘅衝突
-- **2022** 俄烏戰爭——德國能源政策、軍事開支、歷史責任再次成為核心問題
+### 5. 統一是談判、法律與權力轉移的過程
 
----
+**中文。** 柏林牆於 1989 年 11 月 9 日開放後，德國統一仍涉及東德選舉、貨幣與制度轉換、邊界承認、歐洲安全和四個戰勝國的權利。1990 年 8 月 31 日兩德簽署統一條約；9 月 12 日兩德與美、蘇、英、法簽署《最終解決德國問題條約》（Two Plus Four Treaty）；10 月 3 日東德加入聯邦共和國，完成統一。只以「自由勝利」或「西德吞併」概括，都會遮蔽東德公民選擇、談判不對稱和國際協商。[6]
 
+**English.** Opening the Berlin Wall on 9 November 1989 did not itself reunify Germany. The process involved an East German election, monetary and institutional transition, borders, European security and the four powers’ rights. The two German states signed their Unification Treaty on 31 August 1990; the Two Plus Four Treaty was signed on 12 September; the GDR acceded to the Federal Republic on 3 October. “Victory of freedom” and “West German annexation” each obscure East German agency, asymmetrical bargaining and international negotiation.[6]
 
+## 3 個根本史學分歧 / Three historiographical debates (3DG)
 
-### Key equations (S.I. units where applicable)
+### 1. 東德應如何理解：獨裁政權，還是社會史中的「人民國家」？
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**A：制度與強制優先。** Mary Fulbrook 在 *Anatomy of a Dictatorship*（1995）分析黨國權力如何滲入日常生活；監控、審查、限制遷徙與政治競爭不足，是理解統治的核心。
+**B：社會經驗不可化約為鎮壓。** Fulbrook 在 *The People’s State*（2008 年 Yale 版）進一步研究東德人如何在制度限制中工作、交往、適應或保留距離。「人民國家」是分析社會參與及日常經驗的切口，不代表民主授權，也不等於認可政權。
+**比較題。** 何種材料最能區分服從、策略性適應、認同和恐懼？秘密警察檔案記錄監視者的分類，口述史記錄事後敘述；兩者都不是未經中介的全貌。[7]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**A: Institutions and coercion.** In *Anatomy of a Dictatorship* (1995), Mary Fulbrook examines party-state power in everyday life. Surveillance, censorship, mobility restrictions and weak political competition are central to explaining rule.
+**B: Social experience exceeds repression.** In *The People’s State* (2005), Fulbrook studies how East Germans worked, associated, adapted and maintained distance within constraints. “People’s state” opens a question about participation and everyday experience; it does not mean democratic consent or endorsement.
+**Test.** Which sources help distinguish compliance, tactical adaptation, identification and fear? Stasi records classify subjects from the state’s perspective; oral histories are retrospective accounts. Neither is unmediated evidence.[7]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 2. 柏林牆倒塌：結構壓力，還是可變的決策與意外？
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**A：結構條件。** 經濟與政權合法性危機、東歐變局、蘇聯政策改變和出走潮，削弱東德領導層可用的選項。Mary Elise Sarotte 在 *1989: The Struggle to Create Post-Cold War Europe*（2009）把地方抗爭與大國外交置於同一脈絡。
+**B：決策節點。** 1989 年 11 月 9 日新聞發布會的含混答覆及未經妥善協調的命令，促使群眾到邊境口岸；邊防人員在壓力下開放通行。這個近因不能抹去多年抗爭與政治危機，也不能把事件說成純粹偶然。
+**比較題。** 用「必要條件／近因／促成條件」分類證據，判斷哪個層次最能說明速度，哪個最能說明為何政權已難以回復。[5] [8]
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**A: Structural conditions.** Economic and legitimacy crises, upheaval in Eastern Europe, changing Soviet policy and emigration narrowed the GDR leadership’s options. Mary Elise Sarotte’s *1989: The Struggle to Create Post-Cold War Europe* (2009) connects local protest to great-power diplomacy.
+**B: Contingent decisions.** On 9 November, an ambiguous press-conference answer and poorly coordinated instructions brought crowds to crossings; border guards opened passage under pressure. This proximate trigger does not erase years of protest and crisis, nor make the event pure chance.
+**Test.** Classify evidence as necessary conditions, proximate triggers or enabling conditions. Which level best explains the timing, and which explains why the regime could not restore the previous order?[5] [8]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 3. 統一：東德自決，還是西德制度擴張？
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**A：公民選擇與民族自決。** 東德在 1990 年 3 月 18 日舉行自由選舉，支持迅速統一的聯盟取得勝利；統一可被理解為東德公民在特定條件下作出的政治選擇。
+**B：不對稱的制度併入。** 統一透過東德加入聯邦共和國的法律路徑完成；西德的貨幣、法律和行政制度成為制度框架，東德的談判空間有限。Mary Elise Sarotte 在 *Not One Inch*（2021）研究統一與歐洲安全安排，提醒讀者把外交承諾和後續秩序納入討論。
+**比較題。** 區分「誰支持統一」、「何種法律路徑被選中」和「誰設定制度條件」；三者可以同時有不同答案。[6] [9]
 
-## 問題 2：這個領域 3 個 SPECIFIC 根本分歧
+**A: Choice and self-determination.** In the 18 March 1990 free election, the alliance favouring rapid unification won. Unification can therefore be read as a political choice made by East German voters under particular conditions.
+**B: Asymmetrical institutional accession.** Unification took the legal form of the GDR acceding to the Federal Republic. West German monetary, legal and administrative systems supplied the framework, leaving East Germans unequal bargaining power. Mary Elise Sarotte’s *Not One Inch* (2021) places unification within negotiations over European security.
+**Test.** Separate three questions: who supported unification, which legal route was chosen, and who set institutional terms. They need not have the same answer.[6] [9]
 
-### 分歧 1：東德社會主義到底係「工人階級理想」定係「蘇聯帝國主義」？
-**East German Socialism: Workers' Paradise or Soviet Imperialism?**
+## 10 個深度問題 / Ten probing questions (10Q)
 
-- **A 方（理想主義派）**：學者 **Günter Giese**——東德確實實現咗充分就業、免費醫療、免費教育——呢啲係真實成就；東德失敗係因為經濟效率問題，唔係意識形態問題
-- **B 方（批判派）**：學者 **Arseniy Gelyavichus**——東德係蘇聯帝國主義嘅附庸，Stasi 監控系統係「社會主義」本質；東德人民從來冇真正選擇過呢個制度
+1. 1945 年四強共同管理德國的安排，哪些部分是共識，哪些問題被延後？
+   Which parts of the four-power settlement in 1945 were agreed, and which questions were postponed?
+2. 西德《基本法》與東德建國各自如何界定國家合法性？官方文本不能告訴我們什麼？
+   How did the FRG Basic Law and the GDR’s founding define legitimacy, and what cannot official texts tell us?
+3. 1953 年抗議如何由工作定額糾紛擴大？政府聲明如何將工人訴求重新描述？
+   How did the 1953 protest expand beyond work norms, and how did the government reframe demands?
+4. 1961 年建牆在東德人口外流、柏林四強地位與日常生活中分別造成什麼改變？
+   What did the Wall change for emigration, Berlin’s four-power status and everyday life?
+5. 「社會市場經濟」與東德計劃經濟的比較，應採用哪些共同指標？哪些指標不能互相替代？
+   Which shared measures can compare the social market economy and GDR planning, and which are not interchangeable?
+6. Stasi 檔案、同期報刊與口述史各記錄誰的觀點？如何互證而不將某一種來源當成中立裁判？
+   Whose perspectives do Stasi files, contemporary newspapers and oral histories record? How can they corroborate one another without treating one as neutral?
+7. 1989 年的出走、示威和制度內改革訴求如何互相影響？「革命」一詞是否足以描述全部行動？
+   How did emigration, demonstrations and calls for reform interact in 1989? Does “revolution” describe all these actions?
+8. 11 月 9 日的邊境開放中，群眾、媒體、政府命令與邊防人員各有何作用？
+   What roles did crowds, media, government instructions and border guards play on 9 November?
+9. 兩加四談判如何把德國統一與歐洲安全、邊界和四強權利連結？
+   How did Two Plus Four link unification to European security, borders and four-power rights?
+10. 1990 年統一後，如何研究制度轉換的實際代價與受益者？比較資料時如何避免把東西差異當成固定民族性？
+    How can one study the costs and beneficiaries of post-1990 institutional transition without treating regional differences as fixed national character?
 
-### 分歧 2：柏林牆倒塌係「人民勝利」定係「歷史偶然」？
-**Berlin Wall Fall: People's Victory or Historical Contingency?**
+## 5 個深度研讀 / Five deep dives (5DD)
 
-- **A 方（結構主義）**：學者 **John Lewis Gaddis**——柏林牆倒塌係冷戰結構性矛盾嘅必然結果；蘇聯經濟危機不可逆轉，東德失敗係歷史必然
-- **B 方（偶然主義）**：學者 **Frederick Taylor**（*The Berlin Wall*, 2006）——1989年11月9日柏林牆開放，其實係東德官員一場烏龍記者會造成嘅偶然事件；歷史有時真係靠運氣
+### DD1｜戰敗、佔領與兩個國家 / Defeat, occupation and two states
 
-### 分歧 3：德國統一到底係「歷史正義」定係「歐洲新問題」？
-**German Reunification: Historical Justice or New European Problem?**
+**中文。** 研究起點是 1945 年的權力真空與盟國占領，而非冷戰兩國已經成形的假設。對照盟國對德政策文件、1949 年《基本法》與東德建國文本，追問「統一」當時是法律目標、外交口號還是尚未解決的問題。Berghahn 與 Poiger 的檔案導讀有助定位政策背景；GHDI 的 1945–61 卷提供可按主題取用的文本、圖像與地圖。[2]
 
-- **A 方（正義論）**：學者 **Timothy Garton Ash**（牛津，*The Magic Lantern*, 1993）——東德人民最終獲得自由，德國統一係歷史正義；西德接收東德係歐洲一體化嘅勝利
-- **B 方（憂慮派）**：學者 **Percy Ernst Schramm**——德國再次成為歐洲最大經濟體，呢個令周邊國家（法國、波蘭）永遠有理由擔心德國霸權
+**English.** Begin with the post-surrender authority of the occupying powers, not with an assumption that two Cold War states already existed. Compare Allied policy documents, the FRG’s 1949 Basic Law and GDR founding texts. Ask whether “unity” functioned as a legal objective, diplomatic claim or unresolved issue. Berghahn and Poiger’s documentary introduction establishes context; GHDI’s 1945–61 volume supplies texts, images and maps.[2]
 
----
+### DD2｜1953：工作定額抗議與政權敘事 / 1953: work norms and regime narratives
 
-## 問題 3：10 個 PROBING 深度問題
+**中文。** GDR 政府 1953 年 6 月 17 日聲明指稱「法西斯」挑釁，並要求恢復秩序；同一文件又說工作定額決定已撤回。GHDI 編者指出，抗議此時已包含要求政府辭職和自由選舉。讀者應把聲明視為政府危機管理與宣傳的證據，再以工人訴求、蘇軍報告及同期報導補足事件史。[3]
 
-1. 如果東德確實做到充分就業、免費醫療，但係以政治監控為代價——咁呢個「交易」係咪值得？邊個有權利定義「好嘅生活」？
-2. 柏林牆——社會主義話語話「人民選擇咗社會主義」，但係東德人民用腳投票（逃亡+1989起義）。點解咁多人（包括歷史學家）一開始相信社會主義話語？
-3. 德國大屠殺——戰後德國点解要為大屠殺負責？其他歐洲國家（包括法國、波蘭、荷蘭）參與大屠殺程度點解長期被低估？
-4. 冷戰結束——如果蘇聯經濟改革成功，柏林牆仲會倒嗎？歷史到底係結構决定定係偶然事件？
-5. 東德人民——1989年起義到底係反對「共產主義」定係要求「更好的共產主義」？好多東德人至今仍然懷念東德時期某些方面——點解？
-6. 德國統一後向東德輸入西德制度——呢個「殖民化」過程令東德人感覺點解？東德人至今仍然收入低於西德——統一到底係成功定係失敗？
-7. 德國與以色列關係——點解德國會向以色列提供軍事援助（即使德國人自己反對）？歷史責任點解可以成為外交政策嘅道德基礎？
-8. 2022年俄烏戰爭——德國能源政策（依賴俄羅斯天然氣）揭示咗乜嘢關於德國外交政策嘅「歷史創傷」？
-9. 德國記憶政治——從「威瑪化」（Weimarisierung）恐懼到今日極右翼 AfD 崛起——德國民主脆弱性到底係歷史延續定係當代新問題？
-10. 如果歷史係預言——香港問題、兩岸問題，會變成另一個「德國問題」嗎？分裂國家統一/分離嘅歷史教訓到底有幾普遍適用性？
+**English.** The GDR government’s statement of 17 June 1953 blamed “fascist” provocateurs and called for order, while noting that the work-norm decision had been rescinded. GHDI’s editorial abstract explains that demands had expanded to include resignation and free elections. Read the statement as evidence of crisis management and propaganda; reconstruct events with workers’ demands, Soviet reports and contemporary coverage.[3]
 
----
+### DD3｜1961：牆的建造與觀察者視角 / 1961: building the Wall and the observer’s lens
 
-# 核心心智模型深化（中英對照）
+**中文。** 1961 年 8 月 14 日《新蘇黎世報》現場報導詳細描述前一日封鎖措施，也將事件置於四強權利和「鐵幕」語言中。報導適合做立場辨識：記者親見的障礙與通勤中斷，和其推斷的莫斯科決策並非同一層次。以柏林牆紀念基金會的年表及東德文件互校，可避免把一名記者的判斷寫成已證實事實。[4] [5]
 
-## 1. 德國問題 / The German Question
+**English.** A Neue Zürcher Zeitung correspondent’s report of 14 August describes the previous day’s closures and frames them through four-power rights and “Iron Curtain” language. It is useful for source criticism: observed barriers and interrupted commuting are not the same as the correspondent’s inference about decision-making in Moscow. Check the report against the Berlin Wall Foundation’s chronology and GDR documents.[4] [5]
 
-### 1.1 Bilingual 概念對照
-- 德國問題 (déguó wèntí) = The German Question — 德國點解成日係歐洲不安根源？
-- 小德意志方案 = Little German Solution — 1871年俾斯麥統一方案（排除奧地利）
-- 威瑪共和 = Weimar Republic — 德國1919-33年民主實驗
-- 東西德分裂 = German Division — 1949-90年分裂
+### DD4｜1989：由抗議到邊境開放 / 1989: protest and the opening of the border
 
-### 1.2 史料與考據
-- **Stasi 檔案**：東德秘密警察檔案——東德監控歷史嘅核心史料
-- **德國聯邦檔案**：東西德政府檔案統一數據庫
-- **口述歷史**：東德人民逃亡故事、1989年起義參與者訪談
+**中文。** 將 1989 年秋季視為多層次過程：東德境內示威、經匈牙利外流、SED 領導危機及蘇聯不再以武力介入共同改變局勢。11 月 9 日新聞發布會是近因之一；它之所以能引發大規模群眾行動，是因為此前已有動員與政治信任崩解。Sarotte（2009）適合用來連接街頭事件和國際外交；逐項核對日期，避免把 11 月 9 日的開牆等同於 10 月 3 日的國家統一。[5] [8]
 
-### 1.3 袁騰飛式犀利觀察
-> 「德國問題——你知唔知，呢個問題其實係一個偽問題？真正嘅問題唔係『德國點解成日搞到歐洲打仗』，而係『歐洲點解需要一個强大嘅德國但係又驚佢太强』——呢個矛盾本身就係歐洲權力政治嘅核心。」
+**English.** Treat autumn 1989 as a multi-level process: demonstrations inside the GDR, departures via Hungary, the SED leadership crisis and the Soviet refusal to intervene by force altered the situation together. The 9 November press conference was a proximate trigger; prior mobilisation and collapsing trust made it consequential. Sarotte (2009) connects street events and diplomacy. Keep 9 November’s opening distinct from state unification on 3 October 1990.[5] [8]
 
-### 1.4 Deep Test Question
-**考試題**：分析「德國問題」喺1871年、1918年、1945年、1990年嘅四次不同形態。呢個連續性揭示咗乜嘢關於歐洲國際體系嘅結構問題？
+### DD5｜1990：自決、制度轉換與歐洲秩序 / 1990: self-determination, transition and European order
 
-### 1.5 圖解
+**中文。** 將東德選舉、兩德統一條約和兩加四條約放在同一時間線上，區分國內政治授權與國際法安排。比較支持迅速統一的選民訴求、東德國家機構解體和西德制度移植，並追問誰能決定談判條件。Sarotte（2021）提供冷戰終結與歐洲安全脈絡；馬里蘭大學冷戰國際史數位檔案收錄外交電報、會談紀錄和政府文件，可供檢驗外交參與者當時的選項。[6] [9]
+
+**English.** Place the East German election, the bilateral Unification Treaty and the Two Plus Four Treaty on one timeline. Distinguish domestic political authorisation from international legal settlement. Compare voters’ support for rapid unity, the dissolution of GDR institutions and the transfer of FRG institutions; ask who set the negotiating terms. Sarotte (2021) situates the settlement in the end of the Cold War and European security. The University of Maryland’s Cold War International History Digital Archive provides diplomatic cables, meeting records and government documents for examining contemporary options.[6] [9]
+
+## 10 個史料分析練習與解答 / Ten source labs with solutions (10SL)
+
+以下答案示範論證方向，不取代逐句引證。每題先指出作者、受眾、目的和情境，再用文本細節支持判斷。
+The model answers demonstrate lines of argument, not substitutes for close quotation. Identify author, audience, purpose and context before supporting an interpretation with textual detail.
+
+### SL1｜GDR 政府聲明，1953 年 6 月 17 日
+
+**史料 / Source:** [GDR Government Statement, 17 June 1953](https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/statement-by-the-government-of-the-gdr-june-17-1953)。
+**練習 / Task:** 為何聲明同時提及撤回工作定額，又稱事件由「法西斯」代理人煽動？
+**解答 / Model answer:** 政府承認一項具體勞動政策引發不滿，並以外敵陰謀框架削弱抗議的本土正當性。兩種說法並置，顯示政權試圖以政策退讓平息工人，同時以安全語言恢復秩序。不能據此推論所有示威者立場一致；須與示威訴求和其他同期報告交叉核對。
+The statement concedes a labour-policy grievance while framing protest as foreign subversion. The juxtaposition suggests an attempt to placate workers and delegitimise broader demands at once. It does not establish that all demonstrators held one position; compare it with protest demands and other contemporary reports.
+
+### SL2｜同期報刊對 1953 年事件的命名
+
+**史料 / Source:** GHDI 所列 1953 年 6 月 18 日《新德國報》報導 [“The Failed Adventures of Foreign Agents in Berlin”](https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/the-failed-adventures-of-foreign-agents-in-berlin-june-18-1953)。
+**練習 / Task:** 將標題與 SL1 的政府聲明比較；報刊如何把政治抗議改寫成治安事件？
+**解答 / Model answer:** 標題預先把參與者歸為外國代理人，將政治責任移出本國社會。先辨認標題的修辭功能，再核查正文是否提供可驗證的證據。此處重要的不是照單全收，而是把報刊當作 SED 對公共敘事的管理材料。
+The headline classifies participants as foreign agents before evidence is assessed, shifting responsibility outside GDR society. Analyse that framing, then check whether the text substantiates it. The newspaper is evidence of SED narrative management, not a neutral account.
+
+### SL3｜瑞士記者的建牆報導，1961 年 8 月 14 日
+
+**史料 / Source:** [A Neutral’s Description of the Building of the Wall](https://germanhistorydocs.org/en/two-germanies-1961-1989/a-neutrals-description-of-the-building-of-the-wall-august-14-1961)。
+**練習 / Task:** 摘出一項現場描述和一項政治推論，說明兩者證據性質為何不同。
+**解答 / Model answer:** 報導描述路障、街道封鎖和跨境通勤受限，屬於同期觀察；它推斷決策由莫斯科直接作出，則是記者的因果判斷。前者可與照片、地圖和其他報導互證，後者需用蘇聯及東德決策文件檢驗。該報導的「中立」身份也不等於沒有立場。
+Descriptions of barriers and disrupted commuting are contemporary observations. The claim that Moscow directly made the decision is an inference requiring Soviet and GDR records. The correspondent’s Swiss identity does not make the report perspective-free.
+
+### SL4｜柏林牆時間線與紀念機構
+
+**史料 / Source:** [Chronicle of the Berlin Wall](https://www.chronik-der-mauer.de/en/chronicle/), 柏林牆紀念基金會。
+**練習 / Task:** 用年表分辨 1961 年 8 月 13 日、1989 年 11 月 9 日、1990 年 10 月 3 日三個日期的不同意義。
+**解答 / Model answer:** 8 月 13 日是東德開始封鎖柏林部門邊界；11 月 9 日是邊境口岸開放、牆失去作為有效屏障的功能；10 月 3 日是東德加入聯邦共和國、完成國家統一。時間線支持事件排序，但對原因仍需補入政治文件和行動者證詞。
+13 August 1961 marks the start of sealing the sector border; 9 November 1989 marks the opening of crossings; 3 October 1990 marks accession and state unification. A chronology establishes sequence, not sufficient causation.
+
+### SL5｜GHDI 的戰後佔領導讀
+
+**史料 / Source:** Berghahn 與 Poiger, [Occupation and the Emergence of Two States, 1945–1961](https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/introduction)。
+**練習 / Task:** 導讀如何把戰後分裂連結到盟國政策、政治經濟制度和社會文化？
+**解答 / Model answer:** 編者把分裂描述為逐步形成的歷史過程，並提示以不同類型的官方與非官方來源重建兩國。這種組織方式反對只用單一外交事件解釋分裂；但導讀仍是編者的選材框架，閱讀者應回到原始文件檢視其選擇。
+The editors present division as a process and encourage comparison across official and unofficial sources. This resists a single-event explanation, but the introduction remains an editorial frame; return to the documents to assess selection and interpretation.
+
+### SL6｜東德人口外流與政府控制
+
+**史料 / Source:** GHDI, [Directive on Republikflucht, 18 March 1953](https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/directive-on-republikflucht-march-18-1953)。
+**練習 / Task:** 文件如何定義「逃離共和國」？政策用語透露政府對人口流動的何種憂慮？
+**解答 / Model answer:** 將離境稱為 Republikflucht，將個人遷徙政治化為國家忠誠與秩序問題。指令能證明政府意圖管理人口流動，不能單獨證明每個離境者的動機；應搭配個人書信、訪談和人口統計。
+The term Republikflucht politicises departure as a matter of loyalty and order. The directive establishes state intent to control mobility, not the motives of every emigrant. Pair it with letters, interviews and migration statistics.
+
+### SL7｜1989 年前夕的情報分析
+
+**史料 / Source:** 美國情報機關 1989 年 10 月 11 日關於德國統一可能情勢的備忘錄，藏於 [University of Maryland Digital Archive](https://digitalarchive.umd.edu/document/special-analysis-germanys-reunification-what-would-have-happen)。
+**練習 / Task:** 比較分析者在 1989 年 10 月能想像的統一方案，與後來實際發生的事件。
+**解答 / Model answer:** 先標記備忘錄寫作日期，再辨認它提出的可能性、假設和不確定性。其價值在於顯示事件發生前決策者如何界定問題；不能用後見之明將預測不準等同於無用，也不能把單一情報分析當作政府共識。
+Date the memorandum and distinguish scenarios from assumptions and uncertainty. It shows how analysts framed the question before events unfolded. An inaccurate forecast is not automatically useless, and one assessment is not government consensus.
+
+### SL8｜統一的法律安排
+
+**史料 / Source:** [Treaty on the Final Settlement with Respect to Germany, 12 September 1990](https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800c74de)，聯合國條約集。
+**練習 / Task:** 找出條約如何處理德國邊界、軍事限制和四強權利。
+**解答 / Model answer:** 條文把統一與最終邊界確認、德國軍事安排及四強權利終止相連，顯示統一不只是兩德內政。作答應引用具體條文，區分法律承諾與實際執行，並與兩德統一條約比較。
+The treaty links unification to final borders, military arrangements and the termination of four-power rights. Cite specific articles, distinguish legal commitments from implementation and compare it with the bilateral Unification Treaty.[10]
+
+### SL9｜以多國外交檔案分析統一談判
+
+**史料 / Source:** [German Reunification collection](https://digitalarchive.umd.edu/topics/german-reunification), University of Maryland Digital Archive。
+**練習 / Task:** 選取一份美國或蘇聯文件，與另一國的會議紀錄比較；兩者對統一速度或 NATO 會員問題有何不同優先次序？
+**解答 / Model answer:** 必須在答案中列出文件日期、作者／收件人及其機構位置。比較優先次序，而非只把文件內容拼接成敘事；政府內部文件也可能呈現部門分歧。檔案集合提供多國文件，適合追蹤主張如何在談判中變動。
+Give each document’s date, author or recipient and institutional position. Compare priorities rather than stitching documents into a single narrative; departments within one government may disagree. The collection enables tracing how positions changed in negotiation.
+
+### SL10｜用史學作品檢驗單因解釋
+
+**材料 / Reading:** Hope M. Harrison, [*Driving the Soviets up the Wall: Soviet-East German Relations, 1953–1961*（2003）](https://press.princeton.edu/books/paperback/9780691124285/driving-the-soviets-up-the-wall)；Mary Elise Sarotte, [*1989: The Struggle to Create Post-Cold War Europe*（2009）](https://press.princeton.edu/books/paperback/9780691157390/1989)。
+**練習 / Task:** 各選一個具體事件，說明兩本書如何把東德行動者與蘇聯／西方大國互動放進解釋。
+**解答 / Model answer:** Harrison 的研究範圍聚焦 1953–61 年蘇東關係，可用來檢查把東德視為完全被動附庸的說法；Sarotte 把 1989 年地方轉變與歐洲外交相連。兩書研究時段不同，不宜直接把某一時期的作用模式套到另一時期；回答須引述章節或頁碼，避免只報書名。
+Harrison’s 1953–61 study tests claims that the GDR was wholly passive in Soviet-East German relations. Sarotte connects local change in 1989 with European diplomacy. Their periods differ; do not transfer one period’s pattern mechanically to another. Cite a chapter or page, not just a title.
+
+## 5 個歷史圖表 / Five history-specific diagrams (5MR)
+
+### 1. 德國分裂與統一的時間線 / From division to unification
+
 ```mermaid
-graph TD
-    A["德國問題四次形態"] --> B["1871 統一問題<br/>點解統一？"]
-    A --> C["1918 民主問題<br/>點解民主失敗？"]
-    A --> D["1945 罪惡問題<br/>點解大屠殺？"]
-    A --> E["1990 統一問題<br/>統一係咪太早？"]
-    B --> F["歐洲均勢危機"]
-    C --> G["威瑪民主失敗"]
-    D --> H["歐洲文明恥辱"]
-    E --> I["歐洲新不安"]
-    style F fill:#FFE66D
-    style H fill:#FF6B6B
+timeline
+    title 德國分裂與統一
+    1945 : 無條件投降，四強佔領
+    1948 : 柏林封鎖開始
+    1949 : 西德《基本法》生效，東德成立
+    1953 : 東德六月起義遭鎮壓
+    1961 : 柏林牆開始興建
+    1989 : 11月9日柏林口岸開放
+    1990 : 10月3日德國統一
 ```
 
----
+### 2. 戰後分裂的因果鏈 / Causal chain of postwar division
 
-## 2. 東西德意識形態實驗 / East-West German Ideological Experiments
-
-### 2.1 Bilingual 概念對照
-- 社會主義市場經濟 = Socialist Market Economy — 東德經濟模式
-- 史塔西 = Stasi — 東德秘密警察，監控系統
-- 經濟奇蹟 = Wirtschaftswunder — 西德1950s經濟高速增長
-- 記憶政治 = Memory Politics — 德國點解處理大屠殺記憶
-
-### 2.3 袁騰飛式犀利觀察
-> 「史塔西——你知唔知，東德每60個成年人就有一個係史塔西線人或合作者？如果社會主義真係咁受歡迎，點解需要用60個監視1個人？呢個就係社會主義『人民選擇』論述最致命嘅矛盾。」
-
-### 2.4 Deep Test Question
-**考試題**：比較東德 Stasi 監控系統同香港殖民時期政治部——兩者有乜嘢相似同差異？
-
-### 2.5 圖解
 ```mermaid
-graph TD
-    A["東德 vs 西德制度比較"] --> B["東德：充分就業"]
-    A --> C["西德：經濟自由"]
-    B --> D["政治監控"]
-    C --> E["市場經濟"]
-    D --> F["史塔西：<br/>每60人1線人"]
-    E --> G["經濟奇蹟"]
-    D --> H["人民用腳投票"]
-    G --> I["民主合法性"]
-    style F fill:#FF6B6B
-    style G fill:#90EE90
+flowchart LR
+    A[1945 四強佔領<br/>Four-power occupation] --> B[戰後重建與制度分歧<br/>Reconstruction and institutional conflict]
+    B --> C[西部合併與貨幣改革<br/>Western consolidation and currency reform]
+    C --> D[1948–49 柏林危機<br/>Berlin crisis]
+    D --> E[1949 兩個國家成立<br/>Two states founded]
+    E --> F[冷戰安全競爭制度化<br/>Cold War security competition institutionalised]
+    F --> G[1961 邊界封閉<br/>Border sealed]
 ```
 
----
+### 3. 兩德政體比較的分析軸線 / Analytical axes for comparing the two states
 
-## 3. 冷戰柏林象徵 / Cold War Berlin Symbolism
-
-### 3.1 Bilingual 概念對照
-- 柏林牆 = Berlin Wall — 冷戰意識形態分裂嘅物理象徵
-- 東西柏林分界線 = Inner German Border — 138公里分隔線
-- 逃離 = Flucht — 東德人逃亡潮
-- 冷戰 = Cold War — 美蘇意識形態之戰
-
-### 3.3 袁騰飛式犀利觀察
-> 「柏林牆——西方話佢係『壓迫象徵』，但係你知唔知，柏林牆係東德自己起嘅？如果東德真係比西德好，點解要起牆防止自己人民過去？——呢個問題，幾十年後嘅朝鮮、伊朗，全部都係同一個問題。」
-
-### 3.4 Deep Test Question
-**考試題**：分析冷戰時期東德同西德各自點解宣稱自己係「真正嘅德國」。呢個話語競爭揭示咗乜嘢關於民族主義同意識形態嘅關係？
-
-### 3.5 圖解
 ```mermaid
-graph LR
-    A["柏林牆象徵"] -->|"物理"| B["實體牆"]
-    A -->|"話語"| C["意識形態牆"]
-    A -->|"情感"| D["東德人記憶"]
-    B --> E["東德人被迫留低"]
-    C --> F["兩種現代性競爭"]
-    D --> G["1989群眾運動"]
-    G --> H["肉身摧毁牆"]
-    style H fill:#90EE90
+flowchart TB
+    A[合法性主張<br/>Claims to legitimacy] --> B[政治參與<br/>Political participation]
+    A --> C[經濟配置<br/>Economic allocation]
+    A --> D[社會保障與消費<br/>Welfare and consumption]
+    A --> E[遷徙與強制<br/>Mobility and coercion]
+    B --> F[比較政策與日常實踐<br/>Compare policy and lived practice]
+    C --> F
+    D --> F
+    E --> F
+    F --> G[結論須說明證據來源與尺度<br/>State sources and scale in conclusions]
 ```
 
----
+### 4. 1953 與 1989：比較政權危機而非重複革命 / 1953 and 1989: compare crises, not repetitions
 
-## 4. 德國記憶政治 / German Memory Politics
-
-### 4.1 Bilingual 概念對照
-- 記憶政治 (jìyì zhèngzhì) = Memory Politics — 國家點解教育下一代記住歷史
-- 勿忘教訓 (wùwàng jiàoxùn) = Never Forget — 大屠殺記憶作政治教育工具
-- 威瑪化 (Wēimǎ huà) = Weimarization — 德國民主脆弱性恐懼
-- 歷史責任 (lìshǐ zérèn) = Historical Responsibility — 德國對納粹歷史嘅道德義務
-
-### 4.3 袁騰飛式犀利觀察
-> 「德國記憶政治——你知唔知，今日德國係世界上對納粹歷史檢討得最徹底嘅國家，但係同時係歐洲極右翼勢力增長最快嘅國家之一？記憶政治到底係防止歷史重演，定係變成一種『歷史疲勞』？」
-
-### 4.4 Deep Test Question
-**考試題**：比較德國同日本處理戰爭責任嘅方式。點解兩個二戰侵略國對歷史責任有咁唔同嘅處理方式？
-
-### 4.5 圖解
 ```mermaid
-graph TD
-    A["德國記憶政治演變"] --> B["1945-60s<br/>否認+淡化"]
-    A --> C["1968學生運動<br/>質問上一代"]
-    A --> D["1970-80s<br/>道歉+賠償"]
-    A --> E["1990s<br/>整合記憶"]
-    A --> F["2000s-至今<br/>歐洲記憶"]
-    C --> G["Helmut Schmidt:<br/>『問我父母』"]
-    D --> H["1970年維利·勃蘭特<br/>華沙猶太區下跪"]
-    F --> I["2021承認<br/>納米比亞殖民罪行"]
-    style H fill:#90EE90
+flowchart LR
+    A[1953 工作定額爭議<br/>Work-norm dispute] --> B[抗議擴大<br/>Protest expands]
+    B --> C[蘇軍介入鎮壓<br/>Soviet suppression]
+    D[1989 出走與示威<br/>Emigration and protest] --> E[領導危機與蘇聯克制<br/>Leadership crisis and Soviet restraint]
+    E --> F[11月9日邊境開放<br/>Border opens on 9 November]
+    C -. 比較：鎮壓能力與外部條件 .-> E
 ```
 
----
+### 5. 1989–90 統一談判層次 / Levels of the 1989–90 settlement
 
-## 5. 冷戰歷史學 / Cold War Historiography
-
-### 5.1 Bilingual 概念對照
-- 冷戰史學 = Cold War Historiography — 冷戰點解結束？點解開始？
-- 修正主義 = Revisionism — 挑戰傳統冷戰叙事
-- 新冷戰史 = New Cold War History — 使用蘇聯檔案重新評估
-- 冷戰終結 = End of the Cold War — 結構决定 vs 偶然事件
-
-### 5.3 袁騰飛式犀利觀察
-> 「歷史學家成日話冷戰結束係蘇聯制度失敗——但係你知唔知，蘇聯最叻嘅歷史學家早就預言咗呢個失敗？問題唔係制度，而係點解仲有人信？——呢個問題，今日仲有意義。」
-
-### 5.4 Deep Test Question
-**考試題**：用 John Lewis Gaddis 同 Odd Arne Westad 嘅冷戰史學框架，評估冷戰結局點解可以被理解為「結構必然」vs「歷史偶然」。
-
-### 5.5 圖解
 ```mermaid
-graph TD
-    A["冷戰史學流派"] --> B["正統派<br/>美國正義論"]
-    A --> C["修正主義<br/>蘇聯威脅論"]
-    A --> D["新冷戰史<br/>雙方都有錯"]
-    A --> E["後殖民主義<br/>冷戰係全球權力遊戲"]
-    B --> F["冷戰=正邪大戰"]
-    C --> G["冷戰=蘇聯擴張"]
-    D --> H["冷戰=意識形態之爭+大國競爭"]
-    E --> I["冷戰=全球不平等"]
-    style H fill:#FFD700
+flowchart TB
+    A[東德群眾行動與選舉<br/>GDR mobilisation and election] --> D[兩德統一條約<br/>Bilateral Unification Treaty]
+    B[西德政府政策<br/>FRG policy] --> D
+    C[四強權利與歐洲安全<br/>Four-power rights and European security] --> E[兩加四條約<br/>Two Plus Four Treaty]
+    D --> F[1990年10月3日統一<br/>Unification on 3 October 1990]
+    E --> F
+    F --> G[制度轉換與區域差異<br/>Institutional transition and regional differences]
 ```
 
----
+## 延伸閱讀與史料入口 / Further reading and primary-source portals
 
-## 深度自測問題詳解
+**官方課程資料。** HKU History [Undergraduate Course Catalogue](https://www.history.hku.hk/undergraduate/course-catalogue)；[HIST2076 課程頁](https://www.history.hku.hk/courses/hist2076)。Thomas Soden 的[講師簡介](https://www.history.hku.hk/people/thomas-soden)列明其現代德國、英德外交關係及歐洲整合研究專長。[1]
 
-**Q1**：東德成就——確實實現咗充分就業，但係呢個係以政治監控為代價。問題唔係「經濟效率 vs 政治自由」呢個錯誤二元對立，而係點解一個聲稱代表工人階級嘅政權需要60個線人去監視60個人。
+**第一手史料。** [German History in Documents and Images](https://germanhistorydocs.org/)（德國歷史研究所華盛頓分所的雙語文件與影像計畫）；[Chronicle of the Berlin Wall](https://www.chronik-der-mauer.de/en/chronicle/)（柏林牆紀念基金會）；[University of Maryland Digital Archive](https://digitalarchive.umd.edu/topics/german-reunification)（冷戰國際史解密文件）；[UN Treaty Collection](https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800c74de)（1990 年兩加四條約）。[3] [5] [6]
 
-**Q2**：柏林牆——1989年東德爆發大規模示威，但係最諷刺嘅係——好多東德人真係相信社會主義。呢個揭示意識形態話語嘅强大——即使佢同現實完全矛盾。
+**史學著作。** Mary Fulbrook, [*Anatomy of a Dictatorship: Inside the GDR, 1949–1989*（1995）](https://global.oup.com/academic/product/anatomy-of-a-dictatorship-9780198207207)；Fulbrook, [*The People’s State: East German Society from Hitler to Honecker*（Yale 版，2008）](https://yalebooks.yale.edu/book/9780300144246/the-peoples-state/)；Hope M. Harrison, [*Driving the Soviets up the Wall: Soviet-East German Relations, 1953–1961*（2003）](https://press.princeton.edu/books/paperback/9780691124285/driving-the-soviets-up-the-wall)；Mary Elise Sarotte, [*1989: The Struggle to Create Post-Cold War Europe*（2009）](https://press.princeton.edu/books/paperback/9780691157390/1989)；Sarotte, [*Not One Inch: America, Russia, and the Making of Post-Cold War Stalemate*（2021）](https://yalebooks.yale.edu/book/9780300259933/not-one-inch/)。閱讀時記錄版次、章節和頁碼，因不同版本頁碼會變動。[7] [8] [9]
 
-**Q3-Q10**：德國記憶政治——從1968年學生質問父母，到2021年承認納米比亞殖民罪行，德國記憶政治經歷咗從否認到道歉到歐洲化嘅轉變。
+## References
 
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：德國歷史關鍵事件
-```mermaid
-gantt
-    title 德國歷史時間線
-    dateFormat  YYYY
-    axisFormat  %Y
-    section 政治
-    德意志邦聯    :1815, 1867
-    俾斯麥統一    :1867, 1890
-    威瑪共和    :1919, 1933
-    納粹時期    :1933, 1945
-    東西德分裂    :1949, 1990
-    統一後    :1990, 2023
-    section 意識形態
-    柏林牆    :1961, 1989
-    Stasi    :1950, 1989
-```
-
-### 圖解 2：東西德制度比較
-```mermaid
-graph LR
-    A["制度比較"] --> B["東德"]
-    A --> C["西德"]
-    B --> D["計劃經濟"]
-    C --> E["市場經濟"]
-    B --> F["一黨專政"]
-    C --> G["多黨民主"]
-    B --> H["充分就業"]
-    C --> I["失業風險"]
-    B --> J["政治監控"]
-    C --> K["言論自由"]
-    style F fill:#FFB6C1
-    style K fill:#90EE90
-```
-
-### 圖解 3：柏林牆倒塌過程
-```mermaid
-graph TD
-    A["1989年"] --> B["9月：匈牙利開放邊境"]
-    A --> C["10月：萊比錫示威"]
-    B --> D["11月9日：記者會烏龍"]
-    C --> D
-    D --> E["柏林牆開放"]
-    E --> F["群眾狂歡"]
-    F --> G["1990年10月3日：統一"]
-    style D fill:#FFD700
-    style G fill:#90EE90
-```
-
-### 圖解 4：德國記憶政治演變
-```mermaid
-graph TD
-    A["德國記憶政治"] --> B["1945-55<br/>否認+合理化"]
-    A --> C["1958-68<br/>起訴+質問"]
-    A --> D["1970s-80s<br/>道歉+賠償"]
-    A --> E["1990s<br/>記憶制度化"]
-    A --> F["2000s-至今<br/>歐洲化記憶"]
-    B --> G["戰後否認"]
-    D --> H["勃蘭特下跪"]
-    E --> I["大屠殺紀念館"]
-    F --> J["歐洲記憶倡議"]
-    style H fill:#90EE90
-```
-
-### 圖解 5：冷戰全球影響
-```mermaid
-graph TD
-    A["冷戰全球影響"] --> B["歐洲：分裂"]
-    A --> C["亞洲：韓戰+越戰"]
-    A --> D["拉丁美洲：代理人戰爭"]
-    A --> E["非洲：冷戰化衝突"]
-    B --> F["柏林牆"]
-    C --> G["意識形態之戰"]
-    D --> H["獨裁者支持"]
-    E --> I["內戰"]
-    style G fill:#FFE66D
-```
-
----
-
-## 總結
-
-**HIST2076 Germany and the Cold War** 係一堂關於人類歷史上最大膽嘅意識形態實驗失敗嘅課程。呢個 course 嘅核心價值：
-
-1. **去神話化**：唔再相信任何意識形態話語——無論係「自由世界」定係「社會主義」——而係追問具體制度、具體人、具體後果
-2. **記憶政治**：德國經驗顯示，歷史記憶唔係「客觀」問題，而係政治權力鬥爭
-3. **當代相關性**：冷戰結束，但係問題未解決——東西方價值衝突今日仍然激烈
-
-**research-based金句**：
-> 「柏林牆倒塌——群眾話佢係自由勝利。但係我話你知，柏林牆倒塌最重要嘅教訓就係：任何制度，如果需要靠牆嚟留住人——就係一個失敗咗嘅制度。」
-
----
-
-## 延伸閱讀 / Further Reading
-
-1. Kershaw, Ian. *Hitler: A Biography*. New York: W.W. Norton, 2000.
-2. Gaddis, John Lewis. *The Cold War: A New History*. New York: Penguin, 2005.
-3. Fulbrook, Mary. *A History of Germany, 1918-2020: The Divided Nation*. Chichester: Wiley-Blackwell, 2021.
-4. Friedländer, Saul. *Nazi Germany and the Jews, Vol. 1: The Years of Persecution, 1933-1939*. New York: HarperCollins, 1997.
-5. Gies, Jörg. *Stasi: The Instrument of Power*. Hamburg: Komet, 2017.
-6. Taylor, Frederick. *The Berlin Wall: A World Divided, 1961-1989*. London: Bloomsbury, 2006.
-7. Westad, Odd Arne. *The Cold War: A World History*. Cambridge: Harvard University Press, 2017.
-8. Garton Ash, Timothy. *The Magic Lantern: The Revolution of '89 Witnessed in Warsaw, Budapest, Berlin, and Prague*. New York: Vintage, 1993.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+[1]: https://www.history.hku.hk/undergraduate/course-catalogue "HKU History Undergraduate Course Catalogue"
+[2]: https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/introduction "Occupation and the Emergence of Two States, 1945–1961"
+[3]: https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/statement-by-the-government-of-the-gdr-june-17-1953 "Statement by the Government of the GDR, 17 June 1953"
+[4]: https://germanhistorydocs.org/en/two-germanies-1961-1989/a-neutrals-description-of-the-building-of-the-wall-august-14-1961 "A Neutral’s Description of the Building of the Wall, 14 August 1961"
+[5]: https://www.chronik-der-mauer.de/en/chronicle/ "Chronicle of the Berlin Wall"
+[6]: https://digitalarchive.umd.edu/topics/german-reunification "German Reunification, University of Maryland Digital Archive"
+[7]: https://yalebooks.yale.edu/book/9780300144246/the-peoples-state/ "Mary Fulbrook, The People’s State"
+[8]: https://press.princeton.edu/books/paperback/9780691157390/1989 "Mary Elise Sarotte, 1989"
+[9]: https://yalebooks.yale.edu/book/9780300259933/not-one-inch/ "Mary Elise Sarotte, Not One Inch"
+[10]: https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800c74de "Treaty on the Final Settlement with Respect to Germany, 12 September 1990"

@@ -1,677 +1,306 @@
-# HIST2077 吃的歷史 / Eating History: Food Culture from the 19th Century to the Present
+# HIST2077 吃的歷史 / Eating history: Food culture from the 19th century to the present
 
-**Instructor**: Staci Ford (2024-25)
-**Department**: History, HKU
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利批判，聚焦食物點解成為歷史上最强嘅階級、帝國、同殖民主義工具
+**課程性質 / Type:** HKU History survey；6 credits；Semester 2；Instructor: Staci Ford（HKU 2026–27 course catalogue）[1]  
+**官方課程範圍 / Official scope:** Cultural history with a focus on food history/food studies; thematic rather than chronological; interdisciplinary texts and theories [1].  
+**自學定位 / Self-study purpose:** 本指南不是 HKU 官方 syllabus，也不假定每年週次或評核相同。它以課程官方範圍設計六個可獨立完成的主題單元。 / This guide is not an official HKU syllabus and does not assume that weekly topics or assessment are identical each year. It organizes six self-contained thematic units around the official course description.
 
----
+## 課程問題 / Course question
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+食物如何把生產、交易、家庭勞動、國家治理與身份連在一起？本課從十九世紀至當代追蹤食物的物質流動與意義變化；把「一種食物代表一種文化」當作待驗證的主張，而不是預設答案。 / How does food connect production, exchange, domestic labour, state governance, and identity? The course follows food’s material movement and changing meanings from the nineteenth century to the present. Treat claims that a food represents a culture as hypotheses to test, not as premises.
 
-### 心智模型 1：食物係歷史上最强嘅身份認同工具
-**Food as the Strongest Identity Tool in History**
+## 學習成果 / Learning outcomes
 
-學者 **Arjun Appadurai**（芝加哥，*The Social Life of Things*, 1988）提出：食物係最深刻嘅文化身份載體——唔係因為味道，而係因為味道連住記憶、情感、歸屬感。學者 **Sidney Mintz**（哈佛，*Sweetness and Power*, 1985）分析：糖呢個「甜味」如何塑造晒帝國主義、奴隸制、階級身份。
+完成後，學習者應能：辨認食物史的物質面與象徵面；比較生產者、商人、消費者和政府對同一食物的不同利益；使用食譜、法規、請願、統計、廣告或口述材料提出有界限的論證；辨析「糧食供應不足」與「取得食物的能力下降」；把香港飲食放入移民、帝國、城市服務業與全球貿易的歷史脈絡。 / By the end, learners should be able to distinguish material and symbolic dimensions of food; compare producers’, traders’, consumers’, and states’ interests; argue from cookbooks, legislation, petitions, statistics, advertising, or oral testimony; distinguish food-supply decline from loss of access; and situate Hong Kong foodways within migration, empire, urban service work, and global trade.
 
-- **1493** 哥倫布第二次航行——糖蔗從加那利群島傳入加勒比海，開啟奴隸種植園時代
-- **1760s-70s** 英國「下午茶」文化——糖從奴隸種植園進入工人階級厨房
-- **1842** 英國《谷物法》廢除——食物價格下降，工人階級開始消費茶、糖、麵包
-- **1908** 可口可樂全球擴張——美式飲食文化作為帝國主義軟實力
-- **2020s** 「食品民族主義」——中印邊境衝突期間，印度禁止中國食品
+## 六個主題單元 / Six thematic units
 
-### 心智模型 2：食物系統從來都係權力系統
-**Food Systems Have Always Been Power Systems**
+1. **食物作為史料 / Food as evidence:** 配方、菜單、帳簿、餐桌回憶各自留下何種痕跡？哪些人沒有留下文字？ / What traces do recipes, menus, account books, and memories preserve, and whose voices are absent?
+2. **糖、帝國與消費 / Sugar, empire, and consumption:** 從種植園勞動到英國家庭消費，檢視商品鏈與需求如何共同形成。Mintz 將英國糖消費放在 1650–1900 年的長時段中討論，並指出生產與消費彼此塑造。[2] / Follow plantation labour and British household consumption. Mintz studies British sugar consumption across 1650–1900 and argues that production and consumption shaped one another.[2]
+3. **食物、勞動與家庭 / Food, labour, and household:** 烹調、採買、保存及供餐如何分配時間與地位？比較階級與性別差異，不把家庭經驗當成普遍經驗。 / Who performs cooking, shopping, preserving, and serving? Compare classed and gendered distributions without treating one household as universal.
+4. **饑荒、價格與權利 / Famine, prices, and entitlements:** 1943 年孟加拉饑荒作為方法案例：分析糧食總量、價格、工資、就業和分配。Sen 1977 提出 entitlement 分析，說明交換能力崩解可使人挨餓，即使不能只用總供應解釋饑荒。[3] / Use the 1943 Bengal famine to examine supply, prices, wages, employment, and distribution. Sen’s 1977 entitlement analysis shows how loss of command over food can produce starvation, beyond aggregate availability alone.[3]
+5. **飲食、階級與國族 / Cuisine, class, and nation:** 食譜、餐廳與公共論述如何把多樣地方飲食編成「國菜」？Appadurai 1988 以印度食譜研究國族菜系如何被整理與表述。[4] / How do cookbooks, restaurants, and public discourse package varied foodways as a national cuisine? Appadurai’s 1988 study uses Indian cookbooks to investigate that process.[4]
+6. **香港與跨境食物文化 / Hong Kong and transregional foodways:** 以茶餐廳、街市、移民飲食記憶或殖民時期菜單作小型個案；追問混合、借用、商業化和本土認同，不把「正宗」當作不變標準。 / Build a small case from a cha chaan teng, market, migrant food memory, or colonial-era menu. Examine mixture, borrowing, commercialization, and local identity without treating “authenticity” as fixed.
 
-學者 **Michael Pollan**（哥倫比亞，*The Omnivore's Dilemma*, 2006）提出：每一餐都係一場政治聲明——你食咩，由你所屬階級、你所住地方、你所接觸嘅權力決定。學者 **Raj Patel**（*Stuffed and Starved*, 2007）指出：全球食物系統係一場有組織嘅不公平——全球有10億人過度肥胖，同時有10億人挨餓。
+## 5 個核心心智模型 / Five mental models
 
-- **1807** 英國廢除奴隸貿易——但係糖嘅需求唔會消失，只係轉移
-- **1840s** 愛爾蘭大饑荒——英國政府選擇繼續出口食物，而唔係救濟饑民——食物作為殖民武器
-- **1943** 印度孟加拉饑荒——英國殖民地官員 Churchill 拒絕救濟——導致300萬人死亡
-- **1972** 全球穀物危機——OPEC石油禁運 + 蘇聯小麥歉收，揭示全球食物系統脆弱性
-- **2008** 全球食物價格危機——1億人陷入極端貧困
+### 1. 商品鏈把餐桌連到勞動與權力 / A commodity chain links the table to labour and power
 
-### 心智模型 3：「現代化」= 食物系統嘅帝國主義化
-**"Modernization" = Imperialization of Food Systems**
+**中文：** 一件食物不是由產地到餐桌的中性旅程。種植制度、運輸、關稅、加工與零售共同決定誰承擔風險、誰取得利潤。Mintz 的糖史把加勒比海生產與英國消費放在同一分析框架；他明確反對把消費意義視為商品本身固有。[2]  
+**English:** A food’s journey from field to table is not neutral. Labour regimes, shipping, duties, processing, and retail shape who bears risk and who captures value. Mintz connects Caribbean production to British consumption and rejects the idea that meanings inhere naturally in commodities.[2]
 
-學者 **Pierre Bourdieu**（法國，*Distinction*, 1979）分析：「優雅」嘅法國飲食文化點解成為全球階級標誌——但係呢個「品味」係被製造嘅。學者 **Rebecca Harms**（歐洲議會）研究：歐洲共同農業政策（CAP）如何摧毁非洲農民——歐洲補貼自己農產品，令非洲農產品無法競争。
+**查證線索 / Evidence to test:** 糖稅辯論、商業帳簿、種植園紀錄、家戶消費記錄。英國議會記錄顯示，1733 年 Molasses Act、1833 年加勒比海奴隸制廢除、1846 年糖稅差別待遇取消等政策把帝國利益、消費價格與政治請願連在一起。[5]  
+**Evidence trail:** Sugar duties, merchant ledgers, plantation records, and household accounts. Parliament’s account connects the 1733 Molasses Act, the 1833 abolition of slavery in Britain’s Caribbean colonies, and the 1846 equalization of sugar duties to imperial interests, consumer prices, and petitioning.[5]
 
-- **1870s-1900** 歐洲肉類消費大增——澳洲、新西蘭羊肉、牛肉輸入——殖民農業替代本地農業
-- **1913** 美國農業機械化——食物生產效率提升，令美國可以出口廉價小麥
-- **1945-55** 歐洲重建——美國馬歇爾計劃向歐洲傾銷剩餘小麥——建立美國食物霸權
-- **1960s** 綠色革命——印度引入高產量小麥——但係摧毁咗傳統農業多樣性
-- **2000s** 中國大豆進口——從自給自足變成全球最大大豆進口國——土地改變用途
+### 2. 食物取得不等於食物總量 / Access is not the same as aggregate supply
 
-### 心智模型 4：食物歷史揭示階級、種族、性別三層壓迫
-**Food History Reveals Three Layers of Oppression: Class, Race, Gender**
+**中文：** 饑餓研究要問誰能用工資、土地、工作或社會權利換到食物。Sen 1977 對孟加拉饑荒提出交換權利分析；它不是所有饑荒的單一解釋，而是一種追蹤市場關係與生計崩解的框架。[3]  
+**English:** Famine analysis asks who can command food through wages, land, work, or social claims. Sen’s 1977 analysis of Bengal uses exchange entitlements. It is not a universal single-cause theory, but a framework for tracing markets and livelihood collapse.[3]
 
-學者 **Elaine Haski**（*Women and Food*, 2007）分析：女性從歷史以來就係食物嘅「道德監管者」——營養、家庭健康、兒童餵養。學者 **Melissa Cooper**（路易斯安那州立，*Feeding Deny*, 2017）研究：種族同食物有深刻關聯——美國奴隸後裔點解有更高嘅肥胖率？唔係「文化問題」，而係結構性種族主義。
+### 3. 消費習慣有歷史，不是天性 / Consumption has a history; it is not simply natural
 
-- **1800s** 英國工人階級妻子——點解叫「工人階級」？因為工人階級家庭食物預算分配方式
-- **1910s** 美國南部黑人工人——種族隔離餐廳、「Black code」食物歧視
-- **1940s-50s** 美國郊區化——白人郊區 vs 少數族裔城市食物沙漠
-- **1980s** 美國「減肥熱潮」——厭食症同暴食症——女性身體被食物政治化
-- **2010s** 美國「有機食品運動」——中產階級白人消費者有機食物——少數族裔社區被排除
+**中文：** 人們的口味、日常習慣和「必需品」會隨供應、價格、工作節奏與社會意義改變。Mintz 追蹤糖由稀有奢侈品進入英國日常飲食的過程，同時指出消費者的選擇受可得性限制。[2]  
+**English:** Taste, routine, and what counts as a necessity change with supply, price, work rhythms, and social meaning. Mintz traces sugar’s movement into ordinary British diets while noting that consumer choice was constrained by availability.[2]
 
-### 心智模型 5：全球化摧毁食物多樣性，製造單一飲食文化
-**Globalization Destroys Food Diversity, Creates Monoculture Diet**
+### 4. 國族菜系是編排出來的歷史主張 / National cuisine is a historical construction
 
-學者 **Calestous Juma**（哈佛，*The New Harvest*, 2011）分析：全球食物系統單一化——小麥、稻米、玉米三種作物提供人類50%熱量。學者 **Gary Paul Nabhan**（*Where Our Food Comes From*, 2009）研究：過去100年，人類喪失咗75%農作物多樣性。
+**中文：** 菜譜與食譜書不只是記錄「人們一直怎樣吃」；作者會選擇、排序、命名並規範菜式。Appadurai 1988 展示食譜書如何參與現代印度國族菜系的建構。[4] 研究時須問：誰有權代表一地？哪些地方、宗教、階級和社群被收編或排除？  
+**English:** Cookbooks do not merely record what people have always eaten. Authors select, order, name, and prescribe dishes. Appadurai’s 1988 study shows cookbooks participating in the making of a modern Indian national cuisine.[4] Ask who may represent a place and which regional, religious, class, or community practices are included or left out.
 
-- **1900** 全球有100,000種蘋果——今日只有15,000種商業化種植
-- **1950s** 全球小麥種植面積佔比急升——傳統作物被取代
-- **1980s** 美式快餐席捲全球——麥當勞喺150+國家有分店
-- **2000s** 全球食物文化同質化——全世界城市都有一樣嘅商場餐廳
-- **2020s** 全球食物危機——COVID+俄烏戰爭——揭示單一全球食物供應鏈脆弱性
+### 5. 食物史需要把尺度來回接合 / Food history moves between scales
 
----
+**中文：** 一張家庭食譜可以提示日常生活，卻不能單獨代表整個社會；全球貿易數字能呈現流量，卻不能直接說明個人如何使用食物。把微觀材料與制度、人口和商品流通的宏觀證據互相校驗。  
+**English:** A household recipe can illuminate daily life but cannot stand for a whole society. Trade totals show flows but not how individuals used food. Test micro-level evidence against institutions, demographic records, and macro-level commodity movement.
 
+## 3 個史學分歧 / Three historiographical debates
 
+### 分歧一：消費者選擇，還是商品供應塑造需求？ / Debate 1: Consumer choice or supply-shaped demand?
 
-### Key equations (S.I. units where applicable)
+**Mintz 的解釋（1985）：** 糖由殖民地生產、商業供應與英國消費習慣共同構成。需求並非單靠抽象「嗜甜」解釋；商品的可得性與用途改變也塑造習慣。[2]  
+**Mintz’s account (1985):** Colonial production, commercial supply, and British consumption developed together. Demand cannot be explained by an abstract sweet tooth alone; availability and social uses shaped habits.[2]
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**需保留的問題：** 消費者也可能主動賦予商品新用途，拒買或參與抵制。議會糖稅請願材料顯示消費者健康、價格、自由貿易與廢奴政治並不總是一致。[5]  
+**Question to retain:** Consumers could give goods new uses, refuse them, or join boycotts. Sugar-duty petitions show that public health, prices, free trade, and abolition did not always align.[5]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**裁斷方法 / How to adjudicate:** 對照生產成本、價格變化、家庭帳簿、廣告與請願；避免把「消費者」寫成同質群體。 / Compare production costs, prices, household accounts, advertising, and petitions; do not treat consumers as a uniform group.
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 分歧二：饑荒是供應危機，還是取得權危機？ / Debate 2: Supply crisis or access crisis?
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**供應面解釋：** 作物歉收、戰爭與運輸中斷可能減少局部可用食物。  
+**Supply-side account:** Crop failure, war, and disrupted transport can reduce food available in a locality.
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**權利／取得面解釋：** Sen 1977 指出，家庭可否取得食物取決於它們能賣甚麼、是否有工作，以及交換條件和食價；總產量不能替代這些分析。[3]  
+**Entitlement/access account:** Sen argues that access depends on what households can sell, whether they can find work, and the terms of exchange and food prices. Aggregate output cannot substitute for this analysis.[3]
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+**裁斷方法 / How to adjudicate:** 逐年比較產量、價格、工資、職業群體、救濟與死亡資料；辨別直接證據與後設因果推論。 / Compare annual output, prices, wages, occupational groups, relief, and mortality; separate direct evidence from causal inference.
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+### 分歧三：「國菜」是文化遺產，還是現代編輯工程？ / Debate 3: National cuisine as heritage or modern editorial project?
 
-## 問題 2：這個領域 3 個 SPECIFIC 根本分歧
+**連續性論點：** 食譜確實保存技巧、食材知識和家庭記憶；口述傳承亦可跨世代延續。  
+**Continuity argument:** Recipes preserve techniques, ingredient knowledge, and household memory; oral transmission can carry practices across generations.
 
-### 分歧 1：「食物里程」（Food Miles）到底係環保定係階級消費主義？
-**Food Miles: Environmentalism or Class Consumerism?**
+**建構論點：** 食譜出版、教育與市場把部分菜式定為代表性，重新整理地區差異。Appadurai 1988 對印度食譜書的研究將這種分類視為現代國族形成的一環。[4]  
+**Construction argument:** Publishing, education, and markets designate some dishes as representative and reorganize regional difference. Appadurai’s 1988 study treats this classification as part of modern nation-making.[4]
 
-- **A 方（環保派）**：學者 **Steven Semken**（*Energy and Food*, 2006）——食物里程計算揭示全球食物系統碳排放問題；本 地食物可以减少30%碳排放
-- **B 方（批判派）**：學者 **Alison Stone**（*Food Miles*, 2015）——食物里程計算往往忽視「當地」食物嘅季節性、水資源、種植方式；環保有機食物價格令低收入群體無法負擔——係中產階級環保消費主義
+**裁斷方法 / How to adjudicate:** 比較食譜版本、出版年份、目標讀者、菜式來源標記及同期家常記錄。延續與創新可以同時發生。 / Compare editions, publication dates, intended readers, regional labels, and contemporary household records. Continuity and innovation can coexist.
 
-### 分歧 2：「傳統飲食」到底係文化遺產定係發展障礙？
-**"Traditional Diet": Cultural Heritage or Development Obstacle?**
+## 10 個深度問題 / Ten probing questions
 
-- **A 方（文化論）**：學者 **Eugene Anderson**（*Food of the Other World*, 2006）——傳統飲食係數千年文化適應結果，有高度營養效率；傳統食物系統多樣性係農業可持續性嘅基礎
-- **B 方（發展派）**：學者 **James Scott**（耶魯，*Seeing Like a State*, 1998）——傳統農業被「科學化農業」取代係歷史必然；「傳統」往往掩盖剝削性階級結構（例如：印度「傳統」飲食文化配合種姓制度）
+1. 何種證據足以說明某食物在十九世紀成為日常品？價錢、家戶帳簿、食譜還是進口量各能證明甚麼？ / What evidence shows that a food became everyday in the nineteenth century? What can prices, household accounts, recipes, or import totals establish?
+2. 糖的英國消費史應如何同加勒比海奴隸勞動連接？如何避免把殖民地生產者只寫成背景？ / How should British sugar consumption be linked to enslaved Caribbean labour without reducing producers to background?
+3. 1807 年廢除英國奴隸貿易與 1833 年廢除英屬加勒比海奴隸制有何不同？兩者如何影響糖的生產與政治？[5] / How did Britain’s 1807 abolition of the slave trade differ from the 1833 abolition of slavery in its Caribbean colonies, and what changed in sugar production and politics?[5]
+4. 1943 年孟加拉饑荒中，供應、戰時經濟、價格和不同職業群體的取得能力如何互相作用？ / In the 1943 Bengal famine, how did supply, wartime economy, prices, and occupational access interact?
+5. Sen 的 entitlement framework 能解釋甚麼？要用哪些地方性資料才可檢驗其因果鏈？ / What does Sen’s entitlement framework explain, and what local evidence is needed to test its causal chain?
+6. 食譜書何時是日常實踐的證據，何時是規範讀者應如何烹調的文本？ / When is a cookbook evidence of everyday practice, and when is it prescriptive?
+7. 「國菜」標籤如何選擇某些地區與階級的飲食，又如何處理宗教飲食規範？ / How does a “national cuisine” label select some regional and class foodways, and how does it handle religious food rules?
+8. 若以香港茶餐廳為個案，哪些菜式或服務慣例可由菜單、照片、口述史和商業檔案交叉驗證？ / For a Hong Kong cha chaan teng case, which dishes or service practices can be triangulated through menus, photographs, oral histories, and business records?
+9. 食物價格降低是否必然改善營養或健康？要把哪些家庭資源、勞動時間和食物品質納入分析？ / Does lower food price necessarily improve nutrition or health? Which household resources, labour time, and food quality matter?
+10. 今日「可持續飲食」倡議如何借用歷史？誰設定其基準，誰負擔成本，哪些過去被當成理想？ / How do current sustainable-diet campaigns use history? Who sets the standard, bears the cost, and defines the past as an ideal?
 
-### 分歧 3：綠色革命到底係成功定係災難？
-**Green Revolution: Success or Disaster?**
+## 5 個深度研讀 / Five deep dives
 
-- **A 方（成功派）**：學者 **Robert Evenson**（耶魯）——綠色革命喺1960-90年代令亞洲農業產量增加100%，避免咗數10億人饿死； Norman Borlaug（諾貝爾獎獲得者）被譽為「餵饱世界嘅人」
-- **B 方（批判派）**：學者 **Vandana Shiva**（*The Violence of the Green Revolution*, 1991）——綠色革命摧毁咗印度傳統農業多樣性、農民自主性，令數百萬農民負債累累、土地被徵用；「成功」係以摧毁農民生計為代價
+### DD1｜糖的帝國商品鏈 / Sugar’s imperial commodity chain
 
----
+**中文：** Mintz 的研究以 1650–1900 年英國為重點，把糖的種植、殖民供應和消費日常化放在同一歷史敘事中。[2] 讀者應把他的因果主張拆成可檢驗步驟：產地勞動制度如何影響供應？價格與用途如何改變家庭消費？甚麼證據能把糖與工作節奏或階級差異連起來？英國議會史料顯示政策同時處理種植園利益、進口稅及消費者價格；1833 年的補償款付給奴隸主而非獲釋者，令「廢奴」與資產補償的矛盾可見。[5]  
+**English:** Mintz focuses on Britain from 1650 to 1900 and joins cultivation, colonial supply, and everyday consumption in one account.[2] Break his causal argument into testable steps: How did labour regimes shape supply? How did price and use change household consumption? What evidence links sugar to work rhythms or class difference? Parliamentary history shows policy addressing plantation interests, import duties, and consumer prices. The 1833 compensation went to slave-owners rather than the formerly enslaved, exposing a contradiction within emancipation.[5]
 
-## 問題 3：10 個 PROBING 深度問題
+**讀物與史料 / Reading and sources:** Sidney W. Mintz, *Sweetness and Power* (1985), Introduction and chapters 2–3；英國議會糖請願與奴隸貿易檔案。[2][5]  
+**讀物任務 / Task:** 畫出一個糖的供應鏈，標明每段的行動者、勞動安排、證據與尚待證明的因果。
 
-1. 如果食物係最强嘅身份認同工具，咁全球化食物文化點解摧毁咁多地方飲食傳統？呢個摧毁到底係「現代化」定係「文化滅絕」？
-2. 英國工人階級19世紀可以開始食糖——呢個係工人階級「進步」定係被迫參與奴隸制剝削消費？
-3. 印度孟加拉1943年饑荒——英國政府到底係「無法控制」定係「選擇性忽視」？ Churchill 到底知唔知道饑荒嘅規模？
-4. 美國「食物沙漠」（Food Desert）——點解少數族裔社區往往係食物沙漠？呢個到底係種族主義嘅延續定係純粹經濟問題？
-5. 綠色革命——令印度小麥產量倍增，但係摧毁咗傳統農業、農民負債、土地集中。成功定係失敗？成功嘅代價係邊個付？
-6. 從減肥文化到有機食物——中產階級「健康飲食」運動，到底係真正嘅健康選擇定係階級消費主義嘅最新表現？
-7. 中國外賣平台（美團、餓了嗎）——點解可以喺10年內改變晒中國城市人嘅飲食方式？呢個改變揭示咗中國社會點解轉變？
-8. 如果全球食物系統係一個「有組織嘅不公平」——10億人過胖、10億人挨餓——邊個係這個系統嘅受益者同受害者？
-9. 袁隆平——中國「雜交水稻之父」——點解被視為民族英雄？佢嘅成就點解被中國政府咁强调？呢個宣傳揭示咗乜嘢關於中國農業政治？
-10. 香港美食天堂——但係香港食物自給率低於5%。香港嘅「美食身份」到底係文化成就定係歷史依賴性嘅表現？
+### DD2｜孟加拉饑荒：從穀物總量到生計 / Bengal famine: from grain totals to livelihoods
 
----
+**中文：** Sen 1977 的論證從「food availability decline」轉向 exchange entitlements：家庭能否以勞動或財產換得食物，取決於市場條件與制度安排。[3] 這個模型讓歷史學者追問收入、就業、物價、救濟和職業群體的差異。它不應被改寫成「殖民政府單一決定導致饑荒」的口號；要檢視戰時政策、行政資訊、地方市場與死亡證據，分辨直接責任與機制。Sen 引述官方 Famine Inquiry Commission 的死亡估計約 150 萬，並指出負責該估計的委員後來認為低估；因此使用死亡數字必須註明估算來源與範圍。[3]  
+**English:** Sen’s 1977 argument shifts attention from food-availability decline to exchange entitlements: whether households can exchange labour or assets for food depends on market conditions and institutions.[3] The model directs historians to wages, employment, prices, relief, and occupational differences. Do not reduce the case to a slogan that one colonial decision alone caused famine. Examine wartime policy, administrative information, local markets, and mortality evidence to distinguish responsibility from mechanism. Sen cites the official Famine Inquiry Commission’s estimate of about 1.5 million deaths and notes that the commissioner chiefly responsible later considered it an underestimate; state the source and scope when using mortality figures.[3]
 
-# 核心心智模型深化（中英對照）
+**讀物與史料 / Reading and sources:** Amartya Sen, “Starvation and Exchange Entitlements” (1977), *Cambridge Journal of Economics* 1(1): 33–59；印度政府 Famine Inquiry Commission report (1945)。[3]  
+**讀物任務 / Task:** 用至少兩個職業群體建一張表，列其收入來源、食物價格暴露、可動用資產與政策救濟，再寫出模型的證據缺口。
 
-## 1. 食物作為身份認同 / Food as Identity
+### DD3｜誰能代表一種「國菜」？ / Who gets to represent a national cuisine?
 
-### 1.1 Bilingual 概念對照
-- 食物里程 (shíwù lǐchéng) = Food Miles — 食物從產地到消費者嘅距離
-- 食物主權 (shíwù zhǔquán) = Food Sovereignty — 人民對自己食物系統嘅自主權
-- 食物沙漠 (shíwù shāmò) = Food Desert — 缺乏健康食物嘅社區
-- 食物里程碳足跡 = Carbon Footprint of Food — 食物生產+運輸碳排放
+**中文：** Appadurai 1988 研究當代印度食譜書如何整理菜餚並提出可被閱讀的「印度菜」。[4] 食譜既保存技藝，也把選擇轉成分類：哪些菜被稱為典型、哪些被標上地方性、哪些少見於出版物？用出版時間和讀者市場分析分類如何形成，並與家戶菜單、區域材料及移民記憶比對。分類不會抹去真實傳承；它顯示傳承如何被選擇、編輯和傳播。  
+**English:** Appadurai’s 1988 study examines how contemporary Indian cookbooks organize dishes into a legible “Indian cuisine.”[4] Cookbooks preserve technique while turning choices into categories: which dishes become typical, which are marked regional, and which rarely appear in print? Use publication dates and readership to explain classification, then compare with household menus, regional sources, and migrant memory. Classification does not erase real continuities; it shows how they are selected, edited, and circulated.
 
-### 1.2 史料與考據
-- **核心史料**：殖民時期食物貿易記錄、農業統計、口述歷史
-- **飲食文化檔案**：香港茶餐廳文化檔案、中國飲食文化博物館
-- **關鍵數據**：FAO 全球食物產量數據、Maddison 歷史GDP數據
+**讀物與史料 / Reading and sources:** Arjun Appadurai, “How to Make a National Cuisine: Cookbooks in Contemporary India” (1988)；選讀不同年代的印度食譜書及其序言。[4]  
+**讀物任務 / Task:** 挑兩本相隔至少一代出版的食譜，比對目錄、標籤、讀者稱謂和「代表性」主張，提出一個可反證的論點。
 
-### 1.3 袁騰飛式犀利觀察
-> 「英國工人階級19世紀終於可以食糖——歷史書話呢個係『生活改善』。但係你知唔知，呢個『改善』係建立喺加勒比海奴隸嘅血汗上面？你今日食糖嘅每一口，都有一段奴隸史。」
+### DD4｜食物、階級與品味 / Food, class, and taste
 
-### 1.4 Deep Test Question
-**考試題**：分析香港茶餐廳文化——點解被稱為「香港身份」核心？呢個文化到底係本土發明定係殖民歷史嘅產物？
+**中文：** Pierre Bourdieu 的 *La Distinction*（1979）提供分析品味與社會差異的理論起點；英譯 *Distinction* 出版於 1984 年。[6] 用它提出問題，而非把食物偏好直接等同階級：誰有時間、設備、金錢及文化資本去遵循「好品味」？食譜、餐館評論、廣告與家戶預算能否支持同一解釋？關注群體內差異，避免把階級標籤變成刻板印象。  
+**English:** Pierre Bourdieu’s *La Distinction* (1979; English translation 1984) offers a theoretical starting point for analysing taste and social difference.[6] Use it to frame questions, not to equate food preference mechanically with class. Who has the time, equipment, money, and cultural capital to follow prescriptions of “good taste”? Do cookbooks, restaurant reviews, advertising, and household budgets support the same explanation? Attend to variation within groups rather than turning class labels into stereotypes.
 
-### 1.5 圖解
+**讀物與史料 / Reading and sources:** Bourdieu, *La Distinction* (1979), selected sections；同期家庭預算、餐飲廣告或報刊食評。[6]  
+**讀物任務 / Task:** 對同一菜式比較一則精英餐飲描述與一則大眾廣告，指出品味判準如何被建構。
+
+### DD5｜香港飲食作為跨境城市史 / Hong Kong food as transregional urban history
+
+**中文：** 香港飲食史不宜只寫成「中西融合」的完成故事。選定一家餐館、一類菜式或一段供應鏈，追查人口流動、租金與工作制度、原料貿易、菜單語言和顧客記憶。官方 HKU 課程介紹設定的是食物史與跨學科文化史，不提供固定香港案例清單；本單元因此是自學者可執行的研究設計，不冒稱課堂週次。[1]  
+**English:** Hong Kong food history should not be reduced to a completed story of “East-West fusion.” Choose a restaurant, dish, or supply chain and investigate migration, rents and work, ingredient trade, menu language, and customer memory. HKU’s course description establishes food history and interdisciplinary cultural history but does not list a fixed set of Hong Kong cases; this unit is a self-study research design, not a claim about course weeks.[1]
+
+**可用材料 / Evidence:** 菜單、報紙廣告、照片、公司註冊及商業目錄、口述訪談、家庭食譜。記錄日期、保存機構、作者／訪問對象及材料用途。  
+**讀物任務 / Task:** 寫 800–1,000 字個案分析，附一項一手來源、一項二手研究和一段來源批判。
+
+## 10 個史料實作與示範解答 / Ten source labs and model answers
+
+每題先讀或查看指定一手材料，再寫 150–250 字分析。引文只引用已核實原文；除下列短句外，請自行從連結所示文件抄錄並標頁碼。 / For each exercise, inspect the named primary source and write 150–250 words. Quote only text checked in the source; except for the short excerpt below, transcribe the passage yourself and record its page.
+
+### SL1｜議會立法年表 / Parliamentary legislation chronology
+
+**一手材料：** 英國議會「Parliament and the British Slave Trade」檔案導覽與其 key dates、議會藏品連結。[7]  
+**問題：** 分清 1807 年禁止英國奴隸貿易與 1833 年廢除英屬加勒比海奴隸制。  
+**示範解答：** 1807 年法案針對奴隸貿易；它沒有立即解放英屬殖民地的所有被奴役者。1833 年法案才廢除英屬加勒比海殖民地奴隸制。把兩個日期混成一次「廢奴」會掩蓋政策範圍與持續時間。[5][7]  
+**English:** The 1807 measure abolished the British slave trade; it did not immediately emancipate all enslaved people in British colonies. The 1833 Act abolished slavery in Britain’s Caribbean colonies. Conflating the dates hides the laws’ different scope and chronology.[5][7]
+
+### SL2｜糖稅與公共請願 / Sugar duties and petitions
+
+**一手材料：** Richard Huzzey 對英國議會糖請願的研究摘要，含 1733、1833、1846 年法政脈絡及 1840、1844 年請願數。[5] 另從其連結追查歷史請願原件。  
+**問題：** 請願者如何把糖價、健康、自由貿易或廢奴連在一起？  
+**示範解答：** 請願不是「民意」的透明代言。1840 和 1844 年支持糖稅平等化的請願分別有 34,000 與 66,000 個簽名；數字呈現動員規模，不能單獨證明簽名者的動機或代表全體人口。[5]  
+**English:** Petitions are not transparent proxies for “public opinion.” Huzzey reports 34,000 signatures in 1840 and 66,000 in 1844 for equalizing sugar duties. Those counts measure mobilization, not signatories’ motives or representativeness.[5]
+
+### SL3｜從法案到制度受益者 / From statute to beneficiaries
+
+**一手材料：** 1833 年 Emancipation Act 法律文本與議會說明；比較受益者條款及補償安排。[5][8]  
+**問題：** 廢除奴隸制的同時，誰取得補償？  
+**示範解答：** 議會史料指出，約 2,000 萬英鎊補償支付給奴隸主而非奴隸；研究須把法定自由和財產補償分開分析，並追問補償制度如何延續種植園所有權。[5]  
+**English:** Parliamentary history states that £20 million in compensation went to slave-owners, not enslaved people. Analyse legal emancipation separately from property compensation, then ask how compensation affected plantation ownership.[5]
+
+### SL4｜Mintz 的論證如何建立？ / How does Mintz build his argument?
+
+**一手材料：** Mintz 1985 年導論，作者交代研究時段為英國約 1650–1900 年，並提出生產與消費互相決定的假說。[2]  
+**短引文：** Mintz 寫道：「each may be said partly to have determined the other」；即生產與消費可說各自部分地決定對方。（譯文）[2]  
+**問題：** 這句話是結論還是待證命題？  
+**示範解答：** 它是研究綱領。要支持它，必須把產地制度、供應量、價格和英國日常使用的證據連接；只引一句理論陳述不構成因果證明。[2]  
+**English:** The sentence is a research proposition. To support it, connect evidence on production regimes, supply, prices, and British everyday uses. Quoting a theoretical claim alone does not prove causation.[2]
+
+### SL5｜孟加拉饑荒的數據與估計 / Data and estimates in the Bengal famine
+
+**一手材料：** *Report of the Bengal Famine Inquiry Commission* (1945)；Sen 1977 轉述並討論其約 150 萬死亡估計。[3]  
+**問題：** 為甚麼不能把估算當作精確計數？  
+**示範解答：** Sen 指出官方委員會估計約 150 萬，並引述主要負責該估計的委員後來認為數字偏低。答案須稱它為估計，註明委員會和年份；不應把它改寫為無爭議的精確死亡總數。[3]  
+**English:** Sen reports the commission’s estimate of about 1.5 million and notes that the member chiefly responsible later considered it low. Call it an estimate, name the commission and year, and do not present it as an exact uncontested count.[3]
+
+### SL6｜檢驗 entitlement 框架 / Testing the entitlement framework
+
+**一手材料：** Sen 1977 論文對 Bengal 1943 的職業群體、交換條件與食物取得分析。[3]  
+**問題：** 為甚麼「糧食仍在市場」不等於人人能吃到？  
+**示範解答：** 家庭須有可出售的勞動或財產，且能以當時交換條件換得足夠食物。失業、工資下降或食價上升都可能令取得能力下降；需用地方價格及工資資料逐群體測試。[3]  
+**English:** A household needs labour or assets to sell and favourable enough exchange conditions to obtain food. Unemployment, falling wages, or rising food prices can reduce access; test the claim with local price and wage data for each group.[3]
+
+### SL7｜印度食譜與國族分類 / Indian cookbooks and national categories
+
+**一手材料：** 比較 Appadurai 1988 分析所討論的食譜書前言、目錄與菜式分類。[4]  
+**問題：** 食譜書的目錄如何把地方菜式轉成「全國」讀者可辨認的分類？  
+**示範解答：** 先記下編者、出版者、出版年、預設讀者和菜名標籤；再檢查地方標籤如何安排菜式。不能只由一本食譜推出全印度家庭的實際飲食。[4]  
+**English:** Record editor, publisher, date, intended reader, and dish labels, then examine how regional labels organize recipes. One cookbook cannot establish what all Indian households actually ate.[4]
+
+### SL8｜香港菜單的來源批判 / Source criticism of a Hong Kong menu
+
+**一手材料：** 自行選取有日期、保存機構或可確認店址的香港菜單；附目錄或檔案連結。  
+**問題：** 菜單能證明甚麼，不能證明甚麼？  
+**示範解答：** 菜單可證明某時某店向顧客提供或宣傳哪些菜名與價格。它不能單獨證明菜式銷量、每位顧客實際點餐或「香港人」共同偏好。需與廣告、照片、帳簿、報刊或訪談互證。  
+**English:** A menu documents what a particular business offered or promoted at a given time. It alone cannot establish sales, what each customer ordered, or a shared “Hong Kong” preference. Triangulate it with advertisements, photographs, ledgers, newspapers, or interviews.
+
+### SL9｜食譜、性別與家庭勞動 / Recipes, gender, and domestic labour
+
+**一手材料：** 以一冊有年份及出版資訊的食譜，對照同期家務分工調查、家庭帳簿或口述訪談。  
+**問題：** 食譜把多少工作寫成理所當然？  
+**示範解答：** 記錄被省略的備料時間、燃料、設備、採購和清潔工作，再比較文本把工作指派給誰。食譜的指令反映規範，不必然等於每個家庭的實際分工。  
+**English:** Record omitted preparation time, fuel, equipment, shopping, and cleaning, then note whom the text assigns the work to. A cookbook’s instructions reveal norms, not necessarily every household’s practice.
+
+### SL10｜交叉查核現代食物政策 / Cross-checking contemporary food policy
+
+**一手材料：** 選一項政府食品價格、食物援助、營養或農業政策原文；對照官方統計的定義、年份與測量單位。  
+**問題：** 政策如何界定「問題」與合資格受助者？  
+**示範解答：** 先逐字列政策的資格、目標和指標，再核對統計單位及分母。不要把進口依賴、食物可負擔性或營養不足互換使用；它們測量不同問題。  
+**English:** Quote the policy’s eligibility rules, targets, and indicators, then check each statistic’s unit and denominator. Import dependence, affordability, and undernutrition are not interchangeable measures.
+
+## 5 個課程專屬圖表 / Five course-specific diagrams
+
+### 圖一：糖的物質與意義鏈 / Diagram 1: Sugar’s material and meaning chain
+
 ```mermaid
-graph TD
-    A["食物身份建構"] --> B["階級身份"]
-    A --> C["種族身份"]
-    A --> D["民族身份"]
-    A --> E["宗教身份"]
-    B --> F["工人階級：廉價加工食品"]
-    C --> G["少數族裔：被排除的健康食物"]
-    D --> H["民族：傳統飲食作為民族符號"]
-    E --> I["宗教： Halal/Kosher食物規定"]
-    style F fill:#FFE66D
-    style G fill:#FFB6C1
+flowchart LR
+  A[加勒比海種植園勞動<br/>Caribbean plantation labour] --> B[糖產量與運輸<br/>Production and shipping]
+  B --> C[英國關稅與商業<br/>Duties and commerce]
+  C --> D[零售價格與可得性<br/>Retail price and access]
+  D --> E[家庭用途與習慣<br/>Household uses and habits]
+  E --> F[需求與政策辯論<br/>Demand and policy debate]
+  F --> C
+  G[奴隸制與抵制請願<br/>Slavery and boycott petitions] --> C
+  G --> E
 ```
 
----
+### 圖二：饑荒分析的兩條因果路徑 / Diagram 2: Two analytical paths in famine study
 
-## 2. 食物帝國主義 / Food Imperialism
-
-### 2.1 Bilingual 概念對照
-- 食物帝國主義 = Food Imperialism — 外來食物系統摧毁本地食物文化
-- 綠色革命 = Green Revolution — 1960s 高產量農業技術
-- 殖民農業 = Colonial Agriculture — 殖民者改變殖民地農業結構
-- 食物依賴 = Food Dependency — 本地食物系統被外來系統取代
-
-### 2.3 袁騰飛式犀利觀察
-> 「綠色革命——你知唔知， Norman Borlaug 話自己餵饱咗世界。但係 Vandana Shiva 話：佢摧毁咗印度千百萬農民！一個英雄可能係另一個人嘅災難——歷史從來就係咁。」
-
-### 2.4 Deep Test Question
-**考試題**：比較印度綠色革命同中國改革開放後農業轉型。兩者點解用咁唔同嘅方式處理農業現代化？
-
-### 2.5 圖解
 ```mermaid
-graph TD
-    A["食物帝國主義"] --> B["殖民時期：<br/>種植園經濟"]
-    A --> C["冷戰時期：<br/>糧食援助外交"]
-    A --> D["全球化時期：<br/>跨國農業公司"]
-    B --> E["單一作物依賴"]
-    C --> E
-    D --> E
-    E --> F["本地農業破產"]
-    F --> G["食物主權喪失"]
-    style G fill:#FF6B6B
+flowchart TD
+  A[饑荒研究問題<br/>Famine question] --> B[食物供應變動<br/>Food availability change]
+  A --> C[生計與交換權利變動<br/>Livelihood and entitlement change]
+  B --> D[價格、庫存、運輸<br/>Prices, stocks, transport]
+  C --> E[工資、工作、資產<br/>Wages, work, assets]
+  D --> F[家庭可取得食物<br/>Household food access]
+  E --> F
+  F --> G[營養與死亡證據<br/>Nutrition and mortality evidence]
 ```
 
----
+### 圖三：食譜作為史料的推論鏈 / Diagram 3: The inference chain from cookbook to history
 
-## 3. 全球食物不平等 / Global Food Inequality
-
-### 3.1 Bilingual 概念對照
-- 全球食物不平衡 = Global Food Imbalance — 10億過胖 vs 10億挨餓
-- 食物政治 = Food Politics — 食物分配嘅政治維度
-- 食物主權 = Food Sovereignty — 農民對土地同種子嘅權利
-- 農作物單一文化 = Crop Monoculture — 單一高產量作物取代多樣性
-
-### 3.3 袁騰飛式犀利觀察
-> 「全球食物系統——你知唔知，今日全世界有70億人，但係每年有1/3食物被浪费；同時有8億人長期挨餓。呢個系統設計就係咁：浪费剩餘 + 剝削生產者 = 系統正常運作。」
-
-### 3.4 Deep Test Question
-**考試題**：分析2008年全球食物價格危機——點解食物價格上升會觸發埃及、海地、墨西哥暴動？呢個揭示咗食物同政治穩定嘅乜嘢關係？
-
-### 3.5 圖解
 ```mermaid
-graph TD
-    A["全球食物不平等"] --> B["生產者：農民<br/>低收入+高風險"]
-    A --> C["中間商：跨國公司<br/>最大利潤"]
-    A --> D["消費者：<br/>階級分化"]
-    B --> E["農民破產"]
-    C --> F["利潤最大化"]
-    D --> G["健康食物階級化"]
-    G --> H["富人：有機+健康"]
-    G --> I["窮人：加工+垃圾食物"]
-    style F fill:#FFD700
-    style I fill:#FFB6C1
+flowchart LR
+  A[食譜文本<br/>Cookbook text] --> B[作者與出版者<br/>Author and publisher]
+  B --> C[預設讀者與市場<br/>Intended audience and market]
+  C --> D[分類、菜名、規範<br/>Categories, names, norms]
+  D --> E[可提出的歷史主張<br/>Historical claim]
+  F[家戶帳簿／菜單／口述史<br/>Accounts / menus / oral history] --> E
+  E --> G[交叉驗證與限制<br/>Triangulation and limits]
 ```
 
----
+### 圖四：食物史的多尺度證據 / Diagram 4: Evidence across scales
 
-## 4. 食物、性別、階級 / Food, Gender, Class
-
-### 4.1 Bilingual 概念對照
-- 食物監管 (shíwù jiānguǎn) = Food Regulation — 女性被視為食物道德負責人
-- 厭食症政治 = Anorexia Politics — 女性身體被食物文化政治化
-- 母職食物 = Maternal Feeding — 餵養孩子成為女性道德責任
-- 食物工作性別化 = Gendered Food Labor — 女性承担大部分食物準備工作
-
-### 4.3 袁騰飛式犀利觀察
-> 「減肥文化——你知唔知，厭食症呢個病係19世紀末先至出現？之前冇人話自己要『瘦』——因為之前冇大規模嘅『女性身體商品化』！疾病從來唔係純醫學問題。」
-
-### 4.4 Deep Test Question
-**考試題**：分析點解女性比男性有更高嘅飲食失調（厭食症、暴食症）發病率？呢個差異點解揭示食物文化、性别權力、身體政治之間嘅深層關聯？
-
-### 4.5 圖解
 ```mermaid
-graph LR
-    A["食物+性別+階級"] --> B["女性=食物道德監管者"]
-    A --> C["工人階級=加工食品"]
-    B --> D["減肥文化"]
-    C --> E["身體階級標誌"]
-    D --> F["厭食症文化"]
-    E --> G["審美階級化"]
-    style F fill:#FF6B6B
-    style G fill:#FFE66D
+flowchart TD
+  A[微觀：一餐、食譜、記憶<br/>Micro: meal, recipe, memory] --> D[歷史解釋<br/>Historical explanation]
+  B[中觀：家庭、商店、社區<br/>Meso: household, shop, neighbourhood] --> D
+  C[宏觀：法規、貿易、價格<br/>Macro: law, trade, prices] --> D
+  D --> E[來源批判<br/>Source criticism]
+  E --> F[可限定、可反駁的論點<br/>Bounded, falsifiable argument]
 ```
 
----
+### 圖五：本指南六個主題的學習路徑 / Diagram 5: Learning route across six themes
 
-## 5. 全球化與食物多樣性 / Globalization and Food Diversity
-
-### 5.1 Bilingual 概念對照
-- 食物多樣性喪失 = Loss of Food Biodiversity — 傳統作物消失
-- 全球飲食同質化 = Global Dietary Homogenization — 全球飲食文化趨同
-- 傳統飲食保護 = Traditional Diet Preservation — 文化遺產運動
-- 農作物專利 = Crop Patents — 跨國公司壟斷種子專利
-
-### 5.3 袁騰飛式犀利觀察
-> 「全球速食——你知唔知，香港係全球麥當勞密度最高嘅城市之一，但係香港又係全球米芝蓮餐廳密度最高嘅城市之一？呢個矛盾就係香港：最全球化同時最本土。」
-
-### 5.4 Deep Test Question
-**考試題**：比較香港茶餐廳文化同新加坡「小販中心」文化——兩者點解用咁唔同嘅方式回應全球化速食文化入侵？
-
-### 5.5 圖解
 ```mermaid
-graph TD
-    A["全球化 vs 本地飲食"] --> B["全球化力量"]
-    A --> C["本地抵抗力量"]
-    B --> D["速食文化"]
-    B --> E["單一飲食標準"]
-    B --> F["跨國食品公司"]
-    C --> G["傳統飲食保護運動"]
-    C --> H["本地美食旅遊"]
-    C --> I["食物主權運動"]
-    G --> J["文化遺產"]
-    I --> K["農民權利"]
-    style J fill:#90EE90
-    style K fill:#90EE90
+timeline
+  title HIST2077 self-study route / 自學路徑
+  證據與方法 : 食物作為史料 / Food as evidence
+  商品與權力 : 糖、帝國與消費 / Sugar, empire, consumption
+  家庭與勞動 : 食物、勞動與家庭 / Food, labour, household
+  生計與危機 : 饑荒、價格與權利 / Famine, prices, entitlement
+  身份與分類 : 飲食、階級與國族 / Cuisine, class, nation
+  地方個案 : 香港與跨境食物文化 / Hong Kong and transregional foodways
 ```
 
----
-
-## 深度自測問題詳解
-
-**Q1-Q5**：食物帝國主義——英國工人階級消費糖，係以加勒比海奴隸血汗為代價；但係同時亦都係工人階級「第一次」消費「奢侈品」——呢個階級提升同道德污點之間嘅張力，係食物史學最深刻嘅問題之一。
-
-**Q6-Q10**：減肥文化——從19世紀末開始，女性身體被「商品化」，厭食症作為「文化病」出現。呢個唔係純醫學問題，而係女性身體被消費文化控制嘅最直接表現。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：全球食物系統不平等
-```mermaid
-graph TD
-    A["全球食物系統"] --> B["跨國農業公司"]
-    A --> C["政府農業政策"]
-    A --> D["FAO/WTO貿易規則"]
-    B --> E["利潤最大化"]
-    C --> F["補貼+關稅"]
-    D --> G["不公平貿易"]
-    E --> H["農民破產"]
-    F --> I["食物主權喪失"]
-    G --> I
-    I --> J["全球飢餓+肥胖"]
-    style J fill:#FF6B6B
-```
-
-### 圖解 2：食物里程與碳排放
-```mermaid
-graph LR
-    A["食物來源"] --> B["本地食物<br/>食物里程低"]
-    A --> C["進口食物<br/>食物里程高"]
-    B --> D["碳排放低"]
-    B --> E["季節性限制"]
-    C --> F["碳排放高"]
-    C --> G["全年供應"]
-    D --> H["環境效益"]
-    F --> I["環境成本"]
-    style H fill:#90EE90
-    style I fill:#FF6B6B
-```
-
-### 圖解 3：食物帝國主義歷史
-```mermaid
-gantt
-    title 食物帝國主義歷史
-    dateFormat  YYYY
-    axisFormat  %Y
-    section 殖民時期
-    奴隸種植園    :1493, 1888
-    食物出口替代    :1800, 1950
-    section 冷戰時期
-    美國糧食援助    :1945, 1991
-    綠色革命    :1960, 1990
-    section 全球化
-    跨國農業公司    :1980, 2024
-    食物標準統一    :1995, 2024
-```
-
-### 圖解 4：食物、性別、身體政治
-```mermaid
-graph TD
-    A["食物-性別-階級"] --> B["女性身體商品化"]
-    A --> C["工人階級身體"]
-    A --> D["種族化身體"]
-    B --> E["厭食症文化"]
-    B --> F["減肥產業"]
-    C --> G["加工食品依賴"]
-    C --> H["肥胖歧視"]
-    D --> I["食物沙漠"]
-    style F fill:#FFD700
-    style I fill:#FF6B6B
-```
-
-### 圖解 5：香港飲食文化身份
-```mermaid
-graph LR
-    A["香港飲食文化"] --> B["茶餐廳文化<br/>英式+粵式混合"]
-    A --> C["街邊小吃<br/>本土發明"]
-    A --> D["中上環美食<br/>傳統广东菜"]
-    B --> E["殖民時期發明"]
-    C --> F["1960s-80s本土化"]
-    D --> G["中國文化傳承"]
-    E --> H["香港本土身份"]
-    F --> H
-    G --> H
-    style H fill:#90EE90
-```
-
----
-
-## 總結
-
-**HIST2077 Eating History** 係一堂逼你用食物重新理解世界嘅課程。呢個 course 嘅核心價值：
-
-1. **微觀歷史**：從一頓飯、一種味道、一個食材——追蹤全球權力、帝國主義、階級壓迫
-2. **批判性消費**：每一餐都係政治聲明——你知唔知道你食緊乜嘢嘅歷史？
-3. **香港視角**：香港係全球美食密度最高嘅城市之一，但係食物自給率低於5%——呢個矛盾揭示香港歷史最深層嘅依賴性
-
-**research-based金句**：
-> 「你今日食緊嘅每一樣嘢，都有一段歷史——邊個種？你知唔知？你知唔知你食緊邊個嘅血汗？」
-
----
-
-## 延伸閱讀 / Further Reading
-
-1. Mintz, Sidney. *Sweetness and Power: The Place of Sugar in Modern History*. New York: Viking, 1985.
-2. Pollan, Michael. *The Omnivore's Dilemma: A Natural History of Four Meals*. New York: Penguin, 2006.
-3. Appadurai, Arjun. "How to Make a National Cuisine: Cookbooks in Contemporary India." *Theory and Society* 13, no. 3 (1984): 327-351.
-4. Patel, Raj. *Stuffed and Starved: The Hidden Battle for the World Food System*. New York: Melville House, 2007.
-5. Shiva, Vandana. *The Violence of the Green Revolution: Third World Agriculture, Ecology, and Politics*. London: Zed Books, 1991.
-6. Bourdieu, Pierre. *Distinction: A Social Critique of the Judgement of Taste*. Cambridge: Harvard University Press, 1984.
-7. Juma, Calestous. *The New Harvest: Agricultural Innovation in Africa*. New York: Oxford University Press, 2011.
-8. Burnett, John. *Plenty and Want: A Social History of Food in England from 1815 to the Present Day*. London: Routledge, 1989.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 研究交付物 / Research deliverable
+
+**短篇史料論證（1,200–1,500 字） / Short source-based essay (1,200–1,500 words):** 選一種食物、一個地點和一段明確時期。提出一個能被反證的問題；使用至少兩項一手材料和兩項學術二手研究；以一張商品鏈或因果圖呈現論證；區分材料明示、你的推論及未能支持的範圍。英中摘要各 100–150 字，參考文獻列完整出版資訊。 / Choose one food, one place, and a defined period. Pose a falsifiable question; use at least two primary sources and two scholarly secondary works; include a commodity-chain or causal diagram; distinguish what sources state, what you infer, and what remains unsupported. Add Chinese and English abstracts of 100–150 words each and full bibliographic details.
+
+**評核準則 / Assessment criteria:** 問題聚焦 20%；一手來源分析 25%；學術脈絡 20%；推論與反證處理 20%；雙語表達及引文 15%。這是自學建議，不是 HKU 官方評核方式。 / Suggested self-study rubric: focused question 20%; primary-source analysis 25%; scholarly context 20%; reasoning and counter-evidence 20%; bilingual presentation and citation 15%. This is not HKU’s official assessment scheme.
+
+## 延伸閱讀 / Further reading
+
+- Sidney W. Mintz, *Sweetness and Power: The Place of Sugar in Modern History* (1985). 研究英國糖消費與殖民生產。[2]
+- Amartya Sen, “Starvation and Exchange Entitlements: A General Approach and Its Application to the Great Bengal Famine,” *Cambridge Journal of Economics* 1, no. 1 (1977): 33–59. [3]
+- Arjun Appadurai, “How to Make a National Cuisine: Cookbooks in Contemporary India,” *Comparative Studies in Society and History* 30, no. 1 (1988): 3–24. [4]
+- Pierre Bourdieu, *La Distinction: Critique sociale du jugement* (1979); English translation, *Distinction: A Social Critique of the Judgement of Taste* (1984). [6]
+- Richard Huzzey, “Petitions, Parliament and Sugar,” UK Parliament, 4 April 2017. [5]
+- *Report of the Bengal Famine Inquiry Commission* (1945), Government of India. 一手官方調查報告；與後來研究分開閱讀。 / Primary official inquiry; read separately from later scholarship.
+- *The Anti-Slavery Reporter* and British parliamentary petitions, 1820s–1840s. 查核請願者如何將奴隸制、糖價與自由貿易連結。 / Use to examine how petitioners linked slavery, sugar prices, and free trade.
+
+## References
+
+[1]: https://www.history.hku.hk/undergraduate/course-catalogue "HKU History Course Catalogue, HIST2077"
+[2]: https://files.commons.gc.cuny.edu/wp-content/blogs.dir/20880/files/2022/02/Mintz-Introduction.pdf "Sidney W. Mintz, Sweetness and Power Introduction"
+[3]: http://www.regionalclimateperspectives.com/uploads/4/4/2/5/44250401/sen1977thecausesoffamine.pdf "Amartya Sen, Starvation and Exchange Entitlements"
+[4]: https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/how-to-make-a-national-cuisine-cookbooks-in-contemporary-india/A61B2DF54090EC3B3D83616C3CDABFA8 "Arjun Appadurai, How to Make a National Cuisine"
+[5]: https://committees.parliament.uk/committee/326/petitions-committee/news/99032/petitions-parliament-and-sugar/ "Richard Huzzey, Petitions, Parliament and Sugar"
+[6]: https://www.hup.harvard.edu/books/9780674212770 "Pierre Bourdieu, Distinction"
+[7]: https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/ "UK Parliament, Parliament and the British Slave Trade"
+[8]: https://www.legislation.gov.uk/ukpga/Will4/3-4/73/contents "Slavery Abolition Act 1833"

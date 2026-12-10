@@ -1,611 +1,220 @@
-# HIST2170 伊斯蘭世界形成 / The Making of the Islamic World: The Middle East, 500-1500
+# HIST2170 伊斯蘭世界的形成 / The Making of the Islamic World: The Middle East, 500–1500
 
-**Instructor**: Nargis Nurulla
-**Department**: History, HKU
-**Official source**: [HKU History Course Description 2024-25](https://history.hku.hk/wp-content/uploads/2024/07/HIST-2425.pdf)
-**Style**: research-based — 犀利分析：伊斯蘭文明曾經係人類史上最先進文明，但係點解近 500 年落後西方？
+**課程代碼 / Course code:** HIST2170  
+**授課者 / Instructor:** Nargis Nurulla-Khoja（HKU 課程頁列為授課者；以每學期課程公告為準）[1]  
+**課程範圍 / Scope:** 中東及相連的伊斯蘭世界，約 500–1500 年。這份文件是自學課程指南，不是 HKU 正式課綱；實際週次、評核與閱讀以當期課程公告為準。[1][2]
 
----
+## 課程問題與學習成果 / Guiding questions and outcomes
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+本課不把「伊斯蘭世界」當作邊界固定、內部一致的單一文明。自學者應追問：宗教共同體如何與帝國治理互相塑造？阿拉伯語、波斯語、突厥語與其他語言如何承載知識及權力？商路、遷徙、征服和地方制度如何連結不同區域？現存史料由誰撰寫，又為誰服務？[3][4]
 
-### 心智模型 1：「伊斯蘭黃金時代」——中世紀伊斯蘭文明嘅輝煌
-**The Islamic Golden Age — Medieval Islamic Civilization's Splendor**
+完成後，學習者應能：辨認 500–1500 年間主要政治轉變及其區域差異；比較編年史、法律文本、旅行記、錢幣與物質遺存的證據限度；解釋知識翻譯、商業與法律制度如何跨越政權邊界；以具名史家作品提出互有證據的解釋；用中英文撰寫一段有引用、可反駁的歷史論證。
 
-學者 **Hugh Kennedy**（倫敦大學，*The Court of the Caliphs*, 2004）記述阿拔斯王朝（750-1258）係人類歷史上文化最繁榮時期之一。學者 **Joel Kraemer**（*Humanism in the Renaissance of Islam*, 1986）分析伊斯蘭黃金時代（8-14 世紀）點樣融合希臘、波斯、印度知識傳統，並創造出獨特文明高峰。
+## 5MM：五個心智模型 / Five mental models
 
-- **750年** 阿拔斯王朝建立——伊斯蘭黃金時代開始
-- **830年** 智慧之城（Bait al-Hikma）——翻譯運動，大量翻譯希臘、波斯、印度科學著作
-- **1000年** 伊本·西拿（Avicenna）完成《醫典》（Canon of Medicine）——歐洲醫學教材直到 18 世紀
-- **1050-1258年** 塞爾柱帝國——突厥-伊斯蘭文明融合高峰
+### 1. 帝國統治是協商而非單向命令 / Empire as negotiated rule
 
-### 心智模型 2：「伊斯蘭黃金時代終結」——蒙古入侵
-**The End of the Islamic Golden Age — The Mongol Invasion**
+**中文：** 早期征服建立新政權，卻沒有立刻抹去拜占庭與薩珊時代的行政慣例。地方官僚、稅制、軍事菁英與新統治者彼此調適。Marshall Hodgson 在 *The Venture of Islam*（1974）提出「Islamicate」一詞，提醒讀者區分伊斯蘭宗教與受伊斯蘭社會影響的廣泛文化現象。[3] 試以埃及征服記錄和行政文書檢驗「阿拉伯化」與「伊斯蘭化」是否同步。
 
-學者 **Timothy May**（*The Mongol Conquest in the Islamic World*, 2012）分析：1258 年蒙古攻陷巴格達，屠殺數十萬平民——呢個係伊斯蘭文明史上最大創傷，阿拔斯王朝滅亡，智慧之城圖書館被毀，大量學者被殺或逃離。
+**English:** Conquest did not instantly replace Byzantine and Sasanian administrative practices. Governors, fiscal systems, military elites, and new rulers negotiated authority. Marshall Hodgson’s *The Venture of Islam* (1974) distinguishes Islamicate social and cultural formations from Islam as a religion.[3] Test whether Arabization and Islamization proceeded at the same pace by comparing conquest narratives with administrative documents.
 
-- **1206年** 成吉思汗統一蒙古——歷史最大帝國開始形成
-- **1258年2月13日** 巴格達陷落——末代哈里發被殺，蒙古屠殺估計 20-100 萬人
-- **1258年後** 大量學者逃往埃及、西班牙、波斯——伊斯蘭學術重心西移
-- **1405年** 帖木兒帝國——最後一個「伊斯蘭黃金時代」殘餘政權
+### 2. 宗教共同體與政治正當性共同形成 / Community and political legitimacy
 
-### 心智模型 3：「絲綢之路」——伊斯蘭商人嘅全球網絡
-**The Silk Roads — Islamic Merchants' Global Network**
+**中文：** 《古蘭經》、聖訓、早期共同體記憶和後世政治敘事，各自留下不同種類的證據。不能把後來定型的教法或派別身份直接投射到 7 世紀。Fred Donner 在 *Muhammad and the Believers*（2010）主張早期信眾共同體的邊界比後來「穆斯林」身份更複雜；其論點應與早期史料及其他解釋比較，而不是當成定論。[5]
 
-學者 **Richard Bulliet**（哥倫比亞大學，*The Case for Islamo-Christian Civilization*, 2004）指出：伊斯蘭商人由摩洛哥延伸至印尼，構成人類最大規模跨文明商業網絡。學者 **Vali Kale Thomas** 分析：伊斯蘭商人同絲路貿易網絡共同塑造中世紀全球化。
+**English:** The Qur’an, hadith, memories of the early community, and later political narratives preserve different kinds of evidence. Do not project fully developed legal schools or sectarian identities backward into the seventh century. Fred Donner’s *Muhammad and the Believers* (2010) argues that the early community of Believers had more complex boundaries than later Muslim identity; weigh that thesis against the evidence and alternatives.[5]
 
-- **750-1258年** 伊斯蘭帝國控制絲路核心地帶——商人可以從西班牙直達中國
-- **伊斯蘭商法**（fiqh al-muamalat）——為跨文明貿易提供法律框架
-- **紙張通過伊斯蘭世界傳入歐洲**——改變歐洲知識傳播方式
-- **香料、絲綢、蔗糖**——沿伊斯蘭商路流通
+### 3. 知識傳播需要制度、語言與贊助者 / Knowledge moves through institutions, languages, and patrons
 
-### 心智模型 4：「伊斯蘭科學」——點解伊斯蘭黃金時代產生咁多科學創新？
-**Islamic Science — Why Did the Golden Age Produce So Many Scientific Innovations?**
+**中文：** 8–10 世紀巴格達的希臘文至阿拉伯文翻譯，不是「古典知識被保存」的單線故事。翻譯者、贊助者、宮廷需求及學術爭論共同決定哪些文本被譯、如何被改寫。Dimitri Gutas 的 *Greek Thought, Arabic Culture*（1998）把翻譯運動放回早期阿拔斯社會和政治脈絡。[6] 不宜把「智慧之家」簡化成有單一創立日、組織架構和全套圖書館檔案的現代學院。[7]
 
-學者 **George Saliba**（哥倫比亞大學，*Islamic Science and the Making of the European Renaissance*, 2007）震撼性論點：哥白尼天文學其實係改編自伊斯蘭天文學家模型！呢個發現挑戰「西方科學獨立發展」呢個歐洲中心敘事。
+**English:** The eighth- to tenth-century Greek-to-Arabic translation movement in Baghdad was not simply the preservation of classical learning. Translators, patrons, court needs, and intellectual debates shaped what was translated and how it was transformed. Dimitri Gutas’s *Greek Thought, Arabic Culture* (1998) situates translation in early Abbasid society and politics.[6] Avoid presenting the House of Wisdom as a modern academy with a securely documented foundation date and institutional record.[7]
 
-- **代數學（Algebra）**——花剌子模（Al-Khwarizmi，780-850）發明，「代數學」呢個詞就來自佢本著作《還原與抵消的計算之書》（al-jabr）
-- **光學研究**——伊本·海舍姆（Ibn al-Haytham，965-1040）奠定實驗光學基礎
-- **醫學**——伊本·西拿《醫典》翻譯成拉丁文，影響歐洲醫學 500 年
-- **天文學**——大量星表、觀測記錄，哥白尼《天體運行論》引用伊斯蘭天文學家數據
+### 4. 網絡既連結也製造不平等 / Networks connect and stratify
 
-### 心智模型 5：「伊斯蘭法學」——沙里亞法點樣塑造穆斯林社會
-**Islamic Law (Sharia) — How Sharia Shaped Muslim Societies**
+**中文：** 商旅、朝覲、學者、奴隸、外交使節與軍隊沿陸海路線移動。網絡不等於帝國統一，也不保證參與者平等。Ibn Battuta（約 1304–1368/69）的旅行記適合研究 14 世紀移動與自我呈現，但須考慮口述材料、編者 Ibn Juzayy 與文本完成時間。[8] 比較其敘述與港口、錢幣或商業文件，才可評估旅行者是否代表一般人的經驗。
 
-學者 **John Esposito**（*The Oxford History of Islam*, 1999）指出：伊斯蘭法學（fiqh）唔單純係宗教法律，而係一套完整嘅社會生活規範——涵蓋禮拜、金融、婚姻、家庭、繼承、刑事。學者 **Wael Hallaq**（*An Introduction to Islamic Law*, 2009）分析伊斯蘭法學點樣隨歷史條件變化而演變。
+**English:** Merchants, pilgrims, scholars, enslaved people, diplomats, and armies moved along land and maritime routes. A network does not imply political unity or equal participation. Ibn Battuta’s travel account, dictated after his journeys of 1325–1354 and edited by Ibn Juzayy, is useful for studying mobility and self-fashioning, but it cannot stand for everyone’s experience.[8] Compare it with port, numismatic, and commercial evidence.
 
-- **四大法學派**（遜尼）：哈奈斐、沙菲儀、罕百里、馬立克——各派對法律解釋略有不同
-- **伊斯蘭商法**——相對寬鬆，允許跨宗教貿易——呢個係伊斯蘭商業網絡成功嘅法律基礎
-- **沙里亞法院**——法官（qadi）運用法學原則裁決糾紛
-- **宗教多元化傳統**——米茲派（什葉）同遜尼派各有自己法學傳統
+### 5. 危機與轉型有多重尺度 / Change has multiple scales
 
----
+**中文：** 1258 年蒙古攻陷巴格達，是阿拔斯哈里發政治權力終結的重要事件，卻不是伊斯蘭社會或知識活動的終點。伊兒汗國在伊朗及周邊建立新統治，開羅馬木留克政權延續，區域中心重組。Nicolas and Hélène G. Fancy（2021）重新檢視 1258 年後阿拉伯文史料中的疫病記載，呈現城市破壞、疫情與後世記憶之間的複雜關係。[9] 分析危機時，分開考察政權、人口、制度與文化，不要以單一事件代替長期解釋。
 
+**English:** The Mongol capture of Baghdad in 1258 ended Abbasid caliphal rule there, not Islamic society or intellectual life. Ilkhanid rule emerged in Iran and surrounding regions while the Mamluk sultanate continued in Cairo. Nicolas and Hélène G. Fancy (2021) re-examine Arabic accounts of disease after the conquest, showing how urban destruction, epidemics, and later memory intersect.[9] Analyze political, demographic, institutional, and cultural change at separate scales.
 
+## 3DG：三個根本分歧 / Three historiographical debates
 
-### Key equations (S.I. units where applicable)
+### 1. 征服是斷裂還是延續？ / Conquest: rupture or continuity?
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+**一方：** 傳統征服敘事以軍事勝利與新統治者為轉折，並追蹤行政與宗教秩序的重建。**另一方：** 地方文書、錢幣和考古材料顯示舊有行政慣例與地方精英可能長期延續。兩者可用巴比倫尼亞、敘利亞或埃及的不同材料檢驗；Hodgson（1974）提供把宗教、政治及社會文化分開分析的框架。[3]
 
-$$E = h\nu \quad (\text{Planck 1901})$$
+**One view** foregrounds conquest, new rulers, and political reorganization. **A continuity-focused view** uses documents, coins, and archaeology to trace surviving administrative routines and local elites. Test both against region-specific evidence rather than assuming a single pattern; Hodgson (1974) offers a framework for separating religious, political, and cultural histories.[3]
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+### 2. 翻譯運動的動因與範圍 / What drove the translation movement?
 
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
+**一方：** Gutas（1998）強調阿拔斯政治、社會與贊助結構對希臘文學術翻譯的作用。[6] **另一方：** 專門研究文本和手稿的學者提醒，不能把多種翻譯活動化約為單一宮廷計畫，亦不能把「保存希臘」當作唯一目的。比較贊助記錄、譯本序言、術語與文本傳承，判斷不同學科和時期是否有不同動因。
 
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
+**One approach**, represented by Gutas (1998), explains Greek-to-Arabic scholarly translation through Abbasid politics, society, and patronage.[6] **A second emphasis** in philological and manuscript scholarship cautions against reducing diverse translation projects to one court program or to the preservation of Greek learning alone. Compare patronage accounts, prefaces, terminology, and manuscript transmission across disciplines.
 
-$$c = 2.998 \times 10^8\,\text{m/s}$$
+### 3. 1258 年如何解釋？ / How should 1258 be interpreted?
 
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
+**一方：** 巴格達陷落摧毀了阿拔斯哈里發在該城的政治中心，造成重大破壞。**另一方：** 「文明終結」說忽略伊兒汗國、馬木留克政權及其他區域的延續與新生。Fancy & Fancy（2021）討論圍城後疫情證據，也顯示後世史家如何選擇記憶。[9] 史學爭點不是災難是否發生，而是其地區差異、長期後果及「黃金時代終結」標籤能否解釋多地歷史。
 
-## 問題 2：這個領域 3 個 SPECIFIC 根本分歧
+**One view** stresses the destruction of Baghdad and the end of Abbasid caliphal rule there. **A regional and post-conquest view** emphasizes continued and reorganized political and intellectual life under the Ilkhanids, Mamluks, and other powers. Fancy and Fancy (2021) examine post-siege epidemic evidence and changing historical memory.[9] The debate concerns scale and consequence, not whether the sack occurred.
 
-### 分歧 1：伊斯蘭黃金時代衰落——蒙古入侵定係內部腐敗？
-**Decline of the Islamic Golden Age: Mongol Invasion or Internal Decay?**
+## 10Q：由證據走向解釋 / Ten probing questions
 
-- **A 方（外部打擊論）**：學者 **Hugh Kennedy**、**Timothy May**——1258 年蒙古入侵係決定性打擊，令伊斯蘭文明元气大傷；智慧之城被毀、學者被殺、圖書館被焚——呢啲損失無法彌補
-- **B 方（內部衰落論）**：學者 **Marshall Hodgson**（*The Venture of Islam*, 1974）、**Sarah H. Aziman**——阿拔斯王朝晚期（9-12 世紀）已經出現嚴重腐敗、政治分裂、經濟停滯；蒙古入侵只係加速衰落，而非根本原因
+1. How do the Qur’an and later biographical accounts differ as evidence for seventh-century Arabia? 《古蘭經》與後世先知傳記對 7 世紀阿拉伯的證據性質有何不同？
+2. Which features of Sasanian and Byzantine rule persisted after the conquests, and how can we detect them? 征服後哪些薩珊與拜占庭治理方式延續？如何辨認？
+3. Did political unity under the Umayyads create religious uniformity? 倭馬亞時期的政治統一是否帶來宗教一致？
+4. What did translation patrons seek, and how do we infer motive from a translated text? 翻譯贊助者追求甚麼？如何從譯本文本推斷動機？
+5. In what ways did Arabic become a language of administration and scholarship without erasing Persian or other languages? 阿拉伯語如何成為行政與學術語言而未消除波斯語等語言？
+6. How did legal schools gain authority, and what do legal manuals omit about everyday practice? 法學派如何取得權威？法學手冊忽略了哪些日常實踐？
+7. Does Ibn Battuta describe a connected world, or a selective world shaped by his status and itinerary? Ibn Battuta 描述的是互聯世界，還是由身份與路線選擇出來的世界？
+8. How did crusading, diplomacy, trade, and coexistence operate at the same time? 十字軍、外交、貿易與共處如何同時存在？
+9. What changed in Baghdad in 1258, and what continued elsewhere? 1258 年巴格達有哪些改變？其他地方又有哪些延續？
+10. Is “Islamic Golden Age” a useful period label for 500–1500, or does it obscure regional and chronological variation? 「伊斯蘭黃金時代」能否概括 500–1500 年，抑或遮蔽區域與時段差異？
 
-### 分歧 2：伊斯蘭科學——西方文藝復興受益幾多？
-**Islamic Science: How Much Did the European Renaissance Benefit?**
+## 5DD：五個深度導讀 / Five deep dives
 
-- **A 方（大量借用派）**：學者 **George Saliba**——西歐文藝復興大量借鑑伊斯蘭科學：天文學、數學、醫學、光學；哥白尼模型直接基於伊斯蘭天文學家；呢個係被歐洲史學家長期忽略嘅歷史
-- **B 方（相對獨立派）**：學者 **Robert Hume**——西歐科學發展主要係內部因素（希臘傳統、基督教學術環境）；伊斯蘭科學只係其中一個影響因素，唔可以過度強調
+### DD1. 早期伊斯蘭與史料距離 / Early Islam and source distance
 
-### 分歧 3：伊斯蘭黃金時代——真實輝煌定係後人神話？
-**The Islamic Golden Age: Real Splendor or Later Myth?**
+**中文：** 早期伊斯蘭史依賴《古蘭經》、錢幣、銘文、非穆斯林記錄，以及後來編纂的穆斯林敘事。不同材料回答不同問題。《古蘭經》不是編年史；後世傳記亦有其編纂脈絡。讀者應標明文本形成與事件發生的時間差，並比較相互獨立的證據。Donner（2010）提出的早期「信眾運動」解釋，適合用來練習如何由材料推論共同體邊界。[5]
 
-- **A 方（輝煌派）**：伊斯蘭黃金時代確實係人類文明高峰——數學、醫學、天文學、哲學全面領先；呢啲成就唔可以被否認
-- **B 方（批判派）**：學者 **Mona O. B. Siddiqui**——黃金時代神話忽略奴隸制、性別不平等、宗教迫害；而且「黃金時代」話語本身就有政治目的——為當代伊斯蘭民族主義提供合法性
+**English:** Early Islamic history draws on the Qur’an, coins, inscriptions, non-Muslim accounts, and later Muslim narratives. These sources answer different questions. The Qur’an is not a chronicle, and later biographies have their own compilation histories. Record the distance between an event and a text’s composition, then compare independent evidence. Donner’s (2010) Believers’ movement thesis is a useful case for testing how historians infer communal boundaries.[5]
 
----
+### DD2. 從征服到哈里發政權 / From conquest to caliphal rule
 
-## 問題 3：10 個 PROBING 深度問題
+**中文：** 7–8 世紀的擴張跨越多個既有政權。把地圖上的疆域變化直接等同社會轉信，會把政治控制、語言轉變與宗教實踐混為一談。以 636 年耶爾穆克戰役、641/642 年埃及征服傳統記錄為起點，對讀阿拉伯敘事與地方基督宗教記錄；Fordham Sourcebook 提供可用文本入口，但須追查其譯者與原始版本。[10]
 
-1. 穆罕默德從麥加商人變成宗教領袖——呢個轉變揭示咗乜嘢關於宗教領袖點樣動員群眾？呢個模式同現代政治運動有乜嘢相似？
-2. 伊斯蘭黃金時代——巴格達智慧之城點解可以成為世界知識中心？佢哋點解咁願意翻譯其他文明嘅作品？呢個「開放學習」態度點解後來消失？
-3. 十字軍東征（1096-1291）——點解持續 200 年但係最終失敗？呢個對伊斯蘭世界對西方看法有乜嘢長遠影響？十字軍遺留咗乜嘢軍事、行政、建築遺產？
-4. 蒙古入侵巴格達（1258）——人類歷史最殘酷城市屠殺之一。呢個創傷點解塑造伊斯蘭世界對「外部敵人」嘅記憶？呢個記憶點解影響今日中東政治？
-5. 塞爾柱帝國同奥斯曼帝國——點解突厥-伊斯蘭文明可以持續咁耐？而且點解最終又衰落？呢個歷史對理解今日土耳其、伊朗、中亞有乜嘢意義？
-6. 伊本·西拿（Avicenna）、伊本·路世德（Ibn Rushd/Averroes）——呢啲人究竟有幾犀利？佢哋嘅作品點解可以流傳到歐洲並影響文藝復興？
-7. 伊斯蘭商人的絲綢之路網絡——點解可以涵蓋範圍咁廣？呢個商業網絡同而家全球化有乜嘢驚人相似之處？
-8. 伊斯蘭法學——點解沙里亞法可以持續演變？而且點解伊斯蘭世界內部對法學解釈差異咁大（遜尼 vs 什葉）？
-9. 從歷史角度——點解伊斯蘭世界近 500 年（1500-2000）落後西方？係內因（制度僵化、蘇丹腐敗、意識形態封閉）定係外因（歐洲殖民主義、軍事技術落後）？
-10. 如果你是阿拔斯王朝哈里發——你有世界上最大帝國，但係你知道 300 年後蒙古人會摧毁你的一切。你會點做？
+**English:** Seventh- and eighth-century expansion crossed several established states. Equating territorial change with conversion confuses political control, language shift, and religious practice. Begin with accounts of the Battle of Yarmuk (636) and the conquest of Egypt (641/642), then compare Arabic narratives with local Christian accounts. Fordham’s sourcebook offers access points, but students should identify translators and underlying editions.[10]
 
----
+### DD3. 巴格達翻譯與知識生產 / Translation and knowledge in Baghdad
 
-# 核心心智模型深化（中英對照）
+**中文：** Gutas（1998）將希臘文至阿拉伯文的翻譯置於 8–10 世紀社會政治脈絡。譯者常須處理術語、不同手稿和目標讀者，翻譯因此也是知識重組。避免「阿拉伯人只保存希臘知識」或「某一機構完成全部翻譯」的單線敘事。比較一段希臘原文、阿拉伯譯文與後續評論，追蹤概念在傳遞中如何變化。[6][7]
 
-## 1. 伊斯蘭黃金時代 / Islamic Golden Age
+**English:** Gutas (1998) situates Greek-to-Arabic translation in eighth- to tenth-century social and political contexts. Translators negotiated terminology, variant manuscripts, and new audiences, making translation an act of knowledge production. Avoid the simple claims that Arabic scholars merely preserved Greek learning or that one institution organized every translation. Compare a Greek passage, its Arabic rendering, and a later commentary to trace conceptual change.[6][7]
 
-### 1.1 Bilingual 概念對照
-- 伊斯蘭黃金時代 (yīsīlán huángjīn shídài) = Islamic Golden Age — 750-1258 年
-- 智慧之城 (zhìhuì zhī chéng) = House of Wisdom / Bait al-Hikma — 阿拔斯王朝翻譯中心
-- 沙里亞法 (shālǐyàfǎ) = Sharia — 伊斯蘭教法
-- 翻譯運動 (fānyì yùndòng) = Translation Movement — 8-10 世紀大量翻譯希臘、波斯、印度文獻
+### DD4. 法律、權威與地方實踐 / Law, authority, and local practice
 
-### 1.2 史料與考據
-- **核心史料**：阿拉伯文手稿（歐洲圖書館保存大量原件）、天文觀測記錄、醫學文獻
-- **爭議性史料**：蒙古屠殺規模——蒙古官方記載、巴格達逃亡學者描述、歐洲傳聞——數字差異巨大
-- **方法論**：需要批判性閱讀阿拉伯文獻，因為「黃金時代」敘事本身就有政治動機
+**中文：** 伊斯蘭法不是單一法典。法學家、法官、統治者與當事人透過不同制度解決規範問題。Wael Hallaq 的 *An Introduction to Islamic Law*（2009）說明法學傳統的歷史發展。[11] 將法律論述與法院文書、契約或地方行政記錄對照，能看出規範與實踐的落差。避免把「教法」簡化為固定、跨時代一致的國家法典。
 
-### 1.3 袁騰飛式犀利觀察
-> 「伊斯蘭黃金時代最犀利嘅地方——就係佢哋懂得向所有文明學習！阿拉伯人翻譯希臘哲學、波斯文學、印度數學——然後再創新！但係當佢哋開始覺得自己係最好、最正確，拒絕向外學習，黃金時代就結束了。呢個教訓適用於任何文明——包括西方！」
+**English:** Islamic law was not a single code. Jurists, judges, rulers, and litigants worked through different institutions to address normative questions. Wael Hallaq’s *An Introduction to Islamic Law* (2009) surveys the historical development of legal traditions.[11] Comparing juristic writing with court records, contracts, or local administrative documents reveals the gap between doctrine and practice. Do not treat sharia as a uniform state code across time.
 
-### 1.4 Deep Test Question
-**考試題**：比較阿拔斯王朝同同時期西歐文明（加洛林文藝復興）。兩者點解發展方向差異咁大？呢個差異對之後 500 年世界歷史有乜嘢長遠影響？
+### DD5. 蒙古征服、疫情與記憶 / Mongol conquest, epidemic, and memory
 
-### 1.5 圖解
+**中文：** 1258 年圍城及其後果須以具體文本分析。Fancy & Fancy（2021）檢視阿拉伯史料中的疫病描述，指出 13 世紀疫病如何在後來黑死病記憶中被淡化。[9] 將編年史所述與文本撰寫年代、作者地點和醫學詞彙一起讀，避免把「死亡人數」或「圖書館全毀」當作已確定事實。亦追蹤伊兒汗國與馬木留克政權如何在征服後形成新的政治秩序。
+
+**English:** Study the 1258 siege and its aftermath through particular texts. Fancy and Fancy (2021) examine epidemic language in Arabic sources and explain how thirteenth-century outbreaks faded from later Black Death narratives.[9] Read chronicles alongside composition dates, author locations, and medical vocabulary; do not repeat unverified casualty totals or claims that every library was destroyed. Also trace the new political orders of the Ilkhanids and Mamluks.
+
+## 10SL：史料研習與參考解答 / Ten source labs with model answers
+
+每題先閱讀連結中的原始材料或可靠譯本，再以兩三句回答。答案示範推理方向，不是唯一解。Primary sources must be read in context; these model answers demonstrate method, not a single final interpretation.
+
+1. **《古蘭經》章節（第一手宗教文本）**：[Al-Fātiḥa 與相關章節](https://quran.com/)。問：文本本身如何建構信仰共同體？**參考答：** 指出文本的祈禱、道德或共同體語言；不要把它當作政治事件的逐日記錄。標註所用譯本，並以阿拉伯原文與其他早期證據比較。[10]
+2. **Ibn Ishaq 傳記選段**：[Fordham 所載《穆罕默德傳》節選](https://sourcebooks.web.fordham.edu/source/muhammadi-sira.asp)。問：故事的敘事目的與史料年代如何影響其用途？**參考答：** Ibn Ishaq 約於 8 世紀編纂，文本經後人傳承；它可研究早期穆斯林如何記憶先知，也須與較早材料交叉檢驗。[10]
+3. **耶爾穆克戰役敘事**：[al-Baladhuri 節錄](https://sourcebooks.web.fordham.edu/source/yarmuk.asp)。問：作者如何解釋勝利與征服？**參考答：** 分開摘錄軍事行動、人物評價及因果主張，再問作者距事件的時間與其編史目的；不能把敘述當成現場逐字記錄。[10]
+4. **埃及征服的阿拉伯與科普特記述**：[Fordham 對讀文本](https://sourcebooks.web.fordham.edu/source/642Egypt-conq2.asp)。問：兩種記述如何呈現地方居民和新政權？**參考答：** 比較作者身份、徵稅與戰事細節，以及沉默之處；差異可能來自立場與文類，不應只判一方「真」、一方「假」。[10]
+5. **《古蘭經》中的法律與倫理段落**：[Fordham 的《古蘭經》節選](https://sourcebooks.web.fordham.edu/source/koran-sel.asp)。問：文本規範與後世法學制度有何距離？**參考答：** 先描述段落實際措辭，再指出法學規則需要詮釋、類比及制度背景；單一經文不足以代表完整司法實務。[10]
+6. **十字軍時代的伊斯蘭敘述**：[Fordham Islamic Sourcebook](https://sourcebooks.web.fordham.edu/sbook1d.asp)。問：如何比較穆斯林作者與拉丁基督教作者對同一戰事的敘述？**參考答：** 對齊事件日期和地點，檢視稱謂、敵我描述與政治目的。不同記錄可同時揭露競爭性記憶。[10]
+7. **Ibn Battuta 的東非記述**：[旅行記節選](https://sourcebooks.web.fordham.edu/source/ibnbattuta-africa14C.asp)。問：文本如何呈現 14 世紀印度洋連結？**參考答：** 找出港口、航程、統治者與交易線索；提醒讀者作者是高流動性的男性學者旅人，不能代表全部居民。[8][10]
+8. **Ibn Battuta 的中亞記述**：[旅行記節選](https://sourcebooks.web.fordham.edu/source/ibnbattuta-centralasianturks14C.asp)。問：作者如何描述突厥社會？**參考答：** 區分觀察、傳聞、道德評價和文學慣例，再與區域研究對讀；避免將一位旅人的評語概括成整個族群特質。[8][10]
+9. **蒙古外交書信**：[1245–1246 年教宗與貴由汗往來書信譯文](https://ballandalus.wordpress.com/2015/06/01/mongol-papal-encounter-letter-exchange-between-pope-innocent-iv-and-guyuk-khan-in-1245-1246/)。問：雙方如何主張普世權威？**參考答：** 比較命令、稱號和對使節角色的描述；書信是外交行動，不只是對信念的透明陳述。[10]
+10. **1258 年蒙古征服記述**：[Rashid al-Din《史集》相關節錄](https://deremilitari.org/2013/03/jumiut-tawarikh-the-conquest-of-aleppo-and-the-surrender-of-damascus-in-1259-1260/)，並讀 Fancy & Fancy（2021）。問：哪些細節可支持對破壞與疫病的論證？**參考答：** 逐項標出文本來源、成書時間和詞義；不重複無法核實的死亡總數，也不將一城的政治終結等同整個伊斯蘭世界終結。[9][10]
+
+## 5MR：歷史圖表 / Five history diagrams
+
+### 1. 時間軸：區域政治與制度轉換 / Timeline: political and institutional shifts
+
 ```mermaid
-graph LR
-    A["伊斯蘭黃金時代知識傳播"] --> B["希臘哲學<br/>亞里士多德、柏拉圖"]
-    A --> C["波斯文學<br/>詩歌、宮廷文化"]
-    A --> D["印度數學<br/>代數學、零的概念"]
-    A --> E["中國造紙術<br/>知識普及基礎"]
-    B --> F["巴格達翻譯運動"]
-    C --> F
-    D --> F
-    E --> F
-    F --> G["伊斯蘭創新<br/>天文學、醫學、光學"]
-    G --> H["西歐文藝復興<br/>拉丁翻譯"]
-    style G fill:#90EE90
+timeline
+    title 伊斯蘭世界形成：500–1500 / Formation of the Islamic World
+    500–600 : 拜占庭與薩珊勢力競逐近東
+    610–632 : 穆罕默德傳教；麥地那共同體形成
+    632–661 : 早期哈里發時期
+    661–750 : 倭馬亞哈里發政權
+    750–約950 : 阿拔斯政權興起；巴格達建城（762）；翻譯活動擴展
+    909–1171 : 法蒂瑪政權在北非及埃及興衰
+    1095–1291 : 十字軍東征與西亞政治互動
+    1258 : 蒙古軍攻陷巴格達；阿拔斯哈里發政權在城中終結
+    1250–1517 : 馬木留克政權統治埃及與敘利亞
+    1256–1335 : 伊兒汗國在伊朗及周邊統治
+    約1300–1500 : 安納托利亞突厥諸政權興起；奧斯曼擴張
 ```
 
----
+### 2. 因果鏈：翻譯作為知識生產 / Causal chain: translation as knowledge production
 
-## 2. 蒙古入侵與伊斯蘭文明創傷 / Mongol Invasion and Islamic Trauma
-
-### 2.1 Bilingual 概念對照
-- 蒙古入侵 (ménggǔ rùqīn) = Mongol Invasion — 1258 年巴格達陷落
-- 智慧之城被毀 (zhìhuì zhī chéng bèi huǐ) = Destruction of House of Wisdom — 人類知識史上最大災難之一
-
-### 2.3 袁騰飛式犀利觀察
-> 「1258 年蒙古攻陷巴格達——你知唔知，當時巴格達係地球上最大、最繁榮、最文明嘅城市！成吉思汗嘅孫子旭烈兀攻入巴格達，屠殺咗大概 20-100 萬人——呢個數字本身就係歷史爭議，但係無論幾多，都係人類文明史上一場浩劫。歷史就係咁：最強大嘅帝國可以喺幾年內摧毁幾百年建立嘅文明！」
-
-### 2.4 Deep Test Question
-**考試題**：分析蒙古入侵對伊斯蘭文明嘅影響。點解呢個創傷喺伊斯蘭世界集體記憶中持續如此深刻？呢個創傷記憶點樣影響後來伊斯蘭世界對「外部威脅」嘅理解？
-
-### 2.5 圖解
 ```mermaid
-graph TD
-    A["1258年蒙古入侵"] --> B["巴格達陷落"]
-    B --> C["哈里發被殺"]
-    B --> D["智慧之城圖書館被毀"]
-    B --> E["大量學者被殺或逃離"]
-    D --> F["人類知識史上最大損失之一"]
-    E --> G["伊斯蘭學術重心西移"]
-    G --> H["開羅取代巴格達"]
-    C --> I["阿拔斯王朝滅亡"]
-    I --> J["伊斯蘭政治碎片化"]
-    style B fill:#FF6B6B
-    style I fill:#DC143C
+flowchart LR
+    A[宮廷、城市與專業需求] --> B[贊助者支持譯者與抄寫者]
+    C[希臘文及其他語言文本] --> D[選擇、翻譯與術語協商]
+    B --> D
+    D --> E[阿拉伯語新文本與知識社群]
+    E --> F[評論、教學、改寫及新研究]
+    F --> G[跨區域傳播與再翻譯]
 ```
 
----
+### 3. 政權更替與延續 / State transitions and continuities
 
-## 3. 伊斯蘭科學對西方影響 / Islamic Science's Influence on the West
-
-### 3.3 袁騰飛式犀利觀察
-> 「George Saliba 話你知：哥白尼其實係抄咗伊斯蘭天文學家嘅功課！哥白尼《天體運行論》引用咗大量伊斯蘭天文學家（如 al-Tusi）嘅模型，但係呢個事實長期被歐洲史學家忽略。你知唔知，你今日喺課本學嘅『西方科學獨立發展』故事，其實係一個被選擇性遺忘咗啲歷史？」
-
-### 3.4 Deep Test Question
-**考試題**：分析 George Saliba「伊斯蘭天文學塑造文藝復興」呢個論點。點解呢個發現對「西方科學進步」呢個歐洲中心敘事有咁大衝擊？呢個例子揭示咗乜嘢關於知識傳播同文化借用嘅問題？
-
----
-
-## 深度自測問題詳解
-
-### Q1-Q10 精簡版：
-
-**Q1**：穆罕默德動員能力——因為佢提供一個超越部落忠誠嘅身份認同（ ummah）；呢個方法同現代民族主義動員有驚人相似之處。從商人到先知——穆罕默德展示宗教領袖點樣利用道德說服 + 社區凝聚力建立政治權力。
-
-**Q2**：智慧之城之所以成功——因為阿拔斯王朝需要一個「知識合法性」來鞏固統治；而且當時伊斯蘭帝國係最大嘅跨文明貿易網絡，商人帶嚟多元知識。當伊斯蘭世界開始封閉、排斥異端——「翻譯希臘哲学被認為係腐敗西方影響」——黃金時代就開始衰落。
-
-**Q3**：十字軍失敗——因為伊斯蘭世界有强大抵抗能力（薩拉丁、札蘭丁）；而且十字軍只係外來力量，無法建立持久管治。但係十字軍留下咗建築（城堡、教堂）、軍事技術、以及東西文化交流遺產。
-
-**Q4**：蒙古創傷——呢個記憶塑造伊斯蘭世界「外部威脅」心理長達數百年；塞爾柱帝國抵抗蒙古、奥斯曼帝國抵抗西方——持續幾百年外患心理。
-
-**Q5**：突厥-伊斯蘭文明——能夠融合突厥武力 + 伊斯蘭宗教 + 波斯文化，三者缺一不可。奥斯曼帝國之所以強大——因為佢哋成功結合三者。
-
-**Q6**：Avicenna《Canon of Medicine》——呢本書翻譯成拉丁文後，成為歐洲醫學標準教材直到 18 世紀；呢個例子說明伊斯蘭科學傳播西方嘅規模同持續時間。
-
-**Q7**：伊斯蘭商業網絡——呢個網絡同而家跨國公司有驚人相似之處：商人跨文化做生意，但係唔需要政治統一。
-
-**Q8**：沙里亞法之所以持續演變——因為伊斯蘭法學傳統有「ijtihad」（獨立判斷）原則，允許學者根據變化條件重新解釈法律。但係後來「taqlid」（模仿前人）成為主流，令法學創新停滯——呢個都係黃金時代衰落嘅一個因素。
-
-**Q9**：衰落原因——多因素：蒙古入侵 + 缺乏持續創新 + 奥斯曼帝國僵化 + 歐洲商業崛起；內外因素缺一不可。但係最根本嘅問題可能係：當一個文明開始相信自己已經「最好」，拒絕向外學習，衰落就開始了。
-
-**Q10**：歷史假設題——哈里發困境：點解無法預見蒙古威脅？因為蒙古崛起太快、資訊傳遞有限；但係如果哈里發早知歷史，可能會做更多準備。
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖解 1：伊斯蘭世界歷史時間線
 ```mermaid
-gantt
-    title 伊斯蘭世界歷史 500-1500
-    dateFormat  YYYY
-    axisFormat  %Y
-    section 伊斯蘭黃金時代
-    伊斯蘭興起    :622, 750
-    阿拔斯王朝    :750, 1258
-    翻譯運動    :800, 1000
-    智慧之城    :830, 1258
-    section 危機
-    蒙古入侵    :1258, 1258
-    section 後續王朝
-    帖木兒帝國    :1370, 1507
-    奥斯曼興起    :1300, 1500
+stateDiagram-v2
+    [*] --> LateAntique: 拜占庭／薩珊近東
+    LateAntique --> EarlyCaliphate: 7世紀征服與新統治
+    EarlyCaliphate --> Umayyad: 661
+    Umayyad --> Abbasid: 750
+    Abbasid --> RegionalPolities: 9–10世紀權力分散
+    RegionalPolities --> MongolIlkhanid: 13世紀蒙古征服與伊兒汗國
+    RegionalPolities --> Mamluk: 埃及／敘利亞的馬木留克政權
+    MongolIlkhanid --> LaterPolities: 14–15世紀區域重組
+    Mamluk --> LaterPolities
 ```
 
-### 圖解 2：伊斯蘭黃金時代知識傳播
+### 4. 史學比較：1258 年解釋的尺度 / Historiography: scales for interpreting 1258
+
 ```mermaid
-graph LR
-    A["伊斯蘭黃金時代知識來源"] --> B["希臘哲學<br/>亞里士多德《工具論》"]
-    A --> C["波斯行政制度<br/>官僚體系"]
-    A --> D["印度數學<br/>代數學、零"]
-    A --> E["中國造紙術<br/>知識普及工具"]
-    B --> F["巴格達翻譯運動"]
-    C --> F
-    D --> F
-    E --> F
-    F --> G["伊斯蘭創新"]
-    G --> H["西歐借鑑<br/>翻譯成拉丁文"]
-    G --> I["保存希臘哲學"]
-    style G fill:#90EE90
+flowchart TD
+    E[1258 巴格達陷落] --> P[政治：阿拔斯哈里發政權在城中終結]
+    E --> U[城市：圍城、破壞與人口流離]
+    E --> R[區域：伊兒汗國與馬木留克秩序形成／延續]
+    E --> M[記憶：史家選擇、轉述與省略]
+    P --> Q[問題：何者終結？何者延續？]
+    U --> Q
+    R --> Q
+    M --> Q
 ```
 
-### 圖解 3：十字軍東征（1096-1291）
+### 5. 史料判讀流程 / Source criticism workflow
+
 ```mermaid
-graph TD
-    A["十字軍東征"] --> B["1096-1099 第一次<br/>佔領耶路撒冷屠殺"]
-    B --> C["1147-1149 第二次<br/>大馬士革之戰"]
-    C --> D["1187 薩拉丁收復耶路撒冷"]
-    D --> E["1189-1192 第三次<br/>狮心王理查"]
-    E --> F["1218-1221 第五次<br/>埃及"]
-    F --> G["1244 耶路撒冷最終陷落"]
-    G --> H["1291 阿卡陷落<br/>十字軍國家滅亡"]
-    style H fill:#FF6B6B
+flowchart LR
+    A[提出可回答的問題] --> B[辨認作者、文類、受眾]
+    B --> C[標註事件與文本成書日期]
+    C --> D[摘錄可檢驗的主張]
+    D --> E[比較獨立文本、物件或文書]
+    E --> F[提出有限度的結論並指出證據]
 ```
 
-### 圖解 4：伊斯蘭世界地理範圍
-```mermaid
-graph LR
-    A["伊斯蘭世界地理範圍"] --> B["伊比利亞半島<br/>西班牙、葡萄牙"]
-    A --> C["北非<br/>摩洛哥至埃及"]
-    A --> D["中東<br/>阿拉伯至波斯"]
-    A --> E["中亞<br/>突厥斯坦"]
-    A --> F["南亞<br/>印度、巴基斯坦"]
-    A --> G["東南亞<br/>印尼、馬來西亞"]
-    B --> H["安達盧西亞文明"]
-    C --> I["馬格里布文化"]
-    D --> J["阿拔斯/奥斯曼文明"]
-    E --> K["波斯-突厥文化"]
-    F --> L["蒙兀兒帝國"]
-    style H fill:#FFE66D
-```
-
-### 圖解 5：伊斯蘭科學創新領域
-```mermaid
-graph TD
-    A["伊斯蘭科學創新"] --> B["數學<br/>代數學、三角學"]
-    A --> C["天文學<br/>星表、光學儀器"]
-    A --> D["醫學<br/>《醫典》、外科手術"]
-    A --> E["化學<br/>蒸餾技術、酒精"]
-    A --> F["地理學<br/>世界地圖、海圖"]
-    B --> G["花剌子模<br/>代數學之父"]
-    C --> H["白塔尼<br/>三角學奠基"]
-    D --> I["伊本·西拿<br/>《醫典》"]
-    E --> J["賈比爾<br/>煉金術→化學"]
-    style G fill:#90EE90
-    style H fill:#90EE90
-    style I fill:#90EE90
-```
-
----
-
-## 總結
-
-**HIST2170 The Making of the Islamic World** 嘅核心價值：
-1. **理解伊斯蘭文明複雜性**——伊斯蘭世界唔係單一整體，而係多元文化、宗教、政治傳統交織；波斯人、阿拉伯人、突厥人、非洲人各自有自己歷史
-2. **批判性分析**——挑戰「伊斯蘭 vs 西方」呢個錯誤二元對立；伊斯蘭文明曾經係西方文明嘅老師——呢個事實長期被忽略
-3. **全球史視角**——伊斯蘭文明係連接歐亞非嘅橋樑；理解伊斯蘭世界歷史就係理解中世紀全球化
-
-**research-based金句**：
-> 「歷史教會我哋：任何文明都有高峰同衰落——問題唔係邊個文明高峰，而係當你處於高峰之時，你會唔會開始觉得自己唔需要向任何人學習。伊斯蘭黃金時代之所以結束，就係因為佢哋開始覺得自己係最好嘅文明——呢個教訓，適用於任何文明！」
-
----
-
-## 延伸閱讀 / Further Reading
-
-1. Kennedy, Hugh. *The Court of the Caliphs: The Rise and Fall of Islam's Greatest Dynasty*. London: Weidenfeld & Nicolson, 2004.
-2. Saliba, George. *Islamic Science and the Making of the European Renaissance*. Cambridge: MIT Press, 2007.
-3. Bulliet, Richard W. *The Case for Islamo-Christian Civilization*. New York: Columbia University Press, 2004.
-4. May, Timothy. *The Mongol Conquest in the Islamic World*. Cambridge: Cambridge University Press, 2012.
-5. Esposito, John L. *The Oxford History of Islam*. Oxford: Oxford University Press, 1999.
-6. Hodgson, Marshall G.S. *The Venture of Islam*. 3 vols. Chicago: University of Chicago Press, 1974.
-7. Hallaq, Wael B. *An Introduction to Islamic Law*. Cambridge: Cambridge University Press, 2009.
-8. Robinson, Chase F. *Islamic Civilization in Thirty Lives*. London: Allen Lane, 2016.
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+## 延伸閱讀與資料入口 / Further reading and source gateways
+
+- Donner, Fred M. *Muhammad and the Believers: At the Origins of Islam*. 2010. 早期共同體身份與史料解讀。[5]
+- Gutas, Dimitri. *Greek Thought, Arabic Culture: The Graeco-Arabic Translation Movement in Baghdad and Early ʿAbbāsid Society*. 1998. 翻譯運動的社會與政治背景。[6]
+- Hodgson, Marshall G. S. *The Venture of Islam: Conscience and History in a World Civilization*. 3 vols., 1974. 「Islamicate」分析框架。[3]
+- Kennedy, Hugh. *The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century*. 3rd ed., 2016. 早期伊斯蘭與哈里發史。[4]
+- Fancy, Nicolas, and Hélène G. Fancy. “Plague and the Fall of Baghdad (1258).” *The Medieval Globe* 7, no. 1 (2021). 疫病證據與後世史學記憶。[9]
+- Hallaq, Wael B. *An Introduction to Islamic Law*. 2009. 法學與法律制度的歷史概覽。[11]
+- HKU History：[課程目錄](https://www.history.hku.hk/undergraduate/course-catalogue)；[Nargis Nurulla-Khoja 教師頁](https://www.history.hku.hk/people/nargis-nurulla-khoja)。課程目錄會按學期更新。[1][2]
+- Fordham Internet Medieval Sourcebook：[Islamic history sources](https://sourcebooks.web.fordham.edu/sbook1d.asp)。適合作為節選入口；引用時追查原始版次與譯者。[10]
+
+## References
+
+[1]: https://www.history.hku.hk/people/nargis-nurulla-khoja "Nargis Nurulla-Khoja, HKU History"  
+[2]: https://www.history.hku.hk/undergraduate/course-catalogue "HKU History undergraduate course catalogue"  
+[3]: https://press.uchicago.edu/ucp/books/book/chicago/V/bo3640065.html "Marshall G. S. Hodgson, The Venture of Islam"  
+[4]: https://www.routledge.com/The-Prophet-and-the-Age-of-the-Caliphates-The-Islamic-Near-East-from-the-Sixth-to-the-Eleventh-Century/Kennedy/p/book/9780367366896 "Hugh Kennedy, The Prophet and the Age of the Caliphates"  
+[5]: https://press.princeton.edu/books/paperback/9780691169731/muhammad-and-the-believers "Fred M. Donner, Muhammad and the Believers"  
+[6]: https://www.routledge.com/Greek-Thought-Arabic-Culture-The-Graeco-Arabic-Translation-Movement-in-Baghdad-and-Early-Abbasaid-Society-2nd-4th5th-10th-c/Gutas/p/book/9780415061339 "Dimitri Gutas, Greek Thought, Arabic Culture"  
+[7]: https://www.taylorfrancis.com/books/mono/10.4324/9781003323679/abbasid-house-wisdom-ekmeleddin-ihsano%C4%9Flu "Ekmeleddin Ihsanoglu, The Abbasid House of Wisdom: Between Myth and Reality"  
+[8]: https://sourcebooks.web.fordham.edu/sbook1d.asp "Ibn Battuta selections, Fordham Internet Medieval Sourcebook"  
+[9]: https://pmc.ncbi.nlm.nih.gov/articles/PMC8663044/ "Nicolas and Hélène G. Fancy, Plague and the Fall of Baghdad"  
+[10]: https://sourcebooks.web.fordham.edu/sbook1d.asp "Fordham Internet Medieval Sourcebook: Islam"  
+[11]: https://www.cambridge.org/core/books/introduction-to-islamic-law/ "Wael B. Hallaq, An Introduction to Islamic Law"
